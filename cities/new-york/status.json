@@ -2,6 +2,9 @@
  "rendered": "2026-11-21T10:20:31Z",
  "run": "https://github.com/velinazim/dust-to-downtown/actions/runs/44887256977",
  "upload_log": "channel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded new-york:long https://youtu.be/fQk6YHSxPRM publish_at=2026-11-27T23:30:00Z thumbnail=ok playlist=added\n",
- "qa": "QA OK: 16 kare, kelime kontrolü yok (sessiz/kısa kesit)",
- "qa_checked": true
+ "qa": "QA OK: 16 kare, kelime kontrol\u00fc yok (sessiz/k\u0131sa kesit)",
+ "qa_checked": true,
+ "shorts_rendered": "2026-12-03T15:58:27Z",
+ "shorts_run": "https://github.com/velinazim/dust-to-downtown/actions/runs/47139422045",
+ "shorts_upload_log": "channel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded new-york:short:whole https://youtube.com/shorts/RexJ85LMBGo publish_at=2026-12-03T23:30:00Z thumbnail=none playlist=added\nchannel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded new-york:short:new-amsterdam https://youtube.com/shorts/lIjDLfqqvMc publish_at=2026-12-09T23:30:00Z thumbnail=none playlist=added\nchannel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded new-york:short:skyline https://youtube.com/shorts/yXPFEV2tjwU publish_at=2026-12-10T23:30:00Z thumbnail=none playlist=added\n"
 }

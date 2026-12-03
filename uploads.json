@@ -1122,5 +1122,41 @@
   "playlist": "added",
   "replaces": "dGplC_hBlMc",
   "music": "piano-2026-11-09"
+ },
+ {
+  "key": "new-york:short:whole",
+  "slug": "new-york",
+  "kind": "short",
+  "video_id": "RexJ85LMBGo",
+  "link": "https://youtube.com/shorts/RexJ85LMBGo",
+  "title": "New York: 400 Years in 50 Seconds #shorts",
+  "publish_at": "2026-12-03T23:30:00Z",
+  "uploaded": "2026-12-03T15:58:17Z",
+  "thumbnail": "none",
+  "playlist": "added"
+ },
+ {
+  "key": "new-york:short:new-amsterdam",
+  "slug": "new-york",
+  "kind": "short",
+  "video_id": "lIjDLfqqvMc",
+  "link": "https://youtube.com/shorts/lIjDLfqqvMc",
+  "title": "How New Amsterdam Became New York, 1624–1699 #shorts",
+  "publish_at": "2026-12-09T23:30:00Z",
+  "uploaded": "2026-12-03T15:58:22Z",
+  "thumbnail": "none",
+  "playlist": "added"
+ },
+ {
+  "key": "new-york:short:skyline",
+  "slug": "new-york",
+  "kind": "short",
+  "video_id": "yXPFEV2tjwU",
+  "link": "https://youtube.com/shorts/yXPFEV2tjwU",
+  "title": "From the Brooklyn Bridge to the Empire State in 50 Seconds #shorts",
+  "publish_at": "2026-12-10T23:30:00Z",
+  "uploaded": "2026-12-03T15:58:27Z",
+  "thumbnail": "none",
+  "playlist": "added"
  }
 ]
