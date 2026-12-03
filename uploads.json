@@ -1158,5 +1158,29 @@
   "uploaded": "2026-12-03T15:58:27Z",
   "thumbnail": "none",
   "playlist": "added"
+ },
+ {
+  "key": "los-angeles:short:whole",
+  "slug": "los-angeles",
+  "kind": "short",
+  "video_id": "quidoCBpz10",
+  "link": "https://youtube.com/shorts/quidoCBpz10",
+  "title": "Los Angeles: 245 Years in 50 Seconds #shorts",
+  "publish_at": "2026-12-12T23:30:00Z",
+  "uploaded": "2026-12-03T16:34:08Z",
+  "thumbnail": "none",
+  "playlist": "added"
+ },
+ {
+  "key": "los-angeles:short:annexations",
+  "slug": "los-angeles",
+  "kind": "short",
+  "video_id": "v8VQJfKVDJo",
+  "link": "https://youtube.com/shorts/v8VQJfKVDJo",
+  "title": "How Los Angeles Doubled in Size: 1906–1915 in 50 Seconds #shorts",
+  "publish_at": "2026-12-13T23:30:00Z",
+  "uploaded": "2026-12-03T16:34:11Z",
+  "thumbnail": "none",
+  "playlist": "added"
  }
 ]

@@ -3,5 +3,8 @@
  "run": "https://github.com/velinazim/dust-to-downtown/actions/runs/45573936981",
  "upload_log": "channel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded los-angeles:long https://youtu.be/aSIZnJ4E0Po publish_at=2026-12-01T23:30:00Z thumbnail=ok playlist=added\n",
  "qa": "QA OK: 16 kare, kelime kontrol\u00fc yok (sessiz/k\u0131sa kesit)",
- "qa_checked": true
+ "qa_checked": true,
+ "shorts_rendered": "2026-12-03T16:34:11Z",
+ "shorts_run": "https://github.com/velinazim/dust-to-downtown/actions/runs/47145047132",
+ "shorts_upload_log": "channel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded los-angeles:short:whole https://youtube.com/shorts/quidoCBpz10 publish_at=2026-12-12T23:30:00Z thumbnail=none playlist=added\nchannel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded los-angeles:short:annexations https://youtube.com/shorts/v8VQJfKVDJo publish_at=2026-12-13T23:30:00Z thumbnail=none playlist=added\n"
 }
