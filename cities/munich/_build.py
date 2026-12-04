@@ -215,7 +215,7 @@ S = [
  seg(1816, 1838, 11, ROY, MU, T("Ludwigstraße", "Ludwigstraße"),
      T("From 1816 Klenze lays out a grand avenue north for Crown Prince Ludwig",
        "1816'dan itibaren Klenze, Veliaht Ludwig için kuzeye görkemli bir cadde çizer"),
-     pop=PI(1816, 1838), cam=(48.1470, 11.5790, 2.8)),
+     pop=PI(1816, 1838), cam=(48.1430, 11.5775, 3.0)),
  seg(1839, 1843, 11, ROY, MU, T("The Railway", "Demiryolu"),
      T("1 September 1839: the first station opens, a wooden shed on the Marsfeld",
        "1 Eylül 1839: ilk istasyon açılır; Marsfeld'de ahşap bir baraka"),
@@ -283,7 +283,7 @@ S = [
  seg(2005, 2014, 11, TODAY, MU, T("The Allianz Arena", "Allianz Arena"),
      T("30 May 2005: the Allianz Arena opens on the Fröttmaning heath",
        "30 Mayıs 2005: Allianz Arena, Fröttmaning fundalığında açılır"),
-     pop=PI(2005, 2014), cam=(48.2100, 11.6150, 4.0), chapter=T("Munich Today", "Bugünün Münih'i")),
+     pop=PI(2005, 2014), cam=(48.2170, 11.6230, 2.6), chapter=T("Munich Today", "Bugünün Münih'i")),
  seg(2015, 2025, 11, TODAY, MU, T("1.5 Million", "1,5 Milyon"),
      T("8 May 2015: Munich passes 1.5 million inhabitants",
        "8 Mayıs 2015: Münih 1,5 milyon nüfusu geçer"),
@@ -386,7 +386,7 @@ districts = [
    holes=INNER + GREEN + [L(NEUP_P), L(OLYV_P)]),
  D("Olympic Village (≈)", "modern", OLYV_P, 1969, 1972, 0.6, 90, (48.1800, 11.5470)),
  D("Neuperlach (≈)", "modern", NEUP_P, 1967, 1990, 0.5, 130, NEUP),
- D("Outer suburbs (≈)", "suburb", OUTER, 1960, 2024, 0.4, 170, (48.1400, 11.5700),
+ D("Outer suburbs (≈)", "suburb", OUTER, 1960, 2024, 0.55, 160, (48.1400, 11.5700),
    holes=[L(GREATER), L(NEUP_P)]),
 ]
 
@@ -466,9 +466,9 @@ fires = [
  {"year": 1944.54, "poly": L(RING2), "duration_s": 6, "plumes": 9},
 ]
 smoke = [
- {"at": list(FRAUEN), "from": 1944.5, "to": 1945.2, "scale": 0.6},
- {"at": list(HBF), "from": 1944.3, "to": 1945.2, "scale": 0.6},
- {"at": list(RESIDENZ), "from": 1944.5, "to": 1945.2, "scale": 0.5},
+ {"at": list(FRAUEN), "from": 1944.5, "to": 1945.2, "scale": 0.35},
+ {"at": list(HBF), "from": 1944.3, "to": 1945.2, "scale": 0.35},
+ {"at": list(RESIDENZ), "from": 1944.5, "to": 1945.2, "scale": 0.3},
 ]
 
 
