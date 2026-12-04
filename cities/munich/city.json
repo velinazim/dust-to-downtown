@@ -1,0 +1,7107 @@
+{
+ "slug": "munich",
+ "seed": 1158,
+ "long_ok": true,
+ "name": {
+  "en": "Munich",
+  "tr": "Münih"
+ },
+ "intro": {
+  "en": "870 Years in 9 Minutes",
+  "tr": "9 Dakikada 870 Yıl"
+ },
+ "intro_seconds": 3,
+ "cold_open": {
+  "seconds": 7,
+  "hold": 4.5,
+  "kicker": {
+   "en": "870 years · from a salt bridge to a world city",
+   "tr": "870 yıl · bir tuz köprüsünden dünya şehrine"
+  },
+  "camera": {
+   "center": [
+    48.139,
+    11.576
+   ],
+   "dist_km": 6.0
+  }
+ },
+ "people_notes": true,
+ "closing_question": {
+  "en": "When did your family's story in Munich begin?",
+  "tr": "Ailenizin Münih hikâyesi hangi yıl başladı?"
+ },
+ "music": {
+  "style": "eras"
+ },
+ "geo": {
+  "bbox": [
+   47.98,
+   11.22,
+   48.32,
+   11.88
+  ],
+  "cell_m": 100,
+  "core_bbox": [
+   48.11,
+   11.535,
+   48.17,
+   11.615
+  ],
+  "core_cell_m": 30,
+  "rivers_keep": [
+   "Isar"
+  ],
+  "lakes_from": 1900
+ },
+ "view": {
+  "azimuth_deg": 90,
+  "pitch_deg": 46,
+  "fov": 34
+ },
+ "render": {
+  "vertical_exaggeration": 2.0
+ },
+ "segments": [
+  {
+   "from": 1100,
+   "to": 1157,
+   "seconds": 11.4,
+   "era": {
+    "en": "Founding",
+    "tr": "Kuruluş"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The Monks' Hill",
+    "tr": "Keşişlerin Tepesi"
+   },
+   "sub": {
+    "en": "Before 1158: monks live around a small church on a low hill, the Petersbergl",
+    "tr": "1158'den önce: keşişler alçak bir tepedeki küçük bir kilisenin çevresinde yaşar: Petersbergl"
+   },
+   "camera": {
+    "center": [
+     48.1368,
+     11.577
+    ],
+    "dist_km": 2.0
+   },
+   "chapter": {
+    "en": "A Bridge for Salt",
+    "tr": "Tuz İçin Bir Köprü"
+   }
+  },
+  {
+   "from": 1158,
+   "to": 1174,
+   "seconds": 11.4,
+   "era": {
+    "en": "Founding",
+    "tr": "Kuruluş"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Henry the Lion's Bridge",
+    "tr": "Aslan Henry'nin Köprüsü"
+   },
+   "sub": {
+    "en": "1158: Duke Henry the Lion burns the Föhring bridge and builds his own here, with a market",
+    "tr": "1158: Dük Aslan Henry, Föhring köprüsünü yakar ve kendi köprüsünü pazarıyla buraya kurar"
+   },
+   "camera": {
+    "center": [
+     48.135,
+     11.58
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1175,
+   "to": 1179,
+   "seconds": 11.4,
+   "era": {
+    "en": "Founding",
+    "tr": "Kuruluş"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "A Walled Town",
+    "tr": "Surlu Bir Kasaba"
+   },
+   "sub": {
+    "en": "1175: Munich becomes a city and gets a wall, about 1.5 km around",
+    "tr": "1175: Münih şehir olur ve yaklaşık 1,5 km'lik bir sur kazanır"
+   },
+   "camera": {
+    "center": [
+     48.1372,
+     11.5765
+    ],
+    "dist_km": 1.8
+   }
+  },
+  {
+   "from": 1180,
+   "to": 1254,
+   "seconds": 11.4,
+   "era": {
+    "en": "Ducal Munich",
+    "tr": "Dükalık Münih'i"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The Wittelsbachs",
+    "tr": "Wittelsbach Hanedanı"
+   },
+   "sub": {
+    "en": "1180: Otto I Wittelsbach becomes Duke of Bavaria; his family rules until 1918",
+    "tr": "1180: I. Otto Wittelsbach Bavyera Dükü olur; ailesi 1918'e dek hüküm sürer"
+   },
+   "camera": {
+    "center": [
+     48.1372,
+     11.5765
+    ],
+    "dist_km": 2.2
+   },
+   "chapter": {
+    "en": "Ducal Munich",
+    "tr": "Dükalık Münih'i"
+   }
+  },
+  {
+   "from": 1255,
+   "to": 1284,
+   "seconds": 11.4,
+   "era": {
+    "en": "Ducal Munich",
+    "tr": "Dükalık Münih'i"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "A Duke Moves In",
+    "tr": "Dük Şehre Yerleşiyor"
+   },
+   "sub": {
+    "en": "1255: Munich becomes the dukes' seat; they live in the Alter Hof",
+    "tr": "1255: Münih dükalık merkezi olur; dükler Alter Hof'ta yaşar"
+   },
+   "camera": {
+    "center": [
+     48.138,
+     11.5775
+    ],
+    "dist_km": 1.6
+   }
+  },
+  {
+   "from": 1285,
+   "to": 1301,
+   "seconds": 6,
+   "era": {
+    "en": "Ducal Munich",
+    "tr": "Dükalık Münih'i"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "camera": {
+    "center": [
+     48.1372,
+     11.576
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1302,
+   "to": 1326,
+   "seconds": 11.4,
+   "era": {
+    "en": "Ducal Munich",
+    "tr": "Dükalık Münih'i"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The Second Ring",
+    "tr": "İkinci Sur"
+   },
+   "sub": {
+    "en": "1285–1337: a larger wall rises, with gates such as the Neuhauser Tor (1302)",
+    "tr": "1285–1337: daha büyük bir sur yükselir; Neuhauser Kapısı (1302) gibi kapılarıyla"
+   },
+   "camera": {
+    "center": [
+     48.1375,
+     11.575
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": 1327,
+   "to": 1327.9,
+   "seconds": 11.4,
+   "era": {
+    "en": "The Emperor's City",
+    "tr": "İmparatorun Şehri"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The Fire of 1327",
+    "tr": "1327 Yangını"
+   },
+   "sub": {
+    "en": "13 February 1327: a fire destroys about a third of the town, St Peter's with it",
+    "tr": "13 Şubat 1327: bir yangın kasabanın üçte birini, Aziz Petrus kilisesiyle birlikte yok eder"
+   },
+   "camera": {
+    "center": [
+     48.1368,
+     11.5762
+    ],
+    "dist_km": 1.8
+   },
+   "chapter": {
+    "en": "The Emperor's City",
+    "tr": "İmparatorun Şehri"
+   }
+  },
+  {
+   "from": 1328,
+   "to": 1336,
+   "seconds": 11.4,
+   "era": {
+    "en": "The Emperor's City",
+    "tr": "İmparatorun Şehri"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "An Emperor in Munich",
+    "tr": "Münih'te Bir İmparator"
+   },
+   "sub": {
+    "en": "1328: Duke Louis is crowned emperor; the Alter Hof becomes an imperial residence",
+    "tr": "1328: Dük Louis imparator olarak taç giyer; Alter Hof imparatorluk sarayı olur"
+   },
+   "camera": {
+    "center": [
+     48.1382,
+     11.5778
+    ],
+    "dist_km": 1.6
+   }
+  },
+  {
+   "from": 1337,
+   "to": 1348,
+   "seconds": 11.4,
+   "era": {
+    "en": "The Emperor's City",
+    "tr": "İmparatorun Şehri"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The Isartor",
+    "tr": "Isartor"
+   },
+   "sub": {
+    "en": "1337: the Isartor, the gate on the road to the Isar bridge, completes the new wall",
+    "tr": "1337: Isar köprüsüne giden yol üzerindeki Isartor, yeni suru tamamlar"
+   },
+   "camera": {
+    "center": [
+     48.1355,
+     11.581
+    ],
+    "dist_km": 1.6
+   }
+  },
+  {
+   "from": 1349,
+   "to": 1384,
+   "seconds": 11.4,
+   "era": {
+    "en": "The Emperor's City",
+    "tr": "İmparatorun Şehri"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The Black Death",
+    "tr": "Kara Ölüm"
+   },
+   "sub": {
+    "en": "1349: the Black Death strikes Munich; by 1369 about 10,800 people live here",
+    "tr": "1349: Kara Ölüm Münih'i vurur; 1369'da burada yaklaşık 10.800 kişi yaşar"
+   },
+   "population": 10800,
+   "camera": {
+    "center": [
+     48.1372,
+     11.576
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1385,
+   "to": 1467,
+   "seconds": 11.4,
+   "era": {
+    "en": "The Emperor's City",
+    "tr": "İmparatorun Şehri"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The New Castle",
+    "tr": "Yeni Kale"
+   },
+   "sub": {
+    "en": "1385: the dukes begin the Neuveste, a new castle that will grow into the Residenz",
+    "tr": "1385: dükler Neuveste'ye başlar; bu yeni kale zamanla Residenz'e dönüşecek"
+   },
+   "population": [
+    11100,
+    12700
+   ],
+   "camera": {
+    "center": [
+     48.1405,
+     11.58
+    ],
+    "dist_km": 1.8
+   }
+  },
+  {
+   "from": 1468,
+   "to": 1504,
+   "seconds": 11.4,
+   "era": {
+    "en": "The Emperor's City",
+    "tr": "İmparatorun Şehri"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The Frauenkirche",
+    "tr": "Frauenkirche"
+   },
+   "sub": {
+    "en": "1468–1488: the Frauenkirche rises in only 20 years; its towers reach 99 m",
+    "tr": "1468–1488: Frauenkirche yalnızca 20 yılda yükselir; kuleleri 99 m'ye ulaşır"
+   },
+   "population": [
+    12700,
+    13600
+   ],
+   "camera": {
+    "center": [
+     48.1386,
+     11.5739
+    ],
+    "dist_km": 1.6
+   }
+  },
+  {
+   "from": 1505,
+   "to": 1596,
+   "seconds": 11.4,
+   "era": {
+    "en": "Capital of Bavaria",
+    "tr": "Bavyera'nın Başkenti"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Capital of Bavaria",
+    "tr": "Bavyera'nın Başkenti"
+   },
+   "sub": {
+    "en": "1506: the reunited Duchy of Bavaria makes Munich its capital",
+    "tr": "1506: yeniden birleşen Bavyera Dükalığı Münih'i başkent yapar"
+   },
+   "population": [
+    13600,
+    17800
+   ],
+   "camera": {
+    "center": [
+     48.138,
+     11.577
+    ],
+    "dist_km": 2.6
+   },
+   "chapter": {
+    "en": "Capital of Bavaria",
+    "tr": "Bavyera'nın Başkenti"
+   }
+  },
+  {
+   "from": 1597,
+   "to": 1631,
+   "seconds": 11.4,
+   "era": {
+    "en": "Capital of Bavaria",
+    "tr": "Bavyera'nın Başkenti"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Bastions and a Moat",
+    "tr": "Tabyalar ve Hendek"
+   },
+   "sub": {
+    "en": "1619–1640: Maximilian I rings the city with bastions and a moat up to 30 m wide",
+    "tr": "1619–1640: I. Maximilian şehri tabyalarla ve 30 m'ye varan bir hendekle çevirir"
+   },
+   "population": [
+    17800,
+    20100
+   ],
+   "camera": {
+    "center": [
+     48.1375,
+     11.5755
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1632,
+   "to": 1637,
+   "seconds": 11.4,
+   "era": {
+    "en": "Capital of Bavaria",
+    "tr": "Bavyera'nın Başkenti"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Swedes and Plague",
+    "tr": "İsveçliler ve Veba"
+   },
+   "sub": {
+    "en": "1632: King Gustavus Adolphus of Sweden occupies Munich; plague follows in 1634–1635",
+    "tr": "1632: İsveç Kralı Gustav Adolf Münih'i işgal eder; 1634–1635'te veba gelir"
+   },
+   "population": [
+    20100,
+    20400
+   ],
+   "camera": {
+    "center": [
+     48.1375,
+     11.576
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1638,
+   "to": 1663,
+   "seconds": 11.4,
+   "era": {
+    "en": "Baroque Munich",
+    "tr": "Barok Münih"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Mary's Column",
+    "tr": "Meryem Sütunu"
+   },
+   "sub": {
+    "en": "1638: the Mariensäule rises on the market square to mark the end of Swedish rule",
+    "tr": "1638: İsveç işgalinin bitişini anmak için pazar meydanına Meryem Sütunu dikilir"
+   },
+   "population": [
+    20400,
+    21800
+   ],
+   "camera": {
+    "center": [
+     48.1373,
+     11.5755
+    ],
+    "dist_km": 1.4
+   },
+   "chapter": {
+    "en": "Baroque Munich",
+    "tr": "Barok Münih"
+   }
+  },
+  {
+   "from": 1664,
+   "to": 1703,
+   "seconds": 11.4,
+   "era": {
+    "en": "Baroque Munich",
+    "tr": "Barok Münih"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Nymphenburg Palace",
+    "tr": "Nymphenburg Sarayı"
+   },
+   "sub": {
+    "en": "1664: a summer palace is begun west of town to celebrate the birth of the heir",
+    "tr": "1664: veliahdın doğumunu kutlamak için şehrin batısında bir yazlık saraya başlanır"
+   },
+   "population": [
+    21900,
+    24600
+   ],
+   "camera": {
+    "center": [
+     48.15,
+     11.53
+    ],
+    "dist_km": 7.0
+   }
+  },
+  {
+   "from": 1704,
+   "to": 1788,
+   "seconds": 11.4,
+   "era": {
+    "en": "Baroque Munich",
+    "tr": "Barok Münih"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Occupied Again",
+    "tr": "Yeniden İşgal"
+   },
+   "sub": {
+    "en": "1704 and 1742: Austrian Habsburg troops occupy the city",
+    "tr": "1704 ve 1742: Avusturya Habsburg birlikleri şehri işgal eder"
+   },
+   "population": [
+    24900,
+    35900
+   ],
+   "camera": {
+    "center": [
+     48.1375,
+     11.576
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1789,
+   "to": 1790,
+   "seconds": 11.4,
+   "era": {
+    "en": "Baroque Munich",
+    "tr": "Barok Münih"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The English Garden",
+    "tr": "İngiliz Bahçesi"
+   },
+   "sub": {
+    "en": "1789: Count Rumford begins a vast public park on the old royal hunting grounds",
+    "tr": "1789: Kont Rumford eski kraliyet av alanında devasa bir halk parkına başlar"
+   },
+   "population": [
+    35600,
+    35300
+   ],
+   "camera": {
+    "center": [
+     48.152,
+     11.59
+    ],
+    "dist_km": 4.5
+   }
+  },
+  {
+   "from": 1791,
+   "to": 1805,
+   "seconds": 11.4,
+   "era": {
+    "en": "Baroque Munich",
+    "tr": "Barok Münih"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The Walls Come Down",
+    "tr": "Surlar Yıkılıyor"
+   },
+   "sub": {
+    "en": "From 1791 the walls are torn down; gates like the Isartor and Karlstor survive",
+    "tr": "1791'den itibaren surlar yıkılır; Isartor ve Karlstor gibi kapılar ayakta kalır"
+   },
+   "population": [
+    35100,
+    40500
+   ],
+   "camera": {
+    "center": [
+     48.1375,
+     11.5755
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1806,
+   "to": 1806.9,
+   "seconds": 11.4,
+   "era": {
+    "en": "Royal Capital",
+    "tr": "Krallık Başkenti"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "A Royal Capital",
+    "tr": "Krallık Başkenti"
+   },
+   "sub": {
+    "en": "1806: Munich becomes the capital of the new Kingdom of Bavaria",
+    "tr": "1806: Münih yeni Bavyera Krallığı'nın başkenti olur"
+   },
+   "population": [
+    40600,
+    40600
+   ],
+   "camera": {
+    "center": [
+     48.14,
+     11.577
+    ],
+    "dist_km": 3.4
+   },
+   "chapter": {
+    "en": "Royal Capital",
+    "tr": "Krallık Başkenti"
+   }
+  },
+  {
+   "from": 1807,
+   "to": 1809,
+   "seconds": 11.4,
+   "era": {
+    "en": "Royal Capital",
+    "tr": "Krallık Başkenti"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The Viktualienmarkt",
+    "tr": "Viktualienmarkt"
+   },
+   "sub": {
+    "en": "2 May 1807: the king moves the food market off the main square to the Viktualienmarkt",
+    "tr": "2 Mayıs 1807: kral gıda pazarını ana meydandan Viktualienmarkt'a taşır"
+   },
+   "population": [
+    40600,
+    40600
+   ],
+   "camera": {
+    "center": [
+     48.136,
+     11.576
+    ],
+    "dist_km": 1.6
+   }
+  },
+  {
+   "from": 1810,
+   "to": 1815,
+   "seconds": 11.4,
+   "era": {
+    "en": "Royal Capital",
+    "tr": "Krallık Başkenti"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The First Oktoberfest",
+    "tr": "İlk Oktoberfest"
+   },
+   "sub": {
+    "en": "17 October 1810: a horse race for a royal wedding becomes the first Oktoberfest",
+    "tr": "17 Ekim 1810: bir kraliyet düğünü için yapılan at yarışı ilk Oktoberfest olur"
+   },
+   "population": [
+    40600,
+    53200
+   ],
+   "camera": {
+    "center": [
+     48.134,
+     11.556
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1816,
+   "to": 1838,
+   "seconds": 11.4,
+   "era": {
+    "en": "Royal Capital",
+    "tr": "Krallık Başkenti"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Ludwigstraße",
+    "tr": "Ludwigstraße"
+   },
+   "sub": {
+    "en": "From 1816 Klenze lays out a grand avenue north for Crown Prince Ludwig",
+    "tr": "1816'dan itibaren Klenze, Veliaht Ludwig için kuzeye görkemli bir cadde çizer"
+   },
+   "population": [
+    54200,
+    80300
+   ],
+   "camera": {
+    "center": [
+     48.147,
+     11.579
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": 1839,
+   "to": 1843,
+   "seconds": 11.4,
+   "era": {
+    "en": "Royal Capital",
+    "tr": "Krallık Başkenti"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The Railway",
+    "tr": "Demiryolu"
+   },
+   "sub": {
+    "en": "1 September 1839: the first station opens, a wooden shed on the Marsfeld",
+    "tr": "1 Eylül 1839: ilk istasyon açılır; Marsfeld'de ahşap bir baraka"
+   },
+   "population": [
+    81500,
+    88600
+   ],
+   "camera": {
+    "center": [
+     48.141,
+     11.56
+    ],
+    "dist_km": 3.4
+   }
+  },
+  {
+   "from": 1844,
+   "to": 1847,
+   "seconds": 11.4,
+   "era": {
+    "en": "Royal Capital",
+    "tr": "Krallık Başkenti"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The Feldherrnhalle",
+    "tr": "Feldherrnhalle"
+   },
+   "sub": {
+    "en": "1841–1844: Gärtner builds the Feldherrnhalle at the southern end of Ludwigstraße",
+    "tr": "1841–1844: Gärtner, Ludwigstraße'nin güney ucuna Feldherrnhalle'yi inşa eder"
+   },
+   "population": [
+    90600,
+    96700
+   ],
+   "camera": {
+    "center": [
+     48.143,
+     11.578
+    ],
+    "dist_km": 1.8
+   }
+  },
+  {
+   "from": 1848,
+   "to": 1849,
+   "seconds": 11.4,
+   "era": {
+    "en": "Royal Capital",
+    "tr": "Krallık Başkenti"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Central Station",
+    "tr": "Merkez İstasyonu"
+   },
+   "sub": {
+    "en": "1 October 1849: the new Central Station building opens; its hall came a year earlier",
+    "tr": "1 Ekim 1849: yeni Merkez İstasyonu binası açılır; hangarı bir yıl önce açılmıştı"
+   },
+   "population": [
+    98600,
+    101000
+   ],
+   "camera": {
+    "center": [
+     48.141,
+     11.556
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1850,
+   "to": 1853,
+   "seconds": 11.4,
+   "era": {
+    "en": "Royal Capital",
+    "tr": "Krallık Başkenti"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Maximilianstraße",
+    "tr": "Maximilianstraße"
+   },
+   "sub": {
+    "en": "1850: King Maximilian II begins a new avenue that runs east to the Isar",
+    "tr": "1850: Kral II. Maximilian doğuya, Isar'a uzanan yeni bir caddeye başlar"
+   },
+   "population": [
+    103000,
+    115000
+   ],
+   "camera": {
+    "center": [
+     48.138,
+     11.586
+    ],
+    "dist_km": 2.2
+   }
+  },
+  {
+   "from": 1854,
+   "to": 1866,
+   "seconds": 11.4,
+   "era": {
+    "en": "Industrial Age",
+    "tr": "Sanayi Çağı"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Across the Isar",
+    "tr": "Isar'ın Ötesi"
+   },
+   "sub": {
+    "en": "1 October 1854: Au, Haidhausen and Giesing join; the square is named Marienplatz",
+    "tr": "1 Ekim 1854: Au, Haidhausen ve Giesing katılır; meydanın adı Marienplatz olur"
+   },
+   "population": [
+    123000,
+    159000
+   ],
+   "camera": {
+    "center": [
+     48.129,
+     11.586
+    ],
+    "dist_km": 4.5
+   },
+   "chapter": {
+    "en": "The Growing City",
+    "tr": "Büyüyen Şehir"
+   }
+  },
+  {
+   "from": 1867,
+   "to": 1889,
+   "seconds": 6,
+   "era": {
+    "en": "Industrial Age",
+    "tr": "Sanayi Çağı"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "population": [
+    161000,
+    335000
+   ],
+   "camera": {
+    "center": [
+     48.136,
+     11.57
+    ],
+    "dist_km": 6.0
+   }
+  },
+  {
+   "from": 1890,
+   "to": 1899,
+   "seconds": 11.4,
+   "era": {
+    "en": "Industrial Age",
+    "tr": "Sanayi Çağı"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Schwabing Joins",
+    "tr": "Schwabing Katılıyor"
+   },
+   "sub": {
+    "en": "20 November 1890: the village of Schwabing joins; Munich nears 350,000 people",
+    "tr": "20 Kasım 1890: Schwabing köyü katılır; Münih 350.000 kişiye yaklaşır"
+   },
+   "population": [
+    349000,
+    482000
+   ],
+   "camera": {
+    "center": [
+     48.15,
+     11.58
+    ],
+    "dist_km": 6.0
+   }
+  },
+  {
+   "from": 1900,
+   "to": 1912,
+   "seconds": 11.4,
+   "era": {
+    "en": "Industrial Age",
+    "tr": "Sanayi Çağı"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Half a Million",
+    "tr": "Yarım Milyon"
+   },
+   "sub": {
+    "en": "1900: Laim and Thalkirchen join, and about 500,000 people live in Munich",
+    "tr": "1900: Laim ve Thalkirchen katılır; Münih'te yaklaşık 500.000 kişi yaşar"
+   },
+   "population": [
+    500000,
+    625000
+   ],
+   "camera": {
+    "center": [
+     48.138,
+     11.56
+    ],
+    "dist_km": 8.0
+   }
+  },
+  {
+   "from": 1913,
+   "to": 1917,
+   "seconds": 6,
+   "era": {
+    "en": "Industrial Age",
+    "tr": "Sanayi Çağı"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "population": [
+    640000,
+    606000
+   ],
+   "camera": {
+    "center": [
+     48.145,
+     11.56
+    ],
+    "dist_km": 9.0
+   }
+  },
+  {
+   "from": 1918,
+   "to": 1922,
+   "seconds": 11.4,
+   "era": {
+    "en": "Revolution & War",
+    "tr": "Devrim ve Savaş"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Revolution",
+    "tr": "Devrim"
+   },
+   "sub": {
+    "en": "November 1918: a revolution ends the rule of the Wittelsbachs in Bavaria",
+    "tr": "Kasım 1918: bir devrim Bavyera'da Wittelsbach yönetimini sona erdirir"
+   },
+   "population": [
+    618000,
+    655000
+   ],
+   "camera": {
+    "center": [
+     48.1405,
+     11.579
+    ],
+    "dist_km": 2.4
+   },
+   "chapter": {
+    "en": "Revolution and War",
+    "tr": "Devrim ve Savaş"
+   }
+  },
+  {
+   "from": 1923,
+   "to": 1937,
+   "seconds": 11.4,
+   "era": {
+    "en": "Revolution & War",
+    "tr": "Devrim ve Savaş"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The Beer Hall Putsch",
+    "tr": "Birahane Darbesi"
+   },
+   "sub": {
+    "en": "9 November 1923: Bavarian police stop a Nazi coup attempt at Odeonsplatz",
+    "tr": "9 Kasım 1923: Bavyera polisi bir Nazi darbe girişimini Odeonsplatz'da durdurur"
+   },
+   "population": [
+    664000,
+    797000
+   ],
+   "camera": {
+    "center": [
+     48.1418,
+     11.5775
+    ],
+    "dist_km": 1.6
+   }
+  },
+  {
+   "from": 1938,
+   "to": 1938.9,
+   "seconds": 11.4,
+   "era": {
+    "en": "Revolution & War",
+    "tr": "Devrim ve Savaş"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Pasing Joins",
+    "tr": "Pasing Katılıyor"
+   },
+   "sub": {
+    "en": "1 April 1938: the town of Pasing joins Munich; in September the Munich Agreement is signed",
+    "tr": "1 Nisan 1938: Pasing kasabası Münih'e katılır; eylülde Münih Anlaşması imzalanır"
+   },
+   "population": [
+    813000,
+    828000
+   ],
+   "camera": {
+    "center": [
+     48.145,
+     11.51
+    ],
+    "dist_km": 12.0
+   }
+  },
+  {
+   "from": 1939,
+   "to": 1943,
+   "seconds": 6,
+   "era": {
+    "en": "Revolution & War",
+    "tr": "Devrim ve Savaş"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "population": [
+    829000,
+    661000
+   ],
+   "camera": {
+    "center": [
+     48.14,
+     11.56
+    ],
+    "dist_km": 10.0
+   }
+  },
+  {
+   "from": 1944,
+   "to": 1945.3,
+   "seconds": 11.4,
+   "era": {
+    "en": "Revolution & War",
+    "tr": "Devrim ve Savaş"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The Bombing",
+    "tr": "Bombardıman"
+   },
+   "sub": {
+    "en": "74 air raids; on 16 July 1944 alone 1,453 people are killed",
+    "tr": "74 hava saldırısı; yalnızca 16 Temmuz 1944'te 1.453 kişi ölür"
+   },
+   "population": [
+    611000,
+    552000
+   ],
+   "camera": {
+    "center": [
+     48.1385,
+     11.572
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1945.4,
+   "to": 1956,
+   "seconds": 11.4,
+   "era": {
+    "en": "Revolution & War",
+    "tr": "Devrim ve Savaş"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Rebuilding",
+    "tr": "Yeniden İnşa"
+   },
+   "sub": {
+    "en": "30 April 1945: US troops arrive; the old town is rebuilt on its old street plan",
+    "tr": "30 Nisan 1945: ABD birlikleri gelir; eski şehir eski sokak planı üzerine yeniden kurulur"
+   },
+   "population": [
+    559000,
+    953000
+   ],
+   "camera": {
+    "center": [
+     48.138,
+     11.574
+    ],
+    "dist_km": 3.4
+   }
+  },
+  {
+   "from": 1957,
+   "to": 1966,
+   "seconds": 11.4,
+   "era": {
+    "en": "Modern Munich",
+    "tr": "Modern Münih"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "One Million",
+    "tr": "Bir Milyon"
+   },
+   "sub": {
+    "en": "15 December 1957: Munich's population reaches one million",
+    "tr": "15 Aralık 1957: Münih'in nüfusu bir milyona ulaşır"
+   },
+   "population": [
+    977000,
+    1203000
+   ],
+   "camera": {
+    "center": [
+     48.14,
+     11.57
+    ],
+    "dist_km": 14.0
+   },
+   "chapter": {
+    "en": "Modern Munich",
+    "tr": "Modern Münih"
+   }
+  },
+  {
+   "from": 1967,
+   "to": 1971,
+   "seconds": 11.4,
+   "era": {
+    "en": "Modern Munich",
+    "tr": "Modern Münih"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Neuperlach and the U-Bahn",
+    "tr": "Neuperlach ve Metro"
+   },
+   "sub": {
+    "en": "1967: work begins on Neuperlach; 19 October 1971: the first U-Bahn line opens",
+    "tr": "1967: Neuperlach'ın inşasına başlanır; 19 Ekim 1971: ilk metro hattı açılır"
+   },
+   "population": [
+    1229000,
+    1325000
+   ],
+   "camera": {
+    "center": [
+     48.12,
+     11.62
+    ],
+    "dist_km": 9.0
+   }
+  },
+  {
+   "from": 1972,
+   "to": 1991,
+   "seconds": 11.4,
+   "era": {
+    "en": "Modern Munich",
+    "tr": "Modern Münih"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The Olympic Games",
+    "tr": "Olimpiyat Oyunları"
+   },
+   "sub": {
+    "en": "1972: the Olympics fill a new park on an old airfield and a hill of war rubble",
+    "tr": "1972: Olimpiyatlar eski bir havaalanı ve savaş molozundan bir tepe üstündeki yeni parkta"
+   },
+   "population": [
+    1339000,
+    1227000
+   ],
+   "camera": {
+    "center": [
+     48.172,
+     11.55
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1992,
+   "to": 2004,
+   "seconds": 6,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "population": [
+    1225000,
+    1280000
+   ],
+   "camera": {
+    "center": [
+     48.15,
+     11.58
+    ],
+    "dist_km": 14.0
+   }
+  },
+  {
+   "from": 2005,
+   "to": 2014,
+   "seconds": 11.4,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "The Allianz Arena",
+    "tr": "Allianz Arena"
+   },
+   "sub": {
+    "en": "30 May 2005: the Allianz Arena opens on the Fröttmaning heath",
+    "tr": "30 Mayıs 2005: Allianz Arena, Fröttmaning fundalığında açılır"
+   },
+   "population": [
+    1298000,
+    1472000
+   ],
+   "camera": {
+    "center": [
+     48.21,
+     11.615
+    ],
+    "dist_km": 4.0
+   },
+   "chapter": {
+    "en": "Munich Today",
+    "tr": "Bugünün Münih'i"
+   }
+  },
+  {
+   "from": 2015,
+   "to": 2025,
+   "seconds": 11.4,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "1.5 Million",
+    "tr": "1,5 Milyon"
+   },
+   "sub": {
+    "en": "8 May 2015: Munich passes 1.5 million inhabitants",
+    "tr": "8 Mayıs 2015: Münih 1,5 milyon nüfusu geçer"
+   },
+   "population": [
+    1493000,
+    1604000
+   ],
+   "camera": {
+    "center": [
+     48.14,
+     11.57
+    ],
+    "dist_km": 16.0
+   }
+  },
+  {
+   "from": 2026,
+   "to": 2026,
+   "seconds": 16,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "title": {
+    "en": "Munich Today",
+    "tr": "Bugünün Münih'i"
+   },
+   "sub": {
+    "en": "From a bridge and a market in 1158 to about 1.61 million people today",
+    "tr": "1158'de bir köprü ve bir pazardan bugün yaklaşık 1,61 milyon kişiye"
+   },
+   "population": [
+    1603776,
+    1608040
+   ],
+   "camera": {
+    "center": [
+     48.14,
+     11.575
+    ],
+    "dist_km": 18.0
+   }
+  }
+ ],
+ "districts": [
+  {
+   "name": "Monks' settlement on the Petersbergl (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     48.1364,
+     11.57691
+    ],
+    [
+     48.13677,
+     11.57668
+    ],
+    [
+     48.137,
+     11.57607
+    ],
+    [
+     48.137,
+     11.57533
+    ],
+    [
+     48.13677,
+     11.57472
+    ],
+    [
+     48.1364,
+     11.57449
+    ],
+    [
+     48.13603,
+     11.57472
+    ],
+    [
+     48.1358,
+     11.57533
+    ],
+    [
+     48.1358,
+     11.57607
+    ],
+    [
+     48.13603,
+     11.57668
+    ]
+   ],
+   "from": 1100,
+   "to": 1150,
+   "density": 0.4,
+   "grain_m": 35,
+   "grow_from": [
+    48.1364,
+    11.5757
+   ]
+  },
+  {
+   "name": "Haidhausen village (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     48.129,
+     11.59915
+    ],
+    [
+     48.12964,
+     11.59874
+    ],
+    [
+     48.13003,
+     11.59767
+    ],
+    [
+     48.13003,
+     11.59633
+    ],
+    [
+     48.12964,
+     11.59526
+    ],
+    [
+     48.129,
+     11.59485
+    ],
+    [
+     48.12836,
+     11.59526
+    ],
+    [
+     48.12797,
+     11.59633
+    ],
+    [
+     48.12797,
+     11.59767
+    ],
+    [
+     48.12836,
+     11.59874
+    ]
+   ],
+   "from": 1100,
+   "to": 1140,
+   "density": 0.35,
+   "grain_m": 45,
+   "grow_from": [
+    48.129,
+    11.597
+   ]
+  },
+  {
+   "name": "Giesing village (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     48.111,
+     11.58215
+    ],
+    [
+     48.11164,
+     11.58174
+    ],
+    [
+     48.11203,
+     11.58067
+    ],
+    [
+     48.11203,
+     11.57933
+    ],
+    [
+     48.11164,
+     11.57826
+    ],
+    [
+     48.111,
+     11.57785
+    ],
+    [
+     48.11036,
+     11.57826
+    ],
+    [
+     48.10997,
+     11.57933
+    ],
+    [
+     48.10997,
+     11.58067
+    ],
+    [
+     48.11036,
+     11.58174
+    ]
+   ],
+   "from": 1100,
+   "to": 1140,
+   "density": 0.35,
+   "grain_m": 45,
+   "grow_from": [
+    48.111,
+    11.58
+   ]
+  },
+  {
+   "name": "Schwabing village (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     48.164,
+     11.58515
+    ],
+    [
+     48.16464,
+     11.58474
+    ],
+    [
+     48.16503,
+     11.58367
+    ],
+    [
+     48.16503,
+     11.58233
+    ],
+    [
+     48.16464,
+     11.58126
+    ],
+    [
+     48.164,
+     11.58085
+    ],
+    [
+     48.16336,
+     11.58126
+    ],
+    [
+     48.16297,
+     11.58233
+    ],
+    [
+     48.16297,
+     11.58367
+    ],
+    [
+     48.16336,
+     11.58474
+    ]
+   ],
+   "from": 1100,
+   "to": 1140,
+   "density": 0.35,
+   "grain_m": 45,
+   "grow_from": [
+    48.164,
+    11.583
+   ]
+  },
+  {
+   "name": "Föhring (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     48.163,
+     11.62215
+    ],
+    [
+     48.16364,
+     11.62174
+    ],
+    [
+     48.16403,
+     11.62067
+    ],
+    [
+     48.16403,
+     11.61933
+    ],
+    [
+     48.16364,
+     11.61826
+    ],
+    [
+     48.163,
+     11.61785
+    ],
+    [
+     48.16236,
+     11.61826
+    ],
+    [
+     48.16197,
+     11.61933
+    ],
+    [
+     48.16197,
+     11.62067
+    ],
+    [
+     48.16236,
+     11.62174
+    ]
+   ],
+   "from": 1100,
+   "to": 1140,
+   "density": 0.35,
+   "grain_m": 45,
+   "grow_from": [
+    48.163,
+    11.62
+   ]
+  },
+  {
+   "name": "Sendling village (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     48.117,
+     11.54702
+    ],
+    [
+     48.11758,
+     11.54663
+    ],
+    [
+     48.11795,
+     11.54562
+    ],
+    [
+     48.11795,
+     11.54438
+    ],
+    [
+     48.11758,
+     11.54337
+    ],
+    [
+     48.117,
+     11.54298
+    ],
+    [
+     48.11642,
+     11.54337
+    ],
+    [
+     48.11605,
+     11.54438
+    ],
+    [
+     48.11605,
+     11.54562
+    ],
+    [
+     48.11642,
+     11.54663
+    ]
+   ],
+   "from": 1100,
+   "to": 1140,
+   "density": 0.3,
+   "grain_m": 45,
+   "grow_from": [
+    48.117,
+    11.545
+   ]
+  },
+  {
+   "name": "Pasing village (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     48.15,
+     11.46442
+    ],
+    [
+     48.15069,
+     11.46396
+    ],
+    [
+     48.15112,
+     11.46275
+    ],
+    [
+     48.15112,
+     11.46125
+    ],
+    [
+     48.15069,
+     11.46004
+    ],
+    [
+     48.15,
+     11.45958
+    ],
+    [
+     48.14931,
+     11.46004
+    ],
+    [
+     48.14888,
+     11.46125
+    ],
+    [
+     48.14888,
+     11.46275
+    ],
+    [
+     48.14931,
+     11.46396
+    ]
+   ],
+   "from": 1100,
+   "to": 1140,
+   "density": 0.3,
+   "grain_m": 45,
+   "grow_from": [
+    48.15,
+    11.462
+   ]
+  },
+  {
+   "name": "Market settlement (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     48.1372,
+     11.57916
+    ],
+    [
+     48.13787,
+     11.57887
+    ],
+    [
+     48.1384,
+     11.57805
+    ],
+    [
+     48.1387,
+     11.57686
+    ],
+    [
+     48.1387,
+     11.57554
+    ],
+    [
+     48.1384,
+     11.57435
+    ],
+    [
+     48.13787,
+     11.57353
+    ],
+    [
+     48.1372,
+     11.57324
+    ],
+    [
+     48.13653,
+     11.57353
+    ],
+    [
+     48.136,
+     11.57435
+    ],
+    [
+     48.1357,
+     11.57554
+    ],
+    [
+     48.1357,
+     11.57686
+    ],
+    [
+     48.136,
+     11.57805
+    ],
+    [
+     48.13653,
+     11.57887
+    ]
+   ],
+   "from": 1158,
+   "to": 1174,
+   "density": 0.6,
+   "grain_m": 40,
+   "grow_from": [
+    48.1373,
+    11.5755
+   ],
+   "holes": [
+    [
+     [
+      48.1373,
+      11.57644
+     ],
+     [
+      48.13751,
+      11.57626
+     ],
+     [
+      48.13764,
+      11.57579
+     ],
+     [
+      48.13764,
+      11.57521
+     ],
+     [
+      48.13751,
+      11.57474
+     ],
+     [
+      48.1373,
+      11.57456
+     ],
+     [
+      48.13709,
+      11.57474
+     ],
+     [
+      48.13696,
+      11.57521
+     ],
+     [
+      48.13696,
+      11.57579
+     ],
+     [
+      48.13709,
+      11.57626
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "First walled town (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     48.1374,
+     11.57943
+    ],
+    [
+     48.13805,
+     11.57922
+    ],
+    [
+     48.13862,
+     11.57858
+    ],
+    [
+     48.13904,
+     11.57762
+    ],
+    [
+     48.13927,
+     11.57643
+    ],
+    [
+     48.13927,
+     11.57517
+    ],
+    [
+     48.13904,
+     11.57398
+    ],
+    [
+     48.13862,
+     11.57302
+    ],
+    [
+     48.13805,
+     11.57238
+    ],
+    [
+     48.1374,
+     11.57217
+    ],
+    [
+     48.13675,
+     11.57238
+    ],
+    [
+     48.13618,
+     11.57302
+    ],
+    [
+     48.13576,
+     11.57398
+    ],
+    [
+     48.13553,
+     11.57517
+    ],
+    [
+     48.13553,
+     11.57643
+    ],
+    [
+     48.13576,
+     11.57762
+    ],
+    [
+     48.13618,
+     11.57858
+    ],
+    [
+     48.13675,
+     11.57922
+    ]
+   ],
+   "from": 1175,
+   "to": 1250,
+   "density": 0.75,
+   "grain_m": 42,
+   "grow_from": [
+    48.1373,
+    11.5755
+   ],
+   "holes": [
+    [
+     [
+      48.1373,
+      11.57644
+     ],
+     [
+      48.13751,
+      11.57626
+     ],
+     [
+      48.13764,
+      11.57579
+     ],
+     [
+      48.13764,
+      11.57521
+     ],
+     [
+      48.13751,
+      11.57474
+     ],
+     [
+      48.1373,
+      11.57456
+     ],
+     [
+      48.13709,
+      11.57474
+     ],
+     [
+      48.13696,
+      11.57521
+     ],
+     [
+      48.13696,
+      11.57579
+     ],
+     [
+      48.13709,
+      11.57626
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Town of the second ring (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     48.13901,
+     11.56677
+    ],
+    [
+     48.1408,
+     11.5672
+    ],
+    [
+     48.1424,
+     11.57
+    ],
+    [
+     48.1428,
+     11.576
+    ],
+    [
+     48.1427,
+     11.5815
+    ],
+    [
+     48.1408,
+     11.5842
+    ],
+    [
+     48.1385,
+     11.585
+    ],
+    [
+     48.1365,
+     11.5843
+    ],
+    [
+     48.1352,
+     11.5822
+    ],
+    [
+     48.1336,
+     11.5792
+    ],
+    [
+     48.1328,
+     11.5745
+    ],
+    [
+     48.1331,
+     11.57
+    ],
+    [
+     48.134,
+     11.5673
+    ],
+    [
+     48.1365,
+     11.5662
+    ]
+   ],
+   "from": 1285,
+   "to": 1345,
+   "density": 0.65,
+   "grain_m": 48,
+   "grow_from": [
+    48.137,
+    11.572
+   ],
+   "holes": [
+    [
+     [
+      48.1374,
+      11.57943
+     ],
+     [
+      48.13805,
+      11.57922
+     ],
+     [
+      48.13862,
+      11.57858
+     ],
+     [
+      48.13904,
+      11.57762
+     ],
+     [
+      48.13927,
+      11.57643
+     ],
+     [
+      48.13927,
+      11.57517
+     ],
+     [
+      48.13904,
+      11.57398
+     ],
+     [
+      48.13862,
+      11.57302
+     ],
+     [
+      48.13805,
+      11.57238
+     ],
+     [
+      48.1374,
+      11.57217
+     ],
+     [
+      48.13675,
+      11.57238
+     ],
+     [
+      48.13618,
+      11.57302
+     ],
+     [
+      48.13576,
+      11.57398
+     ],
+     [
+      48.13553,
+      11.57517
+     ],
+     [
+      48.13553,
+      11.57643
+     ],
+     [
+      48.13576,
+      11.57762
+     ],
+     [
+      48.13618,
+      11.57858
+     ],
+     [
+      48.13675,
+      11.57922
+     ]
+    ],
+    [
+     [
+      48.1373,
+      11.57644
+     ],
+     [
+      48.13751,
+      11.57626
+     ],
+     [
+      48.13764,
+      11.57579
+     ],
+     [
+      48.13764,
+      11.57521
+     ],
+     [
+      48.13751,
+      11.57474
+     ],
+     [
+      48.1373,
+      11.57456
+     ],
+     [
+      48.13709,
+      11.57474
+     ],
+     [
+      48.13696,
+      11.57521
+     ],
+     [
+      48.13696,
+      11.57579
+     ],
+     [
+      48.13709,
+      11.57626
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Town rebuilt after 1327 (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     48.1374,
+     11.57943
+    ],
+    [
+     48.13805,
+     11.57922
+    ],
+    [
+     48.13862,
+     11.57858
+    ],
+    [
+     48.13904,
+     11.57762
+    ],
+    [
+     48.13927,
+     11.57643
+    ],
+    [
+     48.13927,
+     11.57517
+    ],
+    [
+     48.13904,
+     11.57398
+    ],
+    [
+     48.13862,
+     11.57302
+    ],
+    [
+     48.13805,
+     11.57238
+    ],
+    [
+     48.1374,
+     11.57217
+    ],
+    [
+     48.13675,
+     11.57238
+    ],
+    [
+     48.13618,
+     11.57302
+    ],
+    [
+     48.13576,
+     11.57398
+    ],
+    [
+     48.13553,
+     11.57517
+    ],
+    [
+     48.13553,
+     11.57643
+    ],
+    [
+     48.13576,
+     11.57762
+    ],
+    [
+     48.13618,
+     11.57858
+    ],
+    [
+     48.13675,
+     11.57922
+    ]
+   ],
+   "from": 1328,
+   "to": 1345,
+   "density": 0.78,
+   "grain_m": 42,
+   "grow_from": [
+    48.1364,
+    11.5757
+   ],
+   "holes": [
+    [
+     [
+      48.1373,
+      11.57644
+     ],
+     [
+      48.13751,
+      11.57626
+     ],
+     [
+      48.13764,
+      11.57579
+     ],
+     [
+      48.13764,
+      11.57521
+     ],
+     [
+      48.13751,
+      11.57474
+     ],
+     [
+      48.1373,
+      11.57456
+     ],
+     [
+      48.13709,
+      11.57474
+     ],
+     [
+      48.13696,
+      11.57521
+     ],
+     [
+      48.13696,
+      11.57579
+     ],
+     [
+      48.13709,
+      11.57626
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Renaissance and Baroque town (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     48.13901,
+     11.56677
+    ],
+    [
+     48.1408,
+     11.5672
+    ],
+    [
+     48.1424,
+     11.57
+    ],
+    [
+     48.1428,
+     11.576
+    ],
+    [
+     48.1427,
+     11.5815
+    ],
+    [
+     48.1408,
+     11.5842
+    ],
+    [
+     48.1385,
+     11.585
+    ],
+    [
+     48.1365,
+     11.5843
+    ],
+    [
+     48.1352,
+     11.5822
+    ],
+    [
+     48.1336,
+     11.5792
+    ],
+    [
+     48.1328,
+     11.5745
+    ],
+    [
+     48.1331,
+     11.57
+    ],
+    [
+     48.134,
+     11.5673
+    ],
+    [
+     48.1365,
+     11.5662
+    ]
+   ],
+   "from": 1500,
+   "to": 1660,
+   "density": 0.8,
+   "grain_m": 50,
+   "grow_from": [
+    48.1373,
+    11.5755
+   ],
+   "holes": [
+    [
+     [
+      48.1373,
+      11.57644
+     ],
+     [
+      48.13751,
+      11.57626
+     ],
+     [
+      48.13764,
+      11.57579
+     ],
+     [
+      48.13764,
+      11.57521
+     ],
+     [
+      48.13751,
+      11.57474
+     ],
+     [
+      48.1373,
+      11.57456
+     ],
+     [
+      48.13709,
+      11.57474
+     ],
+     [
+      48.13696,
+      11.57521
+     ],
+     [
+      48.13696,
+      11.57579
+     ],
+     [
+      48.13709,
+      11.57626
+     ]
+    ],
+    [
+     [
+      48.1351,
+      11.57714
+     ],
+     [
+      48.13534,
+      11.57696
+     ],
+     [
+      48.13549,
+      11.57649
+     ],
+     [
+      48.13549,
+      11.57591
+     ],
+     [
+      48.13534,
+      11.57544
+     ],
+     [
+      48.1351,
+      11.57526
+     ],
+     [
+      48.13486,
+      11.57544
+     ],
+     [
+      48.13471,
+      11.57591
+     ],
+     [
+      48.13471,
+      11.57649
+     ],
+     [
+      48.13486,
+      11.57696
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Au suburb (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     48.1305,
+     11.588
+    ],
+    [
+     48.129,
+     11.58
+    ],
+    [
+     48.124,
+     11.577
+    ],
+    [
+     48.1185,
+     11.579
+    ],
+    [
+     48.12,
+     11.588
+    ],
+    [
+     48.126,
+     11.59
+    ]
+   ],
+   "from": 1600,
+   "to": 1750,
+   "density": 0.45,
+   "grain_m": 55,
+   "grow_from": [
+    48.128,
+    11.583
+   ]
+  },
+  {
+   "name": "Lehel (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     48.1408,
+     11.5845
+    ],
+    [
+     48.143,
+     11.5835
+    ],
+    [
+     48.144,
+     11.587
+    ],
+    [
+     48.14,
+     11.5905
+    ],
+    [
+     48.135,
+     11.5875
+    ],
+    [
+     48.1345,
+     11.584
+    ],
+    [
+     48.1365,
+     11.5848
+    ]
+   ],
+   "from": 1700,
+   "to": 1820,
+   "density": 0.6,
+   "grain_m": 55,
+   "grow_from": [
+    48.138,
+    11.586
+   ]
+  },
+  {
+   "name": "Haidhausen (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     48.136,
+     11.592
+    ],
+    [
+     48.134,
+     11.608
+    ],
+    [
+     48.125,
+     11.608
+    ],
+    [
+     48.123,
+     11.593
+    ],
+    [
+     48.129,
+     11.5895
+    ]
+   ],
+   "from": 1700,
+   "to": 1800,
+   "density": 0.35,
+   "grain_m": 60,
+   "grow_from": [
+    48.129,
+    11.597
+   ]
+  },
+  {
+   "name": "Maxvorstadt (≈)",
+   "style": "georgian",
+   "poly": [
+    [
+     48.143,
+     11.56
+    ],
+    [
+     48.1528,
+     11.56
+    ],
+    [
+     48.153,
+     11.58
+    ],
+    [
+     48.144,
+     11.58
+    ],
+    [
+     48.143,
+     11.57
+    ]
+   ],
+   "from": 1808,
+   "to": 1870,
+   "density": 0.7,
+   "grain_m": 65,
+   "grow_from": [
+    48.144,
+    11.572
+   ],
+   "grid_deg": 0
+  },
+  {
+   "name": "Ludwigsvorstadt (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     48.1405,
+     11.547
+    ],
+    [
+     48.14,
+     11.564
+    ],
+    [
+     48.134,
+     11.566
+    ],
+    [
+     48.128,
+     11.559
+    ],
+    [
+     48.13,
+     11.546
+    ]
+   ],
+   "from": 1840,
+   "to": 1890,
+   "density": 0.65,
+   "grain_m": 70,
+   "grow_from": [
+    48.139,
+    11.562
+   ],
+   "holes": [
+    [
+     [
+      48.1316,
+      11.55455
+     ],
+     [
+      48.13289,
+      11.55407
+     ],
+     [
+      48.13393,
+      11.55272
+     ],
+     [
+      48.13451,
+      11.55078
+     ],
+     [
+      48.13451,
+      11.54862
+     ],
+     [
+      48.13393,
+      11.54668
+     ],
+     [
+      48.13289,
+      11.54533
+     ],
+     [
+      48.1316,
+      11.54485
+     ],
+     [
+      48.13031,
+      11.54533
+     ],
+     [
+      48.12927,
+      11.54668
+     ],
+     [
+      48.12869,
+      11.54862
+     ],
+     [
+      48.12869,
+      11.55078
+     ],
+     [
+      48.12927,
+      11.55272
+     ],
+     [
+      48.13031,
+      11.55407
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Isarvorstadt (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     48.133,
+     11.569
+    ],
+    [
+     48.1325,
+     11.579
+    ],
+    [
+     48.13,
+     11.583
+    ],
+    [
+     48.122,
+     11.574
+    ],
+    [
+     48.124,
+     11.565
+    ],
+    [
+     48.129,
+     11.562
+    ]
+   ],
+   "from": 1850,
+   "to": 1895,
+   "density": 0.7,
+   "grain_m": 70,
+   "grow_from": [
+    48.132,
+    11.57
+   ]
+  },
+  {
+   "name": "Au grows (≈)",
+   "style": "industrial",
+   "poly": [
+    [
+     48.1305,
+     11.588
+    ],
+    [
+     48.129,
+     11.58
+    ],
+    [
+     48.124,
+     11.577
+    ],
+    [
+     48.1185,
+     11.579
+    ],
+    [
+     48.12,
+     11.588
+    ],
+    [
+     48.126,
+     11.59
+    ]
+   ],
+   "from": 1854,
+   "to": 1890,
+   "density": 0.7,
+   "grain_m": 70,
+   "grow_from": [
+    48.128,
+    11.585
+   ]
+  },
+  {
+   "name": "Haidhausen grows (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     48.136,
+     11.592
+    ],
+    [
+     48.134,
+     11.608
+    ],
+    [
+     48.125,
+     11.608
+    ],
+    [
+     48.123,
+     11.593
+    ],
+    [
+     48.129,
+     11.5895
+    ]
+   ],
+   "from": 1854,
+   "to": 1900,
+   "density": 0.7,
+   "grain_m": 70,
+   "grow_from": [
+    48.132,
+    11.592
+   ]
+  },
+  {
+   "name": "Giesing grows (≈)",
+   "style": "industrial",
+   "poly": [
+    [
+     48.118,
+     11.58
+    ],
+    [
+     48.117,
+     11.596
+    ],
+    [
+     48.102,
+     11.598
+    ],
+    [
+     48.098,
+     11.578
+    ],
+    [
+     48.108,
+     11.572
+    ]
+   ],
+   "from": 1854,
+   "to": 1905,
+   "density": 0.6,
+   "grain_m": 75,
+   "grow_from": [
+    48.117,
+    11.582
+   ]
+  },
+  {
+   "name": "Sendling (≈)",
+   "style": "industrial",
+   "poly": [
+    [
+     48.126,
+     11.53
+    ],
+    [
+     48.127,
+     11.556
+    ],
+    [
+     48.115,
+     11.561
+    ],
+    [
+     48.105,
+     11.54
+    ],
+    [
+     48.115,
+     11.525
+    ]
+   ],
+   "from": 1877,
+   "to": 1910,
+   "density": 0.6,
+   "grain_m": 80,
+   "grow_from": [
+    48.117,
+    11.545
+   ]
+  },
+  {
+   "name": "Schwabing (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     48.153,
+     11.565
+    ],
+    [
+     48.172,
+     11.565
+    ],
+    [
+     48.174,
+     11.59
+    ],
+    [
+     48.156,
+     11.588
+    ]
+   ],
+   "from": 1890,
+   "to": 1915,
+   "density": 0.75,
+   "grain_m": 70,
+   "grow_from": [
+    48.154,
+    11.578
+   ],
+   "grid_deg": 0
+  },
+  {
+   "name": "Neuhausen (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     48.143,
+     11.528
+    ],
+    [
+     48.162,
+     11.525
+    ],
+    [
+     48.163,
+     11.558
+    ],
+    [
+     48.144,
+     11.559
+    ]
+   ],
+   "from": 1890,
+   "to": 1915,
+   "density": 0.7,
+   "grain_m": 75,
+   "grow_from": [
+    48.144,
+    11.555
+   ]
+  },
+  {
+   "name": "Bogenhausen (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     48.138,
+     11.6
+    ],
+    [
+     48.16,
+     11.605
+    ],
+    [
+     48.16,
+     11.63
+    ],
+    [
+     48.14,
+     11.63
+    ]
+   ],
+   "from": 1892,
+   "to": 1930,
+   "density": 0.55,
+   "grain_m": 90,
+   "grow_from": [
+    48.14,
+    11.602
+   ]
+  },
+  {
+   "name": "Nymphenburg and Gern (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     48.15,
+     11.502
+    ],
+    [
+     48.169,
+     11.506
+    ],
+    [
+     48.168,
+     11.525
+    ],
+    [
+     48.15,
+     11.526
+    ]
+   ],
+   "from": 1899,
+   "to": 1930,
+   "density": 0.5,
+   "grain_m": 95,
+   "grow_from": [
+    48.158,
+    11.525
+   ]
+  },
+  {
+   "name": "Laim (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     48.13,
+     11.49
+    ],
+    [
+     48.146,
+     11.49
+    ],
+    [
+     48.145,
+     11.525
+    ],
+    [
+     48.13,
+     11.525
+    ]
+   ],
+   "from": 1900,
+   "to": 1935,
+   "density": 0.5,
+   "grain_m": 100,
+   "grow_from": [
+    48.14,
+    11.524
+   ]
+  },
+  {
+   "name": "Pasing (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     48.15,
+     11.48219
+    ],
+    [
+     48.15432,
+     11.48019
+    ],
+    [
+     48.15778,
+     11.47459
+    ],
+    [
+     48.1597,
+     11.46649
+    ],
+    [
+     48.1597,
+     11.45751
+    ],
+    [
+     48.15778,
+     11.44941
+    ],
+    [
+     48.15432,
+     11.44381
+    ],
+    [
+     48.15,
+     11.44181
+    ],
+    [
+     48.14568,
+     11.44381
+    ],
+    [
+     48.14222,
+     11.44941
+    ],
+    [
+     48.1403,
+     11.45751
+    ],
+    [
+     48.1403,
+     11.46649
+    ],
+    [
+     48.14222,
+     11.47459
+    ],
+    [
+     48.14568,
+     11.48019
+    ]
+   ],
+   "from": 1890,
+   "to": 1950,
+   "density": 0.45,
+   "grain_m": 110,
+   "grow_from": [
+    48.15,
+    11.462
+   ]
+  },
+  {
+   "name": "Moosach (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     48.18,
+     11.53519
+    ],
+    [
+     48.18392,
+     11.53319
+    ],
+    [
+     48.18707,
+     11.52759
+    ],
+    [
+     48.18882,
+     11.51949
+    ],
+    [
+     48.18882,
+     11.51051
+    ],
+    [
+     48.18707,
+     11.50241
+    ],
+    [
+     48.18392,
+     11.49681
+    ],
+    [
+     48.18,
+     11.49481
+    ],
+    [
+     48.17608,
+     11.49681
+    ],
+    [
+     48.17293,
+     11.50241
+    ],
+    [
+     48.17118,
+     11.51051
+    ],
+    [
+     48.17118,
+     11.51949
+    ],
+    [
+     48.17293,
+     11.52759
+    ],
+    [
+     48.17608,
+     11.53319
+    ]
+   ],
+   "from": 1913,
+   "to": 1955,
+   "density": 0.45,
+   "grain_m": 110,
+   "grow_from": [
+    48.18,
+    11.515
+   ]
+  },
+  {
+   "name": "Milbertshofen (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     48.185,
+     11.58885
+    ],
+    [
+     48.18853,
+     11.58698
+    ],
+    [
+     48.19136,
+     11.58175
+    ],
+    [
+     48.19294,
+     11.57419
+    ],
+    [
+     48.19294,
+     11.56581
+    ],
+    [
+     48.19136,
+     11.55825
+    ],
+    [
+     48.18853,
+     11.55302
+    ],
+    [
+     48.185,
+     11.55115
+    ],
+    [
+     48.18147,
+     11.55302
+    ],
+    [
+     48.17864,
+     11.55825
+    ],
+    [
+     48.17706,
+     11.56581
+    ],
+    [
+     48.17706,
+     11.57419
+    ],
+    [
+     48.17864,
+     11.58175
+    ],
+    [
+     48.18147,
+     11.58698
+    ]
+   ],
+   "from": 1913,
+   "to": 1955,
+   "density": 0.45,
+   "grain_m": 110,
+   "grow_from": [
+    48.185,
+    11.57
+   ],
+   "holes": [
+    [
+     [
+      48.17,
+      11.56212
+     ],
+     [
+      48.17208,
+      11.56119
+     ],
+     [
+      48.17384,
+      11.55857
+     ],
+     [
+      48.17501,
+      11.55464
+     ],
+     [
+      48.17543,
+      11.55
+     ],
+     [
+      48.17501,
+      11.54536
+     ],
+     [
+      48.17384,
+      11.54143
+     ],
+     [
+      48.17208,
+      11.53881
+     ],
+     [
+      48.17,
+      11.53788
+     ],
+     [
+      48.16792,
+      11.53881
+     ],
+     [
+      48.16616,
+      11.54143
+     ],
+     [
+      48.16499,
+      11.54536
+     ],
+     [
+      48.16457,
+      11.55
+     ],
+     [
+      48.16499,
+      11.55464
+     ],
+     [
+      48.16616,
+      11.55857
+     ],
+     [
+      48.16792,
+      11.56119
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Berg am Laim and Ramersdorf (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     48.13,
+     11.608
+    ],
+    [
+     48.13,
+     11.645
+    ],
+    [
+     48.11,
+     11.645
+    ],
+    [
+     48.11,
+     11.608
+    ]
+   ],
+   "from": 1913,
+   "to": 1955,
+   "density": 0.45,
+   "grain_m": 110,
+   "grow_from": [
+    48.125,
+    11.609
+   ]
+  },
+  {
+   "name": "Old town rebuilt (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     48.13901,
+     11.56677
+    ],
+    [
+     48.1408,
+     11.5672
+    ],
+    [
+     48.1424,
+     11.57
+    ],
+    [
+     48.1428,
+     11.576
+    ],
+    [
+     48.1427,
+     11.5815
+    ],
+    [
+     48.1408,
+     11.5842
+    ],
+    [
+     48.1385,
+     11.585
+    ],
+    [
+     48.1365,
+     11.5843
+    ],
+    [
+     48.1352,
+     11.5822
+    ],
+    [
+     48.1336,
+     11.5792
+    ],
+    [
+     48.1328,
+     11.5745
+    ],
+    [
+     48.1331,
+     11.57
+    ],
+    [
+     48.134,
+     11.5673
+    ],
+    [
+     48.1365,
+     11.5662
+    ]
+   ],
+   "from": 1946,
+   "to": 1962,
+   "density": 0.8,
+   "grain_m": 52,
+   "grow_from": [
+    48.1373,
+    11.5755
+   ],
+   "holes": [
+    [
+     [
+      48.1373,
+      11.57644
+     ],
+     [
+      48.13751,
+      11.57626
+     ],
+     [
+      48.13764,
+      11.57579
+     ],
+     [
+      48.13764,
+      11.57521
+     ],
+     [
+      48.13751,
+      11.57474
+     ],
+     [
+      48.1373,
+      11.57456
+     ],
+     [
+      48.13709,
+      11.57474
+     ],
+     [
+      48.13696,
+      11.57521
+     ],
+     [
+      48.13696,
+      11.57579
+     ],
+     [
+      48.13709,
+      11.57626
+     ]
+    ],
+    [
+     [
+      48.1351,
+      11.57714
+     ],
+     [
+      48.13534,
+      11.57696
+     ],
+     [
+      48.13549,
+      11.57649
+     ],
+     [
+      48.13549,
+      11.57591
+     ],
+     [
+      48.13534,
+      11.57544
+     ],
+     [
+      48.1351,
+      11.57526
+     ],
+     [
+      48.13486,
+      11.57544
+     ],
+     [
+      48.13471,
+      11.57591
+     ],
+     [
+      48.13471,
+      11.57649
+     ],
+     [
+      48.13486,
+      11.57696
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Post-war city (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     48.215,
+     11.46
+    ],
+    [
+     48.22,
+     11.58
+    ],
+    [
+     48.2,
+     11.66
+    ],
+    [
+     48.15,
+     11.69
+    ],
+    [
+     48.095,
+     11.67
+    ],
+    [
+     48.07,
+     11.6
+    ],
+    [
+     48.075,
+     11.5
+    ],
+    [
+     48.11,
+     11.44
+    ],
+    [
+     48.17,
+     11.42
+    ]
+   ],
+   "from": 1948,
+   "to": 1975,
+   "density": 0.5,
+   "grain_m": 130,
+   "grow_from": [
+    48.14,
+    11.57
+   ],
+   "holes": [
+    [
+     [
+      48.13901,
+      11.56677
+     ],
+     [
+      48.1408,
+      11.5672
+     ],
+     [
+      48.1424,
+      11.57
+     ],
+     [
+      48.1428,
+      11.576
+     ],
+     [
+      48.1427,
+      11.5815
+     ],
+     [
+      48.1408,
+      11.5842
+     ],
+     [
+      48.1385,
+      11.585
+     ],
+     [
+      48.1365,
+      11.5843
+     ],
+     [
+      48.1352,
+      11.5822
+     ],
+     [
+      48.1336,
+      11.5792
+     ],
+     [
+      48.1328,
+      11.5745
+     ],
+     [
+      48.1331,
+      11.57
+     ],
+     [
+      48.134,
+      11.5673
+     ],
+     [
+      48.1365,
+      11.5662
+     ]
+    ],
+    [
+     [
+      48.1408,
+      11.5845
+     ],
+     [
+      48.143,
+      11.5835
+     ],
+     [
+      48.144,
+      11.587
+     ],
+     [
+      48.14,
+      11.5905
+     ],
+     [
+      48.135,
+      11.5875
+     ],
+     [
+      48.1345,
+      11.584
+     ],
+     [
+      48.1365,
+      11.5848
+     ]
+    ],
+    [
+     [
+      48.1305,
+      11.588
+     ],
+     [
+      48.129,
+      11.58
+     ],
+     [
+      48.124,
+      11.577
+     ],
+     [
+      48.1185,
+      11.579
+     ],
+     [
+      48.12,
+      11.588
+     ],
+     [
+      48.126,
+      11.59
+     ]
+    ],
+    [
+     [
+      48.136,
+      11.592
+     ],
+     [
+      48.134,
+      11.608
+     ],
+     [
+      48.125,
+      11.608
+     ],
+     [
+      48.123,
+      11.593
+     ],
+     [
+      48.129,
+      11.5895
+     ]
+    ],
+    [
+     [
+      48.118,
+      11.58
+     ],
+     [
+      48.117,
+      11.596
+     ],
+     [
+      48.102,
+      11.598
+     ],
+     [
+      48.098,
+      11.578
+     ],
+     [
+      48.108,
+      11.572
+     ]
+    ],
+    [
+     [
+      48.143,
+      11.56
+     ],
+     [
+      48.1528,
+      11.56
+     ],
+     [
+      48.153,
+      11.58
+     ],
+     [
+      48.144,
+      11.58
+     ],
+     [
+      48.143,
+      11.57
+     ]
+    ],
+    [
+     [
+      48.1405,
+      11.547
+     ],
+     [
+      48.14,
+      11.564
+     ],
+     [
+      48.134,
+      11.566
+     ],
+     [
+      48.128,
+      11.559
+     ],
+     [
+      48.13,
+      11.546
+     ]
+    ],
+    [
+     [
+      48.133,
+      11.569
+     ],
+     [
+      48.1325,
+      11.579
+     ],
+     [
+      48.13,
+      11.583
+     ],
+     [
+      48.122,
+      11.574
+     ],
+     [
+      48.124,
+      11.565
+     ],
+     [
+      48.129,
+      11.562
+     ]
+    ],
+    [
+     [
+      48.153,
+      11.565
+     ],
+     [
+      48.172,
+      11.565
+     ],
+     [
+      48.174,
+      11.59
+     ],
+     [
+      48.156,
+      11.588
+     ]
+    ],
+    [
+     [
+      48.143,
+      11.528
+     ],
+     [
+      48.162,
+      11.525
+     ],
+     [
+      48.163,
+      11.558
+     ],
+     [
+      48.144,
+      11.559
+     ]
+    ],
+    [
+     [
+      48.126,
+      11.53
+     ],
+     [
+      48.127,
+      11.556
+     ],
+     [
+      48.115,
+      11.561
+     ],
+     [
+      48.105,
+      11.54
+     ],
+     [
+      48.115,
+      11.525
+     ]
+    ],
+    [
+     [
+      48.138,
+      11.6
+     ],
+     [
+      48.16,
+      11.605
+     ],
+     [
+      48.16,
+      11.63
+     ],
+     [
+      48.14,
+      11.63
+     ]
+    ],
+    [
+     [
+      48.15,
+      11.502
+     ],
+     [
+      48.169,
+      11.506
+     ],
+     [
+      48.168,
+      11.525
+     ],
+     [
+      48.15,
+      11.526
+     ]
+    ],
+    [
+     [
+      48.13,
+      11.49
+     ],
+     [
+      48.146,
+      11.49
+     ],
+     [
+      48.145,
+      11.525
+     ],
+     [
+      48.13,
+      11.525
+     ]
+    ],
+    [
+     [
+      48.15,
+      11.48219
+     ],
+     [
+      48.15432,
+      11.48019
+     ],
+     [
+      48.15778,
+      11.47459
+     ],
+     [
+      48.1597,
+      11.46649
+     ],
+     [
+      48.1597,
+      11.45751
+     ],
+     [
+      48.15778,
+      11.44941
+     ],
+     [
+      48.15432,
+      11.44381
+     ],
+     [
+      48.15,
+      11.44181
+     ],
+     [
+      48.14568,
+      11.44381
+     ],
+     [
+      48.14222,
+      11.44941
+     ],
+     [
+      48.1403,
+      11.45751
+     ],
+     [
+      48.1403,
+      11.46649
+     ],
+     [
+      48.14222,
+      11.47459
+     ],
+     [
+      48.14568,
+      11.48019
+     ]
+    ],
+    [
+     [
+      48.18,
+      11.53519
+     ],
+     [
+      48.18392,
+      11.53319
+     ],
+     [
+      48.18707,
+      11.52759
+     ],
+     [
+      48.18882,
+      11.51949
+     ],
+     [
+      48.18882,
+      11.51051
+     ],
+     [
+      48.18707,
+      11.50241
+     ],
+     [
+      48.18392,
+      11.49681
+     ],
+     [
+      48.18,
+      11.49481
+     ],
+     [
+      48.17608,
+      11.49681
+     ],
+     [
+      48.17293,
+      11.50241
+     ],
+     [
+      48.17118,
+      11.51051
+     ],
+     [
+      48.17118,
+      11.51949
+     ],
+     [
+      48.17293,
+      11.52759
+     ],
+     [
+      48.17608,
+      11.53319
+     ]
+    ],
+    [
+     [
+      48.185,
+      11.58885
+     ],
+     [
+      48.18853,
+      11.58698
+     ],
+     [
+      48.19136,
+      11.58175
+     ],
+     [
+      48.19294,
+      11.57419
+     ],
+     [
+      48.19294,
+      11.56581
+     ],
+     [
+      48.19136,
+      11.55825
+     ],
+     [
+      48.18853,
+      11.55302
+     ],
+     [
+      48.185,
+      11.55115
+     ],
+     [
+      48.18147,
+      11.55302
+     ],
+     [
+      48.17864,
+      11.55825
+     ],
+     [
+      48.17706,
+      11.56581
+     ],
+     [
+      48.17706,
+      11.57419
+     ],
+     [
+      48.17864,
+      11.58175
+     ],
+     [
+      48.18147,
+      11.58698
+     ]
+    ],
+    [
+     [
+      48.13,
+      11.608
+     ],
+     [
+      48.13,
+      11.645
+     ],
+     [
+      48.11,
+      11.645
+     ],
+     [
+      48.11,
+      11.608
+     ]
+    ],
+    [
+     [
+      48.1445,
+      11.585
+     ],
+     [
+      48.1452,
+      11.591
+     ],
+     [
+      48.156,
+      11.5975
+     ],
+     [
+      48.168,
+      11.603
+     ],
+     [
+      48.18,
+      11.608
+     ],
+     [
+      48.185,
+      11.607
+     ],
+     [
+      48.182,
+      11.599
+     ],
+     [
+      48.168,
+      11.592
+     ],
+     [
+      48.156,
+      11.587
+     ],
+     [
+      48.147,
+      11.584
+     ]
+    ],
+    [
+     [
+      48.1433,
+      11.5778
+     ],
+     [
+      48.1448,
+      11.5778
+     ],
+     [
+      48.1448,
+      11.5832
+     ],
+     [
+      48.1433,
+      11.5832
+     ]
+    ],
+    [
+     [
+      48.1316,
+      11.55455
+     ],
+     [
+      48.13289,
+      11.55407
+     ],
+     [
+      48.13393,
+      11.55272
+     ],
+     [
+      48.13451,
+      11.55078
+     ],
+     [
+      48.13451,
+      11.54862
+     ],
+     [
+      48.13393,
+      11.54668
+     ],
+     [
+      48.13289,
+      11.54533
+     ],
+     [
+      48.1316,
+      11.54485
+     ],
+     [
+      48.13031,
+      11.54533
+     ],
+     [
+      48.12927,
+      11.54668
+     ],
+     [
+      48.12869,
+      11.54862
+     ],
+     [
+      48.12869,
+      11.55078
+     ],
+     [
+      48.12927,
+      11.55272
+     ],
+     [
+      48.13031,
+      11.55407
+     ]
+    ],
+    [
+     [
+      48.17,
+      11.56212
+     ],
+     [
+      48.17208,
+      11.56119
+     ],
+     [
+      48.17384,
+      11.55857
+     ],
+     [
+      48.17501,
+      11.55464
+     ],
+     [
+      48.17543,
+      11.55
+     ],
+     [
+      48.17501,
+      11.54536
+     ],
+     [
+      48.17384,
+      11.54143
+     ],
+     [
+      48.17208,
+      11.53881
+     ],
+     [
+      48.17,
+      11.53788
+     ],
+     [
+      48.16792,
+      11.53881
+     ],
+     [
+      48.16616,
+      11.54143
+     ],
+     [
+      48.16499,
+      11.54536
+     ],
+     [
+      48.16457,
+      11.55
+     ],
+     [
+      48.16499,
+      11.55464
+     ],
+     [
+      48.16616,
+      11.55857
+     ],
+     [
+      48.16792,
+      11.56119
+     ]
+    ],
+    [
+     [
+      48.152,
+      11.478
+     ],
+     [
+      48.164,
+      11.478
+     ],
+     [
+      48.164,
+      11.499
+     ],
+     [
+      48.152,
+      11.499
+     ]
+    ],
+    [
+     [
+      48.10464,
+      11.66897
+     ],
+     [
+      48.10786,
+      11.66559
+     ],
+     [
+      48.10989,
+      11.65984
+     ],
+     [
+      48.11041,
+      11.65258
+     ],
+     [
+      48.10935,
+      11.64494
+     ],
+     [
+      48.10686,
+      11.63806
+     ],
+     [
+      48.10333,
+      11.633
+     ],
+     [
+      48.09929,
+      11.63053
+     ],
+     [
+      48.09536,
+      11.63103
+     ],
+     [
+      48.09214,
+      11.63441
+     ],
+     [
+      48.09011,
+      11.64016
+     ],
+     [
+      48.08959,
+      11.64742
+     ],
+     [
+      48.09065,
+      11.65506
+     ],
+     [
+      48.09314,
+      11.66194
+     ],
+     [
+      48.09667,
+      11.667
+     ],
+     [
+      48.10071,
+      11.66947
+     ]
+    ],
+    [
+     [
+      48.18,
+      11.55306
+     ],
+     [
+      48.18136,
+      11.55225
+     ],
+     [
+      48.18235,
+      11.55003
+     ],
+     [
+      48.18271,
+      11.547
+     ],
+     [
+      48.18235,
+      11.54397
+     ],
+     [
+      48.18136,
+      11.54175
+     ],
+     [
+      48.18,
+      11.54094
+     ],
+     [
+      48.17864,
+      11.54175
+     ],
+     [
+      48.17765,
+      11.54397
+     ],
+     [
+      48.17729,
+      11.547
+     ],
+     [
+      48.17765,
+      11.55003
+     ],
+     [
+      48.17864,
+      11.55225
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Olympic Village (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     48.18,
+     11.55306
+    ],
+    [
+     48.18136,
+     11.55225
+    ],
+    [
+     48.18235,
+     11.55003
+    ],
+    [
+     48.18271,
+     11.547
+    ],
+    [
+     48.18235,
+     11.54397
+    ],
+    [
+     48.18136,
+     11.54175
+    ],
+    [
+     48.18,
+     11.54094
+    ],
+    [
+     48.17864,
+     11.54175
+    ],
+    [
+     48.17765,
+     11.54397
+    ],
+    [
+     48.17729,
+     11.547
+    ],
+    [
+     48.17765,
+     11.55003
+    ],
+    [
+     48.17864,
+     11.55225
+    ]
+   ],
+   "from": 1969,
+   "to": 1972,
+   "density": 0.6,
+   "grain_m": 90,
+   "grow_from": [
+    48.18,
+    11.547
+   ]
+  },
+  {
+   "name": "Neuperlach (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     48.10464,
+     11.66897
+    ],
+    [
+     48.10786,
+     11.66559
+    ],
+    [
+     48.10989,
+     11.65984
+    ],
+    [
+     48.11041,
+     11.65258
+    ],
+    [
+     48.10935,
+     11.64494
+    ],
+    [
+     48.10686,
+     11.63806
+    ],
+    [
+     48.10333,
+     11.633
+    ],
+    [
+     48.09929,
+     11.63053
+    ],
+    [
+     48.09536,
+     11.63103
+    ],
+    [
+     48.09214,
+     11.63441
+    ],
+    [
+     48.09011,
+     11.64016
+    ],
+    [
+     48.08959,
+     11.64742
+    ],
+    [
+     48.09065,
+     11.65506
+    ],
+    [
+     48.09314,
+     11.66194
+    ],
+    [
+     48.09667,
+     11.667
+    ],
+    [
+     48.10071,
+     11.66947
+    ]
+   ],
+   "from": 1967,
+   "to": 1990,
+   "density": 0.5,
+   "grain_m": 130,
+   "grow_from": [
+    48.1,
+    11.65
+   ]
+  },
+  {
+   "name": "Outer suburbs (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     48.245,
+     11.41
+    ],
+    [
+     48.248,
+     11.56
+    ],
+    [
+     48.23,
+     11.68
+    ],
+    [
+     48.17,
+     11.73
+    ],
+    [
+     48.08,
+     11.72
+    ],
+    [
+     48.05,
+     11.62
+    ],
+    [
+     48.055,
+     11.48
+    ],
+    [
+     48.11,
+     11.38
+    ],
+    [
+     48.19,
+     11.37
+    ]
+   ],
+   "from": 1960,
+   "to": 2024,
+   "density": 0.4,
+   "grain_m": 170,
+   "grow_from": [
+    48.14,
+    11.57
+   ],
+   "holes": [
+    [
+     [
+      48.215,
+      11.46
+     ],
+     [
+      48.22,
+      11.58
+     ],
+     [
+      48.2,
+      11.66
+     ],
+     [
+      48.15,
+      11.69
+     ],
+     [
+      48.095,
+      11.67
+     ],
+     [
+      48.07,
+      11.6
+     ],
+     [
+      48.075,
+      11.5
+     ],
+     [
+      48.11,
+      11.44
+     ],
+     [
+      48.17,
+      11.42
+     ]
+    ],
+    [
+     [
+      48.10464,
+      11.66897
+     ],
+     [
+      48.10786,
+      11.66559
+     ],
+     [
+      48.10989,
+      11.65984
+     ],
+     [
+      48.11041,
+      11.65258
+     ],
+     [
+      48.10935,
+      11.64494
+     ],
+     [
+      48.10686,
+      11.63806
+     ],
+     [
+      48.10333,
+      11.633
+     ],
+     [
+      48.09929,
+      11.63053
+     ],
+     [
+      48.09536,
+      11.63103
+     ],
+     [
+      48.09214,
+      11.63441
+     ],
+     [
+      48.09011,
+      11.64016
+     ],
+     [
+      48.08959,
+      11.64742
+     ],
+     [
+      48.09065,
+      11.65506
+     ],
+     [
+      48.09314,
+      11.66194
+     ],
+     [
+      48.09667,
+      11.667
+     ],
+     [
+      48.10071,
+      11.66947
+     ]
+    ]
+   ]
+  }
+ ],
+ "walls": [
+  {
+   "name": "First town wall (≈)",
+   "path": [
+    [
+     48.1374,
+     11.57943
+    ],
+    [
+     48.13805,
+     11.57922
+    ],
+    [
+     48.13862,
+     11.57858
+    ],
+    [
+     48.13904,
+     11.57762
+    ],
+    [
+     48.13927,
+     11.57643
+    ],
+    [
+     48.13927,
+     11.57517
+    ],
+    [
+     48.13904,
+     11.57398
+    ],
+    [
+     48.13862,
+     11.57302
+    ],
+    [
+     48.13805,
+     11.57238
+    ],
+    [
+     48.1374,
+     11.57217
+    ],
+    [
+     48.13675,
+     11.57238
+    ],
+    [
+     48.13618,
+     11.57302
+    ],
+    [
+     48.13576,
+     11.57398
+    ],
+    [
+     48.13553,
+     11.57517
+    ],
+    [
+     48.13553,
+     11.57643
+    ],
+    [
+     48.13576,
+     11.57762
+    ],
+    [
+     48.13618,
+     11.57858
+    ],
+    [
+     48.13675,
+     11.57922
+    ],
+    [
+     48.1374,
+     11.57943
+    ]
+   ],
+   "built": 1175,
+   "height": "mid",
+   "towers_m": 70,
+   "removed": 1560,
+   "moat": true
+  },
+  {
+   "name": "Second ring (≈)",
+   "path": [
+    [
+     48.13901,
+     11.56677
+    ],
+    [
+     48.1408,
+     11.5672
+    ],
+    [
+     48.1424,
+     11.57
+    ],
+    [
+     48.1428,
+     11.576
+    ],
+    [
+     48.1427,
+     11.5815
+    ],
+    [
+     48.1408,
+     11.5842
+    ],
+    [
+     48.1385,
+     11.585
+    ],
+    [
+     48.1365,
+     11.5843
+    ],
+    [
+     48.1352,
+     11.5822
+    ],
+    [
+     48.1336,
+     11.5792
+    ],
+    [
+     48.1328,
+     11.5745
+    ],
+    [
+     48.1331,
+     11.57
+    ],
+    [
+     48.134,
+     11.5673
+    ],
+    [
+     48.1365,
+     11.5662
+    ],
+    [
+     48.13901,
+     11.56677
+    ]
+   ],
+   "built": 1285,
+   "height": "mid",
+   "towers_m": 80,
+   "removed": 1791,
+   "moat": true,
+   "double_side": 1
+  },
+  {
+   "name": "Baroque bastions (≈)",
+   "path": [
+    [
+     48.13917,
+     11.56566
+    ],
+    [
+     48.14119,
+     11.56615
+    ],
+    [
+     48.143,
+     11.56931
+    ],
+    [
+     48.14345,
+     11.57609
+    ],
+    [
+     48.14334,
+     11.5823
+    ],
+    [
+     48.14119,
+     11.58536
+    ],
+    [
+     48.1386,
+     11.58626
+    ],
+    [
+     48.13634,
+     11.58547
+    ],
+    [
+     48.13487,
+     11.5831
+    ],
+    [
+     48.13306,
+     11.57971
+    ],
+    [
+     48.13215,
+     11.57439
+    ],
+    [
+     48.13249,
+     11.56931
+    ],
+    [
+     48.13351,
+     11.56626
+    ],
+    [
+     48.13634,
+     11.56502
+    ],
+    [
+     48.13917,
+     11.56566
+    ]
+   ],
+   "built": 1619,
+   "height": "low",
+   "towers_m": 0,
+   "removed": 1791,
+   "moat": true
+  }
+ ],
+ "bridges": [
+  {
+   "name": "Isar bridge (wood)",
+   "path": [
+    [
+     48.13225,
+     11.5825
+    ],
+    [
+     48.13055,
+     11.5893
+    ]
+   ],
+   "built": 1158,
+   "removed": 1772,
+   "style": "wood",
+   "width_m": 8
+  },
+  {
+   "name": "Isar bridge (stone)",
+   "path": [
+    [
+     48.13225,
+     11.5825
+    ],
+    [
+     48.13055,
+     11.5893
+    ]
+   ],
+   "built": 1772,
+   "removed": 1934.5,
+   "style": "stone",
+   "width_m": 14
+  },
+  {
+   "name": "Ludwigsbrücke",
+   "path": [
+    [
+     48.13225,
+     11.5825
+    ],
+    [
+     48.13055,
+     11.5893
+    ]
+   ],
+   "built": 1935,
+   "style": "modern",
+   "width_m": 26
+  }
+ ],
+ "roads": [
+  {
+   "name": "Railway to Augsburg (≈)",
+   "path": [
+    [
+     48.142,
+     11.5482
+    ],
+    [
+     48.1435,
+     11.53
+    ],
+    [
+     48.145,
+     11.505
+    ],
+    [
+     48.1497,
+     11.4615
+    ],
+    [
+     48.157,
+     11.425
+    ],
+    [
+     48.17,
+     11.395
+    ]
+   ],
+   "from": 1839.67,
+   "kind": "rail",
+   "width_m": 14
+  },
+  {
+   "name": "Ludwigstraße",
+   "path": [
+    [
+     48.1422,
+     11.5775
+    ],
+    [
+     48.147,
+     11.5798
+    ],
+    [
+     48.1524,
+     11.5822
+    ]
+   ],
+   "from": 1817,
+   "kind": "avenue",
+   "width_m": 34
+  },
+  {
+   "name": "Maximilianstraße (≈)",
+   "path": [
+    [
+     48.1395,
+     11.58
+    ],
+    [
+     48.1384,
+     11.585
+    ],
+    [
+     48.1372,
+     11.59
+    ]
+   ],
+   "from": 1850.3,
+   "kind": "avenue",
+   "width_m": 30
+  }
+ ],
+ "landmarks": [
+  {
+   "type": "church",
+   "name": {
+    "en": "St Peter's (first church)",
+    "tr": "Aziz Petrus (ilk kilise)"
+   },
+   "at": [
+    48.1364,
+    11.5757
+   ],
+   "built": 1100,
+   "removed": 1327.12,
+   "rise_s": 3,
+   "size_m": [
+    30,
+    14,
+    12
+   ],
+   "scale": 1.5,
+   "colors": {
+    "wall": "#e9e1d2",
+    "roof": "#6b5a4a"
+   }
+  },
+  {
+   "type": "church",
+   "name": {
+    "en": "St Peter's Church",
+    "tr": "Aziz Petrus Kilisesi"
+   },
+   "at": [
+    48.1364,
+    11.5757
+   ],
+   "built": 1368,
+   "rise_s": 5,
+   "size_m": [
+    60,
+    26,
+    42
+   ],
+   "scale": 1.2,
+   "colors": {
+    "wall": "#ece4d4",
+    "roof": "#7a4a3a"
+   }
+  },
+  {
+   "type": "castle",
+   "name": {
+    "en": "Alter Hof",
+    "tr": "Alter Hof"
+   },
+   "at": [
+    48.1386,
+    11.5781
+   ],
+   "built": 1255,
+   "rise_s": 4,
+   "size_m": [
+    70,
+    50,
+    16
+   ],
+   "colors": {
+    "wall": "#ddd3c0",
+    "roof": "#8a4b37"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Neuhauser Tor",
+    "tr": "Neuhauser Kapısı"
+   },
+   "at": [
+    48.13901,
+    11.56677
+   ],
+   "built": 1302,
+   "rise_s": 4,
+   "size_m": [
+    16,
+    16,
+    32
+   ],
+   "scale": 1.4,
+   "colors": {
+    "wall": "#d9cdb3",
+    "roof": "#7a4a3a"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Sendlinger Tor",
+    "tr": "Sendlinger Kapısı"
+   },
+   "at": [
+    48.134,
+    11.5673
+   ],
+   "built": 1318,
+   "rise_s": 4,
+   "size_m": [
+    16,
+    16,
+    30
+   ],
+   "scale": 1.4,
+   "colors": {
+    "wall": "#d9cdb3",
+    "roof": "#7a4a3a"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Isartor",
+    "tr": "Isartor"
+   },
+   "at": [
+    48.1352,
+    11.5822
+   ],
+   "built": 1337,
+   "rise_s": 4,
+   "size_m": [
+    18,
+    18,
+    40
+   ],
+   "scale": 1.4,
+   "colors": {
+    "wall": "#d9cdb3",
+    "roof": "#7a4a3a"
+   }
+  },
+  {
+   "type": "castle",
+   "name": {
+    "en": "Neuveste",
+    "tr": "Neuveste"
+   },
+   "at": [
+    48.1416,
+    11.5812
+   ],
+   "built": 1385,
+   "removed": 1550,
+   "rise_s": 5,
+   "size_m": [
+    90,
+    70,
+    16
+   ],
+   "colors": {
+    "wall": "#d6cdb9",
+    "roof": "#7c4a36"
+   }
+  },
+  {
+   "type": "palace",
+   "name": {
+    "en": "Residenz",
+    "tr": "Residenz"
+   },
+   "at": [
+    48.141,
+    11.5795
+   ],
+   "built": 1550,
+   "rise_s": 8,
+   "size_m": [
+    220,
+    160,
+    24
+   ],
+   "colors": {
+    "wall": "#e8dfc9",
+    "roof": "#5f6b66"
+   }
+  },
+  {
+   "type": "cathedral",
+   "name": {
+    "en": "Frauenkirche",
+    "tr": "Frauenkirche"
+   },
+   "at": [
+    48.13861,
+    11.57389
+   ],
+   "built": 1468,
+   "rise_s": 12,
+   "size_m": [
+    109,
+    40,
+    40
+   ],
+   "scale": 1.25,
+   "colors": {
+    "wall": "#b8664a",
+    "roof": "#6a4b3e"
+   }
+  },
+  {
+   "type": "column",
+   "name": {
+    "en": "Mariensäule",
+    "tr": "Meryem Sütunu"
+   },
+   "at": [
+    48.1373,
+    11.5755
+   ],
+   "built": 1638,
+   "rise_s": 3,
+   "size_m": [
+    3,
+    3,
+    11
+   ],
+   "scale": 1.6,
+   "colors": {
+    "wall": "#d6b45a"
+   }
+  },
+  {
+   "type": "palace",
+   "name": {
+    "en": "Nymphenburg Palace",
+    "tr": "Nymphenburg Sarayı"
+   },
+   "at": [
+    48.158056,
+    11.503611
+   ],
+   "built": 1664,
+   "rise_s": 6,
+   "size_m": [
+    110,
+    60,
+    24
+   ],
+   "rot_deg": 90,
+   "colors": {
+    "wall": "#efe7d6",
+    "roof": "#7d5a44"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Nymphenburg wings",
+    "tr": "Nymphenburg kanatları"
+   },
+   "at": [
+    48.158056,
+    11.503611
+   ],
+   "built": 1701,
+   "rise_s": 8,
+   "size_m": [
+    560,
+    36,
+    14
+   ],
+   "rot_deg": 90,
+   "colors": {
+    "wall": "#efe7d6",
+    "roof": "#7d5a44"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "First station (Marsfeld)",
+    "tr": "İlk istasyon (Marsfeld)"
+   },
+   "at": [
+    48.142,
+    11.5482
+   ],
+   "built": 1839.67,
+   "removed": 1848.5,
+   "rise_s": 3,
+   "size_m": [
+    90,
+    22,
+    8
+   ],
+   "rot_deg": 0,
+   "colors": {
+    "wall": "#b48a62",
+    "roof": "#6d4c38"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "Central Station",
+    "tr": "Merkez İstasyonu"
+   },
+   "at": [
+    48.14083,
+    11.555
+   ],
+   "built": 1848.5,
+   "rise_s": 5,
+   "size_m": [
+    200,
+    90,
+    20
+   ],
+   "rot_deg": 0,
+   "colors": {
+    "wall": "#e2d6be",
+    "roof": "#7d5a44"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Feldherrnhalle",
+    "tr": "Feldherrnhalle"
+   },
+   "at": [
+    48.1418,
+    11.5774
+   ],
+   "built": 1844,
+   "rise_s": 4,
+   "size_m": [
+    36,
+    20,
+    20
+   ],
+   "scale": 1.3,
+   "colors": {
+    "wall": "#e3d8c0",
+    "roof": "#8a8f92"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Siegestor",
+    "tr": "Zafer Takı"
+   },
+   "at": [
+    48.1524,
+    11.5822
+   ],
+   "built": 1850,
+   "rise_s": 4,
+   "size_m": [
+    24,
+    12,
+    21
+   ],
+   "scale": 1.4,
+   "rot_deg": 0,
+   "colors": {
+    "wall": "#e3d8c0",
+    "roof": "#8a8f92"
+   }
+  },
+  {
+   "type": "palace",
+   "name": {
+    "en": "Maximilianeum",
+    "tr": "Maximilianeum"
+   },
+   "at": [
+    48.1365,
+    11.5948
+   ],
+   "built": 1857,
+   "rise_s": 14,
+   "size_m": [
+    170,
+    50,
+    28
+   ],
+   "rot_deg": 90,
+   "colors": {
+    "wall": "#d8b98f",
+    "roof": "#5f6b66"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Olympic Tower",
+    "tr": "Olimpiyat Kulesi"
+   },
+   "at": [
+    48.1743,
+    11.5537
+   ],
+   "built": 1965,
+   "rise_s": 10,
+   "size_m": [
+    24,
+    24,
+    291
+   ],
+   "colors": {
+    "wall": "#d4d6d8",
+    "roof": "#9aa1a8"
+   }
+  },
+  {
+   "type": "stadium",
+   "name": {
+    "en": "Olympic Stadium",
+    "tr": "Olimpiyat Stadı"
+   },
+   "at": [
+    48.1731,
+    11.5466
+   ],
+   "built": 1969,
+   "rise_s": 8,
+   "size_m": [
+    300,
+    240,
+    35
+   ],
+   "colors": {
+    "wall": "#dfe6ea"
+   }
+  },
+  {
+   "type": "dome_arena",
+   "name": {
+    "en": "Allianz Arena",
+    "tr": "Allianz Arena"
+   },
+   "at": [
+    48.2188,
+    11.6247
+   ],
+   "built": 2002.8,
+   "rise_s": 8,
+   "size_m": [
+    130
+   ],
+   "colors": {
+    "wall": "#e9edf0"
+   }
+  }
+ ],
+ "fires": [
+  {
+   "year": 1327.12,
+   "poly": [
+    [
+     48.1366,
+     11.57819
+    ],
+    [
+     48.13719,
+     11.57783
+    ],
+    [
+     48.13762,
+     11.57685
+    ],
+    [
+     48.13778,
+     11.5755
+    ],
+    [
+     48.13762,
+     11.57415
+    ],
+    [
+     48.13719,
+     11.57317
+    ],
+    [
+     48.1366,
+     11.57281
+    ],
+    [
+     48.13601,
+     11.57317
+    ],
+    [
+     48.13558,
+     11.57415
+    ],
+    [
+     48.13542,
+     11.5755
+    ],
+    [
+     48.13558,
+     11.57685
+    ],
+    [
+     48.13601,
+     11.57783
+    ]
+   ],
+   "duration_s": 6,
+   "plumes": 6
+  },
+  {
+   "year": 1944.54,
+   "poly": [
+    [
+     48.13901,
+     11.56677
+    ],
+    [
+     48.1408,
+     11.5672
+    ],
+    [
+     48.1424,
+     11.57
+    ],
+    [
+     48.1428,
+     11.576
+    ],
+    [
+     48.1427,
+     11.5815
+    ],
+    [
+     48.1408,
+     11.5842
+    ],
+    [
+     48.1385,
+     11.585
+    ],
+    [
+     48.1365,
+     11.5843
+    ],
+    [
+     48.1352,
+     11.5822
+    ],
+    [
+     48.1336,
+     11.5792
+    ],
+    [
+     48.1328,
+     11.5745
+    ],
+    [
+     48.1331,
+     11.57
+    ],
+    [
+     48.134,
+     11.5673
+    ],
+    [
+     48.1365,
+     11.5662
+    ]
+   ],
+   "duration_s": 6,
+   "plumes": 9
+  }
+ ],
+ "smoke": [
+  {
+   "at": [
+    48.13861,
+    11.57389
+   ],
+   "from": 1944.5,
+   "to": 1945.2,
+   "scale": 1.0
+  },
+  {
+   "at": [
+    48.14083,
+    11.555
+   ],
+   "from": 1944.3,
+   "to": 1945.2,
+   "scale": 1.1
+  },
+  {
+   "at": [
+    48.141,
+    11.5795
+   ],
+   "from": 1944.5,
+   "to": 1945.2,
+   "scale": 0.9
+  }
+ ],
+ "open_spaces": [
+  {
+   "name": "English Garden (≈)",
+   "poly": [
+    [
+     48.1445,
+     11.585
+    ],
+    [
+     48.1452,
+     11.591
+    ],
+    [
+     48.156,
+     11.5975
+    ],
+    [
+     48.168,
+     11.603
+    ],
+    [
+     48.18,
+     11.608
+    ],
+    [
+     48.185,
+     11.607
+    ],
+    [
+     48.182,
+     11.599
+    ],
+    [
+     48.168,
+     11.592
+    ],
+    [
+     48.156,
+     11.587
+    ],
+    [
+     48.147,
+     11.584
+    ]
+   ]
+  },
+  {
+   "name": "Hofgarten (≈)",
+   "poly": [
+    [
+     48.1433,
+     11.5778
+    ],
+    [
+     48.1448,
+     11.5778
+    ],
+    [
+     48.1448,
+     11.5832
+    ],
+    [
+     48.1433,
+     11.5832
+    ]
+   ]
+  },
+  {
+   "name": "Theresienwiese (≈)",
+   "poly": [
+    [
+     48.1316,
+     11.55455
+    ],
+    [
+     48.13289,
+     11.55407
+    ],
+    [
+     48.13393,
+     11.55272
+    ],
+    [
+     48.13451,
+     11.55078
+    ],
+    [
+     48.13451,
+     11.54862
+    ],
+    [
+     48.13393,
+     11.54668
+    ],
+    [
+     48.13289,
+     11.54533
+    ],
+    [
+     48.1316,
+     11.54485
+    ],
+    [
+     48.13031,
+     11.54533
+    ],
+    [
+     48.12927,
+     11.54668
+    ],
+    [
+     48.12869,
+     11.54862
+    ],
+    [
+     48.12869,
+     11.55078
+    ],
+    [
+     48.12927,
+     11.55272
+    ],
+    [
+     48.13031,
+     11.55407
+    ]
+   ]
+  },
+  {
+   "name": "Olympiapark (≈)",
+   "poly": [
+    [
+     48.17,
+     11.56212
+    ],
+    [
+     48.17208,
+     11.56119
+    ],
+    [
+     48.17384,
+     11.55857
+    ],
+    [
+     48.17501,
+     11.55464
+    ],
+    [
+     48.17543,
+     11.55
+    ],
+    [
+     48.17501,
+     11.54536
+    ],
+    [
+     48.17384,
+     11.54143
+    ],
+    [
+     48.17208,
+     11.53881
+    ],
+    [
+     48.17,
+     11.53788
+    ],
+    [
+     48.16792,
+     11.53881
+    ],
+    [
+     48.16616,
+     11.54143
+    ],
+    [
+     48.16499,
+     11.54536
+    ],
+    [
+     48.16457,
+     11.55
+    ],
+    [
+     48.16499,
+     11.55464
+    ],
+    [
+     48.16616,
+     11.55857
+    ],
+    [
+     48.16792,
+     11.56119
+    ]
+   ]
+  },
+  {
+   "name": "Nymphenburg park (≈)",
+   "poly": [
+    [
+     48.152,
+     11.478
+    ],
+    [
+     48.164,
+     11.478
+    ],
+    [
+     48.164,
+     11.499
+    ],
+    [
+     48.152,
+     11.499
+    ]
+   ]
+  },
+  {
+   "name": "Marienplatz (≈)",
+   "poly": [
+    [
+     48.1373,
+     11.57644
+    ],
+    [
+     48.13751,
+     11.57626
+    ],
+    [
+     48.13764,
+     11.57579
+    ],
+    [
+     48.13764,
+     11.57521
+    ],
+    [
+     48.13751,
+     11.57474
+    ],
+    [
+     48.1373,
+     11.57456
+    ],
+    [
+     48.13709,
+     11.57474
+    ],
+    [
+     48.13696,
+     11.57521
+    ],
+    [
+     48.13696,
+     11.57579
+    ],
+    [
+     48.13709,
+     11.57626
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "en": "ISAR",
+    "tr": "ISAR"
+   },
+   "at": [
+    48.125,
+    11.58
+   ],
+   "kind": "water",
+   "to": 1388
+  },
+  {
+   "text": {
+    "en": "ISAR",
+    "tr": "ISAR"
+   },
+   "at": [
+    48.148,
+    11.6
+   ],
+   "kind": "water",
+   "from": 1806,
+   "to": 1853
+  },
+  {
+   "text": {
+    "en": "Petersbergl",
+    "tr": "Petersbergl"
+   },
+   "at": [
+    48.1364,
+    11.5757
+   ],
+   "kind": "place",
+   "from": 1100,
+   "to": 1157,
+   "now": {
+    "en": "St Peter's Church",
+    "tr": "Aziz Petrus Kilisesi"
+   }
+  },
+  {
+   "text": {
+    "en": "Haidhusir",
+    "tr": "Haidhusir"
+   },
+   "at": [
+    48.129,
+    11.597
+   ],
+   "kind": "place",
+   "from": 1100,
+   "to": 1157,
+   "now": {
+    "en": "Haidhausen",
+    "tr": "Haidhausen"
+   }
+  },
+  {
+   "text": {
+    "en": "Kyesinga",
+    "tr": "Kyesinga"
+   },
+   "at": [
+    48.111,
+    11.58
+   ],
+   "kind": "place",
+   "from": 1100,
+   "to": 1157,
+   "now": {
+    "en": "Giesing",
+    "tr": "Giesing"
+   }
+  },
+  {
+   "text": {
+    "en": "Föhring",
+    "tr": "Föhring"
+   },
+   "at": [
+    48.163,
+    11.62
+   ],
+   "kind": "place",
+   "from": 1158,
+   "to": 1174
+  },
+  {
+   "text": {
+    "en": "Isar bridge",
+    "tr": "Isar köprüsü"
+   },
+   "at": [
+    48.1314,
+    11.5858
+   ],
+   "kind": "place",
+   "from": 1158,
+   "to": 1174,
+   "now": {
+    "en": "Ludwigsbrücke, by the Deutsches Museum",
+    "tr": "Ludwigsbrücke, Deutsches Museum yanı"
+   }
+  },
+  {
+   "text": {
+    "en": "Market",
+    "tr": "Pazar"
+   },
+   "at": [
+    48.1373,
+    11.5755
+   ],
+   "kind": "place",
+   "from": 1175,
+   "to": 1179,
+   "now": {
+    "en": "Marienplatz",
+    "tr": "Marienplatz"
+   }
+  },
+  {
+   "text": {
+    "en": "Town moat",
+    "tr": "Kasaba hendeği"
+   },
+   "at": [
+    48.1393,
+    11.5765
+   ],
+   "kind": "place",
+   "from": 1180,
+   "to": 1254,
+   "now": {
+    "en": "Hofgraben, Färbergraben",
+    "tr": "Hofgraben, Färbergraben"
+   }
+  },
+  {
+   "text": {
+    "en": "Alter Hof",
+    "tr": "Alter Hof"
+   },
+   "at": [
+    48.1386,
+    11.5781
+   ],
+   "kind": "place",
+   "from": 1255,
+   "to": 1284,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Neuhauser Tor",
+    "tr": "Neuhauser Kapısı"
+   },
+   "at": [
+    48.13901,
+    11.56677
+   ],
+   "kind": "place",
+   "from": 1302,
+   "to": 1326,
+   "now": {
+    "en": "Karlstor",
+    "tr": "Karlstor"
+   },
+   "lift_m": 40
+  },
+  {
+   "text": {
+    "en": "St Peter's",
+    "tr": "Aziz Petrus"
+   },
+   "at": [
+    48.1364,
+    11.5757
+   ],
+   "kind": "place",
+   "from": 1327,
+   "to": 1327.9,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Alter Hof",
+    "tr": "Alter Hof"
+   },
+   "at": [
+    48.1386,
+    11.5781
+   ],
+   "kind": "place",
+   "from": 1328,
+   "to": 1348,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Neuveste",
+    "tr": "Neuveste"
+   },
+   "at": [
+    48.1416,
+    11.5812
+   ],
+   "kind": "place",
+   "from": 1385,
+   "to": 1467,
+   "now": {
+    "en": "Residenz",
+    "tr": "Residenz"
+   },
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Frauenkirche",
+    "tr": "Frauenkirche"
+   },
+   "at": [
+    48.13861,
+    11.57389
+   ],
+   "kind": "place",
+   "from": 1468,
+   "to": 1504,
+   "lift_m": 110
+  },
+  {
+   "text": {
+    "en": "Residenz",
+    "tr": "Residenz"
+   },
+   "at": [
+    48.141,
+    11.5795
+   ],
+   "kind": "place",
+   "from": 1597,
+   "to": 1631,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Schranne",
+    "tr": "Schranne"
+   },
+   "at": [
+    48.1373,
+    11.5755
+   ],
+   "kind": "place",
+   "from": 1638,
+   "to": 1663,
+   "now": {
+    "en": "Marienplatz",
+    "tr": "Marienplatz"
+   }
+  },
+  {
+   "text": {
+    "en": "Nymphenburg",
+    "tr": "Nymphenburg"
+   },
+   "at": [
+    48.158056,
+    11.503611
+   ],
+   "kind": "place",
+   "from": 1664,
+   "to": 1703,
+   "lift_m": 40
+  },
+  {
+   "text": {
+    "en": "Royal hunting grounds",
+    "tr": "Kraliyet av alanı"
+   },
+   "at": [
+    48.16,
+    11.595
+   ],
+   "kind": "place",
+   "from": 1789,
+   "to": 1790,
+   "now": {
+    "en": "English Garden",
+    "tr": "İngiliz Bahçesi"
+   }
+  },
+  {
+   "text": {
+    "en": "Schwabinger Tor",
+    "tr": "Schwabing Kapısı"
+   },
+   "at": [
+    48.1422,
+    11.5775
+   ],
+   "kind": "place",
+   "from": 1791,
+   "to": 1805,
+   "now": {
+    "en": "Odeonsplatz",
+    "tr": "Odeonsplatz"
+   },
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Isartor",
+    "tr": "Isartor"
+   },
+   "at": [
+    48.1352,
+    11.5822
+   ],
+   "kind": "place",
+   "from": 1791,
+   "to": 1805,
+   "lift_m": 50
+  },
+  {
+   "text": {
+    "en": "Theresiens Wiese",
+    "tr": "Theresiens Wiese"
+   },
+   "at": [
+    48.1316,
+    11.5497
+   ],
+   "kind": "place",
+   "from": 1810,
+   "to": 1815,
+   "now": {
+    "en": "Theresienwiese, the 'Wiesn'",
+    "tr": "Theresienwiese, 'Wiesn'"
+   }
+  },
+  {
+   "text": {
+    "en": "Ludwigstraße",
+    "tr": "Ludwigstraße"
+   },
+   "at": [
+    48.147,
+    11.5798
+   ],
+   "kind": "place",
+   "from": 1816,
+   "to": 1838
+  },
+  {
+   "text": {
+    "en": "Maxvorstadt",
+    "tr": "Maxvorstadt"
+   },
+   "at": [
+    48.148,
+    11.57
+   ],
+   "kind": "place",
+   "from": 1839
+  },
+  {
+   "text": {
+    "en": "Marsfeld station",
+    "tr": "Marsfeld istasyonu"
+   },
+   "at": [
+    48.142,
+    11.5482
+   ],
+   "kind": "place",
+   "from": 1839.6,
+   "to": 1843,
+   "now": {
+    "en": "Hackerbrücke",
+    "tr": "Hackerbrücke"
+   },
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Feldherrnhalle",
+    "tr": "Feldherrnhalle"
+   },
+   "at": [
+    48.1418,
+    11.5774
+   ],
+   "kind": "place",
+   "from": 1844,
+   "to": 1847,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Central Station",
+    "tr": "Merkez İstasyonu"
+   },
+   "at": [
+    48.14083,
+    11.555
+   ],
+   "kind": "place",
+   "from": 1848,
+   "to": 1849,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Viktualienmarkt",
+    "tr": "Viktualienmarkt"
+   },
+   "at": [
+    48.1351,
+    11.5762
+   ],
+   "kind": "place",
+   "from": 1807,
+   "to": 1809
+  },
+  {
+   "text": {
+    "en": "Isartor",
+    "tr": "Isartor"
+   },
+   "at": [
+    48.1352,
+    11.5822
+   ],
+   "kind": "place",
+   "from": 1337,
+   "to": 1348,
+   "lift_m": 50
+  },
+  {
+   "text": {
+    "en": "Maximilianstraße",
+    "tr": "Maximilianstraße"
+   },
+   "at": [
+    48.1384,
+    11.585
+   ],
+   "kind": "place",
+   "from": 1850,
+   "to": 1853
+  },
+  {
+   "text": {
+    "en": "Ludwigsvorstadt",
+    "tr": "Ludwigsvorstadt"
+   },
+   "at": [
+    48.133,
+    11.556
+   ],
+   "kind": "place",
+   "from": 1854
+  },
+  {
+   "text": {
+    "en": "Au",
+    "tr": "Au"
+   },
+   "at": [
+    48.125,
+    11.584
+   ],
+   "kind": "place",
+   "from": 1854
+  },
+  {
+   "text": {
+    "en": "Haidhausen",
+    "tr": "Haidhausen"
+   },
+   "at": [
+    48.129,
+    11.597
+   ],
+   "kind": "place",
+   "from": 1854
+  },
+  {
+   "text": {
+    "en": "Giesing",
+    "tr": "Giesing"
+   },
+   "at": [
+    48.111,
+    11.58
+   ],
+   "kind": "place",
+   "from": 1854
+  },
+  {
+   "text": {
+    "en": "Sendling",
+    "tr": "Sendling"
+   },
+   "at": [
+    48.117,
+    11.545
+   ],
+   "kind": "place",
+   "from": 1877
+  },
+  {
+   "text": {
+    "en": "Schwabing",
+    "tr": "Schwabing"
+   },
+   "at": [
+    48.164,
+    11.583
+   ],
+   "kind": "place",
+   "from": 1890.9
+  },
+  {
+   "text": {
+    "en": "Neuhausen",
+    "tr": "Neuhausen"
+   },
+   "at": [
+    48.155,
+    11.535
+   ],
+   "kind": "place",
+   "from": 1890
+  },
+  {
+   "text": {
+    "en": "Bogenhausen",
+    "tr": "Bogenhausen"
+   },
+   "at": [
+    48.15,
+    11.615
+   ],
+   "kind": "place",
+   "from": 1892
+  },
+  {
+   "text": {
+    "en": "Nymphenburg",
+    "tr": "Nymphenburg"
+   },
+   "at": [
+    48.16,
+    11.515
+   ],
+   "kind": "place",
+   "from": 1899
+  },
+  {
+   "text": {
+    "en": "Laim",
+    "tr": "Laim"
+   },
+   "at": [
+    48.138,
+    11.505
+   ],
+   "kind": "place",
+   "from": 1900
+  },
+  {
+   "text": {
+    "en": "Thalkirchen",
+    "tr": "Thalkirchen"
+   },
+   "at": [
+    48.1,
+    11.545
+   ],
+   "kind": "place",
+   "from": 1900
+  },
+  {
+   "text": {
+    "en": "Moosach",
+    "tr": "Moosach"
+   },
+   "at": [
+    48.18,
+    11.515
+   ],
+   "kind": "place",
+   "from": 1913
+  },
+  {
+   "text": {
+    "en": "Milbertshofen",
+    "tr": "Milbertshofen"
+   },
+   "at": [
+    48.185,
+    11.57
+   ],
+   "kind": "place",
+   "from": 1913,
+   "to": 1966
+  },
+  {
+   "text": {
+    "en": "Berg am Laim",
+    "tr": "Berg am Laim"
+   },
+   "at": [
+    48.124,
+    11.63
+   ],
+   "kind": "place",
+   "from": 1913
+  },
+  {
+   "text": {
+    "en": "Feldherrnhalle",
+    "tr": "Feldherrnhalle"
+   },
+   "at": [
+    48.1418,
+    11.5774
+   ],
+   "kind": "place",
+   "from": 1923,
+   "to": 1937,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Perlach",
+    "tr": "Perlach"
+   },
+   "at": [
+    48.092,
+    11.64
+   ],
+   "kind": "place",
+   "from": 1930,
+   "to": 1966
+  },
+  {
+   "text": {
+    "en": "Trudering",
+    "tr": "Trudering"
+   },
+   "at": [
+    48.125,
+    11.665
+   ],
+   "kind": "place",
+   "from": 1932
+  },
+  {
+   "text": {
+    "en": "Pasing",
+    "tr": "Pasing"
+   },
+   "at": [
+    48.15,
+    11.462
+   ],
+   "kind": "place",
+   "from": 1938
+  },
+  {
+   "text": {
+    "en": "Solln",
+    "tr": "Solln"
+   },
+   "at": [
+    48.078,
+    11.525
+   ],
+   "kind": "place",
+   "from": 1938.9
+  },
+  {
+   "text": {
+    "en": "Allach",
+    "tr": "Allach"
+   },
+   "at": [
+    48.19,
+    11.465
+   ],
+   "kind": "place",
+   "from": 1938.9
+  },
+  {
+   "text": {
+    "en": "Aubing",
+    "tr": "Aubing"
+   },
+   "at": [
+    48.155,
+    11.415
+   ],
+   "kind": "place",
+   "from": 1942.25
+  },
+  {
+   "text": {
+    "en": "Frauenkirche",
+    "tr": "Frauenkirche"
+   },
+   "at": [
+    48.13861,
+    11.57389
+   ],
+   "kind": "place",
+   "from": 1944,
+   "to": 1945.3,
+   "lift_m": 110
+  },
+  {
+   "text": {
+    "en": "Neuperlach",
+    "tr": "Neuperlach"
+   },
+   "at": [
+    48.1,
+    11.65
+   ],
+   "kind": "place",
+   "from": 1967
+  },
+  {
+   "text": {
+    "en": "Oberwiesenfeld airfield",
+    "tr": "Oberwiesenfeld havaalanı"
+   },
+   "at": [
+    48.17,
+    11.55
+   ],
+   "kind": "place",
+   "from": 1957,
+   "to": 1971,
+   "now": {
+    "en": "Olympiapark",
+    "tr": "Olympiapark"
+   }
+  },
+  {
+   "text": {
+    "en": "Olympic Tower",
+    "tr": "Olimpiyat Kulesi"
+   },
+   "at": [
+    48.1743,
+    11.5537
+   ],
+   "kind": "place",
+   "from": 1972,
+   "to": 1991,
+   "lift_m": 320
+  },
+  {
+   "text": {
+    "en": "Fröttmaning heath",
+    "tr": "Fröttmaning fundalığı"
+   },
+   "at": [
+    48.2188,
+    11.6247
+   ],
+   "kind": "place",
+   "from": 1992,
+   "to": 2004,
+   "now": {
+    "en": "Allianz Arena",
+    "tr": "Allianz Arena"
+   }
+  },
+  {
+   "text": {
+    "en": "Allianz Arena",
+    "tr": "Allianz Arena"
+   },
+   "at": [
+    48.2188,
+    11.6247
+   ],
+   "kind": "place",
+   "from": 2005,
+   "to": 2014,
+   "lift_m": 60
+  }
+ ],
+ "youtube": {
+  "title": {
+   "en": "Munich: 870 Years in 9 Minutes (3D Timelapse, No AI)",
+   "tr": "Münih: 9 Dakikada 870 Yıl (3D Timelapse, Yapay Zekâ Yok)"
+  },
+  "description": {
+   "en": "In 1158 Duke Henry the Lion burned the bridge at Föhring and built his own across the Isar, next to a hill where monks lived. Watch Munich grow from that bridge and market into a walled town, the seat of the Wittelsbach dukes and of an emperor, then the capital of Bavaria with the Frauenkirche, the Residenz and Nymphenburg. See the fire of 1327, the Swedes of 1632, the walls coming down from 1791, the first Oktoberfest in 1810, Ludwigstraße, the railway, the suburbs joining the city, revolution, the Beer Hall Putsch, the bombing of 1944, the rebuilding, the 1972 Olympics and the Allianz Arena — up to about 1.61 million people today, with the year and the population on screen.",
+   "tr": "1158'de Dük Aslan Henry, Föhring'deki köprüyü yaktı ve keşişlerin yaşadığı bir tepenin yanında Isar üzerine kendi köprüsünü kurdu. Münih'in bu köprü ve pazardan surlu bir kasabaya, Wittelsbach düklerinin ve bir imparatorun merkezine, sonra Frauenkirche, Residenz ve Nymphenburg ile Bavyera'nın başkentine dönüşmesini izleyin. 1327 yangınını, 1632 İsveçlilerini, 1791'den itibaren yıkılan surları, 1810'daki ilk Oktoberfest'i, Ludwigstraße'yi, demiryolunu, şehre katılan banliyöleri, devrimi, Birahane Darbesi'ni, 1944 bombardımanını, yeniden inşayı, 1972 Olimpiyatları'nı ve Allianz Arena'yı görün — bugünkü yaklaşık 1,61 milyon kişiye kadar; yıl ve nüfus ekranda."
+  },
+  "tags": [
+   "munich history",
+   "history of munich",
+   "münchen",
+   "3d timelapse",
+   "city evolution",
+   "how munich grew",
+   "munich timelapse",
+   "bavaria history",
+   "frauenkirche",
+   "oktoberfest history",
+   "henry the lion",
+   "urban history",
+   "no ai"
+  ],
+  "hashtags": [
+   "#Munich",
+   "#History",
+   "#Timelapse"
+  ],
+  "playlist": {
+   "en": "Cities of Europe",
+   "tr": "Avrupa Şehirleri"
+  },
+  "thumb": {
+   "line1": {
+    "en": "Munich",
+    "tr": "Münih"
+   },
+   "line2": {
+    "en": "1158 → TODAY",
+    "tr": "1158 → BUGÜN"
+   },
+   "line3": {
+    "en": "From a salt bridge to a world city",
+    "tr": "Tuz köprüsünden dünya şehrine"
+   },
+   "extra": "&pitch=30&az=90&cam=48.1375,11.5765,3.0",
+   "style": "v2"
+  }
+ },
+ "sources": [
+  {
+   "title": "History of Munich — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Munich"
+  },
+  {
+   "title": "Timeline of Munich — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_Munich"
+  },
+  {
+   "title": "Munich — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Munich"
+  },
+  {
+   "title": "Munich — Encyclopaedia Britannica",
+   "url": "https://WWW.Britannica.com/place/Munich-Bavaria-Germany"
+  },
+  {
+   "title": "City history — munich.travel",
+   "url": "https://www.munich.travel/en/topics/markets-festivals/city-history"
+  },
+  {
+   "title": "Following the traces of the medieval city fortifications — munich.travel",
+   "url": "https://www.munich.travel/en/pois/urban-districts/following-the-traces-of-the-medieval-city-fortifications"
+  },
+  {
+   "title": "Karlstor — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Karlstor"
+  },
+  {
+   "title": "Isartor — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Isartor"
+  },
+  {
+   "title": "Sendlinger Tor — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sendlinger_Tor"
+  },
+  {
+   "title": "Alter Hof — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alter_Hof"
+  },
+  {
+   "title": "St. Peter's Church, Munich — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Church,_Munich"
+  },
+  {
+   "title": "Frauenkirche, Munich — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Frauenkirche,_Munich"
+  },
+  {
+   "title": "Marienplatz — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marienplatz"
+  },
+  {
+   "title": "Munich Residenz — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Munich_Residenz"
+  },
+  {
+   "title": "Nymphenburg Palace — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nymphenburg_Palace"
+  },
+  {
+   "title": "Englischer Garten — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Englischer_Garten"
+  },
+  {
+   "title": "Oktoberfest — Historisches Lexikon Bayerns",
+   "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/EN:Oktoberfest"
+  },
+  {
+   "title": "Theresienwiese — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Theresienwiese"
+  },
+  {
+   "title": "Theresienwiese — muenchen.de",
+   "url": "https://www.muenchen.de/en/sights/attractions/theresienwiese"
+  },
+  {
+   "title": "Viktualienmarkt — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Viktualienmarkt"
+  },
+  {
+   "title": "Ludwigstraße — munich.travel",
+   "url": "https://www.munich.travel/en/pois/urban-districts/ludwigstrasse"
+  },
+  {
+   "title": "Odeonsplatz — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Odeonsplatz"
+  },
+  {
+   "title": "Feldherrnhalle — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Feldherrnhalle"
+  },
+  {
+   "title": "Siegestor — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siegestor"
+  },
+  {
+   "title": "Maximilianstraße (Munich) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maximilianstra%C3%9Fe_(Munich)"
+  },
+  {
+   "title": "Maximilianeum — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maximilianeum"
+  },
+  {
+   "title": "München Hauptbahnhof — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/M%C3%BCnchen_Hauptbahnhof"
+  },
+  {
+   "title": "Ludwigsbrücke — muenchen.de",
+   "url": "https://www.muenchen.de/leben/top-sehenswuerdigkeiten/ludwigsbruecke"
+  },
+  {
+   "title": "Eingemeindungen in die Stadt München — München Wiki",
+   "url": "https://www.muenchenwiki.de/wiki/Eingemeindungen_in_die_Stadt_M%C3%BCnchen"
+  },
+  {
+   "title": "Geschichte der Stadtbezirke — Landeshauptstadt München",
+   "url": "https://stadt.muenchen.de/infos/stadtbezirke-geschichte.html?lang=en"
+  },
+  {
+   "title": "Haidhausen (Munich) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Haidhausen_(Munich)"
+  },
+  {
+   "title": "Giesing — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Giesing"
+  },
+  {
+   "title": "Pasing Town Hall — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pasing_Town_Hall"
+  },
+  {
+   "title": "Demographics of Munich — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Demographics_of_Munich"
+  },
+  {
+   "title": "Statistische Daten zur Münchner Bevölkerung — Landeshauptstadt München",
+   "url": "https://stadt.muenchen.de/infos/statistik-bevoelkerung.html?lang=en"
+  },
+  {
+   "title": "Munich statistics fold-out 2025 — Landeshauptstadt München",
+   "url": "https://stadt.muenchen.de/dam/jcr%3A7192b6c9-c2ef-4325-b62e-78d12eb59974/LHM_Stat-Faltkarte_englisch_2025.pdf"
+  },
+  {
+   "title": "Beer Hall Putsch, 8–9 November 1923 — Historisches Lexikon Bayerns",
+   "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/EN:Beer_Hall_Putsch_(Hitlerputsch),_8-9_November_1923"
+  },
+  {
+   "title": "Bombing of Munich in World War II — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Munich_in_World_War_II"
+  },
+  {
+   "title": "Olympiapark (Munich) — Wikiwand",
+   "url": "https://wikiwand.com/en/Olympiapark_(Munich)"
+  },
+  {
+   "title": "Olympic Tower — Olympiapark München",
+   "url": "https://olympiapark.muenchen.de/en/olympiapark/olympiaturm.html"
+  },
+  {
+   "title": "Neuperlach — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Neuperlach"
+  },
+  {
+   "title": "Munich U-Bahn — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Munich_U-Bahn"
+  },
+  {
+   "title": "Allianz Arena — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Allianz_Arena"
+  }
+ ]
+}

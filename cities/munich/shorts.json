@@ -1,0 +1,37 @@
+{
+ "shorts": [
+  {
+   "id": "whole",
+   "from_year": 1100, "to_year": 2026, "seconds": 50,
+   "hook": {"line1": {"en": "Munich", "tr": "Münih"}, "line2": {"en": "870 years in 50 seconds", "tr": "50 saniyede 870 yıl"}},
+   "end": {"line2": {"en": "Munich: 870 Years in 9 Minutes", "tr": "Münih: 9 Dakikada 870 Yıl"}},
+   "title": {"en": "Munich: 870 Years in 50 Seconds #shorts", "tr": "Münih: 50 Saniyede 870 Yıl #shorts"},
+   "description": {"en": "From Henry the Lion's bridge over the Isar in 1158 to about 1.61 million people today — the year and the population stay on screen the whole way.",
+                   "tr": "Aslan Henry'nin 1158'de Isar üzerine kurduğu köprüden bugün yaklaşık 1,61 milyon kişiye — yıl ve nüfus baştan sona ekranda."},
+   "tags": ["munich history", "history of munich", "münchen", "3d timelapse", "city evolution", "how munich grew", "shorts"],
+   "hashtags": ["#Munich", "#History", "#Timelapse", "#Shorts"]
+  },
+  {
+   "id": "ruins-to-olympics",
+   "from_year": 1939, "to_year": 1972, "seconds": 48,
+   "hook": {"line1": {"en": "Ruins to Olympics", "tr": "Yıkıntıdan Olimpiyata"}, "line2": {"en": "Munich, 1944–1972", "tr": "Münih, 1944–1972"}},
+   "end": {"line2": {"en": "Munich: 870 Years in 9 Minutes", "tr": "Münih: 9 Dakikada 870 Yıl"}},
+   "title": {"en": "Munich From Ruins to the Olympics: 1944–1972 in 50 Seconds #shorts", "tr": "Yıkıntıdan Olimpiyatlara Münih: 50 Saniyede 1944–1972 #shorts"},
+   "description": {"en": "74 air raids hit Munich; on 16 July 1944 alone 1,453 people were killed. The old town was rebuilt on its old street plan, the city reached one million people on 15 December 1957, the U-Bahn opened on 19 October 1971, and in 1972 the Olympics came to a park built on an old airfield and a hill of war rubble.",
+                   "tr": "Münih 74 hava saldırısına uğradı; yalnızca 16 Temmuz 1944'te 1.453 kişi öldü. Eski şehir eski sokak planı üzerine yeniden kuruldu, şehir 15 Aralık 1957'de bir milyon kişiye ulaştı, metro 19 Ekim 1971'de açıldı ve 1972'de Olimpiyatlar eski bir havaalanı ile savaş molozundan bir tepe üzerine kurulan parka geldi."},
+   "tags": ["munich history", "munich 1945", "munich olympics 1972", "olympiapark", "post war germany", "3d timelapse", "shorts"],
+   "hashtags": ["#Munich", "#History", "#Shorts"]
+  },
+  {
+   "id": "founding",
+   "from_year": 1100, "to_year": 1348, "seconds": 48,
+   "hook": {"line1": {"en": "A bridge for salt", "tr": "Tuz için bir köprü"}, "line2": {"en": "Munich, 1158–1337", "tr": "Münih, 1158–1337"}},
+   "end": {"line2": {"en": "Munich: 870 Years in 9 Minutes", "tr": "Münih: 9 Dakikada 870 Yıl"}},
+   "title": {"en": "How Munich Was Born: 1158–1337 in 50 Seconds #shorts", "tr": "Münih Nasıl Doğdu: 50 Saniyede 1158–1337 #shorts"},
+   "description": {"en": "1158: Henry the Lion burns the bridge at Föhring and builds his own across the Isar, with a market, next to the monks' hill. 1175: city status and a wall. 1255: the dukes move in. 13 February 1327: a fire destroys about a third of the town. 1328: Duke Louis is crowned emperor. 1337: the Isartor completes the second wall.",
+                   "tr": "1158: Aslan Henry Föhring'deki köprüyü yakar ve keşişlerin tepesinin yanında, pazarıyla birlikte Isar üzerine kendi köprüsünü kurar. 1175: şehir statüsü ve bir sur. 1255: dükler şehre yerleşir. 13 Şubat 1327: bir yangın kasabanın üçte birini yok eder. 1328: Dük Louis imparator olur. 1337: Isartor ikinci suru tamamlar."},
+   "tags": ["munich history", "henry the lion", "founding of munich", "medieval munich", "isartor", "3d timelapse", "shorts"],
+   "hashtags": ["#Munich", "#History", "#Shorts"]
+  }
+ ]
+}
