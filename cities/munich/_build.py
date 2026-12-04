@@ -551,9 +551,9 @@ city = {
  "closing_question": T("When did your family's story in Munich begin?", "Ailenizin Münih hikâyesi hangi yıl başladı?"),
  "music": {"style": "eras"},
  "geo": {"bbox": [47.98, 11.22, 48.32, 11.88], "cell_m": 100, "core_bbox": [48.110, 11.535, 48.170, 11.615], "core_cell_m": 30,
-         "rivers_keep": ["Isar"], "lakes_from": 1900},
+         "lakes_from": 1900},   # rivers_keep ["Isar"] gave no water (OSM river areas unnamed) → all area rivers
  "view": {"azimuth_deg": 90, "pitch_deg": 46, "fov": 34},
- "render": {"vertical_exaggeration": 2.0},
+ "render": {"vertical_exaggeration": 0.15},   # Munich lies ~520 m up and is flat: low exaggeration keeps the camera above the ground
  "segments": S,
  "districts": districts,
  "walls": walls, "bridges": bridges, "roads": roads, "landmarks": landmarks,
