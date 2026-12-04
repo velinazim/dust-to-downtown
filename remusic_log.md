@@ -33,3 +33,4 @@
 - 2026-12-08 Munich: 870 Years in 9 Minutes (3D Timelapse, No AI) → https://youtu.be/NWDxN8Uy3B4 (eski WntOnxmxgUk takvimden alındı, gizli)
 - 2026-12-09 How New Amsterdam Became New York, 1624–1699 #shorts → https://youtube.com/shorts/K2DDwcbgGjU (eski lIjDLfqqvMc takvimden alındı, gizli) · ilgili video: New York: 400 Years in 9 Minutes (3D Timelapse, No AI) (https://youtu.be/9APvmiF1OSo)
 - 2026-12-10 From the Brooklyn Bridge to the Empire State in 50 Seconds #shorts → https://youtube.com/shorts/2YVHc7hGck4 (eski yXPFEV2tjwU takvimden alındı, gizli) · ilgili video: New York: 400 Years in 9 Minutes (3D Timelapse, No AI) (https://youtu.be/9APvmiF1OSo)
+- 2026-12-12 Los Angeles: 245 Years in 50 Seconds #shorts → https://youtube.com/shorts/ZSbF0eETeiw (eski quidoCBpz10 takvimden alındı, gizli) · ilgili video: Los Angeles: 245 Years in 9 Minutes (3D Timelapse, No AI) (https://youtu.be/Xg9Zx4TDtLE)

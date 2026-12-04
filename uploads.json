@@ -1136,18 +1136,6 @@
   "playlist": "added"
  },
  {
-  "key": "los-angeles:short:whole",
-  "slug": "los-angeles",
-  "kind": "short",
-  "video_id": "quidoCBpz10",
-  "link": "https://youtube.com/shorts/quidoCBpz10",
-  "title": "Los Angeles: 245 Years in 50 Seconds #shorts",
-  "publish_at": "2026-12-12T23:30:00Z",
-  "uploaded": "2026-12-03T16:34:08Z",
-  "thumbnail": "none",
-  "playlist": "added"
- },
- {
   "key": "los-angeles:short:annexations",
   "slug": "los-angeles",
   "kind": "short",
@@ -1268,6 +1256,35 @@
   "thumbnail": "none",
   "playlist": "added",
   "replaces": "yXPFEV2tjwU",
+  "music": "piano-2026-11-09"
+ },
+ {
+  "key": "los-angeles:short:whole:replaced",
+  "slug": "los-angeles",
+  "kind": "short",
+  "video_id": "quidoCBpz10",
+  "link": "https://youtube.com/shorts/quidoCBpz10",
+  "title": "Los Angeles: 245 Years in 50 Seconds #shorts",
+  "publish_at": "2026-12-12T23:30:00Z",
+  "uploaded": "2026-12-03T16:34:08Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaced_by": "ZSbF0eETeiw",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "los-angeles:short:whole",
+  "slug": "los-angeles",
+  "kind": "short",
+  "video_id": "ZSbF0eETeiw",
+  "link": "https://youtube.com/shorts/ZSbF0eETeiw",
+  "title": "Los Angeles: 245 Years in 50 Seconds #shorts",
+  "publish_at": "2026-12-12T23:30:00Z",
+  "uploaded": "2026-12-04T17:15:23Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaces": "quidoCBpz10",
   "music": "piano-2026-11-09"
  }
 ]
