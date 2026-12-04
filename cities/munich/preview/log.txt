@@ -1,17 +1,17 @@
-stats {'buildings': 14758, 'trees': 14330, 'pieces': 1120, 'tents': 0, 'landmarks': 20, 'duration': 520.3999999999996}
-  scene t=30.61 3.7s
-  scene t=61.22 1.5s
-  scene t=91.84 1.5s
-  scene t=122.45 1.6s
-  scene t=153.06 1.7s
+stats {'buildings': 14291, 'trees': 13870, 'pieces': 1119, 'tents': 0, 'landmarks': 20, 'duration': 520.3999999999996}
+  scene t=30.61 2.9s
+  scene t=61.22 1.3s
+  scene t=91.84 1.3s
+  scene t=122.45 1.4s
+  scene t=153.06 1.5s
   scene t=183.67 1.5s
-  scene t=214.28 1.7s
-  scene t=244.89 1.8s
-  scene t=275.51 1.8s
-  scene t=306.12 1.5s
-  scene t=336.73 1.8s
-  scene t=367.34 2.0s
-  scene t=397.95 1.6s
-  scene t=428.56 1.7s
-  scene t=459.18 1.9s
-  scene t=489.79 1.6s
+  scene t=214.28 1.4s
+  scene t=244.89 1.5s
+  scene t=275.51 1.4s
+  scene t=306.12 1.4s
+  scene t=336.73 1.4s
+  scene t=367.34 1.5s
+  scene t=397.95 1.4s
+  scene t=428.56 1.8s
+  scene t=459.18 1.5s
+  scene t=489.79 1.3s

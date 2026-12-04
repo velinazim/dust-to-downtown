@@ -1,4 +1,7 @@
-osm rivers: kept 3, skipped 260 -> 3 outer / 0 inner rings
+  rivers: overpass-api.de -> 502
+  rivers: overpass.kumi.systems -> Expecting value: line 1 column 1 (char 0)
+  rivers: overpass.private.coffee -> Expecting value: line 1 column 1 (char 0)
+osm rivers: kept 263, skipped 0 -> 263 outer / 50 inner rings
   lakes: overpass-api.de -> 502
   lakes: overpass.kumi.systems -> Expecting value: line 1 column 1 (char 0)
   lakes: overpass.private.coffee -> Expecting value: line 1 column 1 (char 0)
