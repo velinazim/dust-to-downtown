@@ -31,3 +31,4 @@
 - 2026-12-06 How Charles IV Rebuilt Prague: 1344–1410 in 50 Seconds #shorts → https://youtube.com/shorts/sEICDlglAYQ (eski i_CsOJ_wV78 takvimden alındı, gizli) · ilgili video: Prague: 1,150 Years in 9 Minutes (3D Timelapse, No AI) (https://youtu.be/q4pctqsSR4A)
 - 2026-12-07 Prague's Defenestrations: From 1419 to the Swedes of 1648 in 50 Seconds #shorts → https://youtube.com/shorts/uO3pNAzkCi8 (eski dGplC_hBlMc takvimden alındı, gizli) · ilgili video: Prague: 1,150 Years in 9 Minutes (3D Timelapse, No AI) (https://youtu.be/q4pctqsSR4A)
 - 2026-12-08 Munich: 870 Years in 9 Minutes (3D Timelapse, No AI) → https://youtu.be/NWDxN8Uy3B4 (eski WntOnxmxgUk takvimden alındı, gizli)
+- 2026-12-09 How New Amsterdam Became New York, 1624–1699 #shorts → https://youtube.com/shorts/K2DDwcbgGjU (eski lIjDLfqqvMc takvimden alındı, gizli) · ilgili video: New York: 400 Years in 9 Minutes (3D Timelapse, No AI) (https://youtu.be/9APvmiF1OSo)

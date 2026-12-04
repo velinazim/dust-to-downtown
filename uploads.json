@@ -1136,18 +1136,6 @@
   "playlist": "added"
  },
  {
-  "key": "new-york:short:new-amsterdam",
-  "slug": "new-york",
-  "kind": "short",
-  "video_id": "lIjDLfqqvMc",
-  "link": "https://youtube.com/shorts/lIjDLfqqvMc",
-  "title": "How New Amsterdam Became New York, 1624–1699 #shorts",
-  "publish_at": "2026-12-09T23:30:00Z",
-  "uploaded": "2026-12-03T15:58:22Z",
-  "thumbnail": "none",
-  "playlist": "added"
- },
- {
   "key": "new-york:short:skyline",
   "slug": "new-york",
   "kind": "short",
@@ -1234,6 +1222,35 @@
   "thumbnail": "ok",
   "playlist": "added",
   "replaces": "WntOnxmxgUk",
+  "music": "piano-2026-11-09"
+ },
+ {
+  "key": "new-york:short:new-amsterdam:replaced",
+  "slug": "new-york",
+  "kind": "short",
+  "video_id": "lIjDLfqqvMc",
+  "link": "https://youtube.com/shorts/lIjDLfqqvMc",
+  "title": "How New Amsterdam Became New York, 1624–1699 #shorts",
+  "publish_at": "2026-12-09T23:30:00Z",
+  "uploaded": "2026-12-03T15:58:22Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaced_by": "K2DDwcbgGjU",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "new-york:short:new-amsterdam",
+  "slug": "new-york",
+  "kind": "short",
+  "video_id": "K2DDwcbgGjU",
+  "link": "https://youtube.com/shorts/K2DDwcbgGjU",
+  "title": "How New Amsterdam Became New York, 1624–1699 #shorts",
+  "publish_at": "2026-12-09T23:30:00Z",
+  "uploaded": "2026-12-04T17:14:55Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaces": "lIjDLfqqvMc",
   "music": "piano-2026-11-09"
  }
 ]
