@@ -1136,18 +1136,6 @@
   "playlist": "added"
  },
  {
-  "key": "new-york:short:skyline",
-  "slug": "new-york",
-  "kind": "short",
-  "video_id": "yXPFEV2tjwU",
-  "link": "https://youtube.com/shorts/yXPFEV2tjwU",
-  "title": "From the Brooklyn Bridge to the Empire State in 50 Seconds #shorts",
-  "publish_at": "2026-12-10T23:30:00Z",
-  "uploaded": "2026-12-03T15:58:27Z",
-  "thumbnail": "none",
-  "playlist": "added"
- },
- {
   "key": "los-angeles:short:whole",
   "slug": "los-angeles",
   "kind": "short",
@@ -1251,6 +1239,35 @@
   "thumbnail": "none",
   "playlist": "added",
   "replaces": "lIjDLfqqvMc",
+  "music": "piano-2026-11-09"
+ },
+ {
+  "key": "new-york:short:skyline:replaced",
+  "slug": "new-york",
+  "kind": "short",
+  "video_id": "yXPFEV2tjwU",
+  "link": "https://youtube.com/shorts/yXPFEV2tjwU",
+  "title": "From the Brooklyn Bridge to the Empire State in 50 Seconds #shorts",
+  "publish_at": "2026-12-10T23:30:00Z",
+  "uploaded": "2026-12-03T15:58:27Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaced_by": "2YVHc7hGck4",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "new-york:short:skyline",
+  "slug": "new-york",
+  "kind": "short",
+  "video_id": "2YVHc7hGck4",
+  "link": "https://youtube.com/shorts/2YVHc7hGck4",
+  "title": "From the Brooklyn Bridge to the Empire State in 50 Seconds #shorts",
+  "publish_at": "2026-12-10T23:30:00Z",
+  "uploaded": "2026-12-04T17:15:04Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaces": "yXPFEV2tjwU",
   "music": "piano-2026-11-09"
  }
 ]
