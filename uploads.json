@@ -1182,5 +1182,17 @@
   "uploaded": "2026-12-03T16:34:11Z",
   "thumbnail": "none",
   "playlist": "added"
+ },
+ {
+  "key": "munich:long",
+  "slug": "munich",
+  "kind": "long",
+  "video_id": "WntOnxmxgUk",
+  "link": "https://youtu.be/WntOnxmxgUk",
+  "title": "Munich: 870 Years in 9 Minutes (3D Timelapse, No AI)",
+  "publish_at": "2026-12-08T23:30:00Z",
+  "uploaded": "2026-12-04T09:14:46Z",
+  "thumbnail": "ok",
+  "playlist": "added"
  }
 ]
