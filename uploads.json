@@ -1194,5 +1194,29 @@
   "uploaded": "2026-12-04T09:14:46Z",
   "thumbnail": "ok",
   "playlist": "added"
+ },
+ {
+  "key": "munich:short:whole",
+  "slug": "munich",
+  "kind": "short",
+  "video_id": "IoYureRX-W8",
+  "link": "https://youtube.com/shorts/IoYureRX-W8",
+  "title": "Munich: 870 Years in 50 Seconds #shorts",
+  "publish_at": "2026-12-14T23:30:00Z",
+  "uploaded": "2026-12-04T09:32:00Z",
+  "thumbnail": "none",
+  "playlist": "added"
+ },
+ {
+  "key": "munich:short:ruins-to-olympics",
+  "slug": "munich",
+  "kind": "short",
+  "video_id": "u8gMDe-gJi4",
+  "link": "https://youtube.com/shorts/u8gMDe-gJi4",
+  "title": "Munich From Ruins to the Olympics: 1944–1972 in 50 Seconds #shorts",
+  "publish_at": "2026-12-16T23:30:00Z",
+  "uploaded": "2026-12-04T09:32:03Z",
+  "thumbnail": "none",
+  "playlist": "added"
  }
 ]
