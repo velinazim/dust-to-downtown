@@ -1136,18 +1136,6 @@
   "playlist": "added"
  },
  {
-  "key": "munich:short:whole",
-  "slug": "munich",
-  "kind": "short",
-  "video_id": "IoYureRX-W8",
-  "link": "https://youtube.com/shorts/IoYureRX-W8",
-  "title": "Munich: 870 Years in 50 Seconds #shorts",
-  "publish_at": "2026-12-14T23:30:00Z",
-  "uploaded": "2026-12-04T09:32:00Z",
-  "thumbnail": "none",
-  "playlist": "added"
- },
- {
   "key": "munich:short:ruins-to-olympics",
   "slug": "munich",
   "kind": "short",
@@ -1302,6 +1290,35 @@
   "thumbnail": "none",
   "playlist": "added",
   "replaces": "v8VQJfKVDJo",
+  "music": "piano-2026-11-09"
+ },
+ {
+  "key": "munich:short:whole:replaced",
+  "slug": "munich",
+  "kind": "short",
+  "video_id": "IoYureRX-W8",
+  "link": "https://youtube.com/shorts/IoYureRX-W8",
+  "title": "Munich: 870 Years in 50 Seconds #shorts",
+  "publish_at": "2026-12-14T23:30:00Z",
+  "uploaded": "2026-12-04T09:32:00Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaced_by": "Ro7QGtQ8cps",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "munich:short:whole",
+  "slug": "munich",
+  "kind": "short",
+  "video_id": "Ro7QGtQ8cps",
+  "link": "https://youtube.com/shorts/Ro7QGtQ8cps",
+  "title": "Munich: 870 Years in 50 Seconds #shorts",
+  "publish_at": "2026-12-14T23:30:00Z",
+  "uploaded": "2026-12-04T17:16:10Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaces": "IoYureRX-W8",
   "music": "piano-2026-11-09"
  }
 ]
