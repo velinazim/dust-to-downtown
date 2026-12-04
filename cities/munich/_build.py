@@ -463,7 +463,7 @@ roads = [
 
 fires = [
  {"year": 1327.12, "poly": L(oval((48.1366, 11.5755), 200, 130, n=12)), "duration_s": 6, "plumes": 6},
- {"year": 1944.54, "poly": L(RING2), "duration_s": 6, "plumes": 9},
+ {"year": 1944.54, "poly": L(RING2), "duration_s": 6, "plumes": 5},
 ]
 smoke = [
  {"at": list(FRAUEN), "from": 1944.5, "to": 1945.2, "scale": 0.35},
