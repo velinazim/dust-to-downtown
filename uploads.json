@@ -1136,18 +1136,6 @@
   "playlist": "added"
  },
  {
-  "key": "munich:short:ruins-to-olympics",
-  "slug": "munich",
-  "kind": "short",
-  "video_id": "u8gMDe-gJi4",
-  "link": "https://youtube.com/shorts/u8gMDe-gJi4",
-  "title": "Munich From Ruins to the Olympics: 1944–1972 in 50 Seconds #shorts",
-  "publish_at": "2026-12-16T23:30:00Z",
-  "uploaded": "2026-12-04T09:32:03Z",
-  "thumbnail": "none",
-  "playlist": "added"
- },
- {
   "key": "munich:long:replaced",
   "slug": "munich",
   "kind": "long",
@@ -1319,6 +1307,35 @@
   "thumbnail": "none",
   "playlist": "added",
   "replaces": "IoYureRX-W8",
+  "music": "piano-2026-11-09"
+ },
+ {
+  "key": "munich:short:ruins-to-olympics:replaced",
+  "slug": "munich",
+  "kind": "short",
+  "video_id": "u8gMDe-gJi4",
+  "link": "https://youtube.com/shorts/u8gMDe-gJi4",
+  "title": "Munich From Ruins to the Olympics: 1944–1972 in 50 Seconds #shorts",
+  "publish_at": "2026-12-16T23:30:00Z",
+  "uploaded": "2026-12-04T09:32:03Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaced_by": "9BbIpUh1py0",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "munich:short:ruins-to-olympics",
+  "slug": "munich",
+  "kind": "short",
+  "video_id": "9BbIpUh1py0",
+  "link": "https://youtube.com/shorts/9BbIpUh1py0",
+  "title": "Munich From Ruins to the Olympics: 1944–1972 in 50 Seconds #shorts",
+  "publish_at": "2026-12-16T23:30:00Z",
+  "uploaded": "2026-12-04T17:16:18Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaces": "u8gMDe-gJi4",
   "music": "piano-2026-11-09"
  }
 ]
