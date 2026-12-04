@@ -1136,18 +1136,6 @@
   "playlist": "added"
  },
  {
-  "key": "los-angeles:short:annexations",
-  "slug": "los-angeles",
-  "kind": "short",
-  "video_id": "v8VQJfKVDJo",
-  "link": "https://youtube.com/shorts/v8VQJfKVDJo",
-  "title": "How Los Angeles Doubled in Size: 1906–1915 in 50 Seconds #shorts",
-  "publish_at": "2026-12-13T23:30:00Z",
-  "uploaded": "2026-12-03T16:34:11Z",
-  "thumbnail": "none",
-  "playlist": "added"
- },
- {
   "key": "munich:short:whole",
   "slug": "munich",
   "kind": "short",
@@ -1285,6 +1273,35 @@
   "thumbnail": "none",
   "playlist": "added",
   "replaces": "quidoCBpz10",
+  "music": "piano-2026-11-09"
+ },
+ {
+  "key": "los-angeles:short:annexations:replaced",
+  "slug": "los-angeles",
+  "kind": "short",
+  "video_id": "v8VQJfKVDJo",
+  "link": "https://youtube.com/shorts/v8VQJfKVDJo",
+  "title": "How Los Angeles Doubled in Size: 1906–1915 in 50 Seconds #shorts",
+  "publish_at": "2026-12-13T23:30:00Z",
+  "uploaded": "2026-12-03T16:34:11Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaced_by": "nZfagerq6ps",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "los-angeles:short:annexations",
+  "slug": "los-angeles",
+  "kind": "short",
+  "video_id": "nZfagerq6ps",
+  "link": "https://youtube.com/shorts/nZfagerq6ps",
+  "title": "How Los Angeles Doubled in Size: 1906–1915 in 50 Seconds #shorts",
+  "publish_at": "2026-12-13T23:30:00Z",
+  "uploaded": "2026-12-04T17:15:32Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaces": "v8VQJfKVDJo",
   "music": "piano-2026-11-09"
  }
 ]
