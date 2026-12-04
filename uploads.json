@@ -1184,18 +1184,6 @@
   "playlist": "added"
  },
  {
-  "key": "munich:long",
-  "slug": "munich",
-  "kind": "long",
-  "video_id": "WntOnxmxgUk",
-  "link": "https://youtu.be/WntOnxmxgUk",
-  "title": "Munich: 870 Years in 9 Minutes (3D Timelapse, No AI)",
-  "publish_at": "2026-12-08T23:30:00Z",
-  "uploaded": "2026-12-04T09:14:46Z",
-  "thumbnail": "ok",
-  "playlist": "added"
- },
- {
   "key": "munich:short:whole",
   "slug": "munich",
   "kind": "short",
@@ -1218,5 +1206,34 @@
   "uploaded": "2026-12-04T09:32:03Z",
   "thumbnail": "none",
   "playlist": "added"
+ },
+ {
+  "key": "munich:long:replaced",
+  "slug": "munich",
+  "kind": "long",
+  "video_id": "WntOnxmxgUk",
+  "link": "https://youtu.be/WntOnxmxgUk",
+  "title": "Munich: 870 Years in 9 Minutes (3D Timelapse, No AI)",
+  "publish_at": "2026-12-08T23:30:00Z",
+  "uploaded": "2026-12-04T09:14:46Z",
+  "thumbnail": "ok",
+  "playlist": "added",
+  "replaced_by": "NWDxN8Uy3B4",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "munich:long",
+  "slug": "munich",
+  "kind": "long",
+  "video_id": "NWDxN8Uy3B4",
+  "link": "https://youtu.be/NWDxN8Uy3B4",
+  "title": "Munich: 870 Years in 9 Minutes (3D Timelapse, No AI)",
+  "publish_at": "2026-12-08T23:30:00Z",
+  "uploaded": "2026-12-04T17:12:48Z",
+  "thumbnail": "ok",
+  "playlist": "added",
+  "replaces": "WntOnxmxgUk",
+  "music": "piano-2026-11-09"
  }
 ]
