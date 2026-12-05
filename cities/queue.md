@@ -19,7 +19,7 @@ Order (12 Nov 2026, owner approved): by demand measured on YouTube — the most-
 - [x] los-angeles — Los Angeles (El Pueblo 1781 → today)
 - [x] prague — Prague (castle → Charles Bridge → today)
 - [x] munich — Munich (1158 → today; best video is 3 years old)
-- [ ] seoul — Seoul (Hanyang 1394 → today)
+- [x] seoul — Seoul (Hanyang 1394 → today)
 - [ ] san-francisco — San Francisco (Mission 1776 → 1906 fire → today)
 - [ ] mexico-city — Mexico City (Tenochtitlan → today)
 - [ ] las-vegas — Las Vegas (1905 → today)

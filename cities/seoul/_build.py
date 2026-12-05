@@ -270,7 +270,7 @@ S = [
  seg(2017, 2025, 11, TODAY, SE, T("Lotte World Tower", "Lotte World Tower"),
      T("3 April 2017: the 555 m Lotte World Tower opens at Jamsil",
        "3 Nisan 2017: 555 m'lik Lotte World Tower Jamsil'de açılır"),
-     pop=PI(2017, 2025), cam=(37.5150, 127.0950, 6.0)),
+     pop=PI(2017, 2025), cam=(37.5300, 127.0750, 9.0)),
  seg(2026, 2026, 16, TODAY, SE, T("Seoul Today", "Bugünün Seul'ü"),
      T("From a new royal capital in 1394 to about 9.3 million people today",
        "1394'teki yeni bir kraliyet başkentinden bugün yaklaşık 9,3 milyon kişiye"),
