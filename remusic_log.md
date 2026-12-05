@@ -39,3 +39,4 @@
 - 2026-12-16 Munich From Ruins to the Olympics: 1944–1972 in 50 Seconds #shorts → https://youtube.com/shorts/9BbIpUh1py0 (eski u8gMDe-gJi4 takvimden alındı, gizli) · ilgili video: Munich: 870 Years in 9 Minutes (3D Timelapse, No AI) (https://youtu.be/NWDxN8Uy3B4)
 - 2026-12-11 Seoul: 630 Years in 8 Minutes (3D Timelapse) → https://youtu.be/sot7ksxJBaA (eski 5xFVqsfO24Y takvimden alındı, gizli)
 - 2026-12-17 Seoul: 630 Years in 50 Seconds #shorts → https://youtube.com/shorts/wvNDQF8Kjwc (eski N_Sezwm1F1Y takvimden alındı, gizli) · ilgili video: Seoul: 630 Years in 8 Minutes (3D Timelapse) (https://youtu.be/sot7ksxJBaA)
+- 2026-12-19 Seoul From War Ruins to the Olympics: 1950–1988 in 50 Seconds #shorts → https://youtube.com/shorts/EDTAk9IS_rs (eski D73YiisP8Pk takvimden alındı, gizli) · ilgili video: Seoul: 630 Years in 8 Minutes (3D Timelapse) (https://youtu.be/sot7ksxJBaA)
