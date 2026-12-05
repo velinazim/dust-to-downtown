@@ -234,10 +234,10 @@ S = [
      T("1963: Seoul grows from 268 to 613 km², taking in today's Gangnam south of the Han",
        "1963: Seul 268 km²'den 613 km²'ye büyür; Han'ın güneyindeki bugünkü Gangnam'ı da alır"),
      pop=PI(1963, 1968), cam=(37.5400, 126.9900, 22.0)),
- seg(1969, 1969.95, 11, MIR, SE, T("A Bridge to Yeongdong", "Yeongdong'a Bir Köprü"),
+ seg(1969.88, 1969.99, 11, MIR, SE, T("A Bridge to Yeongdong", "Yeongdong'a Bir Köprü"),
      T("December 1969: the Third Hangang Bridge opens the way to Yeongdong",
        "Aralık 1969: Üçüncü Hangang Köprüsü Yeongdong'un yolunu açar"),
-     pop=PI(1969, 1969.95), cam=(37.5200, 127.0150, 6.0)),
+     pop=PI(1969.88, 1969.99), cam=(37.5130, 127.0180, 6.0)),
  seg(1970, 1974, 11, MIR, SE, T("The Expressway", "Otoyol"),
      T("7 July 1970: the Gyeongbu Expressway opens and Gangnam begins to grow",
        "7 Temmuz 1970: Gyeongbu Otoyolu açılır ve Gangnam büyümeye başlar"),
@@ -405,7 +405,7 @@ landmarks = [
  {"type": "stadium", "name": T("Keijō Stadium", "Keijō Stadyumu"), "at": list(STADIUM), "built": 1925.3, "removed": 2008,
   "rise_s": 5, "size_m": [220, 160, 14], "colors": {"wall": "#cfc8b8"}},
  {"type": "dome_arena", "name": T("Dongdaemun Design Plaza", "Dongdaemun Tasarım Plazası"), "at": list(DDP), "built": 2009,
-  "rise_s": 8, "size_m": [200], "colors": {"wall": "#dfe3e6"}},
+  "rise_s": 8, "size_m": [170], "colors": {"wall": "#aeb6bd"}},
  {"type": "tower", "name": T("N Seoul Tower", "N Seul Kulesi"), "at": list(NTOWER), "built": 1969.95, "rise_s": 8,
   "size_m": [16, 16, 236], "colors": {"wall": "#e4e6e8", "roof": "#c9cdd1"}},
  {"type": "parliament", "name": T("National Assembly", "Millî Meclis"), "at": list(ASSEMBLY), "built": 1969, "rise_s": 10,
@@ -432,9 +432,9 @@ walls = [
  wall("City wall, east flat stretch (≈)", WALL_E_FLAT, 1396, 1925, height="mid"),
 ]
 
-RBR = [(37.5243, 126.9530), (37.5150, 126.9505)]   # ≈ line through the WP point 37.5196, 126.9518
-HBR = [(37.5242, 126.9640), (37.5085, 126.9520)]   # ≈ line through the WP point 37.51583, 126.95778 (over Nodeulseom)
-NBR = [(37.5300, 127.0110), (37.5180, 127.0175)]   # ≈ Third Hangang (Hannam) Bridge
+RBR = [(37.5312, 126.9545), (37.5138, 126.9505)]   # ≈ line through the WP point 37.5196, 126.9518
+HBR = [(37.5315, 126.9665), (37.5105, 126.9545)]   # ≈ line through the WP point 37.51583, 126.95778 (over Nodeulseom)
+NBR = [(37.5322, 127.0105), (37.5158, 127.0182)]   # ≈ Third Hangang (Hannam) Bridge
 bridges = [
  {"name": "Hangang Railway Bridge", "path": L(RBR), "built": 1900.5, "style": "iron", "width_m": 14},
  {"name": "Hangang Bridge (first)", "path": L(HBR), "built": 1917, "removed": 1950.49, "style": "iron", "width_m": 16},
@@ -450,10 +450,6 @@ roads = [
    (37.4200, 127.0600), (37.3500, 127.1000)]), "from": 1970.5, "kind": "motorway", "width_m": 30},
  {"name": "Cheonggye Elevated Highway (≈)", "path": L([(37.5695, 126.9860), (37.5700, 127.0050), (37.5690, 127.0200),
    (37.5665, 127.0330), (37.5640, 127.0430)]), "from": 1975.5, "to": 2003.6, "kind": "motorway", "width_m": 16},
- {"name": "Sejong-daero (≈)", "path": L([(37.5755, 126.9768), (37.5660, 126.9772), SUNGNYE]), "from": 1395,
-  "kind": "avenue", "width_m": 40},
- {"name": "Jongno (≈)", "path": L([(37.5705, 126.9770), (37.5703, 126.9900), (37.5712, 127.0000), HEUNGIN]),
-  "from": 1395, "kind": "road", "width_m": 22},
 ]
 
 FIRE_CITY = [(37.5620, 126.9700), (37.5800, 126.9700), (37.5830, 127.0000), (37.5650, 127.0080), (37.5580, 126.9850)]
@@ -510,7 +506,7 @@ labels = [
  lab("Yeongdeungpo", "Yeongdeungpo", GU["Yeongdeungpo"], 1936),
  lab("Hangang Bridge", "Hangang Köprüsü", HANBR, 1950.48, 1950.7, lift=15),
  lab("Seongbuk", "Seongbuk", GU["Seongbuk"], 1949),
- lab("US Army base, Yongsan", "ABD Ordusu üssü, Yongsan", YONGSAN, 1953, 1991,
+ lab("US Army base, Yongsan", "ABD Ordusu üssü, Yongsan", YONGSAN, 1953, 1968,
      now=("National Museum, Family Park", "Ulusal Müze, Aile Parkı")),
  lab("Yeongdong", "Yeongdong", GANGNAM, 1966, 1974, now=("Gangnam", "Gangnam")),
  lab("Cheonggye Overpass", "Cheonggye Üstgeçidi", (37.5700, 127.0050), 1976, 2004.9,
