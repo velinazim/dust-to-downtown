@@ -1349,5 +1349,41 @@
   "uploaded": "2026-12-05T09:22:26Z",
   "thumbnail": "ok",
   "playlist": "not added (409)"
+ },
+ {
+  "key": "seoul:short:whole",
+  "slug": "seoul",
+  "kind": "short",
+  "video_id": "N_Sezwm1F1Y",
+  "link": "https://youtube.com/shorts/N_Sezwm1F1Y",
+  "title": "Seoul: 630 Years in 50 Seconds #shorts",
+  "publish_at": "2026-12-17T23:30:00Z",
+  "uploaded": "2026-12-05T09:49:50Z",
+  "thumbnail": "none",
+  "playlist": "added"
+ },
+ {
+  "key": "seoul:short:war-to-olympics",
+  "slug": "seoul",
+  "kind": "short",
+  "video_id": "D73YiisP8Pk",
+  "link": "https://youtube.com/shorts/D73YiisP8Pk",
+  "title": "Seoul From War Ruins to the Olympics: 1950–1988 in 50 Seconds #shorts",
+  "publish_at": "2026-12-19T23:30:00Z",
+  "uploaded": "2026-12-05T09:49:54Z",
+  "thumbnail": "none",
+  "playlist": "added"
+ },
+ {
+  "key": "seoul:short:joseon-capital",
+  "slug": "seoul",
+  "kind": "short",
+  "video_id": "-_gzAn4ralw",
+  "link": "https://youtube.com/shorts/-_gzAn4ralw",
+  "title": "How Seoul Became a Royal Capital: 1394–1610 in 50 Seconds #shorts",
+  "publish_at": "2026-12-20T23:30:00Z",
+  "uploaded": "2026-12-05T09:49:57Z",
+  "thumbnail": "none",
+  "playlist": "added"
  }
 ]
