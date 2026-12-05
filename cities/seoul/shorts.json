@@ -1,0 +1,37 @@
+{
+ "shorts": [
+  {
+   "id": "whole",
+   "from_year": 1394, "to_year": 2026, "seconds": 50,
+   "hook": {"line1": {"en": "Seoul", "tr": "Seul"}, "line2": {"en": "630 years in 50 seconds", "tr": "50 saniyede 630 yıl"}},
+   "end": {"line2": {"en": "Seoul: 630 Years in 8 Minutes", "tr": "Seul: 8 Dakikada 630 Yıl"}},
+   "title": {"en": "Seoul: 630 Years in 50 Seconds #shorts", "tr": "Seul: 50 Saniyede 630 Yıl #shorts"},
+   "description": {"en": "From King Taejo's new walled capital of 1394 to about 9.3 million people today — the year and the population stay on screen the whole way.",
+                   "tr": "Kral Taejo'nun 1394'teki yeni surlu başkentinden bugün yaklaşık 9,3 milyon kişiye — yıl ve nüfus baştan sona ekranda."},
+   "tags": ["seoul history", "history of seoul", "hanyang", "3d timelapse", "city evolution", "how seoul grew", "shorts"],
+   "hashtags": ["#Seoul", "#History", "#Timelapse", "#Shorts"]
+  },
+  {
+   "id": "war-to-olympics",
+   "from_year": 1949, "to_year": 1988, "seconds": 49,
+   "hook": {"line1": {"en": "Ruins to Olympics", "tr": "Yıkıntıdan Olimpiyata"}, "line2": {"en": "Seoul, 1950–1988", "tr": "Seul, 1950–1988"}},
+   "end": {"line2": {"en": "Seoul: 630 Years in 8 Minutes", "tr": "Seul: 8 Dakikada 630 Yıl"}},
+   "title": {"en": "Seoul From War Ruins to the Olympics: 1950–1988 in 50 Seconds #shorts", "tr": "Savaş Yıkıntısından Olimpiyatlara Seul: 50 Saniyede 1950–1988 #shorts"},
+   "description": {"en": "Seoul changed hands four times in the Korean War and at least 191,000 buildings lay in ruins. One million people were back by 1953; in 1963 the city grew from 268 to 613 km², the Gyeongbu Expressway opened on 7 July 1970 and Gangnam rose south of the Han. In 1988 Seoul hosted the Summer Olympics and passed ten million people.",
+                   "tr": "Seul Kore Savaşı'nda dört kez el değiştirdi ve en az 191.000 bina harabeye döndü. 1953'te bir milyon kişi geri dönmüştü; 1963'te şehir 268 km²'den 613 km²'ye büyüdü, Gyeongbu Otoyolu 7 Temmuz 1970'te açıldı ve Han'ın güneyinde Gangnam yükseldi. 1988'de Seul Yaz Olimpiyatları'na ev sahipliği yaptı ve on milyon nüfusu geçti."},
+   "tags": ["seoul history", "korean war", "miracle on the han", "gangnam history", "seoul olympics 1988", "3d timelapse", "shorts"],
+   "hashtags": ["#Seoul", "#History", "#Shorts"]
+  },
+  {
+   "id": "joseon-capital",
+   "from_year": 1394, "to_year": 1610, "seconds": 48,
+   "hook": {"line1": {"en": "A capital is born", "tr": "Bir başkent doğuyor"}, "line2": {"en": "Seoul, 1394–1610", "tr": "Seul, 1394–1610"}},
+   "end": {"line2": {"en": "Seoul: 630 Years in 8 Minutes", "tr": "Seul: 8 Dakikada 630 Yıl"}},
+   "title": {"en": "How Seoul Became a Royal Capital: 1394–1610 in 50 Seconds #shorts", "tr": "Seul Nasıl Kraliyet Başkenti Oldu: 50 Saniyede 1394–1610 #shorts"},
+   "description": {"en": "1394: King Taejo moves the capital of Joseon to Hanyang. 1395: Gyeongbokgung is completed. 1396: an 18.6 km wall rises along four mountains. 1398: the Great South Gate. 1428: 109,372 people. 12 June 1592: Japanese armies take the city and the palaces are destroyed; about 40,000 people are left of about 100,000. 1610: Changdeokgung is restored.",
+                   "tr": "1394: Kral Taejo Joseon'un başkentini Hanyang'a taşır. 1395: Gyeongbokgung tamamlanır. 1396: dört dağ boyunca 18,6 km'lik bir sur yükselir. 1398: Büyük Güney Kapısı. 1428: 109.372 kişi. 12 Haziran 1592: Japon orduları şehri alır, saraylar yok olur; yaklaşık 100.000 kişiden 40.000 kadarı kalır. 1610: Changdeokgung onarılır."},
+   "tags": ["seoul history", "joseon dynasty", "hanyang", "gyeongbokgung", "imjin war", "3d timelapse", "shorts"],
+   "hashtags": ["#Seoul", "#History", "#Shorts"]
+  }
+ ]
+}
