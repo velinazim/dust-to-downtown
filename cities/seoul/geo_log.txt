@@ -1,14 +1,2 @@
-osm rivers: kept 193, skipped 0 -> 200 outer / 149 inner rings
-  lakes: overpass-api.de -> 502
-  lakes: overpass.kumi.systems -> Expecting value: line 1 column 1 (char 0)
-  lakes: overpass.private.coffee -> Expecting value: line 1 column 1 (char 0)
-  lakes: overpass-api.de -> 502
-  lakes: overpass.kumi.systems -> Expecting value: line 1 column 1 (char 0)
-osm lakes: 67 lakes >= 0.02 km2, 10 islands in them
-grid 553x462 @ 120 m
-elevation: zoom 11, tiles 5x5
-grid 472x407 @ 30 m
-elevation: zoom 13, tiles 5x4
-core layer 472 x 407
-wrote geo.json 553 x 462
+geo.json up to date
 maps written to cities/seoul/preview
