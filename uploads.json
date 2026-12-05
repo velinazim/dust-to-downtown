@@ -1337,5 +1337,17 @@
   "playlist": "added",
   "replaces": "u8gMDe-gJi4",
   "music": "piano-2026-11-09"
+ },
+ {
+  "key": "seoul:long",
+  "slug": "seoul",
+  "kind": "long",
+  "video_id": "5xFVqsfO24Y",
+  "link": "https://youtu.be/5xFVqsfO24Y",
+  "title": "Seoul: 630 Years in 8 Minutes (3D Timelapse)",
+  "publish_at": "2026-12-11T23:30:00Z",
+  "uploaded": "2026-12-05T09:22:26Z",
+  "thumbnail": "ok",
+  "playlist": "not added (409)"
  }
 ]
