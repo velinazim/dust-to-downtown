@@ -245,32 +245,42 @@ def cmd_publish(repo):
         if rq.get('retitle'):   # {"retitle": {"<video_id>": {"en": "...", "tr": "..."}}}: change titles only (owner request)
             up_path = os.path.join(repo, 'uploads.json')
             uploads = json.load(open(up_path, encoding='utf-8'))
+            if rq.get('video_ids') or rq.get('at') or rq.get('unschedule'):
+                print(fn, 'WARNING: retitle request also has video_ids/at/unschedule; only the titles are changed')
             for vid, t in rq['retitle'].items():
-                r = requests.get(f'{API}/videos', params={'part': 'snippet,localizations', 'id': vid}, headers=H(tok), timeout=30)
-                items = r.json().get('items', [])
-                if not items:
-                    res.append({'video_id': vid, 'ok': False, 'error': 'not found'}); continue
-                v = items[0]
-                sn = {k: v['snippet'][k] for k in ('title', 'description', 'categoryId', 'tags', 'defaultLanguage') if k in v['snippet']}
-                sn['title'] = t['en'][:100]
-                body, parts = {'id': vid, 'snippet': sn}, 'snippet'
-                loc = v.get('localizations') or {}
-                if loc:
-                    for lang, lt in loc.items():
-                        if lang in t:
-                            lt['title'] = t[lang][:100]
-                    body['localizations'] = loc; parts += ',localizations'
-                r = requests.put(f'{API}/videos', params={'part': parts}, headers=H(tok, **{'Content-Type': 'application/json'}),
-                                 data=json.dumps(body), timeout=30)
-                ok = r.status_code == 200
-                res.append({'video_id': vid, 'ok': ok, 'title': sn['title'], 'error': None if ok else r.text[:300]})
-                if ok:
-                    for u in uploads:
-                        if u.get('video_id') == vid:
-                            u['title'] = sn['title']
+                try:
+                    r = requests.get(f'{API}/videos', params={'part': 'snippet,localizations', 'id': vid}, headers=H(tok), timeout=30)
+                    if r.status_code != 200:
+                        res.append({'video_id': vid, 'ok': False, 'error': f'GET {r.status_code}: {r.text[:200]}'}); continue
+                    items = r.json().get('items', [])
+                    if not items:
+                        res.append({'video_id': vid, 'ok': False, 'error': 'not found'}); continue
+                    v = items[0]
+                    sn = {k: v['snippet'][k] for k in ('title', 'description', 'categoryId', 'tags', 'defaultLanguage',
+                                                       'defaultAudioLanguage') if k in v['snippet']}
+                    sn['title'] = t['en'][:100]
+                    body, parts = {'id': vid, 'snippet': sn}, 'snippet'
+                    loc = v.get('localizations') or {}
+                    applied = [k for k in t if k != 'en' and k in loc]
+                    for lang in applied:
+                        loc[lang]['title'] = t[lang][:100]
+                    if loc:
+                        body['localizations'] = loc; parts += ',localizations'
+                    r = requests.put(f'{API}/videos', params={'part': parts}, headers=H(tok, **{'Content-Type': 'application/json'}),
+                                     data=json.dumps(body), timeout=30)
+                    ok = r.status_code == 200
+                    res.append({'video_id': vid, 'ok': ok, 'title': sn['title'], 'localized': applied,
+                                'not_localized': [k for k in t if k != 'en' and k not in loc],
+                                'error': None if ok else r.text[:300]})
+                    if ok:
+                        for u in uploads:
+                            if u.get('video_id') == vid:
+                                u['title'] = sn['title']
+                except Exception as e:   # one bad entry must not stop the others
+                    res.append({'video_id': vid, 'ok': False, 'error': f'{type(e).__name__}: {str(e)[:300]}'})
             json.dump(uploads, open(up_path, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
             rq['result'] = res
-            json.dump(rq, open(os.path.join(done_dir, fn), 'w'), indent=1, ensure_ascii=False)
+            json.dump(rq, open(os.path.join(done_dir, fn), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
             os.remove(os.path.join(req_dir, fn))
             print(fn, res)
             continue
