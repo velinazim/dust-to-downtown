@@ -242,6 +242,38 @@ def cmd_publish(repo):
             continue
         rq = json.load(open(os.path.join(req_dir, fn)))
         res = []
+        if rq.get('retitle'):   # {"retitle": {"<video_id>": {"en": "...", "tr": "..."}}}: change titles only (owner request)
+            up_path = os.path.join(repo, 'uploads.json')
+            uploads = json.load(open(up_path, encoding='utf-8'))
+            for vid, t in rq['retitle'].items():
+                r = requests.get(f'{API}/videos', params={'part': 'snippet,localizations', 'id': vid}, headers=H(tok), timeout=30)
+                items = r.json().get('items', [])
+                if not items:
+                    res.append({'video_id': vid, 'ok': False, 'error': 'not found'}); continue
+                v = items[0]
+                sn = {k: v['snippet'][k] for k in ('title', 'description', 'categoryId', 'tags', 'defaultLanguage') if k in v['snippet']}
+                sn['title'] = t['en'][:100]
+                body, parts = {'id': vid, 'snippet': sn}, 'snippet'
+                loc = v.get('localizations') or {}
+                if loc:
+                    for lang, lt in loc.items():
+                        if lang in t:
+                            lt['title'] = t[lang][:100]
+                    body['localizations'] = loc; parts += ',localizations'
+                r = requests.put(f'{API}/videos', params={'part': parts}, headers=H(tok, **{'Content-Type': 'application/json'}),
+                                 data=json.dumps(body), timeout=30)
+                ok = r.status_code == 200
+                res.append({'video_id': vid, 'ok': ok, 'title': sn['title'], 'error': None if ok else r.text[:300]})
+                if ok:
+                    for u in uploads:
+                        if u.get('video_id') == vid:
+                            u['title'] = sn['title']
+            json.dump(uploads, open(up_path, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+            rq['result'] = res
+            json.dump(rq, open(os.path.join(done_dir, fn), 'w'), indent=1, ensure_ascii=False)
+            os.remove(os.path.join(req_dir, fn))
+            print(fn, res)
+            continue
         drop = bool(rq.get('unschedule'))   # take scheduled videos off the schedule; they stay private (never deleted)
         for vid in rq['video_ids']:
             if drop:

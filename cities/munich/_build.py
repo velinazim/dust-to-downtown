@@ -568,7 +568,7 @@ city = {
  ],
  "labels": labels,
  "youtube": {
-  "title": T("Munich: 870 Years in 9 Minutes (3D Timelapse, No AI)", "Münih: 9 Dakikada 870 Yıl (3D Timelapse, Yapay Zekâ Yok)"),
+  "title": T("Munich: 870 Years in 9 Minutes (3D Timelapse)", "Münih: 9 Dakikada 870 Yıl (3D Timelapse)"),
   "description": T(
    "In 1158 Duke Henry the Lion burned the bridge at Föhring and built his own across the Isar, next to a hill where monks "
    "lived. Watch Munich grow from that bridge and market into a walled town, the seat of the Wittelsbach dukes and of an "
@@ -584,7 +584,7 @@ city = {
    "görün — bugünkü yaklaşık 1,61 milyon kişiye kadar; yıl ve nüfus ekranda."),
   "tags": ["munich history", "history of munich", "münchen", "3d timelapse", "city evolution", "how munich grew",
            "munich timelapse", "bavaria history", "frauenkirche", "oktoberfest history", "henry the lion",
-           "urban history", "no ai"],
+           "urban history"],
   "hashtags": ["#Munich", "#History", "#Timelapse"],
   "playlist": T("Cities of Europe", "Avrupa Şehirleri"),
   "thumb": {"line1": T("Munich", "Münih"), "line2": T("1158 → TODAY", "1158 → BUGÜN"),
@@ -596,8 +596,8 @@ city = {
 total = sum(s_["seconds"] for s_ in S) + city["cold_open"]["seconds"]
 mins = round(total / 60)
 city["intro"] = T(f"870 Years in {mins} Minutes", f"{mins} Dakikada 870 Yıl")
-city["youtube"]["title"] = T(f"Munich: 870 Years in {mins} Minutes (3D Timelapse, No AI)",
-                             f"Münih: {mins} Dakikada 870 Yıl (3D Timelapse, Yapay Zekâ Yok)")
+city["youtube"]["title"] = T(f"Munich: 870 Years in {mins} Minutes (3D Timelapse)",
+                             f"Münih: {mins} Dakikada 870 Yıl (3D Timelapse)")
 city["sources"] = json.load(open(os.path.join(HERE, "_sources.json")))
 json.dump(city, open(os.path.join(HERE, "city.json"), "w"), ensure_ascii=False, indent=1)
 print("segments", len(S), "duration", total, "s =", f"{int(total) // 60}:{int(total) % 60:02d}")

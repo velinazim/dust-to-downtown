@@ -89,6 +89,8 @@ uploaded but its Shorts are missing, start them: `gh api -X POST repos/velinazim
 ## C. Publish now / change time ("yayınla")
 
 Write `requests/publish/<YYYYMMDD-HHMM>.json` = `{"video_ids": ["..."], "at": "<UTC ISO, optional>"}`; commit + push.
+Change a title only when the owner asks: `{"video_ids": [], "retitle": {"<video_id>": {"en": "...", "tr": "..."}}}`
+(updates the YouTube title + Turkish localization and `uploads.json`; keep city.json's `youtube.title` in step).
 Result appears in `requests/done/` within ~5 minutes.
 
 ## Notes
@@ -142,7 +144,8 @@ on the next new episode; ask the owner before turning it on for all cities.
 
 Queue reordered by measured demand (cities/queue.md). Every new episode, starting with New York:
 - `"cold_open"` (7 s, kicker "<N> years · from <first> to <today>"), `"intro_seconds": 3`, length 480–600 s.
-- `youtube.title`: "<City>: <N> Years in <M> Minutes (3D Timelapse, No AI)"; `youtube.thumb.style: "v2"`,
+- `youtube.title`: "<City>: <N> Years in <M> Minutes (3D Timelapse)" — **no "No AI"** (owner 5 Dec 2026: the research and
+  scripts are made with AI, so the claim would mislead; also no "no ai" tag); `youtube.thumb.style: "v2"`,
   `line2` "<first year> → TODAY", daylight `extra` (no mood=golden), camera on the most recognisable core.
 - `"people_notes": true` + 8–12 `labels[].now` "today: …" lines + today's districts as labels (CITY_SPEC "people notes").
   Research step 2 also collects these then→now pairs with sources.
