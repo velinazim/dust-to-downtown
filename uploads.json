@@ -1339,18 +1339,6 @@
   "music": "piano-2026-11-09"
  },
  {
-  "key": "seoul:short:whole",
-  "slug": "seoul",
-  "kind": "short",
-  "video_id": "N_Sezwm1F1Y",
-  "link": "https://youtube.com/shorts/N_Sezwm1F1Y",
-  "title": "Seoul: 630 Years in 50 Seconds #shorts",
-  "publish_at": "2026-12-17T23:30:00Z",
-  "uploaded": "2026-12-05T09:49:50Z",
-  "thumbnail": "none",
-  "playlist": "added"
- },
- {
   "key": "seoul:short:war-to-olympics",
   "slug": "seoul",
   "kind": "short",
@@ -1401,6 +1389,35 @@
   "thumbnail": "ok",
   "playlist": "added",
   "replaces": "5xFVqsfO24Y",
+  "music": "piano-2026-11-09"
+ },
+ {
+  "key": "seoul:short:whole:replaced",
+  "slug": "seoul",
+  "kind": "short",
+  "video_id": "N_Sezwm1F1Y",
+  "link": "https://youtube.com/shorts/N_Sezwm1F1Y",
+  "title": "Seoul: 630 Years in 50 Seconds #shorts",
+  "publish_at": "2026-12-17T23:30:00Z",
+  "uploaded": "2026-12-05T09:49:50Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaced_by": "wvNDQF8Kjwc",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "seoul:short:whole",
+  "slug": "seoul",
+  "kind": "short",
+  "video_id": "wvNDQF8Kjwc",
+  "link": "https://youtube.com/shorts/wvNDQF8Kjwc",
+  "title": "Seoul: 630 Years in 50 Seconds #shorts",
+  "publish_at": "2026-12-17T23:30:00Z",
+  "uploaded": "2026-12-05T17:21:53Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaces": "N_Sezwm1F1Y",
   "music": "piano-2026-11-09"
  }
 ]
