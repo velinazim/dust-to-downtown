@@ -1339,18 +1339,6 @@
   "music": "piano-2026-11-09"
  },
  {
-  "key": "seoul:short:joseon-capital",
-  "slug": "seoul",
-  "kind": "short",
-  "video_id": "-_gzAn4ralw",
-  "link": "https://youtube.com/shorts/-_gzAn4ralw",
-  "title": "How Seoul Became a Royal Capital: 1394–1610 in 50 Seconds #shorts",
-  "publish_at": "2026-12-20T23:30:00Z",
-  "uploaded": "2026-12-05T09:49:57Z",
-  "thumbnail": "none",
-  "playlist": "added"
- },
- {
   "key": "seoul:long:replaced",
   "slug": "seoul",
   "kind": "long",
@@ -1435,6 +1423,35 @@
   "thumbnail": "none",
   "playlist": "added",
   "replaces": "D73YiisP8Pk",
+  "music": "piano-2026-11-09"
+ },
+ {
+  "key": "seoul:short:joseon-capital:replaced",
+  "slug": "seoul",
+  "kind": "short",
+  "video_id": "-_gzAn4ralw",
+  "link": "https://youtube.com/shorts/-_gzAn4ralw",
+  "title": "How Seoul Became a Royal Capital: 1394–1610 in 50 Seconds #shorts",
+  "publish_at": "2026-12-20T23:30:00Z",
+  "uploaded": "2026-12-05T09:49:57Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaced_by": "OUjtI6j0Tw4",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "seoul:short:joseon-capital",
+  "slug": "seoul",
+  "kind": "short",
+  "video_id": "OUjtI6j0Tw4",
+  "link": "https://youtube.com/shorts/OUjtI6j0Tw4",
+  "title": "How Seoul Became a Royal Capital: 1394–1610 in 50 Seconds #shorts",
+  "publish_at": "2026-12-20T23:30:00Z",
+  "uploaded": "2026-12-05T17:22:10Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaces": "-_gzAn4ralw",
   "music": "piano-2026-11-09"
  }
 ]
