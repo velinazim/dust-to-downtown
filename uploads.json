@@ -1339,18 +1339,6 @@
   "music": "piano-2026-11-09"
  },
  {
-  "key": "seoul:long",
-  "slug": "seoul",
-  "kind": "long",
-  "video_id": "5xFVqsfO24Y",
-  "link": "https://youtu.be/5xFVqsfO24Y",
-  "title": "Seoul: 630 Years in 8 Minutes (3D Timelapse)",
-  "publish_at": "2026-12-11T23:30:00Z",
-  "uploaded": "2026-12-05T09:22:26Z",
-  "thumbnail": "ok",
-  "playlist": "not added (409)"
- },
- {
   "key": "seoul:short:whole",
   "slug": "seoul",
   "kind": "short",
@@ -1385,5 +1373,34 @@
   "uploaded": "2026-12-05T09:49:57Z",
   "thumbnail": "none",
   "playlist": "added"
+ },
+ {
+  "key": "seoul:long:replaced",
+  "slug": "seoul",
+  "kind": "long",
+  "video_id": "5xFVqsfO24Y",
+  "link": "https://youtu.be/5xFVqsfO24Y",
+  "title": "Seoul: 630 Years in 8 Minutes (3D Timelapse)",
+  "publish_at": "2026-12-11T23:30:00Z",
+  "uploaded": "2026-12-05T09:22:26Z",
+  "thumbnail": "ok",
+  "playlist": "not added (409)",
+  "replaced_by": "sot7ksxJBaA",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "seoul:long",
+  "slug": "seoul",
+  "kind": "long",
+  "video_id": "sot7ksxJBaA",
+  "link": "https://youtu.be/sot7ksxJBaA",
+  "title": "Seoul: 630 Years in 8 Minutes (3D Timelapse)",
+  "publish_at": "2026-12-11T23:30:00Z",
+  "uploaded": "2026-12-05T17:21:31Z",
+  "thumbnail": "ok",
+  "playlist": "added",
+  "replaces": "5xFVqsfO24Y",
+  "music": "piano-2026-11-09"
  }
 ]
