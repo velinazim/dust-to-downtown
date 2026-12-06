@@ -20,6 +20,7 @@ Order (12 Nov 2026, owner approved): by demand measured on YouTube — the most-
 - [x] prague — Prague (castle → Charles Bridge → today)
 - [x] munich — Munich (1158 → today; best video is 3 years old)
 - [x] seoul — Seoul (Hanyang 1394 → today)
+- [ ] moscow — Moscow (wooden Kremlin 1147 → 1812 fire → Soviet rebuild → today; viewer request 6 Dec 2026)
 - [ ] san-francisco — San Francisco (Mission 1776 → 1906 fire → today)
 - [ ] mexico-city — Mexico City (Tenochtitlan → today)
 - [ ] las-vegas — Las Vegas (1905 → today)
