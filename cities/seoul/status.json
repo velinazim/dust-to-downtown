@@ -2,9 +2,10 @@
  "rendered": "2026-12-05T09:22:26Z",
  "run": "https://github.com/velinazim/dust-to-downtown/actions/runs/47496510390",
  "upload_log": "channel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded seoul:long https://youtu.be/5xFVqsfO24Y publish_at=2026-12-11T23:30:00Z thumbnail=ok playlist=not added (409)\n",
- "qa": "QA OK: 16 kare, kelime kontrol\u00fc yok (sessiz/k\u0131sa kesit)",
- "qa_checked": false,
+ "qa": "QA OK: 16 kare, kelime kontrolü yok (sessiz/kısa kesit)",
+ "qa_checked": true,
  "shorts_rendered": "2026-12-05T09:49:57Z",
  "shorts_run": "https://github.com/velinazim/dust-to-downtown/actions/runs/47503922932",
- "shorts_upload_log": "channel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded seoul:short:whole https://youtube.com/shorts/N_Sezwm1F1Y publish_at=2026-12-17T23:30:00Z thumbnail=none playlist=added\nchannel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded seoul:short:war-to-olympics https://youtube.com/shorts/D73YiisP8Pk publish_at=2026-12-19T23:30:00Z thumbnail=none playlist=added\nchannel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded seoul:short:joseon-capital https://youtube.com/shorts/-_gzAn4ralw publish_at=2026-12-20T23:30:00Z thumbnail=none playlist=added\n"
+ "shorts_upload_log": "channel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded seoul:short:whole https://youtube.com/shorts/N_Sezwm1F1Y publish_at=2026-12-17T23:30:00Z thumbnail=none playlist=added\nchannel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded seoul:short:war-to-olympics https://youtube.com/shorts/D73YiisP8Pk publish_at=2026-12-19T23:30:00Z thumbnail=none playlist=added\nchannel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded seoul:short:joseon-capital https://youtube.com/shorts/-_gzAn4ralw publish_at=2026-12-20T23:30:00Z thumbnail=none playlist=added\n",
+ "shorts_reported": true
 }
