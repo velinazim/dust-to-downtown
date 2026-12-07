@@ -132,10 +132,16 @@
   "video": "TxK92PM3yzU",
   "text": "Sweeettt. I love the Czech",
   "likes": 0,
-  "replies": 0,
+  "replies": 1,
   "published": "2026-12-06T23:30:06Z",
-  "answered": false,
-  "thread": [],
+  "answered": true,
+  "thread": [
+   {
+    "who": "channel",
+    "text": "Thanks! Prague was a joy to build — that view from the castle over the Vltava never gets old. Which Czech city should we do next?",
+    "published": "2026-12-07T07:40:07Z"
+   }
+  ],
   "video_title": "Prague: 1,150 Years in 50 Seconds #shorts"
  }
 }
