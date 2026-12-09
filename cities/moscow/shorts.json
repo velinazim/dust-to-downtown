@@ -1,0 +1,37 @@
+{
+ "shorts": [
+  {
+   "id": "whole",
+   "from_year": 1147, "to_year": 2026, "seconds": 50,
+   "hook": {"line1": {"en": "Moscow", "tr": "Moskova"}, "line2": {"en": "880 years in 50 seconds", "tr": "50 saniyede 880 yıl"}},
+   "end": {"line2": {"en": "Moscow: 880 Years in 10 Minutes", "tr": "Moskova: 10 Dakikada 880 Yıl"}},
+   "title": {"en": "Moscow: 880 Years in 50 Seconds #shorts", "tr": "Moskova: 50 Saniyede 880 Yıl #shorts"},
+   "description": {"en": "From Yuri Dolgoruky's timber fort of 1156 to about 13.3 million people today — the year and the population stay on screen the whole way.",
+                   "tr": "Yuri Dolgorukiy'nin 1156'daki ahşap kalesinden bugün yaklaşık 13,3 milyon kişiye — yıl ve nüfus baştan sona ekranda."},
+   "tags": ["moscow history", "history of moscow", "moscow kremlin", "3d timelapse", "city evolution", "how moscow grew", "shorts"],
+   "hashtags": ["#Moscow", "#History", "#Timelapse", "#Shorts"]
+  },
+  {
+   "id": "fire-1812",
+   "from_year": 1796, "to_year": 1883, "seconds": 48,
+   "hook": {"line1": {"en": "Moscow burns", "tr": "Moskova yanıyor"}, "line2": {"en": "1812 — and after", "tr": "1812 — ve sonrası"}},
+   "end": {"line2": {"en": "Moscow: 880 Years in 10 Minutes", "tr": "Moskova: 10 Dakikada 880 Yıl"}},
+   "title": {"en": "The Great Fire of Moscow, 1812 — in 50 Seconds #shorts", "tr": "1812 Büyük Moskova Yangını — 50 Saniyede #shorts"},
+   "description": {"en": "On 14 September 1812 the French entered Moscow and that evening the first fires broke out. 6,496 of the city's 9,151 houses burned, and on 19 October the French army left. Then Moscow rebuilt: the old earth rampart became the Garden Ring (1818–1826), the Bolshoi opened in 1825, the railway to St Petersburg in 1851, and the Cathedral of Christ the Saviour was consecrated in 1883.",
+                   "tr": "14 Eylül 1812'de Fransızlar Moskova'ya girdi ve o akşam ilk yangınlar çıktı. Şehrin 9.151 evinden 6.496'sı yandı; 19 Ekim'de Fransız ordusu çekildi. Ardından Moskova yeniden kuruldu: eski toprak sur Bahçe Halkası oldu (1818–1826), Bolşoy 1825'te, St. Petersburg demiryolu 1851'de açıldı ve Kurtarıcı İsa Katedrali 1883'te kutsandı."},
+   "tags": ["moscow history", "fire of moscow 1812", "napoleon in moscow", "1812", "garden ring", "3d timelapse", "shorts"],
+   "hashtags": ["#Moscow", "#History", "#Shorts"]
+  },
+  {
+   "id": "kremlin-walls",
+   "from_year": 1147, "to_year": 1519, "seconds": 48,
+   "hook": {"line1": {"en": "Wood to brick", "tr": "Ahşaptan tuğlaya"}, "line2": {"en": "The Kremlin, 1156–1495", "tr": "Kremlin, 1156–1495"}},
+   "end": {"line2": {"en": "Moscow: 880 Years in 10 Minutes", "tr": "Moskova: 10 Dakikada 880 Yıl"}},
+   "title": {"en": "How the Kremlin Got Its Walls: 1156–1495 in 50 Seconds #shorts", "tr": "Kremlin Surları Nasıl Doğdu: 50 Saniyede 1156–1495 #shorts"},
+   "description": {"en": "1156: Yuri Dolgoruky rings the hilltop with a timber wall. 1237–38: Mongol armies burn the town. 1339–40: oak walls. 1367–68: the first stone walls under Dmitry Donskoy. 1475–79: the Dormition Cathedral. 1485–1495: Italian architects build the red-brick walls that still stand today. 1505–08: the Ivan the Great Bell Tower.",
+                   "tr": "1156: Yuri Dolgorukiy tepeyi ahşap bir surla çevirir. 1237–38: Moğol orduları şehri yakar. 1339–40: meşe surlar. 1367–68: Dmitri Donskoy döneminde ilk taş surlar. 1475–79: Uspenski Katedrali. 1485–1495: İtalyan mimarlar bugün hâlâ ayakta olan kırmızı tuğla surları inşa eder. 1505–08: Büyük İvan Çan Kulesi."},
+   "tags": ["moscow kremlin", "kremlin history", "moscow history", "medieval russia", "kremlin walls", "3d timelapse", "shorts"],
+   "hashtags": ["#Moscow", "#Kremlin", "#History", "#Shorts"]
+  }
+ ]
+}

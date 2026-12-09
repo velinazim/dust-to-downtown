@@ -1,0 +1,8937 @@
+{
+ "slug": "moscow",
+ "seed": 1147,
+ "long_ok": true,
+ "name": {
+  "en": "Moscow",
+  "tr": "Moskova"
+ },
+ "intro": {
+  "en": "880 Years in 10 Minutes",
+  "tr": "10 Dakikada 880 Yıl"
+ },
+ "intro_seconds": 3,
+ "cold_open": {
+  "seconds": 7,
+  "hold": 4.5,
+  "kicker": {
+   "en": "880 years · from a timber fort to a megacity",
+   "tr": "880 yıl · ahşap bir kaleden megakente"
+  },
+  "camera": {
+   "center": [
+    55.748,
+    37.6
+   ],
+   "dist_km": 16.0
+  }
+ },
+ "people_notes": true,
+ "closing_question": {
+  "en": "When did your family's story in Moscow begin?",
+  "tr": "Ailenizin Moskova hikâyesi hangi yıl başladı?"
+ },
+ "music": {
+  "style": "eras"
+ },
+ "geo": {
+  "bbox": [
+   55.36,
+   37.05,
+   56.06,
+   38.2
+  ],
+  "cell_m": 120,
+  "core_bbox": [
+   55.7,
+   37.5,
+   55.8,
+   37.7
+  ],
+  "core_cell_m": 30,
+  "rivers_keep": [
+   "Москва",
+   "Moskva"
+  ],
+  "lakes_from": 1937
+ },
+ "view": {
+  "azimuth_deg": 0,
+  "pitch_deg": 46,
+  "fov": 34
+ },
+ "render": {
+  "vertical_exaggeration": 1.6
+ },
+ "segments": [
+  {
+   "from": 1147,
+   "to": 1155,
+   "seconds": 11.6,
+   "era": {
+    "en": "Rus'",
+    "tr": "Rus"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "First Mention",
+    "tr": "İlk Kayıt"
+   },
+   "sub": {
+    "en": "1147: the chronicles first name Moscow, where Yuri Dolgoruky meets Prince Sviatoslav",
+    "tr": "1147: kroniklerde Moskova ilk kez geçer; Yuri Dolgorukiy burada Prens Svyatoslav ile buluşur"
+   },
+   "camera": {
+    "center": [
+     55.7515,
+     37.6175
+    ],
+    "dist_km": 2.6
+   },
+   "chapter": {
+    "en": "A Wooden Fort",
+    "tr": "Ahşap Bir Kale"
+   }
+  },
+  {
+   "from": 1156,
+   "to": 1236,
+   "seconds": 11.6,
+   "era": {
+    "en": "Rus'",
+    "tr": "Rus"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "A Timber Fort",
+    "tr": "Ahşap Bir Kale"
+   },
+   "sub": {
+    "en": "1156: Yuri Dolgoruky rings the hilltop town with a timber wall and a moat",
+    "tr": "1156: Yuri Dolgorukiy tepedeki kasabayı ahşap bir sur ve hendekle çevirir"
+   },
+   "camera": {
+    "center": [
+     55.7515,
+     37.6175
+    ],
+    "dist_km": 2.2
+   }
+  },
+  {
+   "from": 1237,
+   "to": 1238.2,
+   "seconds": 11.6,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Mongols",
+    "tr": "Moğollar"
+   },
+   "sub": {
+    "en": "Winter 1237–38: Mongol armies of the Golden Horde take Moscow and burn it",
+    "tr": "1237–38 kışı: Altın Orda'nın Moğol orduları Moskova'yı alır ve yakar"
+   },
+   "camera": {
+    "center": [
+     55.752,
+     37.62
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1238.3,
+   "to": 1338,
+   "seconds": 7,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "camera": {
+    "center": [
+     55.7515,
+     37.619
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": 1339,
+   "to": 1366,
+   "seconds": 11.6,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Walls of Oak",
+    "tr": "Meşe Surlar"
+   },
+   "sub": {
+    "en": "1339–40: Prince Ivan Kalita rebuilds the Kremlin walls in oak",
+    "tr": "1339–40: Prens İvan Kalita Kremlin surlarını meşeden yeniden yaptırır"
+   },
+   "camera": {
+    "center": [
+     55.7515,
+     37.6175
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1367,
+   "to": 1379,
+   "seconds": 11.6,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The White-Stone Kremlin",
+    "tr": "Beyaz Taş Kremlin"
+   },
+   "sub": {
+    "en": "1367–68: Dmitry Donskoy begins the first stone walls of the Kremlin",
+    "tr": "1367–68: Dmitri Donskoy Kremlin'in ilk taş surlarını yaptırmaya başlar"
+   },
+   "camera": {
+    "center": [
+     55.7515,
+     37.6175
+    ],
+    "dist_km": 2.2
+   },
+   "chapter": {
+    "en": "The Stone Kremlin",
+    "tr": "Taş Kremlin"
+   }
+  },
+  {
+   "from": 1380,
+   "to": 1474,
+   "seconds": 11.6,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Kulikovo",
+    "tr": "Kulikovo"
+   },
+   "sub": {
+    "en": "1380: Dmitry Donskoy wins at Kulikovo; two years later Moscow is besieged again",
+    "tr": "1380: Dmitri Donskoy Kulikovo'da kazanır; iki yıl sonra Moskova yeniden kuşatılır"
+   },
+   "camera": {
+    "center": [
+     55.7525,
+     37.622
+    ],
+    "dist_km": 3.4
+   }
+  },
+  {
+   "from": 1475,
+   "to": 1484,
+   "seconds": 11.6,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Dormition Cathedral",
+    "tr": "Uspenski Katedrali"
+   },
+   "sub": {
+    "en": "1475–79: the white-stone Dormition Cathedral rises; in 1480 Tatar rule ends",
+    "tr": "1475–79: beyaz taştan Uspenski Katedrali yükselir; 1480'de Tatar hâkimiyeti biter"
+   },
+   "camera": {
+    "center": [
+     55.751,
+     37.617
+    ],
+    "dist_km": 1.8
+   }
+  },
+  {
+   "from": 1485,
+   "to": 1495,
+   "seconds": 11.6,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Red Brick Walls",
+    "tr": "Kırmızı Tuğla Surlar"
+   },
+   "sub": {
+    "en": "1485–1495: Italian architects build the Kremlin walls that still stand today",
+    "tr": "1485–1495: İtalyan mimarlar bugün hâlâ ayakta olan Kremlin surlarını inşa eder"
+   },
+   "camera": {
+    "center": [
+     55.7515,
+     37.618
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1496,
+   "to": 1504,
+   "seconds": 11.6,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Red Square",
+    "tr": "Kızıl Meydan"
+   },
+   "sub": {
+    "en": "1493–95: houses near the new wall are cleared, leaving the open ground of Red Square",
+    "tr": "1493–95: yeni surun yakınındaki evler kaldırılır; Kızıl Meydan'ın açık alanı doğar"
+   },
+   "population": [
+    100000,
+    100000
+   ],
+   "camera": {
+    "center": [
+     55.753,
+     37.621
+    ],
+    "dist_km": 1.8
+   }
+  },
+  {
+   "from": 1505,
+   "to": 1519,
+   "seconds": 11.6,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Ivan the Great",
+    "tr": "Büyük İvan"
+   },
+   "sub": {
+    "en": "1505–08: the Ivan the Great Bell Tower rises over the Kremlin",
+    "tr": "1505–08: Büyük İvan Çan Kulesi Kremlin'in üzerinde yükselir"
+   },
+   "population": [
+    100000,
+    100000
+   ],
+   "camera": {
+    "center": [
+     55.7508,
+     37.6178
+    ],
+    "dist_km": 1.6
+   }
+  },
+  {
+   "from": 1520,
+   "to": 1534,
+   "seconds": 11.6,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "100,000 People",
+    "tr": "100.000 Kişi"
+   },
+   "sub": {
+    "en": "1520: about 100,000 people live in tens of thousands of wooden houses",
+    "tr": "1520: on binlerce ahşap evde yaklaşık 100.000 kişi yaşar"
+   },
+   "population": [
+    100000,
+    100000
+   ],
+   "camera": {
+    "center": [
+     55.753,
+     37.623
+    ],
+    "dist_km": 4.5
+   },
+   "chapter": {
+    "en": "Walls and Fires",
+    "tr": "Surlar ve Yangınlar"
+   }
+  },
+  {
+   "from": 1535,
+   "to": 1546,
+   "seconds": 11.6,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Kitay-gorod Wall",
+    "tr": "Kitay-gorod Suru"
+   },
+   "sub": {
+    "en": "1535–1538: Petrok Maly walls in the merchant quarter, Kitay-gorod",
+    "tr": "1535–1538: Petrok Malıy tüccar mahallesi Kitay-gorod'u surla çevirir"
+   },
+   "population": [
+    100000,
+    100000
+   ],
+   "camera": {
+    "center": [
+     55.7545,
+     37.626
+    ],
+    "dist_km": 2.2
+   }
+  },
+  {
+   "from": 1547,
+   "to": 1554,
+   "seconds": 11.6,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Fires of 1547",
+    "tr": "1547 Yangınları"
+   },
+   "sub": {
+    "en": "1547: two great fires destroy much of the wooden town",
+    "tr": "1547: iki büyük yangın ahşap şehrin büyük kısmını yok eder"
+   },
+   "population": [
+    100000,
+    100000
+   ],
+   "camera": {
+    "center": [
+     55.755,
+     37.62
+    ],
+    "dist_km": 3.6
+   }
+  },
+  {
+   "from": 1555,
+   "to": 1570,
+   "seconds": 11.6,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "St Basil's Cathedral",
+    "tr": "Aziz Vasil Katedrali"
+   },
+   "sub": {
+    "en": "1555–1561: Ivan the Terrible builds St Basil's to mark the capture of Kazan",
+    "tr": "1555–1561: Korkunç İvan, Kazan'ın alınışı anısına Aziz Vasil Katedrali'ni yaptırır"
+   },
+   "population": [
+    100000,
+    100000
+   ],
+   "camera": {
+    "center": [
+     55.7525,
+     37.6225
+    ],
+    "dist_km": 1.5
+   }
+  },
+  {
+   "from": 1571.35,
+   "to": 1571.5,
+   "seconds": 11.6,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Moscow Burns",
+    "tr": "Moskova Yanıyor"
+   },
+   "sub": {
+    "en": "24 May 1571: a Crimean army sets Moscow on fire; the town burns down in hours",
+    "tr": "24 Mayıs 1571: bir Kırım ordusu Moskova'yı ateşe verir; şehir saatler içinde yanar"
+   },
+   "population": [
+    99300,
+    97300
+   ],
+   "camera": {
+    "center": [
+     55.755,
+     37.62
+    ],
+    "dist_km": 5.0
+   }
+  },
+  {
+   "from": 1571.6,
+   "to": 1584,
+   "seconds": 7,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "population": [
+    95900,
+    38200
+   ],
+   "camera": {
+    "center": [
+     55.755,
+     37.62
+    ],
+    "dist_km": 5.0
+   }
+  },
+  {
+   "from": 1585,
+   "to": 1590,
+   "seconds": 11.6,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The White City",
+    "tr": "Beyaz Şehir"
+   },
+   "sub": {
+    "en": "1585–1593: Fyodor Kon builds a 10 km stone wall with 28 towers: the White City",
+    "tr": "1585–1593: Fyodor Kon 28 kuleli, 10 km'lik bir taş sur yapar: Beyaz Şehir"
+   },
+   "population": [
+    40500,
+    54800
+   ],
+   "camera": {
+    "center": [
+     55.756,
+     37.622
+    ],
+    "dist_km": 5.5
+   },
+   "chapter": {
+    "en": "Three Rings of Walls",
+    "tr": "Üç Sur Halkası"
+   }
+  },
+  {
+   "from": 1591,
+   "to": 1609,
+   "seconds": 11.6,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Outer Rampart",
+    "tr": "Dış Sur"
+   },
+   "sub": {
+    "en": "1591–92: after another Crimean raid, a timber wall encircles the outer town",
+    "tr": "1591–92: yeni bir Kırım akınından sonra dış şehri ahşap bir sur çevreler"
+   },
+   "population": [
+    58200,
+    108000
+   ],
+   "camera": {
+    "center": [
+     55.752,
+     37.62
+    ],
+    "dist_km": 8.0
+   }
+  },
+  {
+   "from": 1610,
+   "to": 1612.9,
+   "seconds": 11.6,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Occupation",
+    "tr": "İşgal"
+   },
+   "sub": {
+    "en": "1610–1612: Polish–Lithuanian forces hold Moscow until Minin and Pozharsky drive them out",
+    "tr": "1610–1612: Lehistan-Litvanya kuvvetleri Moskova'yı tutar; Minin ve Pojarski onları çıkarır"
+   },
+   "population": [
+    109000,
+    112000
+   ],
+   "camera": {
+    "center": [
+     55.752,
+     37.619
+    ],
+    "dist_km": 3.5
+   },
+   "chapter": {
+    "en": "Tsars' Moscow",
+    "tr": "Çarların Moskova'sı"
+   }
+  },
+  {
+   "from": 1613,
+   "to": 1653,
+   "seconds": 11.6,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Earth Rampart",
+    "tr": "Toprak Sur"
+   },
+   "sub": {
+    "en": "1613: Michael Romanov is elected tsar; by 1638 an earth rampart rings the city",
+    "tr": "1613: Mihail Romanov çar seçilir; 1638'e dek şehri bir toprak sur çevreler"
+   },
+   "population": [
+    112000,
+    158000
+   ],
+   "camera": {
+    "center": [
+     55.752,
+     37.62
+    ],
+    "dist_km": 8.5
+   }
+  },
+  {
+   "from": 1654,
+   "to": 1691,
+   "seconds": 11.6,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Plague",
+    "tr": "Veba"
+   },
+   "sub": {
+    "en": "1654–55: plague kills a large part of the city's people",
+    "tr": "1654–55: veba şehir halkının büyük bir kısmını öldürür"
+   },
+   "population": [
+    160000,
+    187000
+   ],
+   "camera": {
+    "center": [
+     55.755,
+     37.625
+    ],
+    "dist_km": 7.0
+   }
+  },
+  {
+   "from": 1692,
+   "to": 1711,
+   "seconds": 11.6,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Sukharev Tower",
+    "tr": "Suharev Kulesi"
+   },
+   "sub": {
+    "en": "1692: work begins on the Sukharev Tower, a gateway on the road north",
+    "tr": "1692: kuzey yolu üzerindeki bir giriş kapısı olan Suharev Kulesi'nin yapımı başlar"
+   },
+   "population": [
+    186000,
+    165000
+   ],
+   "camera": {
+    "center": [
+     55.768,
+     37.632
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1712,
+   "to": 1730,
+   "seconds": 11.6,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Capital Moves",
+    "tr": "Başkent Taşınıyor"
+   },
+   "sub": {
+    "en": "1712: Peter the Great moves the government to St Petersburg",
+    "tr": "1712: Büyük Petro hükümeti St. Petersburg'a taşır"
+   },
+   "population": [
+    164000,
+    147000
+   ],
+   "camera": {
+    "center": [
+     55.753,
+     37.62
+    ],
+    "dist_km": 8.0
+   },
+   "chapter": {
+    "en": "The Second City",
+    "tr": "İkinci Şehir"
+   }
+  },
+  {
+   "from": 1731,
+   "to": 1774,
+   "seconds": 11.6,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Customs Rampart",
+    "tr": "Gümrük Suru"
+   },
+   "sub": {
+    "en": "1731–1742: a 37 km earth rampart with checkpoints is built around the city",
+    "tr": "1731–1742: şehrin çevresine kontrol noktalı, 37 km'lik bir toprak sur yapılır"
+   },
+   "population": [
+    146000,
+    175000
+   ],
+   "camera": {
+    "center": [
+     55.752,
+     37.625
+    ],
+    "dist_km": 16.0
+   }
+  },
+  {
+   "from": 1775,
+   "to": 1811,
+   "seconds": 11.6,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The First Boulevard",
+    "tr": "İlk Bulvar"
+   },
+   "sub": {
+    "en": "1796: Tverskoy, the first boulevard, appears along the line of the White City wall",
+    "tr": "1796: Beyaz Şehir surunun hattı boyunca ilk bulvar Tverskoy ortaya çıkar"
+   },
+   "population": [
+    177000,
+    275000
+   ],
+   "camera": {
+    "center": [
+     55.76,
+     37.61
+    ],
+    "dist_km": 4.0
+   }
+  },
+  {
+   "from": 1812,
+   "to": 1812.7,
+   "seconds": 11.6,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Napoleon",
+    "tr": "Napolyon"
+   },
+   "sub": {
+    "en": "14 September 1812: the French enter Moscow; that evening the first fires break out",
+    "tr": "14 Eylül 1812: Fransızlar Moskova'ya girer; o akşam ilk yangınlar çıkar"
+   },
+   "population": [
+    277000,
+    279000
+   ],
+   "camera": {
+    "center": [
+     55.754,
+     37.62
+    ],
+    "dist_km": 6.0
+   },
+   "chapter": {
+    "en": "Fire and Rebirth",
+    "tr": "Yangın ve Yeniden Doğuş"
+   }
+  },
+  {
+   "from": 1812.72,
+   "to": 1812.8,
+   "seconds": 11.6,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Three-Quarters Burn",
+    "tr": "Dörtte Üçü Yanıyor"
+   },
+   "sub": {
+    "en": "6,496 of 9,151 houses burn; on 19 October the French army leaves",
+    "tr": "9.151 evden 6.496'sı yanar; 19 Ekim'de Fransız ordusu şehirden çekilir"
+   },
+   "population": [
+    279000,
+    279000
+   ],
+   "camera": {
+    "center": [
+     55.754,
+     37.62
+    ],
+    "dist_km": 7.5
+   }
+  },
+  {
+   "from": 1812.9,
+   "to": 1824,
+   "seconds": 11.6,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Garden Ring",
+    "tr": "Bahçe Halkası"
+   },
+   "sub": {
+    "en": "1818–1826: the old earth rampart is levelled into a ring of streets and gardens",
+    "tr": "1818–1826: eski toprak sur düzleştirilir; yerine bahçeli bir cadde halkası açılır"
+   },
+   "population": [
+    279000,
+    307000
+   ],
+   "camera": {
+    "center": [
+     55.753,
+     37.62
+    ],
+    "dist_km": 8.0
+   }
+  },
+  {
+   "from": 1825,
+   "to": 1850,
+   "seconds": 11.6,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Bolshoi",
+    "tr": "Bolşoy"
+   },
+   "sub": {
+    "en": "18 January 1825: the Bolshoi Petrovsky Theatre opens on the new square",
+    "tr": "18 Ocak 1825: Bolşoy Petrovski Tiyatrosu yeni meydanda açılır"
+   },
+   "population": [
+    309000,
+    428000
+   ],
+   "camera": {
+    "center": [
+     55.758,
+     37.618
+    ],
+    "dist_km": 2.0
+   }
+  },
+  {
+   "from": 1851,
+   "to": 1881,
+   "seconds": 11.6,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Railway",
+    "tr": "Demiryolu"
+   },
+   "sub": {
+    "en": "1851: the 645 km railway to St Petersburg opens",
+    "tr": "1851: St. Petersburg'a giden 645 km'lik demiryolu açılır"
+   },
+   "population": [
+    435000,
+    738000
+   ],
+   "camera": {
+    "center": [
+     55.765,
+     37.64
+    ],
+    "dist_km": 7.0
+   },
+   "chapter": {
+    "en": "Railways and Factories",
+    "tr": "Demiryolları ve Fabrikalar"
+   }
+  },
+  {
+   "from": 1882,
+   "to": 1899,
+   "seconds": 11.6,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Christ the Saviour",
+    "tr": "Kurtarıcı İsa"
+   },
+   "sub": {
+    "en": "26 May 1883: the Cathedral of Christ the Saviour is consecrated, 44 years after work began",
+    "tr": "26 Mayıs 1883: Kurtarıcı İsa Katedrali, yapımına başlandıktan 44 yıl sonra kutsanır"
+   },
+   "population": [
+    753000,
+    1007000
+   ],
+   "camera": {
+    "center": [
+     55.746,
+     37.606
+    ],
+    "dist_km": 2.0
+   }
+  },
+  {
+   "from": 1900,
+   "to": 1913,
+   "seconds": 11.6,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "One Million",
+    "tr": "Bir Milyon"
+   },
+   "sub": {
+    "en": "1900: Moscow passes one million people; by 1915 it has nearly two million",
+    "tr": "1900: Moskova bir milyon nüfusu geçer; 1915'te neredeyse iki milyondur"
+   },
+   "population": [
+    1024000,
+    1816000
+   ],
+   "camera": {
+    "center": [
+     55.755,
+     37.62
+    ],
+    "dist_km": 12.0
+   }
+  },
+  {
+   "from": 1914,
+   "to": 1918.9,
+   "seconds": 11.6,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Capital Again",
+    "tr": "Yeniden Başkent"
+   },
+   "sub": {
+    "en": "1917: the Bolsheviks take power; on 12 March 1918 Moscow becomes the capital again",
+    "tr": "1917: Bolşevikler iktidarı alır; 12 Mart 1918'de Moskova yeniden başkent olur"
+   },
+   "population": [
+    1898000,
+    1187000
+   ],
+   "camera": {
+    "center": [
+     55.752,
+     37.618
+    ],
+    "dist_km": 5.0
+   },
+   "chapter": {
+    "en": "Soviet Capital",
+    "tr": "Sovyet Başkenti"
+   }
+  },
+  {
+   "from": 1919,
+   "to": 1923,
+   "seconds": 11.6,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Civil War",
+    "tr": "İç Savaş"
+   },
+   "sub": {
+    "en": "Civil war and hunger: by 1920 the city has shrunk to 1,027,300 people",
+    "tr": "İç savaş ve açlık: 1920'de şehrin nüfusu 1.027.300'e düşer"
+   },
+   "population": [
+    1172000,
+    1444000
+   ],
+   "camera": {
+    "center": [
+     55.755,
+     37.62
+    ],
+    "dist_km": 11.0
+   }
+  },
+  {
+   "from": 1924,
+   "to": 1930,
+   "seconds": 11.6,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Mausoleum",
+    "tr": "Anıtmezar"
+   },
+   "sub": {
+    "en": "1924: a wooden tomb for Lenin on Red Square; the stone one is built in 1929–30",
+    "tr": "1924: Kızıl Meydan'da Lenin için ahşap bir türbe; taştan olanı 1929–30'da yapılır"
+   },
+   "population": [
+    1617000,
+    2528000
+   ],
+   "camera": {
+    "center": [
+     55.7535,
+     37.62
+    ],
+    "dist_km": 1.6
+   }
+  },
+  {
+   "from": 1931,
+   "to": 1933,
+   "seconds": 11.6,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Cathedral Is Blown Up",
+    "tr": "Katedral Havaya Uçuruluyor"
+   },
+   "sub": {
+    "en": "5 December 1931: the Cathedral of Christ the Saviour is dynamited",
+    "tr": "5 Aralık 1931: Kurtarıcı İsa Katedrali dinamitle yıkılır"
+   },
+   "population": [
+    2670000,
+    2980000
+   ],
+   "camera": {
+    "center": [
+     55.745,
+     37.606
+    ],
+    "dist_km": 2.0
+   }
+  },
+  {
+   "from": 1934,
+   "to": 1934.9,
+   "seconds": 11.6,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Walls Come Down",
+    "tr": "Surlar Yıkılıyor"
+   },
+   "sub": {
+    "en": "1934: the Sukharev Tower and much of the Kitay-gorod wall are torn down",
+    "tr": "1934: Suharev Kulesi ve Kitay-gorod surunun büyük kısmı yıkılır"
+   },
+   "population": [
+    3148000,
+    3307000
+   ],
+   "camera": {
+    "center": [
+     55.762,
+     37.628
+    ],
+    "dist_km": 4.0
+   }
+  },
+  {
+   "from": 1935,
+   "to": 1940,
+   "seconds": 11.6,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Metro",
+    "tr": "Metro"
+   },
+   "sub": {
+    "en": "15 May 1935: the first metro line opens, 8.4 km from Sokolniki to Park Kultury",
+    "tr": "15 Mayıs 1935: ilk metro hattı açılır; Sokolniki'den Park Kultury'ye 8,4 km"
+   },
+   "population": [
+    3325000,
+    4183000
+   ],
+   "camera": {
+    "center": [
+     55.76,
+     37.63
+    ],
+    "dist_km": 13.0
+   }
+  },
+  {
+   "from": 1941,
+   "to": 1942.05,
+   "seconds": 11.6,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Battle of Moscow",
+    "tr": "Moskova Muharebesi"
+   },
+   "sub": {
+    "en": "Autumn 1941: German armies come within 32 km; on 6 December the Red Army strikes back",
+    "tr": "1941 sonbaharı: Alman orduları 32 km'ye kadar yaklaşır; 6 Aralık'ta Kızıl Ordu karşı saldırır"
+   },
+   "population": [
+    4224000,
+    4268000
+   ],
+   "camera": {
+    "center": [
+     55.755,
+     37.61
+    ],
+    "dist_km": 24.0
+   },
+   "chapter": {
+    "en": "War and Skyscrapers",
+    "tr": "Savaş ve Gökdelenler"
+   }
+  },
+  {
+   "from": 1942.1,
+   "to": 1946,
+   "seconds": 7,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "population": [
+    4270000,
+    4438000
+   ],
+   "camera": {
+    "center": [
+     55.75,
+     37.61
+    ],
+    "dist_km": 16.0
+   }
+  },
+  {
+   "from": 1947,
+   "to": 1953,
+   "seconds": 11.6,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Seven Sisters",
+    "tr": "Yedi Kız Kardeş"
+   },
+   "sub": {
+    "en": "1947–1953: seven tall Stalin-era towers rise; the university opens on 1 September 1953",
+    "tr": "1947–1953: Stalin döneminin yedi yüksek kulesi yükselir; üniversite 1 Eylül 1953'te açılır"
+   },
+   "population": [
+    4482000,
+    4756000
+   ],
+   "camera": {
+    "center": [
+     55.738,
+     37.585
+    ],
+    "dist_km": 9.0
+   }
+  },
+  {
+   "from": 1954,
+   "to": 1959,
+   "seconds": 11.6,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Luzhniki",
+    "tr": "Lujniki"
+   },
+   "sub": {
+    "en": "31 July 1956: Luzhniki Stadium opens; in 1958 a pool fills the cathedral's site",
+    "tr": "31 Temmuz 1956: Lujniki Stadı açılır; 1958'de katedralin yerine bir havuz yapılır"
+   },
+   "population": [
+    4803000,
+    5046000
+   ],
+   "camera": {
+    "center": [
+     55.73,
+     37.575
+    ],
+    "dist_km": 5.5
+   }
+  },
+  {
+   "from": 1960,
+   "to": 1966,
+   "seconds": 11.6,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Ring Road",
+    "tr": "Çevre Yolu"
+   },
+   "sub": {
+    "en": "1960: the new ring road becomes the city limit, taking in Kuntsevo and Tushino",
+    "tr": "1960: yeni çevre yolu şehir sınırı olur; Kuntsevo ve Tuşino şehre katılır"
+   },
+   "population": [
+    5194000,
+    6182000
+   ],
+   "camera": {
+    "center": [
+     55.75,
+     37.61
+    ],
+    "dist_km": 36.0
+   },
+   "chapter": {
+    "en": "The Big Expansion",
+    "tr": "Büyük Genişleme"
+   }
+  },
+  {
+   "from": 1967,
+   "to": 1979,
+   "seconds": 11.6,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Ostankino",
+    "tr": "Ostankino"
+   },
+   "sub": {
+    "en": "1967: the 540 m Ostankino Tower and the vast Rossiya Hotel are completed",
+    "tr": "1967: 540 m'lik Ostankino Kulesi ve devasa Rossiya Oteli tamamlanır"
+   },
+   "population": [
+    6364000,
+    7831000
+   ],
+   "camera": {
+    "center": [
+     55.785,
+     37.615
+    ],
+    "dist_km": 10.0
+   }
+  },
+  {
+   "from": 1980,
+   "to": 1990,
+   "seconds": 11.6,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Olympics",
+    "tr": "Olimpiyatlar"
+   },
+   "sub": {
+    "en": "1980: Moscow hosts the Summer Olympics, with Luzhniki as the main stadium",
+    "tr": "1980: Moskova Yaz Olimpiyatları'na ev sahipliği yapar; ana stat Lujniki"
+   },
+   "population": [
+    7920000,
+    8884000
+   ],
+   "camera": {
+    "center": [
+     55.725,
+     37.565
+    ],
+    "dist_km": 7.0
+   }
+  },
+  {
+   "from": 1991,
+   "to": 2001,
+   "seconds": 11.6,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "The Cathedral Returns",
+    "tr": "Katedral Geri Dönüyor"
+   },
+   "sub": {
+    "en": "1995–2000: the Cathedral of Christ the Saviour is rebuilt where the pool was",
+    "tr": "1995–2000: Kurtarıcı İsa Katedrali havuzun yerinde yeniden inşa edilir"
+   },
+   "population": [
+    9000000,
+    10249000
+   ],
+   "camera": {
+    "center": [
+     55.745,
+     37.606
+    ],
+    "dist_km": 2.2
+   },
+   "chapter": {
+    "en": "Moscow Today",
+    "tr": "Bugünün Moskova'sı"
+   }
+  },
+  {
+   "from": 2002,
+   "to": 2011,
+   "seconds": 11.6,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Zaryadye",
+    "tr": "Zaryadye"
+   },
+   "sub": {
+    "en": "2006: the Rossiya Hotel is taken down; Zaryadye Park opens on its site in 2017",
+    "tr": "2006: Rossiya Oteli sökülür; yerinde 2017'de Zaryadye Parkı açılır"
+   },
+   "population": [
+    10383000,
+    11633000
+   ],
+   "camera": {
+    "center": [
+     55.7515,
+     37.626
+    ],
+    "dist_km": 2.0
+   }
+  },
+  {
+   "from": 2012,
+   "to": 2016,
+   "seconds": 11.6,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "New Moscow",
+    "tr": "Yeni Moskova"
+   },
+   "sub": {
+    "en": "1 July 2012: Moscow grows from 1,070 to about 2,550 km², stretching far to the south-west",
+    "tr": "1 Temmuz 2012: Moskova 1.070 km²'den yaklaşık 2.550 km²'ye büyür; güneybatıya uzanır"
+   },
+   "population": [
+    11764000,
+    12302000
+   ],
+   "camera": {
+    "center": [
+     55.62,
+     37.45
+    ],
+    "dist_km": 40.0
+   }
+  },
+  {
+   "from": 2017,
+   "to": 2025,
+   "seconds": 11.6,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Moscow City",
+    "tr": "Moskova City"
+   },
+   "sub": {
+    "en": "December 2017: the 374 m Vostok tower is finished in the Moscow City business district",
+    "tr": "Aralık 2017: Moskova City iş bölgesinde 374 m'lik Vostok kulesi tamamlanır"
+   },
+   "population": [
+    12441000,
+    13300000
+   ],
+   "camera": {
+    "center": [
+     55.748,
+     37.55
+    ],
+    "dist_km": 6.0
+   }
+  },
+  {
+   "from": 2026,
+   "to": 2026,
+   "seconds": 16,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "title": {
+    "en": "Moscow Today",
+    "tr": "Bugünün Moskova'sı"
+   },
+   "sub": {
+    "en": "From a timber fort on a hill in 1156 to about 13.3 million people today",
+    "tr": "1156'da bir tepedeki ahşap kaleden bugün yaklaşık 13,3 milyon kişiye"
+   },
+   "population": [
+    13300000,
+    13300000
+   ],
+   "camera": {
+    "center": [
+     55.74,
+     37.59
+    ],
+    "dist_km": 34.0
+   }
+  }
+ ],
+ "districts": [
+  {
+   "name": "Kremlin hill town (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     55.749,
+     37.6125
+    ],
+    [
+     55.7497,
+     37.6232
+    ],
+    [
+     55.7525,
+     37.6213
+    ],
+    [
+     55.7547,
+     37.6188
+    ],
+    [
+     55.7558,
+     37.6172
+    ],
+    [
+     55.752,
+     37.6138
+    ],
+    [
+     55.7496,
+     37.6114
+    ]
+   ],
+   "from": 1147,
+   "to": 1200,
+   "density": 0.55,
+   "grain_m": 40,
+   "grow_from": [
+    55.7515,
+    37.6175
+   ]
+  },
+  {
+   "name": "Kremlin rebuilt (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     55.749,
+     37.6125
+    ],
+    [
+     55.7497,
+     37.6232
+    ],
+    [
+     55.7525,
+     37.6213
+    ],
+    [
+     55.7547,
+     37.6188
+    ],
+    [
+     55.7558,
+     37.6172
+    ],
+    [
+     55.752,
+     37.6138
+    ],
+    [
+     55.7496,
+     37.6114
+    ]
+   ],
+   "from": 1240,
+   "to": 1300,
+   "density": 0.6,
+   "grain_m": 40,
+   "grow_from": [
+    55.7515,
+    37.6175
+   ]
+  },
+  {
+   "name": "Posad east of the Kremlin (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     55.7562,
+     37.6178
+    ],
+    [
+     55.7578,
+     37.6205
+    ],
+    [
+     55.7596,
+     37.6245
+    ],
+    [
+     55.759,
+     37.63
+    ],
+    [
+     55.7556,
+     37.6336
+    ],
+    [
+     55.7522,
+     37.6345
+    ],
+    [
+     55.7497,
+     37.6332
+    ],
+    [
+     55.7497,
+     37.624
+    ],
+    [
+     55.7525,
+     37.6215
+    ],
+    [
+     55.7547,
+     37.619
+    ]
+   ],
+   "from": 1260,
+   "to": 1400,
+   "density": 0.5,
+   "grain_m": 45,
+   "grow_from": [
+    55.754,
+    37.625
+   ],
+   "holes": [
+    [
+     [
+      55.7525,
+      37.6218
+     ],
+     [
+      55.7552,
+      37.6195
+     ],
+     [
+      55.756,
+      37.6205
+     ],
+     [
+      55.753,
+      37.6236
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Zamoskvorechye village (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     55.7462,
+     37.608
+    ],
+    [
+     55.7468,
+     37.625
+    ],
+    [
+     55.7455,
+     37.642
+    ],
+    [
+     55.7395,
+     37.651
+    ],
+    [
+     55.734,
+     37.6545
+    ],
+    [
+     55.7305,
+     37.6385
+    ],
+    [
+     55.7285,
+     37.623
+    ],
+    [
+     55.7305,
+     37.611
+    ],
+    [
+     55.7325,
+     37.604
+    ]
+   ],
+   "from": 1300,
+   "to": 1500,
+   "density": 0.25,
+   "grain_m": 70,
+   "grow_from": [
+    55.744,
+    37.625
+   ]
+  },
+  {
+   "name": "Wooden town, north (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     55.744,
+     37.6035
+    ],
+    [
+     55.747,
+     37.6015
+    ],
+    [
+     55.7525,
+     37.6005
+    ],
+    [
+     55.7575,
+     37.5995
+    ],
+    [
+     55.7655,
+     37.6055
+    ],
+    [
+     55.768,
+     37.6145
+    ],
+    [
+     55.7675,
+     37.6215
+    ],
+    [
+     55.766,
+     37.6305
+    ],
+    [
+     55.765,
+     37.6385
+    ],
+    [
+     55.7585,
+     37.646
+    ],
+    [
+     55.7515,
+     37.645
+    ],
+    [
+     55.7482,
+     37.6432
+    ],
+    [
+     55.7495,
+     37.633
+    ],
+    [
+     55.7493,
+     37.624
+    ],
+    [
+     55.7488,
+     37.6125
+    ],
+    [
+     55.7468,
+     37.6075
+    ]
+   ],
+   "from": 1380,
+   "to": 1520,
+   "density": 0.45,
+   "grain_m": 55,
+   "grow_from": [
+    55.756,
+    37.623
+   ],
+   "holes": [
+    [
+     [
+      55.749,
+      37.6125
+     ],
+     [
+      55.7497,
+      37.6232
+     ],
+     [
+      55.7525,
+      37.6213
+     ],
+     [
+      55.7547,
+      37.6188
+     ],
+     [
+      55.7558,
+      37.6172
+     ],
+     [
+      55.752,
+      37.6138
+     ],
+     [
+      55.7496,
+      37.6114
+     ]
+    ],
+    [
+     [
+      55.7562,
+      37.6178
+     ],
+     [
+      55.7578,
+      37.6205
+     ],
+     [
+      55.7596,
+      37.6245
+     ],
+     [
+      55.759,
+      37.63
+     ],
+     [
+      55.7556,
+      37.6336
+     ],
+     [
+      55.7522,
+      37.6345
+     ],
+     [
+      55.7497,
+      37.6332
+     ],
+     [
+      55.7497,
+      37.624
+     ],
+     [
+      55.7525,
+      37.6215
+     ],
+     [
+      55.7547,
+      37.619
+     ]
+    ],
+    [
+     [
+      55.7525,
+      37.6218
+     ],
+     [
+      55.7552,
+      37.6195
+     ],
+     [
+      55.756,
+      37.6205
+     ],
+     [
+      55.753,
+      37.6236
+     ]
+    ],
+    [
+     [
+      55.7496,
+      37.6108
+     ],
+     [
+      55.752,
+      37.6132
+     ],
+     [
+      55.7558,
+      37.6165
+     ],
+     [
+      55.7562,
+      37.615
+     ],
+     [
+      55.7525,
+      37.6118
+     ],
+     [
+      55.75,
+      37.6098
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Kitay-gorod (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     55.7562,
+     37.6178
+    ],
+    [
+     55.7578,
+     37.6205
+    ],
+    [
+     55.7596,
+     37.6245
+    ],
+    [
+     55.759,
+     37.63
+    ],
+    [
+     55.7556,
+     37.6336
+    ],
+    [
+     55.7522,
+     37.6345
+    ],
+    [
+     55.7497,
+     37.6332
+    ],
+    [
+     55.7497,
+     37.624
+    ],
+    [
+     55.7525,
+     37.6215
+    ],
+    [
+     55.7547,
+     37.619
+    ]
+   ],
+   "from": 1572,
+   "to": 1600,
+   "density": 0.7,
+   "grain_m": 40,
+   "grow_from": [
+    55.755,
+    37.628
+   ],
+   "holes": [
+    [
+     [
+      55.7525,
+      37.6218
+     ],
+     [
+      55.7552,
+      37.6195
+     ],
+     [
+      55.756,
+      37.6205
+     ],
+     [
+      55.753,
+      37.6236
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "White City rebuilt (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     55.744,
+     37.6035
+    ],
+    [
+     55.747,
+     37.6015
+    ],
+    [
+     55.7525,
+     37.6005
+    ],
+    [
+     55.7575,
+     37.5995
+    ],
+    [
+     55.7655,
+     37.6055
+    ],
+    [
+     55.768,
+     37.6145
+    ],
+    [
+     55.7675,
+     37.6215
+    ],
+    [
+     55.766,
+     37.6305
+    ],
+    [
+     55.765,
+     37.6385
+    ],
+    [
+     55.7585,
+     37.646
+    ],
+    [
+     55.7515,
+     37.645
+    ],
+    [
+     55.7482,
+     37.6432
+    ],
+    [
+     55.7495,
+     37.633
+    ],
+    [
+     55.7493,
+     37.624
+    ],
+    [
+     55.7488,
+     37.6125
+    ],
+    [
+     55.7468,
+     37.6075
+    ]
+   ],
+   "from": 1572,
+   "to": 1610,
+   "density": 0.55,
+   "grain_m": 50,
+   "grow_from": [
+    55.758,
+    37.62
+   ],
+   "holes": [
+    [
+     [
+      55.749,
+      37.6125
+     ],
+     [
+      55.7497,
+      37.6232
+     ],
+     [
+      55.7525,
+      37.6213
+     ],
+     [
+      55.7547,
+      37.6188
+     ],
+     [
+      55.7558,
+      37.6172
+     ],
+     [
+      55.752,
+      37.6138
+     ],
+     [
+      55.7496,
+      37.6114
+     ]
+    ],
+    [
+     [
+      55.7562,
+      37.6178
+     ],
+     [
+      55.7578,
+      37.6205
+     ],
+     [
+      55.7596,
+      37.6245
+     ],
+     [
+      55.759,
+      37.63
+     ],
+     [
+      55.7556,
+      37.6336
+     ],
+     [
+      55.7522,
+      37.6345
+     ],
+     [
+      55.7497,
+      37.6332
+     ],
+     [
+      55.7497,
+      37.624
+     ],
+     [
+      55.7525,
+      37.6215
+     ],
+     [
+      55.7547,
+      37.619
+     ]
+    ],
+    [
+     [
+      55.7525,
+      37.6218
+     ],
+     [
+      55.7552,
+      37.6195
+     ],
+     [
+      55.756,
+      37.6205
+     ],
+     [
+      55.753,
+      37.6236
+     ]
+    ],
+    [
+     [
+      55.7496,
+      37.6108
+     ],
+     [
+      55.752,
+      37.6132
+     ],
+     [
+      55.7558,
+      37.6165
+     ],
+     [
+      55.7562,
+      37.615
+     ],
+     [
+      55.7525,
+      37.6118
+     ],
+     [
+      55.75,
+      37.6098
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Earth Town, north (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     55.737,
+     37.6
+    ],
+    [
+     55.738,
+     37.59
+    ],
+    [
+     55.748,
+     37.583
+    ],
+    [
+     55.7595,
+     37.5815
+    ],
+    [
+     55.7695,
+     37.596
+    ],
+    [
+     55.7735,
+     37.615
+    ],
+    [
+     55.7722,
+     37.6325
+    ],
+    [
+     55.769,
+     37.648
+    ],
+    [
+     55.757,
+     37.659
+    ],
+    [
+     55.7425,
+     37.6545
+    ],
+    [
+     55.7392,
+     37.6525
+    ],
+    [
+     55.7482,
+     37.6432
+    ],
+    [
+     55.7515,
+     37.645
+    ],
+    [
+     55.7585,
+     37.646
+    ],
+    [
+     55.765,
+     37.6385
+    ],
+    [
+     55.766,
+     37.6305
+    ],
+    [
+     55.7675,
+     37.6215
+    ],
+    [
+     55.768,
+     37.6145
+    ],
+    [
+     55.7655,
+     37.6055
+    ],
+    [
+     55.7575,
+     37.5995
+    ],
+    [
+     55.7525,
+     37.6005
+    ],
+    [
+     55.747,
+     37.6015
+    ],
+    [
+     55.744,
+     37.6035
+    ]
+   ],
+   "from": 1590,
+   "to": 1680,
+   "density": 0.45,
+   "grain_m": 60,
+   "grow_from": [
+    55.765,
+    37.62
+   ]
+  },
+  {
+   "name": "Zamoskvorechye (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     55.7462,
+     37.608
+    ],
+    [
+     55.7468,
+     37.625
+    ],
+    [
+     55.7455,
+     37.642
+    ],
+    [
+     55.7395,
+     37.651
+    ],
+    [
+     55.734,
+     37.6545
+    ],
+    [
+     55.7305,
+     37.6385
+    ],
+    [
+     55.7285,
+     37.623
+    ],
+    [
+     55.7305,
+     37.611
+    ],
+    [
+     55.7325,
+     37.604
+    ]
+   ],
+   "from": 1590,
+   "to": 1680,
+   "density": 0.45,
+   "grain_m": 60,
+   "grow_from": [
+    55.74,
+    37.625
+   ]
+  },
+  {
+   "name": "Suburbs to the customs rampart (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     55.753,
+     37.72715
+    ],
+    [
+     55.76603,
+     37.72367
+    ],
+    [
+     55.77818,
+     37.71347
+    ],
+    [
+     55.78861,
+     37.69723
+    ],
+    [
+     55.79661,
+     37.67608
+    ],
+    [
+     55.80164,
+     37.65144
+    ],
+    [
+     55.80336,
+     37.625
+    ],
+    [
+     55.80164,
+     37.59856
+    ],
+    [
+     55.79661,
+     37.57392
+    ],
+    [
+     55.78861,
+     37.55277
+    ],
+    [
+     55.77818,
+     37.53653
+    ],
+    [
+     55.76603,
+     37.52633
+    ],
+    [
+     55.753,
+     37.52285
+    ],
+    [
+     55.73997,
+     37.52633
+    ],
+    [
+     55.72782,
+     37.53653
+    ],
+    [
+     55.71739,
+     37.55277
+    ],
+    [
+     55.70939,
+     37.57392
+    ],
+    [
+     55.70436,
+     37.59856
+    ],
+    [
+     55.70264,
+     37.625
+    ],
+    [
+     55.70436,
+     37.65144
+    ],
+    [
+     55.70939,
+     37.67608
+    ],
+    [
+     55.71739,
+     37.69723
+    ],
+    [
+     55.72782,
+     37.71347
+    ],
+    [
+     55.73997,
+     37.72367
+    ]
+   ],
+   "from": 1700,
+   "to": 1810,
+   "density": 0.22,
+   "grain_m": 90,
+   "grow_from": [
+    55.7515,
+    37.6175
+   ],
+   "holes": [
+    [
+     [
+      55.737,
+      37.6
+     ],
+     [
+      55.738,
+      37.59
+     ],
+     [
+      55.748,
+      37.583
+     ],
+     [
+      55.7595,
+      37.5815
+     ],
+     [
+      55.7695,
+      37.596
+     ],
+     [
+      55.7735,
+      37.615
+     ],
+     [
+      55.7722,
+      37.6325
+     ],
+     [
+      55.769,
+      37.648
+     ],
+     [
+      55.757,
+      37.659
+     ],
+     [
+      55.7425,
+      37.6545
+     ],
+     [
+      55.7392,
+      37.6525
+     ],
+     [
+      55.734,
+      37.6545
+     ],
+     [
+      55.7305,
+      37.6385
+     ],
+     [
+      55.7285,
+      37.623
+     ],
+     [
+      55.7305,
+      37.611
+     ],
+     [
+      55.7325,
+      37.604
+     ]
+    ],
+    [
+     [
+      55.796,
+      37.69415
+     ],
+     [
+      55.8005,
+      37.69159
+     ],
+     [
+      55.80379,
+      37.68458
+     ],
+     [
+      55.80499,
+      37.675
+     ],
+     [
+      55.80379,
+      37.66542
+     ],
+     [
+      55.8005,
+      37.65841
+     ],
+     [
+      55.796,
+      37.65585
+     ],
+     [
+      55.7915,
+      37.65841
+     ],
+     [
+      55.78821,
+      37.66542
+     ],
+     [
+      55.78701,
+      37.675
+     ],
+     [
+      55.78821,
+      37.68458
+     ],
+     [
+      55.7915,
+      37.69159
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Rebuilt after 1812, White City (≈)",
+   "style": "georgian",
+   "poly": [
+    [
+     55.744,
+     37.6035
+    ],
+    [
+     55.747,
+     37.6015
+    ],
+    [
+     55.7525,
+     37.6005
+    ],
+    [
+     55.7575,
+     37.5995
+    ],
+    [
+     55.7655,
+     37.6055
+    ],
+    [
+     55.768,
+     37.6145
+    ],
+    [
+     55.7675,
+     37.6215
+    ],
+    [
+     55.766,
+     37.6305
+    ],
+    [
+     55.765,
+     37.6385
+    ],
+    [
+     55.7585,
+     37.646
+    ],
+    [
+     55.7515,
+     37.645
+    ],
+    [
+     55.7482,
+     37.6432
+    ],
+    [
+     55.7495,
+     37.633
+    ],
+    [
+     55.7493,
+     37.624
+    ],
+    [
+     55.7488,
+     37.6125
+    ],
+    [
+     55.7468,
+     37.6075
+    ]
+   ],
+   "from": 1813,
+   "to": 1840,
+   "density": 0.75,
+   "grain_m": 50,
+   "grow_from": [
+    55.76,
+    37.62
+   ],
+   "holes": [
+    [
+     [
+      55.749,
+      37.6125
+     ],
+     [
+      55.7497,
+      37.6232
+     ],
+     [
+      55.7525,
+      37.6213
+     ],
+     [
+      55.7547,
+      37.6188
+     ],
+     [
+      55.7558,
+      37.6172
+     ],
+     [
+      55.752,
+      37.6138
+     ],
+     [
+      55.7496,
+      37.6114
+     ]
+    ],
+    [
+     [
+      55.7562,
+      37.6178
+     ],
+     [
+      55.7578,
+      37.6205
+     ],
+     [
+      55.7596,
+      37.6245
+     ],
+     [
+      55.759,
+      37.63
+     ],
+     [
+      55.7556,
+      37.6336
+     ],
+     [
+      55.7522,
+      37.6345
+     ],
+     [
+      55.7497,
+      37.6332
+     ],
+     [
+      55.7497,
+      37.624
+     ],
+     [
+      55.7525,
+      37.6215
+     ],
+     [
+      55.7547,
+      37.619
+     ]
+    ],
+    [
+     [
+      55.7525,
+      37.6218
+     ],
+     [
+      55.7552,
+      37.6195
+     ],
+     [
+      55.756,
+      37.6205
+     ],
+     [
+      55.753,
+      37.6236
+     ]
+    ],
+    [
+     [
+      55.7496,
+      37.6108
+     ],
+     [
+      55.752,
+      37.6132
+     ],
+     [
+      55.7558,
+      37.6165
+     ],
+     [
+      55.7562,
+      37.615
+     ],
+     [
+      55.7525,
+      37.6118
+     ],
+     [
+      55.75,
+      37.6098
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Rebuilt after 1812, Earth Town (≈)",
+   "style": "georgian",
+   "poly": [
+    [
+     55.737,
+     37.6
+    ],
+    [
+     55.738,
+     37.59
+    ],
+    [
+     55.748,
+     37.583
+    ],
+    [
+     55.7595,
+     37.5815
+    ],
+    [
+     55.7695,
+     37.596
+    ],
+    [
+     55.7735,
+     37.615
+    ],
+    [
+     55.7722,
+     37.6325
+    ],
+    [
+     55.769,
+     37.648
+    ],
+    [
+     55.757,
+     37.659
+    ],
+    [
+     55.7425,
+     37.6545
+    ],
+    [
+     55.7392,
+     37.6525
+    ],
+    [
+     55.7482,
+     37.6432
+    ],
+    [
+     55.7515,
+     37.645
+    ],
+    [
+     55.7585,
+     37.646
+    ],
+    [
+     55.765,
+     37.6385
+    ],
+    [
+     55.766,
+     37.6305
+    ],
+    [
+     55.7675,
+     37.6215
+    ],
+    [
+     55.768,
+     37.6145
+    ],
+    [
+     55.7655,
+     37.6055
+    ],
+    [
+     55.7575,
+     37.5995
+    ],
+    [
+     55.7525,
+     37.6005
+    ],
+    [
+     55.747,
+     37.6015
+    ],
+    [
+     55.744,
+     37.6035
+    ]
+   ],
+   "from": 1813,
+   "to": 1850,
+   "density": 0.62,
+   "grain_m": 60,
+   "grow_from": [
+    55.765,
+    37.62
+   ]
+  },
+  {
+   "name": "Rebuilt after 1812, Zamoskvorechye (≈)",
+   "style": "georgian",
+   "poly": [
+    [
+     55.7462,
+     37.608
+    ],
+    [
+     55.7468,
+     37.625
+    ],
+    [
+     55.7455,
+     37.642
+    ],
+    [
+     55.7395,
+     37.651
+    ],
+    [
+     55.734,
+     37.6545
+    ],
+    [
+     55.7305,
+     37.6385
+    ],
+    [
+     55.7285,
+     37.623
+    ],
+    [
+     55.7305,
+     37.611
+    ],
+    [
+     55.7325,
+     37.604
+    ]
+   ],
+   "from": 1813,
+   "to": 1850,
+   "density": 0.55,
+   "grain_m": 60,
+   "grow_from": [
+    55.74,
+    37.625
+   ]
+  },
+  {
+   "name": "Industrial ring (≈)",
+   "style": "industrial",
+   "poly": [
+    [
+     55.753,
+     37.72715
+    ],
+    [
+     55.76603,
+     37.72367
+    ],
+    [
+     55.77818,
+     37.71347
+    ],
+    [
+     55.78861,
+     37.69723
+    ],
+    [
+     55.79661,
+     37.67608
+    ],
+    [
+     55.80164,
+     37.65144
+    ],
+    [
+     55.80336,
+     37.625
+    ],
+    [
+     55.80164,
+     37.59856
+    ],
+    [
+     55.79661,
+     37.57392
+    ],
+    [
+     55.78861,
+     37.55277
+    ],
+    [
+     55.77818,
+     37.53653
+    ],
+    [
+     55.76603,
+     37.52633
+    ],
+    [
+     55.753,
+     37.52285
+    ],
+    [
+     55.73997,
+     37.52633
+    ],
+    [
+     55.72782,
+     37.53653
+    ],
+    [
+     55.71739,
+     37.55277
+    ],
+    [
+     55.70939,
+     37.57392
+    ],
+    [
+     55.70436,
+     37.59856
+    ],
+    [
+     55.70264,
+     37.625
+    ],
+    [
+     55.70436,
+     37.65144
+    ],
+    [
+     55.70939,
+     37.67608
+    ],
+    [
+     55.71739,
+     37.69723
+    ],
+    [
+     55.72782,
+     37.71347
+    ],
+    [
+     55.73997,
+     37.72367
+    ]
+   ],
+   "from": 1851,
+   "to": 1914,
+   "density": 0.5,
+   "grain_m": 80,
+   "grow_from": [
+    55.755,
+    37.625
+   ],
+   "holes": [
+    [
+     [
+      55.737,
+      37.6
+     ],
+     [
+      55.738,
+      37.59
+     ],
+     [
+      55.748,
+      37.583
+     ],
+     [
+      55.7595,
+      37.5815
+     ],
+     [
+      55.7695,
+      37.596
+     ],
+     [
+      55.7735,
+      37.615
+     ],
+     [
+      55.7722,
+      37.6325
+     ],
+     [
+      55.769,
+      37.648
+     ],
+     [
+      55.757,
+      37.659
+     ],
+     [
+      55.7425,
+      37.6545
+     ],
+     [
+      55.7392,
+      37.6525
+     ],
+     [
+      55.734,
+      37.6545
+     ],
+     [
+      55.7305,
+      37.6385
+     ],
+     [
+      55.7285,
+      37.623
+     ],
+     [
+      55.7305,
+      37.611
+     ],
+     [
+      55.7325,
+      37.604
+     ]
+    ],
+    [
+     [
+      55.796,
+      37.69415
+     ],
+     [
+      55.8005,
+      37.69159
+     ],
+     [
+      55.80379,
+      37.68458
+     ],
+     [
+      55.80499,
+      37.675
+     ],
+     [
+      55.80379,
+      37.66542
+     ],
+     [
+      55.8005,
+      37.65841
+     ],
+     [
+      55.796,
+      37.65585
+     ],
+     [
+      55.7915,
+      37.65841
+     ],
+     [
+      55.78821,
+      37.66542
+     ],
+     [
+      55.78701,
+      37.675
+     ],
+     [
+      55.78821,
+      37.68458
+     ],
+     [
+      55.7915,
+      37.69159
+     ]
+    ],
+    [
+     [
+      55.7203,
+      37.60329
+     ],
+     [
+      55.72573,
+      37.60737
+     ],
+     [
+      55.73042,
+      37.60813
+     ],
+     [
+      55.73312,
+      37.60537
+     ],
+     [
+      55.73312,
+      37.59984
+     ],
+     [
+      55.7304,
+      37.593
+     ],
+     [
+      55.7257,
+      37.58671
+     ],
+     [
+      55.72027,
+      37.58263
+     ],
+     [
+      55.71558,
+      37.58187
+     ],
+     [
+      55.71288,
+      37.58463
+     ],
+     [
+      55.71288,
+      37.59016
+     ],
+     [
+      55.7156,
+      37.597
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Kitay-gorod, business quarter (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     55.7562,
+     37.6178
+    ],
+    [
+     55.7578,
+     37.6205
+    ],
+    [
+     55.7596,
+     37.6245
+    ],
+    [
+     55.759,
+     37.63
+    ],
+    [
+     55.7556,
+     37.6336
+    ],
+    [
+     55.7522,
+     37.6345
+    ],
+    [
+     55.7497,
+     37.6332
+    ],
+    [
+     55.7497,
+     37.624
+    ],
+    [
+     55.7525,
+     37.6215
+    ],
+    [
+     55.7547,
+     37.619
+    ]
+   ],
+   "from": 1870,
+   "to": 1910,
+   "density": 0.75,
+   "grain_m": 42,
+   "grow_from": [
+    55.756,
+    37.628
+   ],
+   "holes": [
+    [
+     [
+      55.7525,
+      37.6218
+     ],
+     [
+      55.7552,
+      37.6195
+     ],
+     [
+      55.756,
+      37.6205
+     ],
+     [
+      55.753,
+      37.6236
+     ]
+    ],
+    [
+     [
+      55.7498,
+      37.6255
+     ],
+     [
+      55.7498,
+      37.6315
+     ],
+     [
+      55.7528,
+      37.6315
+     ],
+     [
+      55.7528,
+      37.6255
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Early Soviet city (≈)",
+   "style": "industrial",
+   "poly": [
+    [
+     55.755,
+     37.77163
+    ],
+    [
+     55.77595,
+     37.76647
+    ],
+    [
+     55.79547,
+     37.75132
+    ],
+    [
+     55.81223,
+     37.72722
+    ],
+    [
+     55.82509,
+     37.69582
+    ],
+    [
+     55.83318,
+     37.65925
+    ],
+    [
+     55.83594,
+     37.62
+    ],
+    [
+     55.83318,
+     37.58075
+    ],
+    [
+     55.82509,
+     37.54418
+    ],
+    [
+     55.81223,
+     37.51278
+    ],
+    [
+     55.79547,
+     37.48868
+    ],
+    [
+     55.77595,
+     37.47353
+    ],
+    [
+     55.755,
+     37.46837
+    ],
+    [
+     55.73405,
+     37.47353
+    ],
+    [
+     55.71453,
+     37.48868
+    ],
+    [
+     55.69777,
+     37.51278
+    ],
+    [
+     55.68491,
+     37.54418
+    ],
+    [
+     55.67682,
+     37.58075
+    ],
+    [
+     55.67406,
+     37.62
+    ],
+    [
+     55.67682,
+     37.65925
+    ],
+    [
+     55.68491,
+     37.69582
+    ],
+    [
+     55.69777,
+     37.72722
+    ],
+    [
+     55.71453,
+     37.75132
+    ],
+    [
+     55.73405,
+     37.76647
+    ]
+   ],
+   "from": 1926,
+   "to": 1941,
+   "density": 0.42,
+   "grain_m": 110,
+   "grow_from": [
+    55.7515,
+    37.6175
+   ],
+   "holes": [
+    [
+     [
+      55.753,
+      37.72715
+     ],
+     [
+      55.76603,
+      37.72367
+     ],
+     [
+      55.77818,
+      37.71347
+     ],
+     [
+      55.78861,
+      37.69723
+     ],
+     [
+      55.79661,
+      37.67608
+     ],
+     [
+      55.80164,
+      37.65144
+     ],
+     [
+      55.80336,
+      37.625
+     ],
+     [
+      55.80164,
+      37.59856
+     ],
+     [
+      55.79661,
+      37.57392
+     ],
+     [
+      55.78861,
+      37.55277
+     ],
+     [
+      55.77818,
+      37.53653
+     ],
+     [
+      55.76603,
+      37.52633
+     ],
+     [
+      55.753,
+      37.52285
+     ],
+     [
+      55.73997,
+      37.52633
+     ],
+     [
+      55.72782,
+      37.53653
+     ],
+     [
+      55.71739,
+      37.55277
+     ],
+     [
+      55.70939,
+      37.57392
+     ],
+     [
+      55.70436,
+      37.59856
+     ],
+     [
+      55.70264,
+      37.625
+     ],
+     [
+      55.70436,
+      37.65144
+     ],
+     [
+      55.70939,
+      37.67608
+     ],
+     [
+      55.71739,
+      37.69723
+     ],
+     [
+      55.72782,
+      37.71347
+     ],
+     [
+      55.73997,
+      37.72367
+     ]
+    ],
+    [
+     [
+      55.796,
+      37.69415
+     ],
+     [
+      55.8005,
+      37.69159
+     ],
+     [
+      55.80379,
+      37.68458
+     ],
+     [
+      55.80499,
+      37.675
+     ],
+     [
+      55.80379,
+      37.66542
+     ],
+     [
+      55.8005,
+      37.65841
+     ],
+     [
+      55.796,
+      37.65585
+     ],
+     [
+      55.7915,
+      37.65841
+     ],
+     [
+      55.78821,
+      37.66542
+     ],
+     [
+      55.78701,
+      37.675
+     ],
+     [
+      55.78821,
+      37.68458
+     ],
+     [
+      55.7915,
+      37.69159
+     ]
+    ],
+    [
+     [
+      55.7203,
+      37.60329
+     ],
+     [
+      55.72573,
+      37.60737
+     ],
+     [
+      55.73042,
+      37.60813
+     ],
+     [
+      55.73312,
+      37.60537
+     ],
+     [
+      55.73312,
+      37.59984
+     ],
+     [
+      55.7304,
+      37.593
+     ],
+     [
+      55.7257,
+      37.58671
+     ],
+     [
+      55.72027,
+      37.58263
+     ],
+     [
+      55.71558,
+      37.58187
+     ],
+     [
+      55.71288,
+      37.58463
+     ],
+     [
+      55.71288,
+      37.59016
+     ],
+     [
+      55.7156,
+      37.597
+     ]
+    ],
+    [
+     [
+      55.71277,
+      37.5605
+     ],
+     [
+      55.7143,
+      37.55746
+     ],
+     [
+      55.71468,
+      37.55162
+     ],
+     [
+      55.7138,
+      37.54454
+     ],
+     [
+      55.71191,
+      37.53812
+     ],
+     [
+      55.7095,
+      37.53408
+     ],
+     [
+      55.70723,
+      37.5335
+     ],
+     [
+      55.7057,
+      37.53654
+     ],
+     [
+      55.70532,
+      37.54238
+     ],
+     [
+      55.7062,
+      37.54946
+     ],
+     [
+      55.70809,
+      37.55588
+     ],
+     [
+      55.7105,
+      37.55992
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Post-war ring (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     55.75,
+     37.80952
+    ],
+    [
+     55.78026,
+     37.80272
+    ],
+    [
+     55.80845,
+     37.78279
+    ],
+    [
+     55.83267,
+     37.75108
+    ],
+    [
+     55.85124,
+     37.70976
+    ],
+    [
+     55.86292,
+     37.66164
+    ],
+    [
+     55.86691,
+     37.61
+    ],
+    [
+     55.86292,
+     37.55836
+    ],
+    [
+     55.85124,
+     37.51024
+    ],
+    [
+     55.83267,
+     37.46892
+    ],
+    [
+     55.80845,
+     37.43721
+    ],
+    [
+     55.78026,
+     37.41728
+    ],
+    [
+     55.75,
+     37.41048
+    ],
+    [
+     55.71974,
+     37.41728
+    ],
+    [
+     55.69155,
+     37.43721
+    ],
+    [
+     55.66733,
+     37.46892
+    ],
+    [
+     55.64876,
+     37.51024
+    ],
+    [
+     55.63708,
+     37.55836
+    ],
+    [
+     55.63309,
+     37.61
+    ],
+    [
+     55.63708,
+     37.66164
+    ],
+    [
+     55.64876,
+     37.70976
+    ],
+    [
+     55.66733,
+     37.75108
+    ],
+    [
+     55.69155,
+     37.78279
+    ],
+    [
+     55.71974,
+     37.80272
+    ]
+   ],
+   "from": 1946,
+   "to": 1962,
+   "density": 0.42,
+   "grain_m": 130,
+   "grow_from": [
+    55.7515,
+    37.6175
+   ],
+   "holes": [
+    [
+     [
+      55.755,
+      37.77163
+     ],
+     [
+      55.77595,
+      37.76647
+     ],
+     [
+      55.79547,
+      37.75132
+     ],
+     [
+      55.81223,
+      37.72722
+     ],
+     [
+      55.82509,
+      37.69582
+     ],
+     [
+      55.83318,
+      37.65925
+     ],
+     [
+      55.83594,
+      37.62
+     ],
+     [
+      55.83318,
+      37.58075
+     ],
+     [
+      55.82509,
+      37.54418
+     ],
+     [
+      55.81223,
+      37.51278
+     ],
+     [
+      55.79547,
+      37.48868
+     ],
+     [
+      55.77595,
+      37.47353
+     ],
+     [
+      55.755,
+      37.46837
+     ],
+     [
+      55.73405,
+      37.47353
+     ],
+     [
+      55.71453,
+      37.48868
+     ],
+     [
+      55.69777,
+      37.51278
+     ],
+     [
+      55.68491,
+      37.54418
+     ],
+     [
+      55.67682,
+      37.58075
+     ],
+     [
+      55.67406,
+      37.62
+     ],
+     [
+      55.67682,
+      37.65925
+     ],
+     [
+      55.68491,
+      37.69582
+     ],
+     [
+      55.69777,
+      37.72722
+     ],
+     [
+      55.71453,
+      37.75132
+     ],
+     [
+      55.73405,
+      37.76647
+     ]
+    ],
+    [
+     [
+      55.86,
+      37.83704
+     ],
+     [
+      55.87101,
+      37.83193
+     ],
+     [
+      55.88035,
+      37.8174
+     ],
+     [
+      55.88659,
+      37.79565
+     ],
+     [
+      55.88878,
+      37.77
+     ],
+     [
+      55.88659,
+      37.74435
+     ],
+     [
+      55.88035,
+      37.7226
+     ],
+     [
+      55.87101,
+      37.70807
+     ],
+     [
+      55.86,
+      37.70296
+     ],
+     [
+      55.84899,
+      37.70807
+     ],
+     [
+      55.83965,
+      37.7226
+     ],
+     [
+      55.83341,
+      37.74435
+     ],
+     [
+      55.83122,
+      37.77
+     ],
+     [
+      55.83341,
+      37.79565
+     ],
+     [
+      55.83965,
+      37.8174
+     ],
+     [
+      55.84899,
+      37.83193
+     ]
+    ],
+    [
+     [
+      55.775,
+      37.81692
+     ],
+     [
+      55.78046,
+      37.81376
+     ],
+     [
+      55.78484,
+      37.8049
+     ],
+     [
+      55.78727,
+      37.7921
+     ],
+     [
+      55.78727,
+      37.7779
+     ],
+     [
+      55.78484,
+      37.7651
+     ],
+     [
+      55.78046,
+      37.75624
+     ],
+     [
+      55.775,
+      37.75308
+     ],
+     [
+      55.76954,
+      37.75624
+     ],
+     [
+      55.76516,
+      37.7651
+     ],
+     [
+      55.76273,
+      37.7779
+     ],
+     [
+      55.76273,
+      37.7921
+     ],
+     [
+      55.76516,
+      37.8049
+     ],
+     [
+      55.76954,
+      37.81376
+     ]
+    ],
+    [
+     [
+      55.796,
+      37.69415
+     ],
+     [
+      55.8005,
+      37.69159
+     ],
+     [
+      55.80379,
+      37.68458
+     ],
+     [
+      55.80499,
+      37.675
+     ],
+     [
+      55.80379,
+      37.66542
+     ],
+     [
+      55.8005,
+      37.65841
+     ],
+     [
+      55.796,
+      37.65585
+     ],
+     [
+      55.7915,
+      37.65841
+     ],
+     [
+      55.78821,
+      37.66542
+     ],
+     [
+      55.78701,
+      37.675
+     ],
+     [
+      55.78821,
+      37.68458
+     ],
+     [
+      55.7915,
+      37.69159
+     ]
+    ],
+    [
+     [
+      55.605,
+      37.57235
+     ],
+     [
+      55.61671,
+      37.57013
+     ],
+     [
+      55.62609,
+      37.56393
+     ],
+     [
+      55.6313,
+      37.55497
+     ],
+     [
+      55.6313,
+      37.54503
+     ],
+     [
+      55.62609,
+      37.53607
+     ],
+     [
+      55.61671,
+      37.52987
+     ],
+     [
+      55.605,
+      37.52765
+     ],
+     [
+      55.59329,
+      37.52987
+     ],
+     [
+      55.58391,
+      37.53607
+     ],
+     [
+      55.5787,
+      37.54503
+     ],
+     [
+      55.5787,
+      37.55497
+     ],
+     [
+      55.58391,
+      37.56393
+     ],
+     [
+      55.59329,
+      37.57013
+     ]
+    ],
+    [
+     [
+      55.7203,
+      37.60329
+     ],
+     [
+      55.72573,
+      37.60737
+     ],
+     [
+      55.73042,
+      37.60813
+     ],
+     [
+      55.73312,
+      37.60537
+     ],
+     [
+      55.73312,
+      37.59984
+     ],
+     [
+      55.7304,
+      37.593
+     ],
+     [
+      55.7257,
+      37.58671
+     ],
+     [
+      55.72027,
+      37.58263
+     ],
+     [
+      55.71558,
+      37.58187
+     ],
+     [
+      55.71288,
+      37.58463
+     ],
+     [
+      55.71288,
+      37.59016
+     ],
+     [
+      55.7156,
+      37.597
+     ]
+    ],
+    [
+     [
+      55.71277,
+      37.5605
+     ],
+     [
+      55.7143,
+      37.55746
+     ],
+     [
+      55.71468,
+      37.55162
+     ],
+     [
+      55.7138,
+      37.54454
+     ],
+     [
+      55.71191,
+      37.53812
+     ],
+     [
+      55.7095,
+      37.53408
+     ],
+     [
+      55.70723,
+      37.5335
+     ],
+     [
+      55.7057,
+      37.53654
+     ],
+     [
+      55.70532,
+      37.54238
+     ],
+     [
+      55.7062,
+      37.54946
+     ],
+     [
+      55.70809,
+      37.55588
+     ],
+     [
+      55.7105,
+      37.55992
+     ]
+    ],
+    [
+     [
+      55.69,
+      37.80394
+     ],
+     [
+      55.6954,
+      37.80073
+     ],
+     [
+      55.69935,
+      37.79197
+     ],
+     [
+      55.70079,
+      37.78
+     ],
+     [
+      55.69935,
+      37.76803
+     ],
+     [
+      55.6954,
+      37.75927
+     ],
+     [
+      55.69,
+      37.75606
+     ],
+     [
+      55.6846,
+      37.75927
+     ],
+     [
+      55.68065,
+      37.76803
+     ],
+     [
+      55.67921,
+      37.78
+     ],
+     [
+      55.68065,
+      37.79197
+     ],
+     [
+      55.6846,
+      37.80073
+     ]
+    ],
+    [
+     [
+      55.82,
+      37.56596
+     ],
+     [
+      55.8245,
+      37.56382
+     ],
+     [
+      55.82779,
+      37.55798
+     ],
+     [
+      55.82899,
+      37.55
+     ],
+     [
+      55.82779,
+      37.54202
+     ],
+     [
+      55.8245,
+      37.53618
+     ],
+     [
+      55.82,
+      37.53404
+     ],
+     [
+      55.8155,
+      37.53618
+     ],
+     [
+      55.81221,
+      37.54202
+     ],
+     [
+      55.81101,
+      37.55
+     ],
+     [
+      55.81221,
+      37.55798
+     ],
+     [
+      55.8155,
+      37.56382
+     ]
+    ],
+    [
+     [
+      55.668,
+      37.68437
+     ],
+     [
+      55.6734,
+      37.68244
+     ],
+     [
+      55.67735,
+      37.67718
+     ],
+     [
+      55.67879,
+      37.67
+     ],
+     [
+      55.67735,
+      37.66282
+     ],
+     [
+      55.6734,
+      37.65756
+     ],
+     [
+      55.668,
+      37.65563
+     ],
+     [
+      55.6626,
+      37.65756
+     ],
+     [
+      55.65865,
+      37.66282
+     ],
+     [
+      55.65721,
+      37.67
+     ],
+     [
+      55.65865,
+      37.67718
+     ],
+     [
+      55.6626,
+      37.68244
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Rossiya Hotel block (≈) — cleared Zaryadye",
+   "style": "modern",
+   "poly": [
+    [
+     55.7498,
+     37.6255
+    ],
+    [
+     55.7498,
+     37.6315
+    ],
+    [
+     55.7528,
+     37.6315
+    ],
+    [
+     55.7528,
+     37.6255
+    ]
+   ],
+   "from": 1947,
+   "to": 1948,
+   "density": 0.0,
+   "grain_m": 80,
+   "grow_from": [
+    55.7512,
+    37.6285
+   ]
+  },
+  {
+   "name": "Microdistricts to the ring road (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     55.745,
+     37.85261
+    ],
+    [
+     55.77389,
+     37.84893
+    ],
+    [
+     55.8019,
+     37.83798
+    ],
+    [
+     55.82818,
+     37.82011
+    ],
+    [
+     55.85194,
+     37.79585
+    ],
+    [
+     55.87244,
+     37.76595
+    ],
+    [
+     55.88908,
+     37.73131
+    ],
+    [
+     55.90133,
+     37.69298
+    ],
+    [
+     55.90884,
+     37.65213
+    ],
+    [
+     55.91137,
+     37.61
+    ],
+    [
+     55.90884,
+     37.56787
+    ],
+    [
+     55.90133,
+     37.52702
+    ],
+    [
+     55.88908,
+     37.48869
+    ],
+    [
+     55.87244,
+     37.45405
+    ],
+    [
+     55.85194,
+     37.42415
+    ],
+    [
+     55.82818,
+     37.39989
+    ],
+    [
+     55.8019,
+     37.38202
+    ],
+    [
+     55.77389,
+     37.37107
+    ],
+    [
+     55.745,
+     37.36739
+    ],
+    [
+     55.71611,
+     37.37107
+    ],
+    [
+     55.6881,
+     37.38202
+    ],
+    [
+     55.66182,
+     37.39989
+    ],
+    [
+     55.63806,
+     37.42415
+    ],
+    [
+     55.61756,
+     37.45405
+    ],
+    [
+     55.60092,
+     37.48869
+    ],
+    [
+     55.58867,
+     37.52702
+    ],
+    [
+     55.58116,
+     37.56787
+    ],
+    [
+     55.57863,
+     37.61
+    ],
+    [
+     55.58116,
+     37.65213
+    ],
+    [
+     55.58867,
+     37.69298
+    ],
+    [
+     55.60092,
+     37.73131
+    ],
+    [
+     55.61756,
+     37.76595
+    ],
+    [
+     55.63806,
+     37.79585
+    ],
+    [
+     55.66182,
+     37.82011
+    ],
+    [
+     55.6881,
+     37.83798
+    ],
+    [
+     55.71611,
+     37.84893
+    ]
+   ],
+   "from": 1960,
+   "to": 1992,
+   "density": 0.5,
+   "grain_m": 170,
+   "grow_from": [
+    55.7515,
+    37.6175
+   ],
+   "holes": [
+    [
+     [
+      55.75,
+      37.80952
+     ],
+     [
+      55.78026,
+      37.80272
+     ],
+     [
+      55.80845,
+      37.78279
+     ],
+     [
+      55.83267,
+      37.75108
+     ],
+     [
+      55.85124,
+      37.70976
+     ],
+     [
+      55.86292,
+      37.66164
+     ],
+     [
+      55.86691,
+      37.61
+     ],
+     [
+      55.86292,
+      37.55836
+     ],
+     [
+      55.85124,
+      37.51024
+     ],
+     [
+      55.83267,
+      37.46892
+     ],
+     [
+      55.80845,
+      37.43721
+     ],
+     [
+      55.78026,
+      37.41728
+     ],
+     [
+      55.75,
+      37.41048
+     ],
+     [
+      55.71974,
+      37.41728
+     ],
+     [
+      55.69155,
+      37.43721
+     ],
+     [
+      55.66733,
+      37.46892
+     ],
+     [
+      55.64876,
+      37.51024
+     ],
+     [
+      55.63708,
+      37.55836
+     ],
+     [
+      55.63309,
+      37.61
+     ],
+     [
+      55.63708,
+      37.66164
+     ],
+     [
+      55.64876,
+      37.70976
+     ],
+     [
+      55.66733,
+      37.75108
+     ],
+     [
+      55.69155,
+      37.78279
+     ],
+     [
+      55.71974,
+      37.80272
+     ]
+    ],
+    [
+     [
+      55.86,
+      37.83704
+     ],
+     [
+      55.87101,
+      37.83193
+     ],
+     [
+      55.88035,
+      37.8174
+     ],
+     [
+      55.88659,
+      37.79565
+     ],
+     [
+      55.88878,
+      37.77
+     ],
+     [
+      55.88659,
+      37.74435
+     ],
+     [
+      55.88035,
+      37.7226
+     ],
+     [
+      55.87101,
+      37.70807
+     ],
+     [
+      55.86,
+      37.70296
+     ],
+     [
+      55.84899,
+      37.70807
+     ],
+     [
+      55.83965,
+      37.7226
+     ],
+     [
+      55.83341,
+      37.74435
+     ],
+     [
+      55.83122,
+      37.77
+     ],
+     [
+      55.83341,
+      37.79565
+     ],
+     [
+      55.83965,
+      37.8174
+     ],
+     [
+      55.84899,
+      37.83193
+     ]
+    ],
+    [
+     [
+      55.775,
+      37.81692
+     ],
+     [
+      55.78046,
+      37.81376
+     ],
+     [
+      55.78484,
+      37.8049
+     ],
+     [
+      55.78727,
+      37.7921
+     ],
+     [
+      55.78727,
+      37.7779
+     ],
+     [
+      55.78484,
+      37.7651
+     ],
+     [
+      55.78046,
+      37.75624
+     ],
+     [
+      55.775,
+      37.75308
+     ],
+     [
+      55.76954,
+      37.75624
+     ],
+     [
+      55.76516,
+      37.7651
+     ],
+     [
+      55.76273,
+      37.7779
+     ],
+     [
+      55.76273,
+      37.7921
+     ],
+     [
+      55.76516,
+      37.8049
+     ],
+     [
+      55.76954,
+      37.81376
+     ]
+    ],
+    [
+     [
+      55.796,
+      37.69415
+     ],
+     [
+      55.8005,
+      37.69159
+     ],
+     [
+      55.80379,
+      37.68458
+     ],
+     [
+      55.80499,
+      37.675
+     ],
+     [
+      55.80379,
+      37.66542
+     ],
+     [
+      55.8005,
+      37.65841
+     ],
+     [
+      55.796,
+      37.65585
+     ],
+     [
+      55.7915,
+      37.65841
+     ],
+     [
+      55.78821,
+      37.66542
+     ],
+     [
+      55.78701,
+      37.675
+     ],
+     [
+      55.78821,
+      37.68458
+     ],
+     [
+      55.7915,
+      37.69159
+     ]
+    ],
+    [
+     [
+      55.605,
+      37.57235
+     ],
+     [
+      55.61671,
+      37.57013
+     ],
+     [
+      55.62609,
+      37.56393
+     ],
+     [
+      55.6313,
+      37.55497
+     ],
+     [
+      55.6313,
+      37.54503
+     ],
+     [
+      55.62609,
+      37.53607
+     ],
+     [
+      55.61671,
+      37.52987
+     ],
+     [
+      55.605,
+      37.52765
+     ],
+     [
+      55.59329,
+      37.52987
+     ],
+     [
+      55.58391,
+      37.53607
+     ],
+     [
+      55.5787,
+      37.54503
+     ],
+     [
+      55.5787,
+      37.55497
+     ],
+     [
+      55.58391,
+      37.56393
+     ],
+     [
+      55.59329,
+      37.57013
+     ]
+    ],
+    [
+     [
+      55.7203,
+      37.60329
+     ],
+     [
+      55.72573,
+      37.60737
+     ],
+     [
+      55.73042,
+      37.60813
+     ],
+     [
+      55.73312,
+      37.60537
+     ],
+     [
+      55.73312,
+      37.59984
+     ],
+     [
+      55.7304,
+      37.593
+     ],
+     [
+      55.7257,
+      37.58671
+     ],
+     [
+      55.72027,
+      37.58263
+     ],
+     [
+      55.71558,
+      37.58187
+     ],
+     [
+      55.71288,
+      37.58463
+     ],
+     [
+      55.71288,
+      37.59016
+     ],
+     [
+      55.7156,
+      37.597
+     ]
+    ],
+    [
+     [
+      55.71277,
+      37.5605
+     ],
+     [
+      55.7143,
+      37.55746
+     ],
+     [
+      55.71468,
+      37.55162
+     ],
+     [
+      55.7138,
+      37.54454
+     ],
+     [
+      55.71191,
+      37.53812
+     ],
+     [
+      55.7095,
+      37.53408
+     ],
+     [
+      55.70723,
+      37.5335
+     ],
+     [
+      55.7057,
+      37.53654
+     ],
+     [
+      55.70532,
+      37.54238
+     ],
+     [
+      55.7062,
+      37.54946
+     ],
+     [
+      55.70809,
+      37.55588
+     ],
+     [
+      55.7105,
+      37.55992
+     ]
+    ],
+    [
+     [
+      55.69,
+      37.80394
+     ],
+     [
+      55.6954,
+      37.80073
+     ],
+     [
+      55.69935,
+      37.79197
+     ],
+     [
+      55.70079,
+      37.78
+     ],
+     [
+      55.69935,
+      37.76803
+     ],
+     [
+      55.6954,
+      37.75927
+     ],
+     [
+      55.69,
+      37.75606
+     ],
+     [
+      55.6846,
+      37.75927
+     ],
+     [
+      55.68065,
+      37.76803
+     ],
+     [
+      55.67921,
+      37.78
+     ],
+     [
+      55.68065,
+      37.79197
+     ],
+     [
+      55.6846,
+      37.80073
+     ]
+    ],
+    [
+     [
+      55.82,
+      37.56596
+     ],
+     [
+      55.8245,
+      37.56382
+     ],
+     [
+      55.82779,
+      37.55798
+     ],
+     [
+      55.82899,
+      37.55
+     ],
+     [
+      55.82779,
+      37.54202
+     ],
+     [
+      55.8245,
+      37.53618
+     ],
+     [
+      55.82,
+      37.53404
+     ],
+     [
+      55.8155,
+      37.53618
+     ],
+     [
+      55.81221,
+      37.54202
+     ],
+     [
+      55.81101,
+      37.55
+     ],
+     [
+      55.81221,
+      37.55798
+     ],
+     [
+      55.8155,
+      37.56382
+     ]
+    ],
+    [
+     [
+      55.668,
+      37.68437
+     ],
+     [
+      55.6734,
+      37.68244
+     ],
+     [
+      55.67735,
+      37.67718
+     ],
+     [
+      55.67879,
+      37.67
+     ],
+     [
+      55.67735,
+      37.66282
+     ],
+     [
+      55.6734,
+      37.65756
+     ],
+     [
+      55.668,
+      37.65563
+     ],
+     [
+      55.6626,
+      37.65756
+     ],
+     [
+      55.65865,
+      37.66282
+     ],
+     [
+      55.65721,
+      37.67
+     ],
+     [
+      55.65865,
+      37.67718
+     ],
+     [
+      55.6626,
+      37.68244
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Zelenograd (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     55.991,
+     37.25869
+    ],
+    [
+     56.00114,
+     37.25427
+    ],
+    [
+     56.00928,
+     37.24186
+    ],
+    [
+     56.0138,
+     37.22394
+    ],
+    [
+     56.0138,
+     37.20406
+    ],
+    [
+     56.00928,
+     37.18614
+    ],
+    [
+     56.00114,
+     37.17373
+    ],
+    [
+     55.991,
+     37.16931
+    ],
+    [
+     55.98086,
+     37.17373
+    ],
+    [
+     55.97272,
+     37.18614
+    ],
+    [
+     55.9682,
+     37.20406
+    ],
+    [
+     55.9682,
+     37.22394
+    ],
+    [
+     55.97272,
+     37.24186
+    ],
+    [
+     55.98086,
+     37.25427
+    ]
+   ],
+   "from": 1958,
+   "to": 1990,
+   "density": 0.5,
+   "grain_m": 150,
+   "grow_from": [
+    55.991,
+    37.214
+   ]
+  },
+  {
+   "name": "Moscow City (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     55.747,
+     37.533
+    ],
+    [
+     55.747,
+     37.544
+    ],
+    [
+     55.7515,
+     37.544
+    ],
+    [
+     55.7515,
+     37.533
+    ]
+   ],
+   "from": 2003,
+   "to": 2019,
+   "density": 0.75,
+   "grain_m": 70,
+   "grow_from": [
+    55.749,
+    37.539
+   ]
+  },
+  {
+   "name": "New Moscow (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     55.38,
+     37.1
+    ],
+    [
+     55.61,
+     37.15
+    ],
+    [
+     55.615,
+     37.43
+    ],
+    [
+     55.55,
+     37.62
+    ],
+    [
+     55.46,
+     37.6
+    ],
+    [
+     55.38,
+     37.4
+    ]
+   ],
+   "from": 2012.5,
+   "to": 2025,
+   "density": 0.22,
+   "grain_m": 230,
+   "grow_from": [
+    55.6,
+    37.4
+   ]
+  },
+  {
+   "name": "Suburbs beyond the ring road (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     55.45,
+     37.1
+    ],
+    [
+     56.03,
+     37.1
+    ],
+    [
+     56.03,
+     38.15
+    ],
+    [
+     55.45,
+     38.15
+    ]
+   ],
+   "from": 1985,
+   "to": 2024,
+   "density": 0.2,
+   "grain_m": 260,
+   "grow_from": [
+    55.7515,
+    37.6175
+   ],
+   "holes": [
+    [
+     [
+      55.745,
+      37.85261
+     ],
+     [
+      55.77389,
+      37.84893
+     ],
+     [
+      55.8019,
+      37.83798
+     ],
+     [
+      55.82818,
+      37.82011
+     ],
+     [
+      55.85194,
+      37.79585
+     ],
+     [
+      55.87244,
+      37.76595
+     ],
+     [
+      55.88908,
+      37.73131
+     ],
+     [
+      55.90133,
+      37.69298
+     ],
+     [
+      55.90884,
+      37.65213
+     ],
+     [
+      55.91137,
+      37.61
+     ],
+     [
+      55.90884,
+      37.56787
+     ],
+     [
+      55.90133,
+      37.52702
+     ],
+     [
+      55.88908,
+      37.48869
+     ],
+     [
+      55.87244,
+      37.45405
+     ],
+     [
+      55.85194,
+      37.42415
+     ],
+     [
+      55.82818,
+      37.39989
+     ],
+     [
+      55.8019,
+      37.38202
+     ],
+     [
+      55.77389,
+      37.37107
+     ],
+     [
+      55.745,
+      37.36739
+     ],
+     [
+      55.71611,
+      37.37107
+     ],
+     [
+      55.6881,
+      37.38202
+     ],
+     [
+      55.66182,
+      37.39989
+     ],
+     [
+      55.63806,
+      37.42415
+     ],
+     [
+      55.61756,
+      37.45405
+     ],
+     [
+      55.60092,
+      37.48869
+     ],
+     [
+      55.58867,
+      37.52702
+     ],
+     [
+      55.58116,
+      37.56787
+     ],
+     [
+      55.57863,
+      37.61
+     ],
+     [
+      55.58116,
+      37.65213
+     ],
+     [
+      55.58867,
+      37.69298
+     ],
+     [
+      55.60092,
+      37.73131
+     ],
+     [
+      55.61756,
+      37.76595
+     ],
+     [
+      55.63806,
+      37.79585
+     ],
+     [
+      55.66182,
+      37.82011
+     ],
+     [
+      55.6881,
+      37.83798
+     ],
+     [
+      55.71611,
+      37.84893
+     ]
+    ],
+    [
+     [
+      55.38,
+      37.1
+     ],
+     [
+      55.61,
+      37.15
+     ],
+     [
+      55.615,
+      37.43
+     ],
+     [
+      55.55,
+      37.62
+     ],
+     [
+      55.46,
+      37.6
+     ],
+     [
+      55.38,
+      37.4
+     ]
+    ],
+    [
+     [
+      55.991,
+      37.25869
+     ],
+     [
+      56.00114,
+      37.25427
+     ],
+     [
+      56.00928,
+      37.24186
+     ],
+     [
+      56.0138,
+      37.22394
+     ],
+     [
+      56.0138,
+      37.20406
+     ],
+     [
+      56.00928,
+      37.18614
+     ],
+     [
+      56.00114,
+      37.17373
+     ],
+     [
+      55.991,
+      37.16931
+     ],
+     [
+      55.98086,
+      37.17373
+     ],
+     [
+      55.97272,
+      37.18614
+     ],
+     [
+      55.9682,
+      37.20406
+     ],
+     [
+      55.9682,
+      37.22394
+     ],
+     [
+      55.97272,
+      37.24186
+     ],
+     [
+      55.98086,
+      37.25427
+     ]
+    ],
+    [
+     [
+      55.86,
+      37.83704
+     ],
+     [
+      55.87101,
+      37.83193
+     ],
+     [
+      55.88035,
+      37.8174
+     ],
+     [
+      55.88659,
+      37.79565
+     ],
+     [
+      55.88878,
+      37.77
+     ],
+     [
+      55.88659,
+      37.74435
+     ],
+     [
+      55.88035,
+      37.7226
+     ],
+     [
+      55.87101,
+      37.70807
+     ],
+     [
+      55.86,
+      37.70296
+     ],
+     [
+      55.84899,
+      37.70807
+     ],
+     [
+      55.83965,
+      37.7226
+     ],
+     [
+      55.83341,
+      37.74435
+     ],
+     [
+      55.83122,
+      37.77
+     ],
+     [
+      55.83341,
+      37.79565
+     ],
+     [
+      55.83965,
+      37.8174
+     ],
+     [
+      55.84899,
+      37.83193
+     ]
+    ]
+   ]
+  }
+ ],
+ "walls": [
+  {
+   "name": "Kremlin, timber wall (≈)",
+   "path": [
+    [
+     55.749,
+     37.6125
+    ],
+    [
+     55.7497,
+     37.6232
+    ],
+    [
+     55.7525,
+     37.6213
+    ],
+    [
+     55.7547,
+     37.6188
+    ],
+    [
+     55.7558,
+     37.6172
+    ],
+    [
+     55.752,
+     37.6138
+    ],
+    [
+     55.7496,
+     37.6114
+    ],
+    [
+     55.749,
+     37.6125
+    ]
+   ],
+   "built": 1156,
+   "height": "low",
+   "towers_m": 0,
+   "removed": 1237.9
+  },
+  {
+   "name": "Kremlin, earth and timber (≈)",
+   "path": [
+    [
+     55.749,
+     37.6125
+    ],
+    [
+     55.7497,
+     37.6232
+    ],
+    [
+     55.7525,
+     37.6213
+    ],
+    [
+     55.7547,
+     37.6188
+    ],
+    [
+     55.7558,
+     37.6172
+    ],
+    [
+     55.752,
+     37.6138
+    ],
+    [
+     55.7496,
+     37.6114
+    ],
+    [
+     55.749,
+     37.6125
+    ]
+   ],
+   "built": 1300,
+   "height": "low",
+   "towers_m": 0,
+   "removed": 1339.4
+  },
+  {
+   "name": "Kremlin, oak walls (≈)",
+   "path": [
+    [
+     55.749,
+     37.6125
+    ],
+    [
+     55.7497,
+     37.6232
+    ],
+    [
+     55.7525,
+     37.6213
+    ],
+    [
+     55.7547,
+     37.6188
+    ],
+    [
+     55.7558,
+     37.6172
+    ],
+    [
+     55.752,
+     37.6138
+    ],
+    [
+     55.7496,
+     37.6114
+    ],
+    [
+     55.749,
+     37.6125
+    ]
+   ],
+   "built": 1339.5,
+   "height": "low",
+   "towers_m": 110,
+   "removed": 1367.9
+  },
+  {
+   "name": "Kremlin, white stone (≈)",
+   "path": [
+    [
+     55.749,
+     37.6125
+    ],
+    [
+     55.7497,
+     37.6232
+    ],
+    [
+     55.7525,
+     37.6213
+    ],
+    [
+     55.7547,
+     37.6188
+    ],
+    [
+     55.7558,
+     37.6172
+    ],
+    [
+     55.752,
+     37.6138
+    ],
+    [
+     55.7496,
+     37.6114
+    ],
+    [
+     55.749,
+     37.6125
+    ]
+   ],
+   "built": 1368,
+   "height": "mid",
+   "towers_m": 110,
+   "removed": 1485.4
+  },
+  {
+   "name": "Kremlin, red brick (≈ path)",
+   "path": [
+    [
+     55.749,
+     37.6125
+    ],
+    [
+     55.7497,
+     37.6232
+    ],
+    [
+     55.7525,
+     37.6213
+    ],
+    [
+     55.7547,
+     37.6188
+    ],
+    [
+     55.7558,
+     37.6172
+    ],
+    [
+     55.752,
+     37.6138
+    ],
+    [
+     55.7496,
+     37.6114
+    ],
+    [
+     55.749,
+     37.6125
+    ]
+   ],
+   "built": 1485.5,
+   "height": "high",
+   "towers_m": 100
+  },
+  {
+   "name": "Kitay-gorod wall (≈)",
+   "path": [
+    [
+     55.7562,
+     37.6178
+    ],
+    [
+     55.7578,
+     37.6205
+    ],
+    [
+     55.7596,
+     37.6245
+    ],
+    [
+     55.759,
+     37.63
+    ],
+    [
+     55.7556,
+     37.6336
+    ],
+    [
+     55.7522,
+     37.6345
+    ],
+    [
+     55.7497,
+     37.6332
+    ]
+   ],
+   "built": 1535.5,
+   "height": "mid",
+   "towers_m": 200,
+   "removed": 1934.5
+  },
+  {
+   "name": "White City wall (≈)",
+   "path": [
+    [
+     55.744,
+     37.6035
+    ],
+    [
+     55.747,
+     37.6015
+    ],
+    [
+     55.7525,
+     37.6005
+    ],
+    [
+     55.7575,
+     37.5995
+    ],
+    [
+     55.7655,
+     37.6055
+    ],
+    [
+     55.768,
+     37.6145
+    ],
+    [
+     55.7675,
+     37.6215
+    ],
+    [
+     55.766,
+     37.6305
+    ],
+    [
+     55.765,
+     37.6385
+    ],
+    [
+     55.7585,
+     37.646
+    ],
+    [
+     55.7515,
+     37.645
+    ],
+    [
+     55.7482,
+     37.6432
+    ]
+   ],
+   "built": 1585.5,
+   "height": "mid",
+   "towers_m": 330,
+   "removed": 1796
+  },
+  {
+   "name": "Earth Town rampart, north (≈)",
+   "path": [
+    [
+     55.737,
+     37.6
+    ],
+    [
+     55.738,
+     37.59
+    ],
+    [
+     55.748,
+     37.583
+    ],
+    [
+     55.7595,
+     37.5815
+    ],
+    [
+     55.7695,
+     37.596
+    ],
+    [
+     55.7735,
+     37.615
+    ],
+    [
+     55.7722,
+     37.6325
+    ],
+    [
+     55.769,
+     37.648
+    ],
+    [
+     55.757,
+     37.659
+    ],
+    [
+     55.7425,
+     37.6545
+    ],
+    [
+     55.7392,
+     37.6525
+    ]
+   ],
+   "built": 1591.5,
+   "height": "low",
+   "towers_m": 0,
+   "removed": 1822
+  },
+  {
+   "name": "Earth Town rampart, south (≈)",
+   "path": [
+    [
+     55.734,
+     37.6545
+    ],
+    [
+     55.7305,
+     37.6385
+    ],
+    [
+     55.7285,
+     37.623
+    ],
+    [
+     55.7305,
+     37.611
+    ],
+    [
+     55.7325,
+     37.604
+    ]
+   ],
+   "built": 1591.5,
+   "height": "low",
+   "towers_m": 0,
+   "removed": 1822
+  }
+ ],
+ "bridges": [
+  {
+   "name": "Bolshoy Kamenny Bridge (≈)",
+   "path": [
+    [
+     55.7487,
+     37.611
+    ],
+    [
+     55.7455,
+     37.6128
+    ]
+   ],
+   "built": 1938,
+   "style": "modern",
+   "width_m": 40
+  },
+  {
+   "name": "Bolshoy Ustinsky Bridge (≈)",
+   "path": [
+    [
+     55.7484,
+     37.64
+    ],
+    [
+     55.7452,
+     37.639
+    ]
+   ],
+   "built": 1938,
+   "style": "modern",
+   "width_m": 30
+  },
+  {
+   "name": "Borodinsky Bridge (≈)",
+   "path": [
+    [
+     55.7458,
+     37.5735
+    ],
+    [
+     55.7486,
+     37.5772
+    ]
+   ],
+   "built": 1868,
+   "style": "iron",
+   "width_m": 24
+  }
+ ],
+ "roads": [
+  {
+   "name": "Moscow–Saint Petersburg railway (≈)",
+   "path": [
+    [
+     55.7764,
+     37.6553
+    ],
+    [
+     55.79,
+     37.645
+    ],
+    [
+     55.82,
+     37.605
+    ],
+    [
+     55.86,
+     37.55
+    ],
+    [
+     55.91,
+     37.48
+    ],
+    [
+     55.97,
+     37.4
+    ],
+    [
+     56.03,
+     37.3
+    ]
+   ],
+   "from": 1851,
+   "kind": "rail",
+   "width_m": 14
+  },
+  {
+   "name": "Nizhny Novgorod railway (≈)",
+   "path": [
+    [
+     55.7578,
+     37.661
+    ],
+    [
+     55.755,
+     37.69
+    ],
+    [
+     55.75,
+     37.75
+    ],
+    [
+     55.74,
+     37.85
+    ],
+    [
+     55.73,
+     37.95
+    ],
+    [
+     55.72,
+     38.1
+    ]
+   ],
+   "from": 1862,
+   "kind": "rail",
+   "width_m": 14
+  },
+  {
+   "name": "Customs rampart line (≈)",
+   "path": [
+    [
+     55.753,
+     37.72715
+    ],
+    [
+     55.76603,
+     37.72367
+    ],
+    [
+     55.77818,
+     37.71347
+    ],
+    [
+     55.78861,
+     37.69723
+    ],
+    [
+     55.79661,
+     37.67608
+    ],
+    [
+     55.80164,
+     37.65144
+    ],
+    [
+     55.80336,
+     37.625
+    ],
+    [
+     55.80164,
+     37.59856
+    ],
+    [
+     55.79661,
+     37.57392
+    ],
+    [
+     55.78861,
+     37.55277
+    ],
+    [
+     55.77818,
+     37.53653
+    ],
+    [
+     55.76603,
+     37.52633
+    ],
+    [
+     55.753,
+     37.52285
+    ],
+    [
+     55.73997,
+     37.52633
+    ],
+    [
+     55.72782,
+     37.53653
+    ],
+    [
+     55.71739,
+     37.55277
+    ],
+    [
+     55.70939,
+     37.57392
+    ],
+    [
+     55.70436,
+     37.59856
+    ],
+    [
+     55.70264,
+     37.625
+    ],
+    [
+     55.70436,
+     37.65144
+    ],
+    [
+     55.70939,
+     37.67608
+    ],
+    [
+     55.71739,
+     37.69723
+    ],
+    [
+     55.72782,
+     37.71347
+    ],
+    [
+     55.73997,
+     37.72367
+    ],
+    [
+     55.753,
+     37.72715
+    ]
+   ],
+   "from": 1742,
+   "kind": "road",
+   "width_m": 18
+  },
+  {
+   "name": "Moscow Ring Road (≈)",
+   "path": [
+    [
+     55.745,
+     37.85261
+    ],
+    [
+     55.77389,
+     37.84893
+    ],
+    [
+     55.8019,
+     37.83798
+    ],
+    [
+     55.82818,
+     37.82011
+    ],
+    [
+     55.85194,
+     37.79585
+    ],
+    [
+     55.87244,
+     37.76595
+    ],
+    [
+     55.88908,
+     37.73131
+    ],
+    [
+     55.90133,
+     37.69298
+    ],
+    [
+     55.90884,
+     37.65213
+    ],
+    [
+     55.91137,
+     37.61
+    ],
+    [
+     55.90884,
+     37.56787
+    ],
+    [
+     55.90133,
+     37.52702
+    ],
+    [
+     55.88908,
+     37.48869
+    ],
+    [
+     55.87244,
+     37.45405
+    ],
+    [
+     55.85194,
+     37.42415
+    ],
+    [
+     55.82818,
+     37.39989
+    ],
+    [
+     55.8019,
+     37.38202
+    ],
+    [
+     55.77389,
+     37.37107
+    ],
+    [
+     55.745,
+     37.36739
+    ],
+    [
+     55.71611,
+     37.37107
+    ],
+    [
+     55.6881,
+     37.38202
+    ],
+    [
+     55.66182,
+     37.39989
+    ],
+    [
+     55.63806,
+     37.42415
+    ],
+    [
+     55.61756,
+     37.45405
+    ],
+    [
+     55.60092,
+     37.48869
+    ],
+    [
+     55.58867,
+     37.52702
+    ],
+    [
+     55.58116,
+     37.56787
+    ],
+    [
+     55.57863,
+     37.61
+    ],
+    [
+     55.58116,
+     37.65213
+    ],
+    [
+     55.58867,
+     37.69298
+    ],
+    [
+     55.60092,
+     37.73131
+    ],
+    [
+     55.61756,
+     37.76595
+    ],
+    [
+     55.63806,
+     37.79585
+    ],
+    [
+     55.66182,
+     37.82011
+    ],
+    [
+     55.6881,
+     37.83798
+    ],
+    [
+     55.71611,
+     37.84893
+    ],
+    [
+     55.745,
+     37.85261
+    ]
+   ],
+   "from": 1962,
+   "kind": "motorway",
+   "width_m": 40
+  }
+ ],
+ "landmarks": [
+  {
+   "type": "cathedral",
+   "name": {
+    "en": "Dormition Cathedral",
+    "tr": "Uspenski Katedrali"
+   },
+   "at": [
+    55.751,
+    37.617
+   ],
+   "built": 1477,
+   "rise_s": 5,
+   "size_m": [
+    38,
+    26,
+    30
+   ],
+   "scale": 1.4,
+   "colors": {
+    "wall": "#ece5d6",
+    "roof": "#d4a840"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Ivan the Great Bell Tower",
+    "tr": "Büyük İvan Çan Kulesi"
+   },
+   "at": [
+    55.7506,
+    37.6178
+   ],
+   "built": 1506.5,
+   "rise_s": 5,
+   "size_m": [
+    16,
+    16,
+    81
+   ],
+   "scale": 1.3,
+   "colors": {
+    "wall": "#efe9dc",
+    "roof": "#d4a840"
+   }
+  },
+  {
+   "type": "domechurch",
+   "name": {
+    "en": "St Basil's Cathedral",
+    "tr": "Aziz Vasil Katedrali"
+   },
+   "at": [
+    55.7525,
+    37.6231
+   ],
+   "built": 1557,
+   "rise_s": 6,
+   "size_m": [
+    60,
+    60,
+    47
+   ],
+   "scale": 1.5,
+   "colors": {
+    "wall": "#b4473a",
+    "roof": "#3f8a6b"
+   }
+  },
+  {
+   "type": "church",
+   "name": {
+    "en": "Kazan Cathedral",
+    "tr": "Kazan Katedrali"
+   },
+   "at": [
+    55.7553,
+    37.6193
+   ],
+   "built": 1636,
+   "removed": 1936,
+   "rise_s": 3,
+   "size_m": [
+    20,
+    14,
+    18
+   ],
+   "scale": 1.3,
+   "colors": {
+    "wall": "#c0573f",
+    "roof": "#3d6b4f"
+   }
+  },
+  {
+   "type": "church",
+   "name": {
+    "en": "Kazan Cathedral (rebuilt)",
+    "tr": "Kazan Katedrali (yeniden)"
+   },
+   "at": [
+    55.7553,
+    37.6193
+   ],
+   "built": 1993,
+   "rise_s": 3,
+   "size_m": [
+    20,
+    14,
+    18
+   ],
+   "scale": 1.3,
+   "colors": {
+    "wall": "#c0573f",
+    "roof": "#3d6b4f"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Sukharev Tower",
+    "tr": "Suharev Kulesi"
+   },
+   "at": [
+    55.7722,
+    37.6328
+   ],
+   "built": 1693,
+   "removed": 1934.4,
+   "rise_s": 5,
+   "size_m": [
+    30,
+    20,
+    64
+   ],
+   "scale": 1.4,
+   "colors": {
+    "wall": "#b5543e",
+    "roof": "#3f5a4c"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Red Gate",
+    "tr": "Kızıl Kapı"
+   },
+   "at": [
+    55.7688,
+    37.6488
+   ],
+   "built": 1753,
+   "removed": 1927.4,
+   "rise_s": 3,
+   "size_m": [
+    28,
+    10,
+    25
+   ],
+   "scale": 1.5,
+   "colors": {
+    "wall": "#b4473a",
+    "roof": "#d4a840"
+   }
+  },
+  {
+   "type": "temple",
+   "name": {
+    "en": "Bolshoi Theatre",
+    "tr": "Bolşoy Tiyatrosu"
+   },
+   "at": [
+    55.76028,
+    37.61861
+   ],
+   "built": 1824,
+   "rise_s": 5,
+   "size_m": [
+    80,
+    50,
+    30
+   ],
+   "scale": 1.3,
+   "rot_deg": 90,
+   "colors": {
+    "wall": "#e6dcc8",
+    "roof": "#7d7a74"
+   }
+  },
+  {
+   "type": "domechurch",
+   "name": {
+    "en": "Cathedral of Christ the Saviour",
+    "tr": "Kurtarıcı İsa Katedrali"
+   },
+   "at": [
+    55.74444,
+    37.60556
+   ],
+   "built": 1882.4,
+   "removed": 1931.93,
+   "rise_s": 9,
+   "size_m": [
+    85,
+    85,
+    103
+   ],
+   "scale": 1.2,
+   "colors": {
+    "wall": "#f0ede6",
+    "roof": "#d6ae4a"
+   }
+  },
+  {
+   "type": "domechurch",
+   "name": {
+    "en": "Cathedral of Christ the Saviour (rebuilt)",
+    "tr": "Kurtarıcı İsa Katedrali (yeniden)"
+   },
+   "at": [
+    55.74444,
+    37.60556
+   ],
+   "built": 1996,
+   "rise_s": 9,
+   "size_m": [
+    85,
+    85,
+    103
+   ],
+   "scale": 1.2,
+   "colors": {
+    "wall": "#f0ede6",
+    "roof": "#d6ae4a"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "State Historical Museum",
+    "tr": "Devlet Tarih Müzesi"
+   },
+   "at": [
+    55.7554,
+    37.6176
+   ],
+   "built": 1878,
+   "rise_s": 5,
+   "size_m": [
+    80,
+    40,
+    30
+   ],
+   "scale": 1.2,
+   "colors": {
+    "wall": "#b8473a",
+    "roof": "#6b5a50"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "GUM",
+    "tr": "GUM"
+   },
+   "at": [
+    55.7547,
+    37.6215
+   ],
+   "built": 1891.5,
+   "rise_s": 5,
+   "size_m": [
+    240,
+    90,
+    20
+   ],
+   "rot_deg": 55,
+   "colors": {
+    "wall": "#d8cdb8",
+    "roof": "#8f9aa0"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Lenin's Mausoleum",
+    "tr": "Lenin'in Anıtmezarı"
+   },
+   "at": [
+    55.7537,
+    37.6199
+   ],
+   "built": 1929.5,
+   "rise_s": 3,
+   "size_m": [
+    24,
+    24,
+    12
+   ],
+   "scale": 1.4,
+   "colors": {
+    "wall": "#6e2f2a",
+    "roof": "#3a2a2a"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "Saint Petersburg Station",
+    "tr": "St. Petersburg Garı"
+   },
+   "at": [
+    55.7764,
+    37.6553
+   ],
+   "built": 1850,
+   "rise_s": 4,
+   "size_m": [
+    90,
+    40,
+    18
+   ],
+   "scale": 1.2,
+   "colors": {
+    "wall": "#d7c7a8",
+    "roof": "#6f7a7a"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "Kazansky Station",
+    "tr": "Kazanski Garı"
+   },
+   "at": [
+    55.7737,
+    37.6571
+   ],
+   "built": 1863.5,
+   "rise_s": 4,
+   "size_m": [
+    110,
+    40,
+    20
+   ],
+   "scale": 1.2,
+   "colors": {
+    "wall": "#c96d4a",
+    "roof": "#4f6a66"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "Yaroslavsky Station",
+    "tr": "Yaroslavski Garı"
+   },
+   "at": [
+    55.777,
+    37.6577
+   ],
+   "built": 1862,
+   "rise_s": 4,
+   "size_m": [
+    70,
+    35,
+    18
+   ],
+   "scale": 1.2,
+   "colors": {
+    "wall": "#e2dccb",
+    "roof": "#4f6a66"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "Belorussky Station",
+    "tr": "Belorusski Garı"
+   },
+   "at": [
+    55.7765,
+    37.5815
+   ],
+   "built": 1870,
+   "rise_s": 4,
+   "size_m": [
+    90,
+    40,
+    18
+   ],
+   "scale": 1.2,
+   "colors": {
+    "wall": "#cfe0d8",
+    "roof": "#6f7a7a"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "Kursky Station",
+    "tr": "Kurski Garı"
+   },
+   "at": [
+    55.7578,
+    37.661
+   ],
+   "built": 1896,
+   "rise_s": 4,
+   "size_m": [
+    100,
+    40,
+    18
+   ],
+   "scale": 1.2,
+   "colors": {
+    "wall": "#d6d2c8",
+    "roof": "#6f7a7a"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "Paveletsky Station",
+    "tr": "Paveletski Garı"
+   },
+   "at": [
+    55.7297,
+    37.6403
+   ],
+   "built": 1900,
+   "rise_s": 4,
+   "size_m": [
+    80,
+    35,
+    16
+   ],
+   "scale": 1.2,
+   "colors": {
+    "wall": "#e0d2b0",
+    "roof": "#6f7a7a"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "Kiyevsky Station",
+    "tr": "Kiyevski Garı"
+   },
+   "at": [
+    55.7434,
+    37.566
+   ],
+   "built": 1918,
+   "rise_s": 4,
+   "size_m": [
+    110,
+    45,
+    20
+   ],
+   "scale": 1.2,
+   "colors": {
+    "wall": "#e2dccb",
+    "roof": "#6f7a7a"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Moscow State University",
+    "tr": "Moskova Devlet Üniversitesi"
+   },
+   "at": [
+    55.7031,
+    37.5303
+   ],
+   "built": 1949,
+   "rise_s": 9,
+   "size_m": [
+    120,
+    60,
+    240
+   ],
+   "colors": {
+    "wall": "#e3dccb",
+    "roof": "#c9a35a"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Hotel Ukraina",
+    "tr": "Ukrayna Oteli"
+   },
+   "at": [
+    55.7516,
+    37.5664
+   ],
+   "built": 1953,
+   "rise_s": 8,
+   "size_m": [
+    60,
+    40,
+    206
+   ],
+   "colors": {
+    "wall": "#e3dccb",
+    "roof": "#c9a35a"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Foreign Ministry",
+    "tr": "Dışişleri Bakanlığı"
+   },
+   "at": [
+    55.7461,
+    37.5843
+   ],
+   "built": 1948,
+   "rise_s": 8,
+   "size_m": [
+    60,
+    40,
+    172
+   ],
+   "colors": {
+    "wall": "#e3dccb",
+    "roof": "#c9a35a"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Leningradskaya Hotel",
+    "tr": "Leningradskaya Oteli"
+   },
+   "at": [
+    55.7745,
+    37.6545
+   ],
+   "built": 1949,
+   "rise_s": 8,
+   "size_m": [
+    40,
+    40,
+    136
+   ],
+   "colors": {
+    "wall": "#e3dccb",
+    "roof": "#c9a35a"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Kotelnicheskaya Building",
+    "tr": "Kotelniçeskaya Binası"
+   },
+   "at": [
+    55.747,
+    37.6425
+   ],
+   "built": 1947.5,
+   "rise_s": 8,
+   "size_m": [
+    60,
+    40,
+    176
+   ],
+   "colors": {
+    "wall": "#e3dccb",
+    "roof": "#c9a35a"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Kudrinskaya Square Building",
+    "tr": "Kudrinskaya Meydanı Binası"
+   },
+   "at": [
+    55.7591,
+    37.5813
+   ],
+   "built": 1950,
+   "rise_s": 8,
+   "size_m": [
+    50,
+    40,
+    160
+   ],
+   "colors": {
+    "wall": "#e3dccb",
+    "roof": "#c9a35a"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Red Gates Building",
+    "tr": "Kızıl Kapı Binası"
+   },
+   "at": [
+    55.7695,
+    37.6475
+   ],
+   "built": 1947.5,
+   "rise_s": 8,
+   "size_m": [
+    50,
+    40,
+    138
+   ],
+   "colors": {
+    "wall": "#e3dccb",
+    "roof": "#c9a35a"
+   }
+  },
+  {
+   "type": "stadium",
+   "name": {
+    "en": "Luzhniki Stadium",
+    "tr": "Lujniki Stadı"
+   },
+   "at": [
+    55.71556,
+    37.55361
+   ],
+   "built": 1955.5,
+   "rise_s": 6,
+   "size_m": [
+    300,
+    240,
+    40
+   ],
+   "colors": {
+    "wall": "#e3e7ea"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Ostankino Tower",
+    "tr": "Ostankino Kulesi"
+   },
+   "at": [
+    55.81972,
+    37.61167
+   ],
+   "built": 1963,
+   "rise_s": 10,
+   "size_m": [
+    20,
+    20,
+    540
+   ],
+   "colors": {
+    "wall": "#e4e6e8",
+    "roof": "#c9cdd1"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Rossiya Hotel",
+    "tr": "Rossiya Oteli"
+   },
+   "at": [
+    55.7512,
+    37.6285
+   ],
+   "built": 1964.5,
+   "removed": 2006.2,
+   "rise_s": 8,
+   "size_m": [
+    250,
+    250,
+    40
+   ],
+   "colors": {
+    "wall": "#e6e6e0",
+    "roof": "#8a9096"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Vostok Tower",
+    "tr": "Vostok Kulesi"
+   },
+   "at": [
+    55.7497694,
+    37.5371389
+   ],
+   "built": 2005,
+   "rise_s": 12,
+   "size_m": [
+    50,
+    50,
+    374
+   ],
+   "colors": {
+    "wall": "#cfd9df",
+    "roof": "#bfcad1"
+   }
+  }
+ ],
+ "fires": [
+  {
+   "year": 1237.95,
+   "poly": [
+    [
+     55.7488,
+     37.61
+    ],
+    [
+     55.7565,
+     37.616
+    ],
+    [
+     55.76,
+     37.626
+    ],
+    [
+     55.75,
+     37.635
+    ]
+   ],
+   "duration_s": 6,
+   "plumes": 5
+  },
+  {
+   "year": 1547.4,
+   "poly": [
+    [
+     55.744,
+     37.6035
+    ],
+    [
+     55.747,
+     37.6015
+    ],
+    [
+     55.7525,
+     37.6005
+    ],
+    [
+     55.7575,
+     37.5995
+    ],
+    [
+     55.7655,
+     37.6055
+    ],
+    [
+     55.768,
+     37.6145
+    ],
+    [
+     55.7675,
+     37.6215
+    ],
+    [
+     55.766,
+     37.6305
+    ],
+    [
+     55.765,
+     37.6385
+    ],
+    [
+     55.7585,
+     37.646
+    ],
+    [
+     55.7515,
+     37.645
+    ],
+    [
+     55.7482,
+     37.6432
+    ],
+    [
+     55.7495,
+     37.633
+    ],
+    [
+     55.7493,
+     37.624
+    ],
+    [
+     55.7488,
+     37.6125
+    ],
+    [
+     55.7468,
+     37.6075
+    ]
+   ],
+   "duration_s": 5,
+   "plumes": 6
+  },
+  {
+   "year": 1571.4,
+   "poly": [
+    [
+     55.737,
+     37.6
+    ],
+    [
+     55.738,
+     37.59
+    ],
+    [
+     55.748,
+     37.583
+    ],
+    [
+     55.7595,
+     37.5815
+    ],
+    [
+     55.7695,
+     37.596
+    ],
+    [
+     55.7735,
+     37.615
+    ],
+    [
+     55.7722,
+     37.6325
+    ],
+    [
+     55.769,
+     37.648
+    ],
+    [
+     55.757,
+     37.659
+    ],
+    [
+     55.7425,
+     37.6545
+    ],
+    [
+     55.7392,
+     37.6525
+    ],
+    [
+     55.734,
+     37.6545
+    ],
+    [
+     55.7305,
+     37.6385
+    ],
+    [
+     55.7285,
+     37.623
+    ],
+    [
+     55.7305,
+     37.611
+    ],
+    [
+     55.7325,
+     37.604
+    ]
+   ],
+   "duration_s": 6,
+   "plumes": 8
+  },
+  {
+   "year": 1812.71,
+   "poly": [
+    [
+     55.736,
+     37.6
+    ],
+    [
+     55.76,
+     37.585
+    ],
+    [
+     55.772,
+     37.61
+    ],
+    [
+     55.77,
+     37.645
+    ],
+    [
+     55.755,
+     37.657
+    ],
+    [
+     55.733,
+     37.645
+    ],
+    [
+     55.73,
+     37.615
+    ]
+   ],
+   "duration_s": 7,
+   "plumes": 9
+  }
+ ],
+ "smoke": [
+  {
+   "at": [
+    55.7515,
+    37.6175
+   ],
+   "from": 1237.9,
+   "to": 1238.3,
+   "scale": 0.4
+  },
+  {
+   "at": [
+    55.7515,
+    37.6175
+   ],
+   "from": 1382,
+   "to": 1383,
+   "scale": 0.3
+  },
+  {
+   "at": [
+    55.75417,
+    37.62
+   ],
+   "from": 1571.38,
+   "to": 1571.6,
+   "scale": 0.6
+  },
+  {
+   "at": [
+    55.7515,
+    37.6175
+   ],
+   "from": 1812.7,
+   "to": 1812.82,
+   "scale": 0.7
+  },
+  {
+   "at": [
+    55.74444,
+    37.60556
+   ],
+   "from": 1931.92,
+   "to": 1932.1,
+   "scale": 0.3
+  },
+  {
+   "at": [
+    55.765,
+    37.45
+   ],
+   "from": 1941.8,
+   "to": 1942.05,
+   "scale": 0.5
+  }
+ ],
+ "camps": [
+  {
+   "poly": [
+    [
+     55.68,
+     37.6
+    ],
+    [
+     55.7,
+     37.57
+    ],
+    [
+     55.715,
+     37.6
+    ],
+    [
+     55.7,
+     37.63
+    ]
+   ],
+   "from": 1571.3,
+   "to": 1571.45,
+   "count": 120
+  }
+ ],
+ "timed_water": [
+  {
+   "name": "Moskva Pool (≈ on the cathedral site)",
+   "poly": [
+    [
+     55.74444,
+     37.6066
+    ],
+    [
+     55.74473,
+     37.60646
+    ],
+    [
+     55.74495,
+     37.60608
+    ],
+    [
+     55.74502,
+     37.60556
+    ],
+    [
+     55.74495,
+     37.60504
+    ],
+    [
+     55.74473,
+     37.60466
+    ],
+    [
+     55.74444,
+     37.60452
+    ],
+    [
+     55.74415,
+     37.60466
+    ],
+    [
+     55.74393,
+     37.60504
+    ],
+    [
+     55.74386,
+     37.60556
+    ],
+    [
+     55.74393,
+     37.60608
+    ],
+    [
+     55.74415,
+     37.60646
+    ]
+   ],
+   "from": 1958,
+   "to": 1994
+  }
+ ],
+ "open_spaces": [
+  {
+   "name": "Red Square (≈)",
+   "poly": [
+    [
+     55.7525,
+     37.6218
+    ],
+    [
+     55.7552,
+     37.6195
+    ],
+    [
+     55.756,
+     37.6205
+    ],
+    [
+     55.753,
+     37.6236
+    ]
+   ]
+  },
+  {
+   "name": "Alexander Garden (≈)",
+   "poly": [
+    [
+     55.7496,
+     37.6108
+    ],
+    [
+     55.752,
+     37.6132
+    ],
+    [
+     55.7558,
+     37.6165
+    ],
+    [
+     55.7562,
+     37.615
+    ],
+    [
+     55.7525,
+     37.6118
+    ],
+    [
+     55.75,
+     37.6098
+    ]
+   ]
+  },
+  {
+   "name": "Losiny Ostrov (≈)",
+   "poly": [
+    [
+     55.86,
+     37.83704
+    ],
+    [
+     55.87101,
+     37.83193
+    ],
+    [
+     55.88035,
+     37.8174
+    ],
+    [
+     55.88659,
+     37.79565
+    ],
+    [
+     55.88878,
+     37.77
+    ],
+    [
+     55.88659,
+     37.74435
+    ],
+    [
+     55.88035,
+     37.7226
+    ],
+    [
+     55.87101,
+     37.70807
+    ],
+    [
+     55.86,
+     37.70296
+    ],
+    [
+     55.84899,
+     37.70807
+    ],
+    [
+     55.83965,
+     37.7226
+    ],
+    [
+     55.83341,
+     37.74435
+    ],
+    [
+     55.83122,
+     37.77
+    ],
+    [
+     55.83341,
+     37.79565
+    ],
+    [
+     55.83965,
+     37.8174
+    ],
+    [
+     55.84899,
+     37.83193
+    ]
+   ]
+  },
+  {
+   "name": "Izmailovo Park (≈)",
+   "poly": [
+    [
+     55.775,
+     37.81692
+    ],
+    [
+     55.78046,
+     37.81376
+    ],
+    [
+     55.78484,
+     37.8049
+    ],
+    [
+     55.78727,
+     37.7921
+    ],
+    [
+     55.78727,
+     37.7779
+    ],
+    [
+     55.78484,
+     37.7651
+    ],
+    [
+     55.78046,
+     37.75624
+    ],
+    [
+     55.775,
+     37.75308
+    ],
+    [
+     55.76954,
+     37.75624
+    ],
+    [
+     55.76516,
+     37.7651
+    ],
+    [
+     55.76273,
+     37.7779
+    ],
+    [
+     55.76273,
+     37.7921
+    ],
+    [
+     55.76516,
+     37.8049
+    ],
+    [
+     55.76954,
+     37.81376
+    ]
+   ]
+  },
+  {
+   "name": "Sokolniki Park (≈)",
+   "poly": [
+    [
+     55.796,
+     37.69415
+    ],
+    [
+     55.8005,
+     37.69159
+    ],
+    [
+     55.80379,
+     37.68458
+    ],
+    [
+     55.80499,
+     37.675
+    ],
+    [
+     55.80379,
+     37.66542
+    ],
+    [
+     55.8005,
+     37.65841
+    ],
+    [
+     55.796,
+     37.65585
+    ],
+    [
+     55.7915,
+     37.65841
+    ],
+    [
+     55.78821,
+     37.66542
+    ],
+    [
+     55.78701,
+     37.675
+    ],
+    [
+     55.78821,
+     37.68458
+    ],
+    [
+     55.7915,
+     37.69159
+    ]
+   ]
+  },
+  {
+   "name": "Bitsa Park (≈)",
+   "poly": [
+    [
+     55.605,
+     37.57235
+    ],
+    [
+     55.61671,
+     37.57013
+    ],
+    [
+     55.62609,
+     37.56393
+    ],
+    [
+     55.6313,
+     37.55497
+    ],
+    [
+     55.6313,
+     37.54503
+    ],
+    [
+     55.62609,
+     37.53607
+    ],
+    [
+     55.61671,
+     37.52987
+    ],
+    [
+     55.605,
+     37.52765
+    ],
+    [
+     55.59329,
+     37.52987
+    ],
+    [
+     55.58391,
+     37.53607
+    ],
+    [
+     55.5787,
+     37.54503
+    ],
+    [
+     55.5787,
+     37.55497
+    ],
+    [
+     55.58391,
+     37.56393
+    ],
+    [
+     55.59329,
+     37.57013
+    ]
+   ]
+  },
+  {
+   "name": "Gorky Park / Neskuchny Garden (≈)",
+   "poly": [
+    [
+     55.7203,
+     37.60329
+    ],
+    [
+     55.72573,
+     37.60737
+    ],
+    [
+     55.73042,
+     37.60813
+    ],
+    [
+     55.73312,
+     37.60537
+    ],
+    [
+     55.73312,
+     37.59984
+    ],
+    [
+     55.7304,
+     37.593
+    ],
+    [
+     55.7257,
+     37.58671
+    ],
+    [
+     55.72027,
+     37.58263
+    ],
+    [
+     55.71558,
+     37.58187
+    ],
+    [
+     55.71288,
+     37.58463
+    ],
+    [
+     55.71288,
+     37.59016
+    ],
+    [
+     55.7156,
+     37.597
+    ]
+   ]
+  },
+  {
+   "name": "Sparrow Hills (≈)",
+   "poly": [
+    [
+     55.71277,
+     37.5605
+    ],
+    [
+     55.7143,
+     37.55746
+    ],
+    [
+     55.71468,
+     37.55162
+    ],
+    [
+     55.7138,
+     37.54454
+    ],
+    [
+     55.71191,
+     37.53812
+    ],
+    [
+     55.7095,
+     37.53408
+    ],
+    [
+     55.70723,
+     37.5335
+    ],
+    [
+     55.7057,
+     37.53654
+    ],
+    [
+     55.70532,
+     37.54238
+    ],
+    [
+     55.7062,
+     37.54946
+    ],
+    [
+     55.70809,
+     37.55588
+    ],
+    [
+     55.7105,
+     37.55992
+    ]
+   ]
+  },
+  {
+   "name": "Kuzminki (≈)",
+   "poly": [
+    [
+     55.69,
+     37.80394
+    ],
+    [
+     55.6954,
+     37.80073
+    ],
+    [
+     55.69935,
+     37.79197
+    ],
+    [
+     55.70079,
+     37.78
+    ],
+    [
+     55.69935,
+     37.76803
+    ],
+    [
+     55.6954,
+     37.75927
+    ],
+    [
+     55.69,
+     37.75606
+    ],
+    [
+     55.6846,
+     37.75927
+    ],
+    [
+     55.68065,
+     37.76803
+    ],
+    [
+     55.67921,
+     37.78
+    ],
+    [
+     55.68065,
+     37.79197
+    ],
+    [
+     55.6846,
+     37.80073
+    ]
+   ]
+  },
+  {
+   "name": "Timiryazev Park (≈)",
+   "poly": [
+    [
+     55.82,
+     37.56596
+    ],
+    [
+     55.8245,
+     37.56382
+    ],
+    [
+     55.82779,
+     37.55798
+    ],
+    [
+     55.82899,
+     37.55
+    ],
+    [
+     55.82779,
+     37.54202
+    ],
+    [
+     55.8245,
+     37.53618
+    ],
+    [
+     55.82,
+     37.53404
+    ],
+    [
+     55.8155,
+     37.53618
+    ],
+    [
+     55.81221,
+     37.54202
+    ],
+    [
+     55.81101,
+     37.55
+    ],
+    [
+     55.81221,
+     37.55798
+    ],
+    [
+     55.8155,
+     37.56382
+    ]
+   ]
+  },
+  {
+   "name": "Kolomenskoye (≈)",
+   "poly": [
+    [
+     55.668,
+     37.68437
+    ],
+    [
+     55.6734,
+     37.68244
+    ],
+    [
+     55.67735,
+     37.67718
+    ],
+    [
+     55.67879,
+     37.67
+    ],
+    [
+     55.67735,
+     37.66282
+    ],
+    [
+     55.6734,
+     37.65756
+    ],
+    [
+     55.668,
+     37.65563
+    ],
+    [
+     55.6626,
+     37.65756
+    ],
+    [
+     55.65865,
+     37.66282
+    ],
+    [
+     55.65721,
+     37.67
+    ],
+    [
+     55.65865,
+     37.67718
+    ],
+    [
+     55.6626,
+     37.68244
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "en": "MOSKVA RIVER",
+    "tr": "MOSKOVA NEHRİ"
+   },
+   "at": [
+    55.7475,
+    37.6
+   ],
+   "kind": "water",
+   "to": 1584
+  },
+  {
+   "text": {
+    "en": "MOSKVA RIVER",
+    "tr": "MOSKOVA NEHRİ"
+   },
+   "at": [
+    55.72,
+    37.58
+   ],
+   "kind": "water",
+   "from": 1731,
+   "to": 1774
+  },
+  {
+   "text": {
+    "en": "Kremlin",
+    "tr": "Kremlin"
+   },
+   "at": [
+    55.7515,
+    37.6175
+   ],
+   "kind": "place",
+   "from": 1147,
+   "to": 1238.2,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Neglinnaya River",
+    "tr": "Neglinnaya Nehri"
+   },
+   "at": [
+    55.754,
+    37.6145
+   ],
+   "kind": "water",
+   "from": 1147,
+   "to": 1366,
+   "now": {
+    "en": "Alexander Garden",
+    "tr": "Aleksandr Bahçesi"
+   }
+  },
+  {
+   "text": {
+    "en": "Dormition Cathedral",
+    "tr": "Uspenski Katedrali"
+   },
+   "at": [
+    55.751,
+    37.617
+   ],
+   "kind": "place",
+   "from": 1475,
+   "to": 1484,
+   "lift_m": 40
+  },
+  {
+   "text": {
+    "en": "Red Square",
+    "tr": "Kızıl Meydan"
+   },
+   "at": [
+    55.75417,
+    37.62
+   ],
+   "kind": "region",
+   "from": 1496,
+   "to": 1504
+  },
+  {
+   "text": {
+    "en": "Ivan the Great Bell Tower",
+    "tr": "Büyük İvan Çan Kulesi"
+   },
+   "at": [
+    55.7506,
+    37.6178
+   ],
+   "kind": "place",
+   "from": 1505,
+   "to": 1519,
+   "lift_m": 90
+  },
+  {
+   "text": {
+    "en": "Zaryadye",
+    "tr": "Zaryadye"
+   },
+   "at": [
+    55.7512,
+    37.6285
+   ],
+   "kind": "place",
+   "from": 1520,
+   "to": 1534,
+   "now": {
+    "en": "Zaryadye Park",
+    "tr": "Zaryadye Parkı"
+   }
+  },
+  {
+   "text": {
+    "en": "Kitay-gorod wall",
+    "tr": "Kitay-gorod suru"
+   },
+   "at": [
+    55.759,
+    37.628
+   ],
+   "kind": "place",
+   "from": 1535,
+   "to": 1546,
+   "now": {
+    "en": "a stretch survives behind the Metropol",
+    "tr": "bir parçası Metropol'ün ardında"
+   }
+  },
+  {
+   "text": {
+    "en": "St Basil's Cathedral",
+    "tr": "Aziz Vasil Katedrali"
+   },
+   "at": [
+    55.7525,
+    37.6231
+   ],
+   "kind": "place",
+   "from": 1555,
+   "to": 1570,
+   "lift_m": 60
+  },
+  {
+   "text": {
+    "en": "White City wall",
+    "tr": "Beyaz Şehir suru"
+   },
+   "at": [
+    55.7655,
+    37.6055
+   ],
+   "kind": "place",
+   "from": 1585,
+   "to": 1590,
+   "now": {
+    "en": "Boulevard Ring",
+    "tr": "Bulvar Halkası"
+   }
+  },
+  {
+   "text": {
+    "en": "Earth Rampart",
+    "tr": "Toprak Sur"
+   },
+   "at": [
+    55.7595,
+    37.5815
+   ],
+   "kind": "place",
+   "from": 1613,
+   "to": 1653,
+   "now": {
+    "en": "Garden Ring",
+    "tr": "Bahçe Halkası"
+   }
+  },
+  {
+   "text": {
+    "en": "Zamoskvorechye",
+    "tr": "Zamoskvoreçye"
+   },
+   "at": [
+    55.737,
+    37.629
+   ],
+   "kind": "place",
+   "from": 1591,
+   "to": 1653
+  },
+  {
+   "text": {
+    "en": "Kazan Cathedral",
+    "tr": "Kazan Katedrali"
+   },
+   "at": [
+    55.7553,
+    37.6193
+   ],
+   "kind": "place",
+   "from": 1636,
+   "to": 1653,
+   "now": {
+    "en": "rebuilt in 1993",
+    "tr": "1993'te yeniden yapıldı"
+   },
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Sukharev Tower",
+    "tr": "Suharev Kulesi"
+   },
+   "at": [
+    55.7722,
+    37.6328
+   ],
+   "kind": "place",
+   "from": 1692,
+   "to": 1711,
+   "lift_m": 70
+  },
+  {
+   "text": {
+    "en": "Customs rampart",
+    "tr": "Gümrük suru"
+   },
+   "at": [
+    55.7445,
+    37.69
+   ],
+   "kind": "place",
+   "from": 1742,
+   "to": 1770,
+   "now": {
+    "en": "streets named '... Val'",
+    "tr": "adı '... Val' olan caddeler"
+   }
+  },
+  {
+   "text": {
+    "en": "Red Gate",
+    "tr": "Kızıl Kapı"
+   },
+   "at": [
+    55.7688,
+    37.6488
+   ],
+   "kind": "place",
+   "from": 1753,
+   "to": 1774,
+   "now": {
+    "en": "Krasnye Vorota square and metro",
+    "tr": "Krasnıye Vorota meydanı ve metrosu"
+   },
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Tverskoy Boulevard",
+    "tr": "Tverskoy Bulvarı"
+   },
+   "at": [
+    55.7615,
+    37.602
+   ],
+   "kind": "place",
+   "from": 1796,
+   "to": 1811
+  },
+  {
+   "text": {
+    "en": "Kremlin",
+    "tr": "Kremlin"
+   },
+   "at": [
+    55.7515,
+    37.6175
+   ],
+   "kind": "place",
+   "from": 1812,
+   "to": 1812.8,
+   "lift_m": 40
+  },
+  {
+   "text": {
+    "en": "Garden Ring",
+    "tr": "Bahçe Halkası"
+   },
+   "at": [
+    55.7695,
+    37.596
+   ],
+   "kind": "place",
+   "from": 1818,
+   "to": 1824
+  },
+  {
+   "text": {
+    "en": "Alexander Garden",
+    "tr": "Aleksandr Bahçesi"
+   },
+   "at": [
+    55.7525,
+    37.61389
+   ],
+   "kind": "place",
+   "from": 1819,
+   "to": 1824
+  },
+  {
+   "text": {
+    "en": "Bolshoi Theatre",
+    "tr": "Bolşoy Tiyatrosu"
+   },
+   "at": [
+    55.76028,
+    37.61861
+   ],
+   "kind": "place",
+   "from": 1825,
+   "to": 1850,
+   "lift_m": 40
+  },
+  {
+   "text": {
+    "en": "Saint Petersburg Station",
+    "tr": "St. Petersburg Garı"
+   },
+   "at": [
+    55.7764,
+    37.6553
+   ],
+   "kind": "place",
+   "from": 1851,
+   "to": 1881,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Cathedral of Christ the Saviour",
+    "tr": "Kurtarıcı İsa Katedrali"
+   },
+   "at": [
+    55.74444,
+    37.60556
+   ],
+   "kind": "place",
+   "from": 1883,
+   "to": 1899,
+   "lift_m": 110
+  },
+  {
+   "text": {
+    "en": "Lenin's Mausoleum",
+    "tr": "Lenin'in Anıtmezarı"
+   },
+   "at": [
+    55.7537,
+    37.6199
+   ],
+   "kind": "place",
+   "from": 1924,
+   "to": 1930,
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Resurrection Gate",
+    "tr": "Diriliş Kapısı"
+   },
+   "at": [
+    55.7557,
+    37.6183
+   ],
+   "kind": "place",
+   "from": 1924,
+   "to": 1930,
+   "now": {
+    "en": "rebuilt in 1996",
+    "tr": "1996'da yeniden yapıldı"
+   },
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Sukharev Tower",
+    "tr": "Suharev Kulesi"
+   },
+   "at": [
+    55.7722,
+    37.6328
+   ],
+   "kind": "place",
+   "from": 1934,
+   "to": 1934.9,
+   "lift_m": 70
+  },
+  {
+   "text": {
+    "en": "Moscow State University",
+    "tr": "Moskova Devlet Üniversitesi"
+   },
+   "at": [
+    55.7031,
+    37.5303
+   ],
+   "kind": "place",
+   "from": 1953,
+   "to": 1959,
+   "lift_m": 250
+  },
+  {
+   "text": {
+    "en": "Moskva Pool",
+    "tr": "Moskova Havuzu"
+   },
+   "at": [
+    55.74444,
+    37.60556
+   ],
+   "kind": "place",
+   "from": 1958,
+   "to": 1994,
+   "now": {
+    "en": "Cathedral of Christ the Saviour",
+    "tr": "Kurtarıcı İsa Katedrali"
+   }
+  },
+  {
+   "text": {
+    "en": "Luzhniki Stadium",
+    "tr": "Lujniki Stadı"
+   },
+   "at": [
+    55.71556,
+    37.55361
+   ],
+   "kind": "place",
+   "from": 1956,
+   "to": 1959,
+   "lift_m": 50
+  },
+  {
+   "text": {
+    "en": "Kuntsevo",
+    "tr": "Kuntsevo"
+   },
+   "at": [
+    55.73,
+    37.42
+   ],
+   "kind": "place",
+   "from": 1960
+  },
+  {
+   "text": {
+    "en": "Tushino",
+    "tr": "Tuşino"
+   },
+   "at": [
+    55.826,
+    37.437
+   ],
+   "kind": "place",
+   "from": 1960
+  },
+  {
+   "text": {
+    "en": "Perovo",
+    "tr": "Perovo"
+   },
+   "at": [
+    55.751,
+    37.785
+   ],
+   "kind": "place",
+   "from": 1960
+  },
+  {
+   "text": {
+    "en": "Lyublino",
+    "tr": "Lyublino"
+   },
+   "at": [
+    55.676,
+    37.762
+   ],
+   "kind": "place",
+   "from": 1960
+  },
+  {
+   "text": {
+    "en": "Babushkin",
+    "tr": "Babuşkin"
+   },
+   "at": [
+    55.87,
+    37.665
+   ],
+   "kind": "place",
+   "from": 1960
+  },
+  {
+   "text": {
+    "en": "Zelenograd",
+    "tr": "Zelenograd"
+   },
+   "at": [
+    55.991,
+    37.214
+   ],
+   "kind": "place",
+   "from": 1960
+  },
+  {
+   "text": {
+    "en": "Ostankino Tower",
+    "tr": "Ostankino Kulesi"
+   },
+   "at": [
+    55.81972,
+    37.61167
+   ],
+   "kind": "place",
+   "from": 1967,
+   "to": 1979,
+   "lift_m": 560
+  },
+  {
+   "text": {
+    "en": "Rossiya Hotel",
+    "tr": "Rossiya Oteli"
+   },
+   "at": [
+    55.7512,
+    37.6285
+   ],
+   "kind": "place",
+   "from": 1967,
+   "to": 2005,
+   "now": {
+    "en": "Zaryadye Park",
+    "tr": "Zaryadye Parkı"
+   },
+   "lift_m": 50
+  },
+  {
+   "text": {
+    "en": "Kitay-gorod",
+    "tr": "Kitay-gorod"
+   },
+   "at": [
+    55.757,
+    37.627
+   ],
+   "kind": "place",
+   "from": 1991
+  },
+  {
+   "text": {
+    "en": "Troitsk",
+    "tr": "Troitsk"
+   },
+   "at": [
+    55.484,
+    37.307
+   ],
+   "kind": "place",
+   "from": 2012.5
+  },
+  {
+   "text": {
+    "en": "Shcherbinka",
+    "tr": "Şçerbinka"
+   },
+   "at": [
+    55.5,
+    37.56
+   ],
+   "kind": "place",
+   "from": 2012.5
+  },
+  {
+   "text": {
+    "en": "Moscow City",
+    "tr": "Moskova City"
+   },
+   "at": [
+    55.749,
+    37.539
+   ],
+   "kind": "place",
+   "from": 2017,
+   "lift_m": 400
+  }
+ ],
+ "youtube": {
+  "title": {
+   "en": "Moscow: 880 Years in 10 Minutes (3D Timelapse)",
+   "tr": "Moskova: 10 Dakikada 880 Yıl (3D Timelapse)"
+  },
+  "description": {
+   "en": "In 1147 the chronicles first named Moscow; in 1156 Yuri Dolgoruky ringed the hilltop with a timber wall. Watch the city grow from that wooden fort — the Mongol burning, the white-stone and then red-brick Kremlin, Red Square and St Basil's, the fire of 1571, three rings of walls, the move of the capital to St Petersburg, Napoleon and the fire of 1812, the Garden Ring and the Bolshoi, the railways, the Soviet capital, the metro, the Battle of Moscow, the Seven Sisters, the ring road, Ostankino, the 1980 Olympics, the rebuilt Cathedral of Christ the Saviour, New Moscow and Moscow City — up to about 13.3 million people today, with the year and the population on screen.",
+   "tr": "1147'de kronikler Moskova'yı ilk kez andı; 1156'da Yuri Dolgorukiy tepeyi ahşap bir surla çevirdi. Şehrin bu ahşap kaleden büyümesini izleyin — Moğol yangını, önce beyaz taş sonra kırmızı tuğla Kremlin, Kızıl Meydan ve Aziz Vasil, 1571 yangını, üç sur halkası, başkentin St. Petersburg'a taşınması, Napolyon ve 1812 yangını, Bahçe Halkası ve Bolşoy, demiryolları, Sovyet başkenti, metro, Moskova Muharebesi, Yedi Kız Kardeş, çevre yolu, Ostankino, 1980 Olimpiyatları, yeniden yapılan Kurtarıcı İsa Katedrali, Yeni Moskova ve Moskova City — bugünkü yaklaşık 13,3 milyon kişiye kadar; yıl ve nüfus ekranda."
+  },
+  "tags": [
+   "moscow history",
+   "history of moscow",
+   "moscow kremlin",
+   "3d timelapse",
+   "city evolution",
+   "how moscow grew",
+   "moscow timelapse",
+   "russia history",
+   "red square",
+   "fire of moscow 1812",
+   "garden ring",
+   "urban history"
+  ],
+  "hashtags": [
+   "#Moscow",
+   "#History",
+   "#Timelapse"
+  ],
+  "playlist": {
+   "en": "Cities of Europe",
+   "tr": "Avrupa Şehirleri"
+  },
+  "thumb": {
+   "line1": {
+    "en": "Moscow",
+    "tr": "Moskova"
+   },
+   "line2": {
+    "en": "1147 → TODAY",
+    "tr": "1147 → BUGÜN"
+   },
+   "line3": {
+    "en": "From a timber fort to a megacity",
+    "tr": "Ahşap bir kaleden megakente"
+   },
+   "extra": "&pitch=30&az=0&cam=55.7520,37.6200,3.5",
+   "style": "v2"
+  }
+ },
+ "sources": [
+  {
+   "title": "Timeline of Moscow — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_Moscow"
+  },
+  {
+   "title": "History of Moscow — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Moscow"
+  },
+  {
+   "title": "Moscow — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Moscow"
+  },
+  {
+   "title": "Moscow: Evolution of the modern city — Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/place/Moscow/Evolution-of-the-modern-city"
+  },
+  {
+   "title": "Moscow: The Kremlin — Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/place/Moscow/The-Kremlin"
+  },
+  {
+   "title": "Moscow Kremlin Wall — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Moscow_Kremlin_Wall"
+  },
+  {
+   "title": "A history of the Kitay-gorod wall — Zaryadye Park (official)",
+   "url": "https://www.zaryadyepark.ru/en/history/a_history_of_the_kitay_gorod_wall.html"
+  },
+  {
+   "title": "Kitay-gorod — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kitay-gorod"
+  },
+  {
+   "title": "Bely Gorod — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bely_Gorod"
+  },
+  {
+   "title": "Boulevard Ring — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Boulevard_Ring"
+  },
+  {
+   "title": "Zemlyanoy Gorod — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zemlyanoy_Gorod"
+  },
+  {
+   "title": "Garden Ring — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Garden_Ring"
+  },
+  {
+   "title": "Kamer-Kollezhsky rampart — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kamer-Kollezhsky_rampart"
+  },
+  {
+   "title": "Zamoskvorechye District — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zamoskvorechye_District"
+  },
+  {
+   "title": "Red Square — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Red_Square"
+  },
+  {
+   "title": "Saint Basil's Cathedral — Wikiwand (Wikipedia)",
+   "url": "https://www.wikiwand.com/en/Saint_Basil's_Cathedral"
+  },
+  {
+   "title": "Fire of Moscow (1571) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fire_of_Moscow_(1571)"
+  },
+  {
+   "title": "Sukharev Tower — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sukharev_Tower"
+  },
+  {
+   "title": "Red Gate — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Red_Gate"
+  },
+  {
+   "title": "Fire of Moscow (1812) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fire_of_Moscow_(1812)"
+  },
+  {
+   "title": "Neglinnaya (river) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Neglinnaya_(river)"
+  },
+  {
+   "title": "Alexander Garden — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alexander_Garden"
+  },
+  {
+   "title": "Bolshoi Theatre — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bolshoi_Theatre"
+  },
+  {
+   "title": "Cathedral of Christ the Saviour — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Saviour"
+  },
+  {
+   "title": "Depopulation of the Cities — Seventeen Moments in Soviet History (Michigan State University)",
+   "url": "https://soviethistory.msu.edu/1917/depopulation-of-the-cities/"
+  },
+  {
+   "title": "Sokolnicheskaya line — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sokolnicheskaya_line"
+  },
+  {
+   "title": "Battle of Moscow in 1941-2 — World History Encyclopedia",
+   "url": "https://www.worldhistory.org/article/2686/battle-of-moscow-in-1941-2"
+  },
+  {
+   "title": "Seven Sisters (Moscow) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Seven_Sisters_(Moscow)"
+  },
+  {
+   "title": "Main building of Moscow State University — Wikiwand (Wikipedia)",
+   "url": "https://wikiwand.com/en/articles/Main_building_of_Moscow_State_University"
+  },
+  {
+   "title": "Luzhniki Stadium — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Luzhniki_Stadium"
+  },
+  {
+   "title": "Moscow Ring Road — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Moscow_Ring_Road"
+  },
+  {
+   "title": "Ostankino Tower — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ostankino_Tower"
+  },
+  {
+   "title": "Rossiya Hotel — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rossiya_Hotel"
+  },
+  {
+   "title": "Moscow International Business Center — Wikiwand (Wikipedia)",
+   "url": "https://wikiwand.com/en/articles/Moscow_International_Business_Center"
+  },
+  {
+   "title": "Federation Tower — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Federation_Tower"
+  },
+  {
+   "title": "New Moscow, Moscow — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/New_Moscow,_Moscow"
+  },
+  {
+   "title": "New Moscow: Statistics in Brief — The Moscow Times, 30 June 2012",
+   "url": "https://www.themoscowtimes.com/2012/06/30/new-moscow-statistics-in-brief-a15874/pdf"
+  },
+  {
+   "title": "Moscow's population reached 13.3 million — Expert.ru (quoting the mayor, mos.ru)",
+   "url": "https://expert.ru/news/chislennost-naseleniya-moskvy-dostigla-13-3-mln-chelovek/"
+  }
+ ]
+}
