@@ -591,7 +591,7 @@ city = {
  "closing_question": T("When did your family's story in Moscow begin?", "Ailenizin Moskova hikâyesi hangi yıl başladı?"),
  "music": {"style": "eras"},
  "geo": {"bbox": [55.36, 37.05, 56.06, 38.20], "cell_m": 120, "core_bbox": [55.70, 37.50, 55.80, 37.70],
-         "core_cell_m": 30, "rivers_keep": ["Москва", "Moskva"], "lakes_from": 1937},
+         "core_cell_m": 30, "lakes_from": 1937},
  "view": {"azimuth_deg": 0, "pitch_deg": 46, "fov": 34},
  "render": {"vertical_exaggeration": 1.6},
  "segments": S,
