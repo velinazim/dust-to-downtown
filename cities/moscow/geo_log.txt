@@ -1,12 +1,2 @@
-osm rivers: kept 297, skipped 0 -> 297 outer / 83 inner rings
-  lakes: overpass-api.de -> 502
-  lakes: overpass.kumi.systems -> Expecting value: line 1 column 1 (char 0)
-  lakes: overpass.private.coffee -> Expecting value: line 1 column 1 (char 0)
-osm lakes: 91 lakes >= 0.02 km2, 6 islands in them
-grid 603x647 @ 120 m
-elevation: zoom 11, tiles 8x8
-grid 420x370 @ 30 m
-elevation: zoom 13, tiles 5x5
-core layer 420 x 370
-wrote geo.json 603 x 647
+geo.json up to date
 maps written to cities/moscow/preview
