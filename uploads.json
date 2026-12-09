@@ -1453,5 +1453,17 @@
   "playlist": "added",
   "replaces": "-_gzAn4ralw",
   "music": "piano-2026-11-09"
+ },
+ {
+  "key": "moscow:long",
+  "slug": "moscow",
+  "kind": "long",
+  "video_id": "HSc-qTFVQc8",
+  "link": "https://youtu.be/HSc-qTFVQc8",
+  "title": "Moscow: 880 Years in 10 Minutes (3D Timelapse)",
+  "publish_at": "2026-12-15T23:30:00Z",
+  "uploaded": "2026-12-09T09:51:20Z",
+  "thumbnail": "ok",
+  "playlist": "added"
  }
 ]
