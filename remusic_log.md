@@ -43,3 +43,4 @@
 - 2026-12-20 How Seoul Became a Royal Capital: 1394–1610 in 50 Seconds #shorts → https://youtube.com/shorts/OUjtI6j0Tw4 (eski -_gzAn4ralw takvimden alındı, gizli) · ilgili video: Seoul: 630 Years in 8 Minutes (3D Timelapse) (https://youtu.be/sot7ksxJBaA)
 - 2026-12-15 Moscow: 880 Years in 10 Minutes (3D Timelapse) → https://youtu.be/iTswH28wITI (eski HSc-qTFVQc8 takvimden alındı, gizli)
 - 2026-12-21 Moscow: 880 Years in 50 Seconds #shorts → https://youtube.com/shorts/XXJSjr0WvWU (eski CIIdsBQlAqI takvimden alındı, gizli) · ilgili video: Moscow: 880 Years in 10 Minutes (3D Timelapse) (https://youtu.be/iTswH28wITI)
+- 2026-12-23 The Great Fire of Moscow, 1812 — in 50 Seconds #shorts → https://youtube.com/shorts/v38ZSW6W6_U (eski -4W12ESeZF4 takvimden alındı, gizli) · ilgili video: Moscow: 880 Years in 10 Minutes (3D Timelapse) (https://youtu.be/iTswH28wITI)

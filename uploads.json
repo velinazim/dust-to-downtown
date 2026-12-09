@@ -1455,18 +1455,6 @@
   "music": "piano-2026-11-09"
  },
  {
-  "key": "moscow:short:fire-1812",
-  "slug": "moscow",
-  "kind": "short",
-  "video_id": "-4W12ESeZF4",
-  "link": "https://youtube.com/shorts/-4W12ESeZF4",
-  "title": "The Great Fire of Moscow, 1812 — in 50 Seconds #shorts",
-  "publish_at": "2026-12-23T23:30:00Z",
-  "uploaded": "2026-12-09T10:22:19Z",
-  "thumbnail": "none",
-  "playlist": "added"
- },
- {
   "key": "moscow:long:replaced",
   "slug": "moscow",
   "kind": "long",
@@ -1522,6 +1510,35 @@
   "thumbnail": "none",
   "playlist": "added",
   "replaces": "CIIdsBQlAqI",
+  "music": "piano-2026-11-09"
+ },
+ {
+  "key": "moscow:short:fire-1812:replaced",
+  "slug": "moscow",
+  "kind": "short",
+  "video_id": "-4W12ESeZF4",
+  "link": "https://youtube.com/shorts/-4W12ESeZF4",
+  "title": "The Great Fire of Moscow, 1812 — in 50 Seconds #shorts",
+  "publish_at": "2026-12-23T23:30:00Z",
+  "uploaded": "2026-12-09T10:22:19Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaced_by": "v38ZSW6W6_U",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "moscow:short:fire-1812",
+  "slug": "moscow",
+  "kind": "short",
+  "video_id": "v38ZSW6W6_U",
+  "link": "https://youtube.com/shorts/v38ZSW6W6_U",
+  "title": "The Great Fire of Moscow, 1812 — in 50 Seconds #shorts",
+  "publish_at": "2026-12-23T23:30:00Z",
+  "uploaded": "2026-12-09T23:51:13Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaces": "-4W12ESeZF4",
   "music": "piano-2026-11-09"
  }
 ]
