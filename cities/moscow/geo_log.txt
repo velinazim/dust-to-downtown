@@ -1,0 +1,9 @@
+osm rivers: kept 0, skipped 297 -> 0 outer / 0 inner rings
+osm lakes: 91 lakes >= 0.02 km2, 6 islands in them
+grid 603x647 @ 120 m
+elevation: zoom 11, tiles 8x8
+grid 420x370 @ 30 m
+elevation: zoom 13, tiles 5x5
+core layer 420 x 370
+wrote geo.json 603 x 647
+maps written to cities/moscow/preview
