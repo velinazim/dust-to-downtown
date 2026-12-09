@@ -449,7 +449,7 @@ landmarks = [
   "colors": {"wall": "#f0ede6", "roof": "#d6ae4a"}},
  {"type": "box", "name": T("State Historical Museum", "Devlet Tarih Müzesi"), "at": list(HISTMUS), "built": 1878,
   "rise_s": 5, "size_m": [80, 40, 30], "scale": 1.2, "colors": {"wall": "#b8473a", "roof": "#6b5a50"}},
- {"type": "box", "name": T("GUM", "GUM"), "at": list(GUM), "built": 1891.5, "rise_s": 5, "size_m": [240, 90, 20],
+ {"type": "box", "name": T("GUM", "GUM"), "at": list(GUM), "built": 1891.5, "rise_s": 5, "size_m": [140, 60, 20],
   "rot_deg": 55, "colors": {"wall": "#d8cdb8", "roof": "#8f9aa0"}},
  {"type": "box", "name": T("Lenin's Mausoleum", "Lenin'in Anıtmezarı"), "at": list(MAUS), "built": 1929.5, "rise_s": 3,
   "size_m": [24, 24, 12], "scale": 1.4, "colors": {"wall": "#6e2f2a", "roof": "#3a2a2a"}},
@@ -486,7 +486,7 @@ landmarks = [
  {"type": "tower", "name": T("Ostankino Tower", "Ostankino Kulesi"), "at": list(OSTANK), "built": 1963, "rise_s": 10,
   "size_m": [20, 20, 540], "colors": {"wall": "#e4e6e8", "roof": "#c9cdd1"}},
  {"type": "box", "name": T("Rossiya Hotel", "Rossiya Oteli"), "at": list(ZARYAD), "built": 1964.5, "removed": 2006.2,
-  "rise_s": 8, "size_m": [250, 250, 40], "colors": {"wall": "#e6e6e0", "roof": "#8a9096"}},
+  "rise_s": 8, "size_m": [160, 160, 40], "colors": {"wall": "#e6e6e0", "roof": "#8a9096"}},
  {"type": "skyscraper", "name": T("Vostok Tower", "Vostok Kulesi"), "at": list(VOSTOK), "built": 2005, "rise_s": 12,
   "size_m": [50, 50, 374], "colors": {"wall": "#cfd9df", "roof": "#bfcad1"}},
 ]
