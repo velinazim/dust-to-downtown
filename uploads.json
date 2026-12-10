@@ -1470,20 +1470,6 @@
   "reason": "old music (remusic)"
  },
  {
-  "key": "moscow:long",
-  "slug": "moscow",
-  "kind": "long",
-  "video_id": "iTswH28wITI",
-  "link": "https://youtu.be/iTswH28wITI",
-  "title": "Moscow: 880 Years in 10 Minutes (3D Timelapse)",
-  "publish_at": "2026-12-15T23:30:00Z",
-  "uploaded": "2026-12-09T23:50:40Z",
-  "thumbnail": "ok",
-  "playlist": "added",
-  "replaces": "HSc-qTFVQc8",
-  "music": "piano-2026-11-09"
- },
- {
   "key": "moscow:short:whole:replaced",
   "slug": "moscow",
   "kind": "short",
@@ -1540,5 +1526,34 @@
   "playlist": "added",
   "replaces": "-4W12ESeZF4",
   "music": "piano-2026-11-09"
+ },
+ {
+  "key": "moscow:long:replaced",
+  "slug": "moscow",
+  "kind": "long",
+  "video_id": "iTswH28wITI",
+  "link": "https://youtu.be/iTswH28wITI",
+  "title": "Moscow: 880 Years in 10 Minutes (3D Timelapse)",
+  "publish_at": "2026-12-15T23:30:00Z",
+  "uploaded": "2026-12-09T23:50:40Z",
+  "thumbnail": "ok",
+  "playlist": "added",
+  "replaces": "HSc-qTFVQc8",
+  "music": "piano-2026-11-09",
+  "replaced_by": "Wdp37ZZQWsc",
+  "unscheduled": true
+ },
+ {
+  "key": "moscow:long",
+  "slug": "moscow",
+  "kind": "long",
+  "video_id": "Wdp37ZZQWsc",
+  "link": "https://youtu.be/Wdp37ZZQWsc",
+  "title": "Moscow: 880 Years in 10 Minutes (3D Timelapse)",
+  "publish_at": "2026-12-15T23:30:00Z",
+  "uploaded": "2026-12-10T11:03:36Z",
+  "thumbnail": "ok",
+  "playlist": "added",
+  "replaces": "iTswH28wITI"
  }
 ]
