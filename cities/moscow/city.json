@@ -1101,8 +1101,8 @@
    "to": 1918.9,
    "seconds": 11.6,
    "era": {
-    "en": "Soviet Union",
-    "tr": "Sovyetler Birliği"
+    "en": "War and Revolution",
+    "tr": "Savaş ve Devrim"
    },
    "city_name": {
     "en": "Moscow",
@@ -1137,8 +1137,8 @@
    "to": 1923,
    "seconds": 11.6,
    "era": {
-    "en": "Soviet Union",
-    "tr": "Sovyetler Birliği"
+    "en": "Soviet Russia",
+    "tr": "Sovyet Rusya"
    },
    "city_name": {
     "en": "Moscow",
@@ -1193,7 +1193,7 @@
      55.7535,
      37.62
     ],
-    "dist_km": 1.6
+    "dist_km": 2.0
    }
   },
   {
@@ -1545,7 +1545,7 @@
      55.745,
      37.606
     ],
-    "dist_km": 2.2
+    "dist_km": 3.0
    },
    "chapter": {
     "en": "Moscow Today",
@@ -1581,7 +1581,7 @@
      55.7515,
      37.626
     ],
-    "dist_km": 2.0
+    "dist_km": 6.0
    }
   },
   {
@@ -1613,7 +1613,7 @@
      55.62,
      37.45
     ],
-    "dist_km": 40.0
+    "dist_km": 36.0
    }
   },
   {
@@ -9192,6 +9192,24 @@
    ],
    "kind": "place",
    "from": 1967,
+   "to": 1979,
+   "now": {
+    "en": "Zaryadye Park",
+    "tr": "Zaryadye Parkı"
+   },
+   "lift_m": 50
+  },
+  {
+   "text": {
+    "en": "Rossiya Hotel",
+    "tr": "Rossiya Oteli"
+   },
+   "at": [
+    55.7512,
+    37.6285
+   ],
+   "kind": "place",
+   "from": 2002,
    "to": 2005,
    "now": {
     "en": "Zaryadye Park",

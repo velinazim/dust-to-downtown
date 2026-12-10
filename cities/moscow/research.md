@@ -171,3 +171,12 @@ Positions ≈.
 - MKAD opening 1961 (MW) vs completed 1962 (MKAD) → drawn 1962, no date on screen.
 - Third Ring Road (2004, HM), Lakhta/other Moscow City towers, Palace of Soviets frame (1937–42) not drawn.
 - Moskva river water is from OSM (rivers named Москва / Moskva); the Vodootvodny canal is not drawn.
+
+## Corrections after the final-video QA (10 Dec 2026)
+
+- Era label "Soviet Union" started at 1914. The USSR was only formed on 30 Dec 1922 (treaty signed 29 Dec, approved 30 Dec;
+  https://en.wikipedia.org/wiki/Treaty_on_the_Creation_of_the_Union_of_Soviet_Socialist_Republics). Now: 1914–1918
+  "War and Revolution", 1919–1923 "Soviet Russia" (RSFSR), "Soviet Union" from the 1924 segment.
+- Camera: 2.0 km (2002) followed by 40 km (2012) made the camera curve overshoot to a negative distance, so the finished video
+  showed the city from below the ground at about 8:56–9:03. Distances are now 3 → 6 → 36 km (and 2.0 km for 1924).
+- "Rossiya Hotel" label hidden in 1980–2001, where it sat on top of the population counter.

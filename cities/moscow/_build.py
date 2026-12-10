@@ -86,6 +86,8 @@ def seg(frm, to, sec, era, city, title=None, sub=None, pop=None, cam=None, chapt
 
 RUS = T("Rus'", "Rus"); GP = T("Grand Principality", "Büyük Prenslik"); TS = T("Tsardom", "Çarlık")
 EMP = T("Russian Empire", "Rus İmparatorluğu"); SOV = T("Soviet Union", "Sovyetler Birliği"); TODAY = T("Today", "Bugün")
+# the USSR was only formed on 30 Dec 1922: no "Soviet Union" label before the 1924 segment (QA 10 Dec 2026)
+WAR = T("War and Revolution", "Savaş ve Devrim"); RSF = T("Soviet Russia", "Sovyet Rusya")
 MO = T("Moscow", "Moskova")
 
 # sourced anchors (year, people) — research.md; log-interpolated between them. No figure before 1500.
@@ -233,18 +235,18 @@ S = [
      T("1900: Moscow passes one million people; by 1915 it has nearly two million",
        "1900: Moskova bir milyon nüfusu geçer; 1915'te neredeyse iki milyondur"),
      pop=PI(1900, 1913), cam=(55.7550, 37.6200, 12.0)),
- seg(1914, 1918.9, 11, SOV, MO, T("Capital Again", "Yeniden Başkent"),
+ seg(1914, 1918.9, 11, WAR, MO, T("Capital Again", "Yeniden Başkent"),
      T("1917: the Bolsheviks take power; on 12 March 1918 Moscow becomes the capital again",
        "1917: Bolşevikler iktidarı alır; 12 Mart 1918'de Moskova yeniden başkent olur"),
      pop=PI(1914, 1918.9), cam=(55.7520, 37.6180, 5.0), chapter=T("Soviet Capital", "Sovyet Başkenti")),
- seg(1919, 1923, 11, SOV, MO, T("The Civil War", "İç Savaş"),
+ seg(1919, 1923, 11, RSF, MO, T("The Civil War", "İç Savaş"),
      T("Civil war and hunger: by 1920 the city has shrunk to 1,027,300 people",
        "İç savaş ve açlık: 1920'de şehrin nüfusu 1.027.300'e düşer"),
      pop=PI(1919, 1923), cam=(55.7550, 37.6200, 11.0)),
  seg(1924, 1930, 11, SOV, MO, T("The Mausoleum", "Anıtmezar"),
      T("1924: a wooden tomb for Lenin on Red Square; the stone one is built in 1929–30",
        "1924: Kızıl Meydan'da Lenin için ahşap bir türbe; taştan olanı 1929–30'da yapılır"),
-     pop=PI(1924, 1930), cam=(55.7535, 37.6200, 1.6)),
+     pop=PI(1924, 1930), cam=(55.7535, 37.6200, 2.0)),
  seg(1931, 1933, 11, SOV, MO, T("The Cathedral Is Blown Up", "Katedral Havaya Uçuruluyor"),
      T("5 December 1931: the Cathedral of Christ the Saviour is dynamited",
        "5 Aralık 1931: Kurtarıcı İsa Katedrali dinamitle yıkılır"),
@@ -282,18 +284,19 @@ S = [
      T("1980: Moscow hosts the Summer Olympics, with Luzhniki as the main stadium",
        "1980: Moskova Yaz Olimpiyatları'na ev sahipliği yapar; ana stat Lujniki"),
      pop=PI(1980, 1990), cam=(55.7250, 37.5650, 7.0)),
+ # distances must not jump 2 km -> 40 km: the camera curve then dips below the ground (QA 10 Dec 2026)
  seg(1991, 2001, 11, TODAY, MO, T("The Cathedral Returns", "Katedral Geri Dönüyor"),
      T("1995–2000: the Cathedral of Christ the Saviour is rebuilt where the pool was",
        "1995–2000: Kurtarıcı İsa Katedrali havuzun yerinde yeniden inşa edilir"),
-     pop=PI(1991, 2001), cam=(55.7450, 37.6060, 2.2), chapter=T("Moscow Today", "Bugünün Moskova'sı")),
+     pop=PI(1991, 2001), cam=(55.7450, 37.6060, 3.0), chapter=T("Moscow Today", "Bugünün Moskova'sı")),
  seg(2002, 2011, 11, TODAY, MO, T("Zaryadye", "Zaryadye"),
      T("2006: the Rossiya Hotel is taken down; Zaryadye Park opens on its site in 2017",
        "2006: Rossiya Oteli sökülür; yerinde 2017'de Zaryadye Parkı açılır"),
-     pop=PI(2002, 2011), cam=(55.7515, 37.6260, 2.0)),
+     pop=PI(2002, 2011), cam=(55.7515, 37.6260, 6.0)),
  seg(2012, 2016, 11, TODAY, MO, T("New Moscow", "Yeni Moskova"),
      T("1 July 2012: Moscow grows from 1,070 to about 2,550 km², stretching far to the south-west",
        "1 Temmuz 2012: Moskova 1.070 km²'den yaklaşık 2.550 km²'ye büyür; güneybatıya uzanır"),
-     pop=PI(2012, 2016), cam=(55.6200, 37.4500, 40.0)),
+     pop=PI(2012, 2016), cam=(55.6200, 37.4500, 36.0)),
  seg(2017, 2025, 11, TODAY, MO, T("Moscow City", "Moskova City"),
      T("December 2017: the 374 m Vostok tower is finished in the Moscow City business district",
        "Aralık 2017: Moskova City iş bölgesinde 374 m'lik Vostok kulesi tamamlanır"),
@@ -582,7 +585,8 @@ labels = [
  lab("Babushkin", "Babuşkin", DIST["Babushkin"], 1960),
  lab("Zelenograd", "Zelenograd", DIST["Zelenograd"], 1960),
  lab("Ostankino Tower", "Ostankino Kulesi", OSTANK, 1967, 1979, lift=560),
- lab("Rossiya Hotel", "Rossiya Oteli", ZARYAD, 1967, 2005, now=("Zaryadye Park", "Zaryadye Parkı"), lift=50),
+ lab("Rossiya Hotel", "Rossiya Oteli", ZARYAD, 1967, 1979, now=("Zaryadye Park", "Zaryadye Parkı"), lift=50),
+ lab("Rossiya Hotel", "Rossiya Oteli", ZARYAD, 2002, 2005, now=("Zaryadye Park", "Zaryadye Parkı"), lift=50),  # not in 1980–2001: there it sat on top of the population counter
  lab("Kitay-gorod", "Kitay-gorod", DIST["Kitay-gorod"], 1991),
  lab("Troitsk", "Troitsk", DIST["Troitsk"], 2012.5), lab("Shcherbinka", "Şçerbinka", DIST["Shcherbinka"], 2012.5),
  lab("Moscow City", "Moskova City", DIST["Moscow City"], 2017, lift=400),
