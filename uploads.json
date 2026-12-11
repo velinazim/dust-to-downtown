@@ -1544,7 +1544,7 @@
   "unscheduled": true
  },
  {
-  "key": "moscow:long",
+  "key": "moscow:long:replaced",
   "slug": "moscow",
   "kind": "long",
   "video_id": "Wdp37ZZQWsc",
@@ -1554,6 +1554,23 @@
   "uploaded": "2026-12-10T11:03:36Z",
   "thumbnail": "ok",
   "playlist": "added",
-  "replaces": "iTswH28wITI"
+  "replaces": "iTswH28wITI",
+  "replaced_by": "_SFnpERHghY",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "moscow:long",
+  "slug": "moscow",
+  "kind": "long",
+  "video_id": "_SFnpERHghY",
+  "link": "https://youtu.be/_SFnpERHghY",
+  "title": "Moscow: 880 Years in 10 Minutes (3D Timelapse)",
+  "publish_at": "2026-12-15T23:30:00Z",
+  "uploaded": "2026-12-11T01:47:07Z",
+  "thumbnail": "ok",
+  "playlist": "added",
+  "replaces": "Wdp37ZZQWsc",
+  "music": "piano-2026-11-09"
  }
 ]
