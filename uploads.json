@@ -1584,5 +1584,41 @@
   "uploaded": "2026-12-12T09:06:08Z",
   "thumbnail": "ok",
   "playlist": "added"
+ },
+ {
+  "key": "san-francisco:short:whole",
+  "slug": "san-francisco",
+  "kind": "short",
+  "video_id": "CITZwkTtWDY",
+  "link": "https://youtube.com/shorts/CITZwkTtWDY",
+  "title": "San Francisco: 250 Years in 50 Seconds #shorts",
+  "publish_at": "2026-12-24T23:30:00Z",
+  "uploaded": "2026-12-12T09:23:16Z",
+  "thumbnail": "none",
+  "playlist": "added"
+ },
+ {
+  "key": "san-francisco:short:quake-1906",
+  "slug": "san-francisco",
+  "kind": "short",
+  "video_id": "py-S3NlJJ44",
+  "link": "https://youtube.com/shorts/py-S3NlJJ44",
+  "title": "The 1906 San Francisco Earthquake — in 50 Seconds #shorts",
+  "publish_at": "2026-12-26T23:30:00Z",
+  "uploaded": "2026-12-12T09:23:21Z",
+  "thumbnail": "none",
+  "playlist": "added"
+ },
+ {
+  "key": "san-francisco:short:gold-rush",
+  "slug": "san-francisco",
+  "kind": "short",
+  "video_id": "TdAuF4mT0GQ",
+  "link": "https://youtube.com/shorts/TdAuF4mT0GQ",
+  "title": "How the Gold Rush Built San Francisco: 1846–1860 in 50 Seconds #shorts",
+  "publish_at": "2026-12-27T23:30:00Z",
+  "uploaded": "2026-12-12T09:23:23Z",
+  "thumbnail": "none",
+  "playlist": "added"
  }
 ]
