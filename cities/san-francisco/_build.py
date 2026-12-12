@@ -312,13 +312,15 @@ districts = [
    holes=[L(DAVIDSON), L(MCLAREN), L(TWINPEAKS)]),
  D("Rebuilt after 1906 (≈)", "stone", FIRE1906, 1906.7, 1915, 0.8, 60, (37.7900, -122.4050), grid_deg=0,
    holes=[L(oval(PLAZA, 45, 45, n=8)), L(oval(CITYHALL, 170, 120, n=8))]),
+ D("1915 fairgrounds (≈)", "stone", MARINA_P, 1914.2, 1914.95, 0.55, 80, MARINA, grid_deg=0,
+   holes=[L(oval(PFA, 180, 140, n=10))], fade=[1915.95, 1916.6, 0.0]),
  D("Marina (≈)", "suburb", MARINA_P, 1916, 1928, 0.7, 70, MARINA, grid_deg=0, holes=[L(oval(PFA, 180, 140, n=10))]),
  D("Sunset (Outside Lands, ≈)", "suburb", SUNSET_P, 1915, 1955, 0.7, 90, (37.7600, -122.4650), grid_deg=0,
    holes=[L(MERCED)]),
  D("East Bay (≈, outside the city)", "suburb", EASTBAY, 1860, 1960, 0.55, 140, (37.8050, -122.2700)),
  D("Peninsula south of the city (≈, outside the city)", "suburb", PENINSULA, 1910, 1965, 0.55, 130, (37.7000, -122.4600),
    holes=[L(SANBRUNO)]),
- D("Downtown towers (≈)", "highrise", DT_TOWERS, 1960, 2018, 0.4, 90, (37.7920, -122.3990),
+ D("Downtown towers (≈)", "highrise", DT_TOWERS, 1960, 2018, 0.22, 90, (37.7920, -122.3990),
    holes=[L(oval(PLAZA, 45, 45, n=8))]),
  D("Mission Bay rebuilt (≈)", "modern", MB_MODERN, 1998, 2020, 0.5, 90, MISSIONBAY),
 ]
@@ -349,13 +351,13 @@ landmarks = [
  {"type": "spire_tower", "name": T("Transamerica Pyramid", "Transamerica Piramidi"), "at": list(TRANSAM), "built": 1971.5,
   "rise_s": 8, "size_m": [45, 45, 260], "scale": 1.2, "colors": {"wall": "#eef0f0"}},
  {"type": "skyscraper", "name": T("Salesforce Tower", "Salesforce Kulesi"), "at": list(SALESFORCE), "built": 2017.5,
-  "rise_s": 8, "size_m": [50, 50, 326], "colors": {"wall": "#b9c3c9"}},
+  "rise_s": 8, "size_m": [50, 50, 326], "scale": 1.3, "colors": {"wall": "#b9c3c9"}},
 ]
 
 bridges = [
- {"name": "Bay Bridge, west span (≈ ends)", "path": L([(37.7880, -122.3876), (37.8090, -122.3655)]), "built": 1936.86,
+ {"name": "Bay Bridge, west span (≈ ends)", "path": L([(37.7880, -122.3876), (37.8080, -122.3675)]), "built": 1936.86,
   "style": "modern", "width_m": 30},
- {"name": "Bay Bridge, east span (≈ ends)", "path": L([(37.8119, -122.3613), (37.8220, -122.3200)]), "built": 1936.86,
+ {"name": "Bay Bridge, east span (≈ ends)", "path": L([(37.8134, -122.3600), (37.8220, -122.3200)]), "built": 1936.86,
   "style": "modern", "width_m": 30},
  {"name": "Golden Gate Bridge (≈ ends)", "path": L([(37.8090, -122.4770), (37.8300, -122.4795)]), "built": 1937.4,
   "style": "modern", "width_m": 30},
