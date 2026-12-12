@@ -1572,5 +1572,17 @@
   "playlist": "added",
   "replaces": "Wdp37ZZQWsc",
   "music": "piano-2026-11-09"
+ },
+ {
+  "key": "san-francisco:long",
+  "slug": "san-francisco",
+  "kind": "long",
+  "video_id": "B8FG5VJUi3s",
+  "link": "https://youtu.be/B8FG5VJUi3s",
+  "title": "San Francisco: 250 Years in 9 Minutes (3D Timelapse)",
+  "publish_at": "2026-12-18T23:30:00Z",
+  "uploaded": "2026-12-12T09:06:08Z",
+  "thumbnail": "ok",
+  "playlist": "added"
  }
 ]
