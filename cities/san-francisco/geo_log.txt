@@ -1,0 +1,12 @@
+  rivers: overpass-api.de -> 502
+  rivers: overpass.kumi.systems -> Expecting value: line 1 column 1 (char 0)
+  rivers: overpass.private.coffee -> Expecting value: line 1 column 1 (char 0)
+osm rivers: kept 14, skipped 0 -> 14 outer / 1 inner rings
+osm lakes: 17 lakes >= 0.02 km2, 1 islands in them
+grid 389x344 @ 100 m
+elevation: zoom 11, tiles 3x3
+grid 500x518 @ 30 m
+elevation: zoom 13, tiles 5x5
+core layer 500 x 518
+wrote geo.json 389 x 344
+maps written to cities/san-francisco/preview
