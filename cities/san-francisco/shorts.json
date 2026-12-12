@@ -1,0 +1,37 @@
+{
+ "shorts": [
+  {
+   "id": "whole",
+   "from_year": 1769, "to_year": 2026, "seconds": 50,
+   "hook": {"line1": {"en": "San Francisco", "tr": "San Francisco"}, "line2": {"en": "250 years in 50 seconds", "tr": "50 saniyede 250 yıl"}},
+   "end": {"line2": {"en": "San Francisco: 250 Years in 9 Minutes", "tr": "San Francisco: 9 Dakikada 250 Yıl"}},
+   "title": {"en": "San Francisco: 250 Years in 50 Seconds #shorts", "tr": "San Francisco: 50 Saniyede 250 Yıl #shorts"},
+   "description": {"en": "From the Presidio and Mission Dolores of 1776 to about 845,700 people today — the year and the population stay on screen the whole way.",
+                   "tr": "1776'daki Presidio ve Dolores Misyonu'ndan bugün yaklaşık 845.700 kişiye — yıl ve nüfus baştan sona ekranda."},
+   "tags": ["san francisco history", "history of san francisco", "3d timelapse", "city evolution", "how san francisco grew", "shorts"],
+   "hashtags": ["#SanFrancisco", "#History", "#Timelapse", "#Shorts"]
+  },
+  {
+   "id": "quake-1906",
+   "from_year": 1898, "to_year": 1933, "seconds": 48,
+   "hook": {"line1": {"en": "SF burns", "tr": "SF yanıyor"}, "line2": {"en": "1906 — and after", "tr": "1906 — ve sonrası"}},
+   "end": {"line2": {"en": "San Francisco: 250 Years in 9 Minutes", "tr": "San Francisco: 9 Dakikada 250 Yıl"}},
+   "title": {"en": "The 1906 San Francisco Earthquake — in 50 Seconds #shorts", "tr": "1906 San Francisco Depremi — 50 Saniyede #shorts"},
+   "description": {"en": "On 18 April 1906 an earthquake and three days of fire destroyed about 80% of San Francisco: more than 3,000 people died, 225,000 were left homeless and some 28,000 buildings were lost. The city rebuilt: a new City Hall with a 306-foot dome (1912–1915) and the 1915 world's fair, which drew over 18 million visitors.",
+                   "tr": "18 Nisan 1906'da bir deprem ve üç gün süren yangın San Francisco'nun yaklaşık %80'ini yok etti: 3.000'den fazla kişi öldü, 225.000 kişi evsiz kaldı ve yaklaşık 28.000 bina yok oldu. Şehir yeniden kuruldu: 93 metrelik kubbesiyle yeni Belediye Sarayı (1912–1915) ve 18 milyondan fazla ziyaretçi çeken 1915 dünya fuarı."},
+   "tags": ["1906 earthquake", "san francisco earthquake", "san francisco history", "1906 fire", "3d timelapse", "shorts"],
+   "hashtags": ["#SanFrancisco", "#History", "#Shorts"]
+  },
+  {
+   "id": "gold-rush",
+   "from_year": 1835, "to_year": 1870, "seconds": 48,
+   "hook": {"line1": {"en": "Gold!", "tr": "Altın!"}, "line2": {"en": "1,000 to 25,000 in 2 years", "tr": "2 yılda 1.000'den 25.000'e"}},
+   "end": {"line2": {"en": "San Francisco: 250 Years in 9 Minutes", "tr": "San Francisco: 9 Dakikada 250 Yıl"}},
+   "title": {"en": "How the Gold Rush Built San Francisco: 1846–1860 in 50 Seconds #shorts", "tr": "Altına Hücum San Francisco'yu Nasıl Kurdu: 50 Saniyede 1846–1860 #shorts"},
+   "description": {"en": "9 July 1846: the US flag goes up over the plaza of Yerba Buena. 30 January 1847: the village becomes San Francisco. January 1848 to December 1849: gold brings the population from 1,000 to 25,000. By 1851 over 800 ships fill the cove; the Great Fire of 3–4 May 1851 burns the waterfront, and by 1860 the cove is filled in, with ships buried beneath today's Financial District.",
+                   "tr": "9 Temmuz 1846: Yerba Buena meydanına ABD bayrağı çekilir. 30 Ocak 1847: köy San Francisco olur. Ocak 1848 – Aralık 1849: altın nüfusu 1.000'den 25.000'e çıkarır. 1851'de koyda 800'den fazla gemi vardır; 3–4 Mayıs 1851 Büyük Yangını kıyıyı yakar ve 1860'a kadar koy doldurulur; gemiler bugünkü Finans Bölgesi'nin altında kalır."},
+   "tags": ["gold rush", "san francisco gold rush", "san francisco history", "yerba buena", "buried ships", "3d timelapse", "shorts"],
+   "hashtags": ["#SanFrancisco", "#GoldRush", "#History", "#Shorts"]
+  }
+ ]
+}

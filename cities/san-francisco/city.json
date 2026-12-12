@@ -1,0 +1,4737 @@
+{
+ "slug": "san-francisco",
+ "seed": 1776,
+ "long_ok": true,
+ "name": {
+  "en": "San Francisco",
+  "tr": "San Francisco"
+ },
+ "intro": {
+  "en": "250 Years in 9 Minutes",
+  "tr": "9 Dakikada 250 Yıl"
+ },
+ "intro_seconds": 3,
+ "cold_open": {
+  "seconds": 7,
+  "hold": 4.5,
+  "kicker": {
+   "en": "250 years · from a presidio to a world city",
+   "tr": "250 yıl · bir garnizondan dünya şehrine"
+  },
+  "camera": {
+   "center": [
+    37.785,
+    -122.415
+   ],
+   "dist_km": 9.0
+  }
+ },
+ "people_notes": true,
+ "closing_question": {
+  "en": "When did your family's story in San Francisco begin?",
+  "tr": "Ailenizin San Francisco hikâyesi hangi yıl başladı?"
+ },
+ "music": {
+  "style": "eras"
+ },
+ "geo": {
+  "bbox": [
+   37.62,
+   -122.62,
+   37.93,
+   -122.18
+  ],
+  "cell_m": 100,
+  "core_bbox": [
+   37.7,
+   -122.52,
+   37.84,
+   -122.35
+  ],
+  "core_cell_m": 30,
+  "lakes_from": 1870
+ },
+ "view": {
+  "azimuth_deg": 0,
+  "pitch_deg": 46,
+  "fov": 34
+ },
+ "render": {
+  "vertical_exaggeration": 1.6
+ },
+ "segments": [
+  {
+   "from": 1760,
+   "to": 1768.9,
+   "seconds": 12,
+   "era": {
+    "en": "Yelamu Land",
+    "tr": "Yelamu Toprakları"
+   },
+   "city_name": {
+    "en": "Yelamu",
+    "tr": "Yelamu"
+   },
+   "title": {
+    "en": "Land of the Yelamu",
+    "tr": "Yelamuların Toprağı"
+   },
+   "sub": {
+    "en": "160 to 300 Yelamu Ohlone people live here in small villages by the bay and the creeks",
+    "tr": "160 ila 300 Yelamu Ohlone, koy ve dere kıyısındaki küçük köylerde yaşar"
+   },
+   "population": 230,
+   "camera": {
+    "center": [
+     37.76,
+     -122.43
+    ],
+    "dist_km": 15.0
+   },
+   "chapter": {
+    "en": "The Yelamu",
+    "tr": "Yelamular"
+   }
+  },
+  {
+   "from": 1769,
+   "to": 1776.4,
+   "seconds": 12,
+   "era": {
+    "en": "Yelamu Land",
+    "tr": "Yelamu Toprakları"
+   },
+   "city_name": {
+    "en": "Yelamu",
+    "tr": "Yelamu"
+   },
+   "title": {
+    "en": "The Bay Is Sighted",
+    "tr": "Koy Görülüyor"
+   },
+   "sub": {
+    "en": "2 November 1769: Portolá's Spanish expedition is the first recorded European group to see it",
+    "tr": "2 Kasım 1769: Portolá'nın İspanyol seferi koyu gören ilk kayıtlı Avrupalı grup olur"
+   },
+   "population": 230,
+   "camera": {
+    "center": [
+     37.78,
+     -122.44
+    ],
+    "dist_km": 13.0
+   }
+  },
+  {
+   "from": 1776.45,
+   "to": 1776.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Spanish California",
+    "tr": "İspanyol Kaliforniyası"
+   },
+   "city_name": {
+    "en": "San Francisco de Asís",
+    "tr": "San Francisco de Asís"
+   },
+   "title": {
+    "en": "The Presidio",
+    "tr": "Presidio"
+   },
+   "sub": {
+    "en": "June 1776: Anza's 193 colonists and soldiers arrive; the Presidio is founded on 17 September",
+    "tr": "Haziran 1776: Anza'nın 193 yerleşimci ve askeri gelir; Presidio 17 Eylül'de kurulur"
+   },
+   "population": 300,
+   "camera": {
+    "center": [
+     37.796,
+     -122.46
+    ],
+    "dist_km": 4.0
+   },
+   "chapter": {
+    "en": "Spanish San Francisco",
+    "tr": "İspanyol San Francisco"
+   }
+  },
+  {
+   "from": 1777,
+   "to": 1790.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Spanish California",
+    "tr": "İspanyol Kaliforniyası"
+   },
+   "city_name": {
+    "en": "San Francisco de Asís",
+    "tr": "San Francisco de Asís"
+   },
+   "title": {
+    "en": "Mission Dolores",
+    "tr": "Dolores Misyonu"
+   },
+   "sub": {
+    "en": "1776: friars found a mission by a lagoon Anza had named for Our Lady of Sorrows, Dolores",
+    "tr": "1776: rahipler, Anza'nın Acılar Meryemi (Dolores) adını verdiği gölün yanında bir misyon kurar"
+   },
+   "population": 300,
+   "camera": {
+    "center": [
+     37.766,
+     -122.425
+    ],
+    "dist_km": 3.6
+   }
+  },
+  {
+   "from": 1791,
+   "to": 1793.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Spanish California",
+    "tr": "İspanyol Kaliforniyası"
+   },
+   "city_name": {
+    "en": "San Francisco de Asís",
+    "tr": "San Francisco de Asís"
+   },
+   "title": {
+    "en": "The Adobe Church",
+    "tr": "Kerpiç Kilise"
+   },
+   "sub": {
+    "en": "1791: the mission's adobe church is finished, today the oldest intact building in the city",
+    "tr": "1791: misyonun kerpiç kilisesi tamamlanır; bugün şehrin ayakta kalan en eski yapısı"
+   },
+   "population": 300,
+   "camera": {
+    "center": [
+     37.7645,
+     -122.427
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1794,
+   "to": 1820.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Spanish California",
+    "tr": "İspanyol Kaliforniyası"
+   },
+   "city_name": {
+    "en": "San Francisco de Asís",
+    "tr": "San Francisco de Asís"
+   },
+   "title": {
+    "en": "Guns at the Golden Gate",
+    "tr": "Golden Gate'te Toplar"
+   },
+   "sub": {
+    "en": "1794: Spain builds the Castillo de San Joaquín; six of its guns are still at the Presidio today",
+    "tr": "1794: İspanya Castillo de San Joaquín'i kurar; altı topu bugün hâlâ Presidio'da"
+   },
+   "population": 300,
+   "camera": {
+    "center": [
+     37.804,
+     -122.47
+    ],
+    "dist_km": 3.8
+   }
+  },
+  {
+   "from": 1821,
+   "to": 1832.9,
+   "seconds": 7,
+   "era": {
+    "en": "Mexican California",
+    "tr": "Meksika Kaliforniyası"
+   },
+   "city_name": {
+    "en": "San Francisco de Asís",
+    "tr": "San Francisco de Asís"
+   },
+   "population": 300,
+   "camera": {
+    "center": [
+     37.785,
+     -122.445
+    ],
+    "dist_km": 9.0
+   }
+  },
+  {
+   "from": 1833,
+   "to": 1834.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Mexican California",
+    "tr": "Meksika Kaliforniyası"
+   },
+   "city_name": {
+    "en": "San Francisco de Asís",
+    "tr": "San Francisco de Asís"
+   },
+   "title": {
+    "en": "The Mission Closes",
+    "tr": "Misyon Kapanıyor"
+   },
+   "sub": {
+    "en": "1833: secularization begins closing Mission Dolores, and its lands open to settlers",
+    "tr": "1833: laikleştirme Dolores Misyonu'nu kapatmaya başlar; toprakları yerleşimcilere açılır"
+   },
+   "population": [
+    300,
+    320
+   ],
+   "camera": {
+    "center": [
+     37.768,
+     -122.423
+    ],
+    "dist_km": 4.0
+   },
+   "chapter": {
+    "en": "Mexican Yerba Buena",
+    "tr": "Meksikalı Yerba Buena"
+   }
+  },
+  {
+   "from": 1835,
+   "to": 1838.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Mexican California",
+    "tr": "Meksika Kaliforniyası"
+   },
+   "city_name": {
+    "en": "Yerba Buena",
+    "tr": "Yerba Buena"
+   },
+   "title": {
+    "en": "Yerba Buena",
+    "tr": "Yerba Buena"
+   },
+   "sub": {
+    "en": "1835: William Richardson builds a homestead by the cove, and a plaza is set aside",
+    "tr": "1835: William Richardson koyun kıyısına bir çiftlik evi kurar ve bir meydan ayrılır"
+   },
+   "population": [
+    330,
+    460
+   ],
+   "camera": {
+    "center": [
+     37.795,
+     -122.404
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1839,
+   "to": 1845.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Mexican California",
+    "tr": "Meksika Kaliforniyası"
+   },
+   "city_name": {
+    "en": "Yerba Buena",
+    "tr": "Yerba Buena"
+   },
+   "title": {
+    "en": "A Street Grid",
+    "tr": "Bir Sokak Izgarası"
+   },
+   "sub": {
+    "en": "1839: Jean Vioget's survey lays out a grid of streets around the plaza above the cove",
+    "tr": "1839: Jean Vioget'nin ölçümü, koya bakan meydanın çevresine bir sokak ızgarası çizer"
+   },
+   "population": [
+    460,
+    830
+   ],
+   "camera": {
+    "center": [
+     37.7945,
+     -122.405
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1846,
+   "to": 1846.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Mexican California",
+    "tr": "Meksika Kaliforniyası"
+   },
+   "city_name": {
+    "en": "Yerba Buena",
+    "tr": "Yerba Buena"
+   },
+   "title": {
+    "en": "The Flag on the Plaza",
+    "tr": "Meydandaki Bayrak"
+   },
+   "sub": {
+    "en": "9 July 1846: Captain Montgomery of the USS Portsmouth raises the US flag on the plaza",
+    "tr": "9 Temmuz 1846: USS Portsmouth'un kaptanı Montgomery meydana ABD bayrağını çeker"
+   },
+   "population": [
+    840,
+    910
+   ],
+   "camera": {
+    "center": [
+     37.7948,
+     -122.405
+    ],
+    "dist_km": 2.2
+   },
+   "chapter": {
+    "en": "Gold Rush City",
+    "tr": "Altına Hücum Şehri"
+   }
+  },
+  {
+   "from": 1847,
+   "to": 1847.95,
+   "seconds": 13.5,
+   "era": {
+    "en": "Gold Rush",
+    "tr": "Altına Hücum"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "A New Name",
+    "tr": "Yeni Bir İsim"
+   },
+   "sub": {
+    "en": "30 January 1847: Yerba Buena takes the name of the bay and becomes San Francisco",
+    "tr": "30 Ocak 1847: Yerba Buena koyun adını alır ve San Francisco olur"
+   },
+   "population": [
+    920,
+    1000
+   ],
+   "camera": {
+    "center": [
+     37.7945,
+     -122.404
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": 1848,
+   "to": 1849.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Gold Rush",
+    "tr": "Altına Hücum"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "Gold!",
+    "tr": "Altın!"
+   },
+   "sub": {
+    "en": "January 1848 to December 1849: gold brings the population from 1,000 to 25,000",
+    "tr": "Ocak 1848 – Aralık 1849: altın nüfusu 1.000'den 25.000'e çıkarır"
+   },
+   "population": [
+    1000,
+    25000
+   ],
+   "camera": {
+    "center": [
+     37.793,
+     -122.402
+    ],
+    "dist_km": 3.6
+   }
+  },
+  {
+   "from": 1850,
+   "to": 1850.95,
+   "seconds": 13.5,
+   "era": {
+    "en": "Gold Rush",
+    "tr": "Altına Hücum"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "A Cove Full of Ships",
+    "tr": "Gemilerle Dolu Koy"
+   },
+   "sub": {
+    "en": "15 April 1850: San Francisco becomes a city; crews desert hundreds of ships in the cove",
+    "tr": "15 Nisan 1850: San Francisco şehir olur; mürettebat koydaki yüzlerce gemiyi terk eder"
+   },
+   "population": [
+    34000,
+    35700
+   ],
+   "camera": {
+    "center": [
+     37.793,
+     -122.399
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1851,
+   "to": 1851.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Gold Rush",
+    "tr": "Altına Hücum"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "The Great Fire of 1851",
+    "tr": "1851 Büyük Yangını"
+   },
+   "sub": {
+    "en": "3–4 May 1851: the Great Fire burns much of the waterfront",
+    "tr": "3–4 Mayıs 1851: Büyük Yangın liman kıyısının büyük kısmını yakar"
+   },
+   "population": [
+    35800,
+    37500
+   ],
+   "camera": {
+    "center": [
+     37.794,
+     -122.401
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": 1852,
+   "to": 1859.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Gold Rush",
+    "tr": "Altına Hücum"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "Filling the Cove",
+    "tr": "Koy Dolduruluyor"
+   },
+   "sub": {
+    "en": "By 1860 Yerba Buena Cove is filled in, with ships buried under it; downtown rises on top",
+    "tr": "1860'a kadar Yerba Buena Koyu doldurulur, gemiler altında kalır; şehir merkezi üstünde yükselir"
+   },
+   "population": [
+    37700,
+    56500
+   ],
+   "camera": {
+    "center": [
+     37.792,
+     -122.399
+    ],
+    "dist_km": 3.2
+   }
+  },
+  {
+   "from": 1860,
+   "to": 1866.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Victorian City",
+    "tr": "Viktorya Dönemi Şehri"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "The Silver Boom",
+    "tr": "Gümüş Patlaması"
+   },
+   "sub": {
+    "en": "After the 1859 Comstock silver strike, the city grows to 149,473 people by 1870",
+    "tr": "1859 Comstock gümüş keşfinden sonra şehir 1870'e kadar 149.473 kişiye ulaşır"
+   },
+   "population": [
+    56800,
+    111000
+   ],
+   "camera": {
+    "center": [
+     37.788,
+     -122.41
+    ],
+    "dist_km": 6.0
+   },
+   "chapter": {
+    "en": "The Victorian City",
+    "tr": "Viktorya Dönemi Şehri"
+   }
+  },
+  {
+   "from": 1867,
+   "to": 1869.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Victorian City",
+    "tr": "Viktorya Dönemi Şehri"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "Closing Mission Bay",
+    "tr": "Mission Koyu Kapanıyor"
+   },
+   "sub": {
+    "en": "By 1867 a causeway encloses two-thirds of Mission Bay; filling it takes decades",
+    "tr": "1867'ye kadar bir set Mission Koyu'nun üçte ikisini kapatır; doldurulması onlarca yıl sürer"
+   },
+   "population": [
+    112000,
+    148000
+   ],
+   "camera": {
+    "center": [
+     37.775,
+     -122.395
+    ],
+    "dist_km": 4.2
+   }
+  },
+  {
+   "from": 1870,
+   "to": 1872.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Victorian City",
+    "tr": "Viktorya Dönemi Şehri"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "Golden Gate Park",
+    "tr": "Golden Gate Parkı"
+   },
+   "sub": {
+    "en": "4 April 1870: the state backs a park of 1,017 acres on the sand dunes of the Outside Lands",
+    "tr": "4 Nisan 1870: eyalet, Dış Topraklar'ın kum tepelerinde 1.017 akrelik bir parkı onaylar"
+   },
+   "population": [
+    149000,
+    170000
+   ],
+   "camera": {
+    "center": [
+     37.77,
+     -122.47
+    ],
+    "dist_km": 8.0
+   }
+  },
+  {
+   "from": 1873,
+   "to": 1879.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Victorian City",
+    "tr": "Viktorya Dönemi Şehri"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "The First Cable Car",
+    "tr": "İlk Kablolu Tramvay"
+   },
+   "sub": {
+    "en": "2 August 1873: Andrew Hallidie's cable car makes its first run up Clay Street",
+    "tr": "2 Ağustos 1873: Andrew Hallidie'nin kablolu tramvayı Clay Sokağı'nda ilk seferini yapar"
+   },
+   "population": [
+    171000,
+    233000
+   ],
+   "camera": {
+    "center": [
+     37.794,
+     -122.41
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1880,
+   "to": 1897.9,
+   "seconds": 9,
+   "era": {
+    "en": "Victorian City",
+    "tr": "Viktorya Dönemi Şehri"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "population": [
+    234000,
+    333000
+   ],
+   "camera": {
+    "center": [
+     37.775,
+     -122.43
+    ],
+    "dist_km": 9.0
+   }
+  },
+  {
+   "from": 1898,
+   "to": 1905.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Victorian City",
+    "tr": "Viktorya Dönemi Şehri"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "The Ferry Building",
+    "tr": "Ferry Building"
+   },
+   "sub": {
+    "en": "13 July 1898: the Ferry Building opens on the waterfront, its clock tower 245 feet tall",
+    "tr": "13 Temmuz 1898: Ferry Building rıhtımda açılır; saat kulesi 75 metre yüksekliğinde"
+   },
+   "population": [
+    334000,
+    399000
+   ],
+   "camera": {
+    "center": [
+     37.7945,
+     -122.396
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1906,
+   "to": 1906.6,
+   "seconds": 14,
+   "era": {
+    "en": "Earthquake and Rebirth",
+    "tr": "Deprem ve Yeniden Doğuş"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "The Earthquake of 1906",
+    "tr": "1906 Depremi"
+   },
+   "sub": {
+    "en": "18 April 1906: an earthquake and three days of fire destroy about 80% of the city",
+    "tr": "18 Nisan 1906: bir deprem ve üç gün süren yangın şehrin yaklaşık %80'ini yok eder"
+   },
+   "population": 400000,
+   "camera": {
+    "center": [
+     37.785,
+     -122.41
+    ],
+    "dist_km": 7.0
+   },
+   "chapter": {
+    "en": "1906 and After",
+    "tr": "1906 ve Sonrası"
+   }
+  },
+  {
+   "from": 1906.65,
+   "to": 1911.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Earthquake and Rebirth",
+    "tr": "Deprem ve Yeniden Doğuş"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "From the Ashes",
+    "tr": "Küllerinden"
+   },
+   "sub": {
+    "en": "More than 3,000 people died and 225,000 were left homeless; 28,000 buildings were lost",
+    "tr": "3.000'den fazla kişi öldü, 225.000 kişi evsiz kaldı; 28.000 bina yok oldu"
+   },
+   "population": [
+    403000,
+    433000
+   ],
+   "camera": {
+    "center": [
+     37.786,
+     -122.412
+    ],
+    "dist_km": 6.5
+   }
+  },
+  {
+   "from": 1912,
+   "to": 1914.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Earthquake and Rebirth",
+    "tr": "Deprem ve Yeniden Doğuş"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "A New City Hall",
+    "tr": "Yeni Belediye Sarayı"
+   },
+   "sub": {
+    "en": "1912–1915: a City Hall with a 306-foot dome replaces the one lost in 1906",
+    "tr": "1912–1915: 93 metrelik kubbeli Belediye Sarayı, 1906'da yıkılanın yerini alır"
+   },
+   "population": [
+    433000,
+    459000
+   ],
+   "camera": {
+    "center": [
+     37.7795,
+     -122.419
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": 1915,
+   "to": 1915.95,
+   "seconds": 13.5,
+   "era": {
+    "en": "Earthquake and Rebirth",
+    "tr": "Deprem ve Yeniden Doğuş"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "The World's Fair of 1915",
+    "tr": "1915 Dünya Fuarı"
+   },
+   "sub": {
+    "en": "February–December 1915: the fair on filled bay marshland draws over 18 million visitors",
+    "tr": "Şubat–Aralık 1915: doldurulmuş bataklık üzerindeki fuar 18 milyondan fazla ziyaretçi çeker"
+   },
+   "population": [
+    460000,
+    468000
+   ],
+   "camera": {
+    "center": [
+     37.803,
+     -122.445
+    ],
+    "dist_km": 3.8
+   }
+  },
+  {
+   "from": 1916,
+   "to": 1932.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "The Marina",
+    "tr": "Marina"
+   },
+   "sub": {
+    "en": "By the 1920s houses replace the fairgrounds; only the Palace of Fine Arts remains",
+    "tr": "1920'lerde fuar alanının yerini evler alır; geriye yalnız Güzel Sanatlar Sarayı kalır"
+   },
+   "population": [
+    469000,
+    634000
+   ],
+   "camera": {
+    "center": [
+     37.802,
+     -122.44
+    ],
+    "dist_km": 3.6
+   }
+  },
+  {
+   "from": 1933,
+   "to": 1933.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "Coit Tower",
+    "tr": "Coit Kulesi"
+   },
+   "sub": {
+    "en": "8 October 1933: the 210-foot Coit Tower is dedicated on top of Telegraph Hill",
+    "tr": "8 Ekim 1933: 64 metrelik Coit Kulesi Telegraph Tepesi'nin üstünde açılır"
+   },
+   "population": [
+    634000,
+    634000
+   ],
+   "camera": {
+    "center": [
+     37.802,
+     -122.406
+    ],
+    "dist_km": 2.4
+   },
+   "chapter": {
+    "en": "The Bridges",
+    "tr": "Köprüler"
+   }
+  },
+  {
+   "from": 1934,
+   "to": 1936.85,
+   "seconds": 13.5,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "Alcatraz",
+    "tr": "Alcatraz"
+   },
+   "sub": {
+    "en": "1934: Alcatraz becomes a federal prison, and holds prisoners until 1963",
+    "tr": "1934: Alcatraz federal hapishane olur ve 1963'e kadar mahkûm tutar"
+   },
+   "population": [
+    634000,
+    634000
+   ],
+   "camera": {
+    "center": [
+     37.815,
+     -122.42
+    ],
+    "dist_km": 4.5
+   }
+  },
+  {
+   "from": 1936.86,
+   "to": 1937.39,
+   "seconds": 13.5,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "The Bay Bridge",
+    "tr": "Bay Köprüsü"
+   },
+   "sub": {
+    "en": "12 November 1936: the 8-mile Bay Bridge to Oakland opens",
+    "tr": "12 Kasım 1936: Oakland'a uzanan 13 kilometrelik Bay Köprüsü açılır"
+   },
+   "population": [
+    634000,
+    634000
+   ],
+   "camera": {
+    "center": [
+     37.8,
+     -122.36
+    ],
+    "dist_km": 9.0
+   }
+  },
+  {
+   "from": 1937.4,
+   "to": 1944.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "The Golden Gate Bridge",
+    "tr": "Golden Gate Köprüsü"
+   },
+   "sub": {
+    "en": "27 May 1937: the Golden Gate Bridge opens; its 4,200-foot span is the longest of its kind",
+    "tr": "27 Mayıs 1937: Golden Gate Köprüsü açılır; 1.280 m'lik açıklığı türünün en uzunu"
+   },
+   "population": [
+    634000,
+    700000
+   ],
+   "camera": {
+    "center": [
+     37.815,
+     -122.47
+    ],
+    "dist_km": 5.0
+   }
+  },
+  {
+   "from": 1945,
+   "to": 1958.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "The United Nations",
+    "tr": "Birleşmiş Milletler"
+   },
+   "sub": {
+    "en": "26 June 1945: the United Nations Charter is signed in San Francisco",
+    "tr": "26 Haziran 1945: Birleşmiş Milletler Şartı San Francisco'da imzalanır"
+   },
+   "population": [
+    701000,
+    744000
+   ],
+   "camera": {
+    "center": [
+     37.779,
+     -122.42
+    ],
+    "dist_km": 4.0
+   },
+   "chapter": {
+    "en": "Postwar City",
+    "tr": "Savaş Sonrası Şehir"
+   }
+  },
+  {
+   "from": 1959,
+   "to": 1971.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "The Waterfront Freeway",
+    "tr": "Kıyı Otoyolu"
+   },
+   "sub": {
+    "en": "5 February 1959: a double-deck freeway opens along the Embarcadero, past the Ferry Building",
+    "tr": "5 Şubat 1959: Embarcadero boyunca, Ferry Building'in önünden geçen iki katlı otoyol açılır"
+   },
+   "population": [
+    744000,
+    709000
+   ],
+   "camera": {
+    "center": [
+     37.796,
+     -122.396
+    ],
+    "dist_km": 3.2
+   }
+  },
+  {
+   "from": 1972,
+   "to": 1988.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "The Pyramid",
+    "tr": "Piramit"
+   },
+   "sub": {
+    "en": "1972: the 260 m Transamerica Pyramid rises where the Montgomery Block stood until 1959",
+    "tr": "1972: 260 m'lik Transamerica Piramidi, 1959'a kadar Montgomery Bloğu'nun durduğu yerde yükselir"
+   },
+   "population": [
+    708000,
+    719000
+   ],
+   "camera": {
+    "center": [
+     37.795,
+     -122.402
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1989,
+   "to": 1990.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "Loma Prieta",
+    "tr": "Loma Prieta"
+   },
+   "sub": {
+    "en": "17 October 1989: a magnitude 6.9 earthquake shakes the Marina and damages the freeway",
+    "tr": "17 Ekim 1989: 6,9 büyüklüğündeki deprem Marina'yı sarsar ve otoyola zarar verir"
+   },
+   "population": [
+    719000,
+    729000
+   ],
+   "camera": {
+    "center": [
+     37.8,
+     -122.42
+    ],
+    "dist_km": 6.0
+   },
+   "chapter": {
+    "en": "San Francisco Today",
+    "tr": "Bugünün San Francisco'su"
+   }
+  },
+  {
+   "from": 1991,
+   "to": 2016.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "The Freeway Comes Down",
+    "tr": "Otoyol Yıkılıyor"
+   },
+   "sub": {
+    "en": "1991: the waterfront freeway is torn down; a palm-lined boulevard takes its place",
+    "tr": "1991: kıyı otoyolu yıkılır; yerini palmiyelerle çevrili bir bulvar alır"
+   },
+   "population": [
+    729000,
+    852000
+   ],
+   "camera": {
+    "center": [
+     37.796,
+     -122.395
+    ],
+    "dist_km": 3.4
+   }
+  },
+  {
+   "from": 2017,
+   "to": 2019.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "Salesforce Tower",
+    "tr": "Salesforce Kulesi"
+   },
+   "sub": {
+    "en": "2018: the 326 m Salesforce Tower is finished, the tallest building in San Francisco",
+    "tr": "2018: 326 m'lik Salesforce Kulesi tamamlanır; San Francisco'nun en yüksek binası"
+   },
+   "population": [
+    853000,
+    873000
+   ],
+   "camera": {
+    "center": [
+     37.79,
+     -122.398
+    ],
+    "dist_km": 3.4
+   }
+  },
+  {
+   "from": 2020,
+   "to": 2026,
+   "seconds": 18,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "title": {
+    "en": "San Francisco Today",
+    "tr": "Bugünün San Francisco'su"
+   },
+   "sub": {
+    "en": "From a presidio of 1776 to about 845,700 people on the tip of the peninsula today",
+    "tr": "1776'daki bir garnizondan bugün yarımadanın ucunda yaşayan yaklaşık 845.700 kişiye"
+   },
+   "population": [
+    873965,
+    845658
+   ],
+   "camera": {
+    "center": [
+     37.77,
+     -122.44
+    ],
+    "dist_km": 15.0
+   }
+  }
+ ],
+ "districts": [
+  {
+   "name": "Petlenuc (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     37.8035,
+     -122.4583
+    ],
+    [
+     37.80408,
+     -122.45862
+    ],
+    [
+     37.80445,
+     -122.45947
+    ],
+    [
+     37.80445,
+     -122.46053
+    ],
+    [
+     37.80408,
+     -122.46138
+    ],
+    [
+     37.8035,
+     -122.4617
+    ],
+    [
+     37.80292,
+     -122.46138
+    ],
+    [
+     37.80255,
+     -122.46053
+    ],
+    [
+     37.80255,
+     -122.45947
+    ],
+    [
+     37.80292,
+     -122.45862
+    ]
+   ],
+   "from": 1760,
+   "to": 1761,
+   "density": 0.3,
+   "grain_m": 40,
+   "grow_from": [
+    37.8035,
+    -122.46
+   ],
+   "fade": [
+    1777,
+    1800,
+    0.0
+   ]
+  },
+  {
+   "name": "Chutchui (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     37.7625,
+     -122.4163
+    ],
+    [
+     37.76308,
+     -122.41662
+    ],
+    [
+     37.76345,
+     -122.41747
+    ],
+    [
+     37.76345,
+     -122.41853
+    ],
+    [
+     37.76308,
+     -122.41938
+    ],
+    [
+     37.7625,
+     -122.4197
+    ],
+    [
+     37.76192,
+     -122.41938
+    ],
+    [
+     37.76155,
+     -122.41853
+    ],
+    [
+     37.76155,
+     -122.41747
+    ],
+    [
+     37.76192,
+     -122.41662
+    ]
+   ],
+   "from": 1760,
+   "to": 1761,
+   "density": 0.3,
+   "grain_m": 40,
+   "grow_from": [
+    37.7625,
+    -122.418
+   ],
+   "fade": [
+    1777,
+    1800,
+    0.0
+   ]
+  },
+  {
+   "name": "Sitlintac (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     37.769,
+     -122.40241
+    ],
+    [
+     37.76953,
+     -122.40271
+    ],
+    [
+     37.76986,
+     -122.40351
+    ],
+    [
+     37.76986,
+     -122.40449
+    ],
+    [
+     37.76953,
+     -122.40529
+    ],
+    [
+     37.769,
+     -122.40559
+    ],
+    [
+     37.76847,
+     -122.40529
+    ],
+    [
+     37.76814,
+     -122.40449
+    ],
+    [
+     37.76814,
+     -122.40351
+    ],
+    [
+     37.76847,
+     -122.40271
+    ]
+   ],
+   "from": 1760,
+   "to": 1761,
+   "density": 0.3,
+   "grain_m": 40,
+   "grow_from": [
+    37.769,
+    -122.404
+   ],
+   "fade": [
+    1777,
+    1800,
+    0.0
+   ]
+  },
+  {
+   "name": "Tubsinthe (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     37.715,
+     -122.38607
+    ],
+    [
+     37.71564,
+     -122.38644
+    ],
+    [
+     37.71603,
+     -122.3874
+    ],
+    [
+     37.71603,
+     -122.3886
+    ],
+    [
+     37.71564,
+     -122.38956
+    ],
+    [
+     37.715,
+     -122.38993
+    ],
+    [
+     37.71436,
+     -122.38956
+    ],
+    [
+     37.71397,
+     -122.3886
+    ],
+    [
+     37.71397,
+     -122.3874
+    ],
+    [
+     37.71436,
+     -122.38644
+    ]
+   ],
+   "from": 1760,
+   "to": 1761,
+   "density": 0.3,
+   "grain_m": 40,
+   "grow_from": [
+    37.715,
+    -122.388
+   ],
+   "fade": [
+    1777,
+    1800,
+    0.0
+   ]
+  },
+  {
+   "name": "Amuctac (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     37.7165,
+     -122.40441
+    ],
+    [
+     37.71703,
+     -122.40471
+    ],
+    [
+     37.71736,
+     -122.40551
+    ],
+    [
+     37.71736,
+     -122.40649
+    ],
+    [
+     37.71703,
+     -122.40729
+    ],
+    [
+     37.7165,
+     -122.40759
+    ],
+    [
+     37.71597,
+     -122.40729
+    ],
+    [
+     37.71564,
+     -122.40649
+    ],
+    [
+     37.71564,
+     -122.40551
+    ],
+    [
+     37.71597,
+     -122.40471
+    ]
+   ],
+   "from": 1760,
+   "to": 1761,
+   "density": 0.3,
+   "grain_m": 40,
+   "grow_from": [
+    37.7165,
+    -122.406
+   ],
+   "fade": [
+    1777,
+    1800,
+    0.0
+   ]
+  },
+  {
+   "name": "Presidio compound (≈)",
+   "style": "ancient",
+   "poly": [
+    [
+     37.7981,
+     -122.46398
+    ],
+    [
+     37.79879,
+     -122.46433
+    ],
+    [
+     37.79922,
+     -122.46524
+    ],
+    [
+     37.79922,
+     -122.46636
+    ],
+    [
+     37.79879,
+     -122.46727
+    ],
+    [
+     37.7981,
+     -122.46762
+    ],
+    [
+     37.79741,
+     -122.46727
+    ],
+    [
+     37.79698,
+     -122.46636
+    ],
+    [
+     37.79698,
+     -122.46524
+    ],
+    [
+     37.79741,
+     -122.46433
+    ]
+   ],
+   "from": 1776.6,
+   "to": 1790,
+   "density": 0.45,
+   "grain_m": 40,
+   "grow_from": [
+    37.7981,
+    -122.4658
+   ]
+  },
+  {
+   "name": "Mission settlement (≈)",
+   "style": "ancient",
+   "poly": [
+    [
+     37.76439,
+     -122.42476
+    ],
+    [
+     37.76519,
+     -122.42519
+    ],
+    [
+     37.76568,
+     -122.42633
+    ],
+    [
+     37.76568,
+     -122.42773
+    ],
+    [
+     37.76519,
+     -122.42887
+    ],
+    [
+     37.76439,
+     -122.4293
+    ],
+    [
+     37.76359,
+     -122.42887
+    ],
+    [
+     37.7631,
+     -122.42773
+    ],
+    [
+     37.7631,
+     -122.42633
+    ],
+    [
+     37.76359,
+     -122.42519
+    ]
+   ],
+   "from": 1776.8,
+   "to": 1800,
+   "density": 0.4,
+   "grain_m": 40,
+   "grow_from": [
+    37.76439,
+    -122.42703
+   ],
+   "fade": [
+    1834,
+    1846,
+    0.4
+   ]
+  },
+  {
+   "name": "Yerba Buena (≈)",
+   "style": "ancient",
+   "poly": [
+    [
+     37.7947,
+     -122.40166
+    ],
+    [
+     37.79574,
+     -122.40215
+    ],
+    [
+     37.7965,
+     -122.40348
+    ],
+    [
+     37.79678,
+     -122.4053
+    ],
+    [
+     37.7965,
+     -122.40712
+    ],
+    [
+     37.79574,
+     -122.40845
+    ],
+    [
+     37.7947,
+     -122.40894
+    ],
+    [
+     37.79366,
+     -122.40845
+    ],
+    [
+     37.7929,
+     -122.40712
+    ],
+    [
+     37.79262,
+     -122.4053
+    ],
+    [
+     37.7929,
+     -122.40348
+    ],
+    [
+     37.79366,
+     -122.40215
+    ]
+   ],
+   "from": 1835,
+   "to": 1847.9,
+   "density": 0.35,
+   "grain_m": 45,
+   "grow_from": [
+    37.7947,
+    -122.4053
+   ],
+   "holes": [
+    [
+     [
+      37.7947,
+      -122.40479
+     ],
+     [
+      37.79499,
+      -122.40494
+     ],
+     [
+      37.79511,
+      -122.4053
+     ],
+     [
+      37.79499,
+      -122.40566
+     ],
+     [
+      37.7947,
+      -122.40581
+     ],
+     [
+      37.79441,
+      -122.40566
+     ],
+     [
+      37.79429,
+      -122.4053
+     ],
+     [
+      37.79441,
+      -122.40494
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Gold Rush town (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     37.8005,
+     -122.408
+    ],
+    [
+     37.8,
+     -122.401
+    ],
+    [
+     37.796,
+     -122.4
+    ],
+    [
+     37.7905,
+     -122.3985
+    ],
+    [
+     37.787,
+     -122.401
+    ],
+    [
+     37.788,
+     -122.411
+    ],
+    [
+     37.796,
+     -122.413
+    ]
+   ],
+   "from": 1848,
+   "to": 1851.3,
+   "density": 0.75,
+   "grain_m": 45,
+   "grow_from": [
+    37.7947,
+    -122.4053
+   ],
+   "grid_deg": 0,
+   "holes": [
+    [
+     [
+      37.7947,
+      -122.40479
+     ],
+     [
+      37.79499,
+      -122.40494
+     ],
+     [
+      37.79511,
+      -122.4053
+     ],
+     [
+      37.79499,
+      -122.40566
+     ],
+     [
+      37.7947,
+      -122.40581
+     ],
+     [
+      37.79441,
+      -122.40566
+     ],
+     [
+      37.79429,
+      -122.4053
+     ],
+     [
+      37.79441,
+      -122.40494
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Walking city (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     37.806,
+     -122.415
+    ],
+    [
+     37.8075,
+     -122.405
+    ],
+    [
+     37.802,
+     -122.399
+    ],
+    [
+     37.795,
+     -122.392
+    ],
+    [
+     37.786,
+     -122.388
+    ],
+    [
+     37.779,
+     -122.397
+    ],
+    [
+     37.78,
+     -122.408
+    ],
+    [
+     37.785,
+     -122.419
+    ],
+    [
+     37.8,
+     -122.42
+    ]
+   ],
+   "from": 1851.5,
+   "to": 1870,
+   "density": 0.8,
+   "grain_m": 55,
+   "grow_from": [
+    37.792,
+    -122.404
+   ],
+   "grid_deg": 0,
+   "holes": [
+    [
+     [
+      37.7947,
+      -122.40479
+     ],
+     [
+      37.79499,
+      -122.40494
+     ],
+     [
+      37.79511,
+      -122.4053
+     ],
+     [
+      37.79499,
+      -122.40566
+     ],
+     [
+      37.7947,
+      -122.40581
+     ],
+     [
+      37.79441,
+      -122.40566
+     ],
+     [
+      37.79429,
+      -122.4053
+     ],
+     [
+      37.79441,
+      -122.40494
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Mission Road settlement (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     37.762,
+     -122.41204
+    ],
+    [
+     37.76426,
+     -122.41311
+    ],
+    [
+     37.76592,
+     -122.41602
+    ],
+    [
+     37.76652,
+     -122.42
+    ],
+    [
+     37.76592,
+     -122.42398
+    ],
+    [
+     37.76426,
+     -122.42689
+    ],
+    [
+     37.762,
+     -122.42796
+    ],
+    [
+     37.75974,
+     -122.42689
+    ],
+    [
+     37.75808,
+     -122.42398
+    ],
+    [
+     37.75748,
+     -122.42
+    ],
+    [
+     37.75808,
+     -122.41602
+    ],
+    [
+     37.75974,
+     -122.41311
+    ]
+   ],
+   "from": 1855,
+   "to": 1880,
+   "density": 0.5,
+   "grain_m": 70,
+   "grow_from": [
+    37.76439,
+    -122.42703
+   ]
+  },
+  {
+   "name": "Victorian city (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     37.807,
+     -122.43
+    ],
+    [
+     37.808,
+     -122.415
+    ],
+    [
+     37.8075,
+     -122.405
+    ],
+    [
+     37.795,
+     -122.391
+    ],
+    [
+     37.785,
+     -122.387
+    ],
+    [
+     37.776,
+     -122.392
+    ],
+    [
+     37.765,
+     -122.39
+    ],
+    [
+     37.75,
+     -122.388
+    ],
+    [
+     37.745,
+     -122.405
+    ],
+    [
+     37.745,
+     -122.425
+    ],
+    [
+     37.76,
+     -122.438
+    ],
+    [
+     37.772,
+     -122.448
+    ],
+    [
+     37.788,
+     -122.447
+    ],
+    [
+     37.8,
+     -122.442
+    ]
+   ],
+   "from": 1865,
+   "to": 1905,
+   "density": 0.75,
+   "grain_m": 70,
+   "grow_from": [
+    37.785,
+    -122.415
+   ],
+   "grid_deg": 0,
+   "holes": [
+    [
+     [
+      37.806,
+      -122.415
+     ],
+     [
+      37.8075,
+      -122.405
+     ],
+     [
+      37.802,
+      -122.399
+     ],
+     [
+      37.795,
+      -122.392
+     ],
+     [
+      37.786,
+      -122.388
+     ],
+     [
+      37.779,
+      -122.397
+     ],
+     [
+      37.78,
+      -122.408
+     ],
+     [
+      37.785,
+      -122.419
+     ],
+     [
+      37.8,
+      -122.42
+     ]
+    ],
+    [
+     [
+      37.762,
+      -122.462
+     ],
+     [
+      37.764,
+      -122.45
+     ],
+     [
+      37.756,
+      -122.442
+     ],
+     [
+      37.747,
+      -122.444
+     ],
+     [
+      37.746,
+      -122.457
+     ],
+     [
+      37.753,
+      -122.465
+     ]
+    ],
+    [
+     [
+      37.771,
+      -122.4545
+     ],
+     [
+      37.771,
+      -122.442
+     ],
+     [
+      37.7735,
+      -122.442
+     ],
+     [
+      37.7735,
+      -122.4545
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Richmond (Outside Lands, ≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     37.789,
+     -122.508
+    ],
+    [
+     37.7895,
+     -122.4475
+    ],
+    [
+     37.774,
+     -122.4475
+    ],
+    [
+     37.774,
+     -122.511
+    ]
+   ],
+   "from": 1885,
+   "to": 1935,
+   "density": 0.7,
+   "grain_m": 80,
+   "grow_from": [
+    37.782,
+    -122.452
+   ],
+   "grid_deg": 0,
+   "holes": [
+    [
+     [
+      37.7845,
+      -122.49104
+     ],
+     [
+      37.78599,
+      -122.49211
+     ],
+     [
+      37.78708,
+      -122.49502
+     ],
+     [
+      37.78748,
+      -122.499
+     ],
+     [
+      37.78708,
+      -122.50298
+     ],
+     [
+      37.78599,
+      -122.50589
+     ],
+     [
+      37.7845,
+      -122.50696
+     ],
+     [
+      37.78301,
+      -122.50589
+     ],
+     [
+      37.78192,
+      -122.50298
+     ],
+     [
+      37.78152,
+      -122.499
+     ],
+     [
+      37.78192,
+      -122.49502
+     ],
+     [
+      37.78301,
+      -122.49211
+     ]
+    ],
+    [
+     [
+      37.8075,
+      -122.48
+     ],
+     [
+      37.806,
+      -122.448
+     ],
+     [
+      37.799,
+      -122.4475
+     ],
+     [
+      37.788,
+      -122.4475
+     ],
+     [
+      37.786,
+      -122.47
+     ],
+     [
+      37.788,
+      -122.485
+     ],
+     [
+      37.799,
+      -122.485
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Southern districts (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     37.745,
+     -122.448
+    ],
+    [
+     37.745,
+     -122.388
+    ],
+    [
+     37.735,
+     -122.372
+    ],
+    [
+     37.72,
+     -122.365
+    ],
+    [
+     37.708,
+     -122.385
+    ],
+    [
+     37.708,
+     -122.475
+    ],
+    [
+     37.733,
+     -122.475
+    ]
+   ],
+   "from": 1880,
+   "to": 1950,
+   "density": 0.6,
+   "grain_m": 95,
+   "grow_from": [
+    37.744,
+    -122.415
+   ],
+   "holes": [
+    [
+     [
+      37.7385,
+      -122.44939
+     ],
+     [
+      37.74052,
+      -122.45036
+     ],
+     [
+      37.74177,
+      -122.45292
+     ],
+     [
+      37.74177,
+      -122.45608
+     ],
+     [
+      37.74052,
+      -122.45864
+     ],
+     [
+      37.7385,
+      -122.45961
+     ],
+     [
+      37.73648,
+      -122.45864
+     ],
+     [
+      37.73523,
+      -122.45608
+     ],
+     [
+      37.73523,
+      -122.45292
+     ],
+     [
+      37.73648,
+      -122.45036
+     ]
+    ],
+    [
+     [
+      37.7185,
+      -122.40877
+     ],
+     [
+      37.72076,
+      -122.41014
+     ],
+     [
+      37.72242,
+      -122.41389
+     ],
+     [
+      37.72302,
+      -122.419
+     ],
+     [
+      37.72242,
+      -122.42411
+     ],
+     [
+      37.72076,
+      -122.42786
+     ],
+     [
+      37.7185,
+      -122.42923
+     ],
+     [
+      37.71624,
+      -122.42786
+     ],
+     [
+      37.71458,
+      -122.42411
+     ],
+     [
+      37.71398,
+      -122.419
+     ],
+     [
+      37.71458,
+      -122.41389
+     ],
+     [
+      37.71624,
+      -122.41014
+     ]
+    ],
+    [
+     [
+      37.762,
+      -122.462
+     ],
+     [
+      37.764,
+      -122.45
+     ],
+     [
+      37.756,
+      -122.442
+     ],
+     [
+      37.747,
+      -122.444
+     ],
+     [
+      37.746,
+      -122.457
+     ],
+     [
+      37.753,
+      -122.465
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Rebuilt after 1906 (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     37.808,
+     -122.425
+    ],
+    [
+     37.8075,
+     -122.412
+    ],
+    [
+     37.8065,
+     -122.404
+    ],
+    [
+     37.798,
+     -122.396
+    ],
+    [
+     37.79,
+     -122.388
+    ],
+    [
+     37.78,
+     -122.39
+    ],
+    [
+     37.772,
+     -122.399
+    ],
+    [
+     37.76,
+     -122.412
+    ],
+    [
+     37.758,
+     -122.423
+    ],
+    [
+     37.77,
+     -122.422
+    ],
+    [
+     37.78,
+     -122.4225
+    ],
+    [
+     37.788,
+     -122.424
+    ],
+    [
+     37.796,
+     -122.4245
+    ],
+    [
+     37.804,
+     -122.4255
+    ]
+   ],
+   "from": 1906.7,
+   "to": 1915,
+   "density": 0.8,
+   "grain_m": 60,
+   "grow_from": [
+    37.79,
+    -122.405
+   ],
+   "grid_deg": 0,
+   "holes": [
+    [
+     [
+      37.7947,
+      -122.40479
+     ],
+     [
+      37.79499,
+      -122.40494
+     ],
+     [
+      37.79511,
+      -122.4053
+     ],
+     [
+      37.79499,
+      -122.40566
+     ],
+     [
+      37.7947,
+      -122.40581
+     ],
+     [
+      37.79441,
+      -122.40566
+     ],
+     [
+      37.79429,
+      -122.4053
+     ],
+     [
+      37.79441,
+      -122.40494
+     ]
+    ],
+    [
+     [
+      37.7793,
+      -122.41737
+     ],
+     [
+      37.78007,
+      -122.41793
+     ],
+     [
+      37.78039,
+      -122.4193
+     ],
+     [
+      37.78007,
+      -122.42067
+     ],
+     [
+      37.7793,
+      -122.42123
+     ],
+     [
+      37.77853,
+      -122.42067
+     ],
+     [
+      37.77821,
+      -122.4193
+     ],
+     [
+      37.77853,
+      -122.41793
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Marina (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     37.799,
+     -122.447
+    ],
+    [
+     37.799,
+     -122.43
+    ],
+    [
+     37.8065,
+     -122.43
+    ],
+    [
+     37.8065,
+     -122.447
+    ]
+   ],
+   "from": 1916,
+   "to": 1928,
+   "density": 0.7,
+   "grain_m": 70,
+   "grow_from": [
+    37.803,
+    -122.436
+   ],
+   "grid_deg": 0,
+   "holes": [
+    [
+     [
+      37.8029,
+      -122.44635
+     ],
+     [
+      37.80364,
+      -122.44674
+     ],
+     [
+      37.8041,
+      -122.44777
+     ],
+     [
+      37.8041,
+      -122.44903
+     ],
+     [
+      37.80364,
+      -122.45006
+     ],
+     [
+      37.8029,
+      -122.45045
+     ],
+     [
+      37.80216,
+      -122.45006
+     ],
+     [
+      37.8017,
+      -122.44903
+     ],
+     [
+      37.8017,
+      -122.44777
+     ],
+     [
+      37.80216,
+      -122.44674
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Sunset (Outside Lands, ≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     37.7645,
+     -122.51
+    ],
+    [
+     37.7645,
+     -122.46
+    ],
+    [
+     37.753,
+     -122.464
+    ],
+    [
+     37.74,
+     -122.47
+    ],
+    [
+     37.733,
+     -122.475
+    ],
+    [
+     37.733,
+     -122.505
+    ]
+   ],
+   "from": 1915,
+   "to": 1955,
+   "density": 0.7,
+   "grain_m": 90,
+   "grow_from": [
+    37.76,
+    -122.465
+   ],
+   "grid_deg": 0,
+   "holes": [
+    [
+     [
+      37.724,
+      -122.47422
+     ],
+     [
+      37.72792,
+      -122.47569
+     ],
+     [
+      37.73107,
+      -122.47979
+     ],
+     [
+      37.73282,
+      -122.48571
+     ],
+     [
+      37.73282,
+      -122.49229
+     ],
+     [
+      37.73107,
+      -122.49821
+     ],
+     [
+      37.72792,
+      -122.50231
+     ],
+     [
+      37.724,
+      -122.50378
+     ],
+     [
+      37.72008,
+      -122.50231
+     ],
+     [
+      37.71693,
+      -122.49821
+     ],
+     [
+      37.71518,
+      -122.49229
+     ],
+     [
+      37.71518,
+      -122.48571
+     ],
+     [
+      37.71693,
+      -122.47979
+     ],
+     [
+      37.72008,
+      -122.47569
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "East Bay (≈, outside the city)",
+   "style": "suburb",
+   "poly": [
+    [
+     37.895,
+     -122.305
+    ],
+    [
+     37.895,
+     -122.23
+    ],
+    [
+     37.765,
+     -122.19
+    ],
+    [
+     37.73,
+     -122.22
+    ],
+    [
+     37.76,
+     -122.29
+    ],
+    [
+     37.805,
+     -122.3
+    ],
+    [
+     37.84,
+     -122.3
+    ]
+   ],
+   "from": 1860,
+   "to": 1960,
+   "density": 0.55,
+   "grain_m": 140,
+   "grow_from": [
+    37.805,
+    -122.27
+   ]
+  },
+  {
+   "name": "Peninsula south of the city (≈, outside the city)",
+   "style": "suburb",
+   "poly": [
+    [
+     37.7075,
+     -122.505
+    ],
+    [
+     37.7075,
+     -122.39
+    ],
+    [
+     37.64,
+     -122.39
+    ],
+    [
+     37.64,
+     -122.495
+    ]
+   ],
+   "from": 1910,
+   "to": 1965,
+   "density": 0.55,
+   "grain_m": 130,
+   "grow_from": [
+    37.7,
+    -122.46
+   ],
+   "holes": [
+    [
+     [
+      37.68407,
+      -122.40502
+     ],
+     [
+      37.68871,
+      -122.40685
+     ],
+     [
+      37.69321,
+      -122.41386
+     ],
+     [
+      37.69668,
+      -122.42466
+     ],
+     [
+      37.69842,
+      -122.43711
+     ],
+     [
+      37.69811,
+      -122.44875
+     ],
+     [
+      37.69579,
+      -122.45727
+     ],
+     [
+      37.69193,
+      -122.46098
+     ],
+     [
+      37.68729,
+      -122.45915
+     ],
+     [
+      37.68279,
+      -122.45214
+     ],
+     [
+      37.67932,
+      -122.44134
+     ],
+     [
+      37.67758,
+      -122.42889
+     ],
+     [
+      37.67789,
+      -122.41725
+     ],
+     [
+      37.68021,
+      -122.40873
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Downtown towers (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     37.7975,
+     -122.404
+    ],
+    [
+     37.796,
+     -122.396
+    ],
+    [
+     37.788,
+     -122.391
+    ],
+    [
+     37.785,
+     -122.398
+    ],
+    [
+     37.79,
+     -122.406
+    ]
+   ],
+   "from": 1960,
+   "to": 2018,
+   "density": 0.4,
+   "grain_m": 90,
+   "grow_from": [
+    37.792,
+    -122.399
+   ],
+   "holes": [
+    [
+     [
+      37.7947,
+      -122.40479
+     ],
+     [
+      37.79499,
+      -122.40494
+     ],
+     [
+      37.79511,
+      -122.4053
+     ],
+     [
+      37.79499,
+      -122.40566
+     ],
+     [
+      37.7947,
+      -122.40581
+     ],
+     [
+      37.79441,
+      -122.40566
+     ],
+     [
+      37.79429,
+      -122.4053
+     ],
+     [
+      37.79441,
+      -122.40494
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Mission Bay rebuilt (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     37.7775,
+     -122.395
+    ],
+    [
+     37.776,
+     -122.388
+    ],
+    [
+     37.766,
+     -122.387
+    ],
+    [
+     37.766,
+     -122.3965
+    ]
+   ],
+   "from": 1998,
+   "to": 2020,
+   "density": 0.5,
+   "grain_m": 90,
+   "grow_from": [
+    37.771,
+    -122.392
+   ]
+  }
+ ],
+ "bridges": [
+  {
+   "name": "Bay Bridge, west span (≈ ends)",
+   "path": [
+    [
+     37.7885,
+     -122.387
+    ],
+    [
+     37.809,
+     -122.3655
+    ]
+   ],
+   "built": 1936.86,
+   "style": "modern",
+   "width_m": 30
+  },
+  {
+   "name": "Bay Bridge, east span (≈ ends)",
+   "path": [
+    [
+     37.8125,
+     -122.36
+    ],
+    [
+     37.822,
+     -122.32
+    ]
+   ],
+   "built": 1936.86,
+   "style": "modern",
+   "width_m": 30
+  },
+  {
+   "name": "Golden Gate Bridge (≈ ends)",
+   "path": [
+    [
+     37.809,
+     -122.477
+    ],
+    [
+     37.83,
+     -122.4795
+    ]
+   ],
+   "built": 1937.4,
+   "style": "modern",
+   "width_m": 30
+  }
+ ],
+ "roads": [
+  {
+   "name": "Road from the Presidio to the Mission (≈)",
+   "path": [
+    [
+     37.7981,
+     -122.4658
+    ],
+    [
+     37.79,
+     -122.445
+    ],
+    [
+     37.778,
+     -122.433
+    ],
+    [
+     37.76439,
+     -122.42703
+    ]
+   ],
+   "from": 1777,
+   "to": 1850,
+   "kind": "road",
+   "width_m": 6
+  },
+  {
+   "name": "Market Street (≈)",
+   "path": [
+    [
+     37.795,
+     -122.395
+    ],
+    [
+     37.787,
+     -122.405
+    ],
+    [
+     37.779,
+     -122.415
+    ],
+    [
+     37.769,
+     -122.428
+    ],
+    [
+     37.76,
+     -122.44
+    ]
+   ],
+   "from": 1850,
+   "kind": "avenue",
+   "width_m": 30
+  },
+  {
+   "name": "Embarcadero Freeway (≈)",
+   "path": [
+    [
+     37.786,
+     -122.392
+    ],
+    [
+     37.7905,
+     -122.3895
+    ],
+    [
+     37.7955,
+     -122.3945
+    ],
+    [
+     37.799,
+     -122.3985
+    ]
+   ],
+   "from": 1959.1,
+   "to": 1991.4,
+   "kind": "motorway",
+   "width_m": 30
+  },
+  {
+   "name": "Clay Street cable line (≈, Kearny–Jones)",
+   "path": [
+    [
+     37.7944,
+     -122.4045
+    ],
+    [
+     37.7932,
+     -122.414
+    ]
+   ],
+   "from": 1873.6,
+   "to": 1942,
+   "kind": "rail",
+   "width_m": 8
+  }
+ ],
+ "landmarks": [
+  {
+   "type": "fort",
+   "name": {
+    "en": "El Presidio",
+    "tr": "El Presidio"
+   },
+   "at": [
+    37.7981,
+    -122.4658
+   ],
+   "built": 1776.7,
+   "rise_s": 4,
+   "size_m": [
+    110,
+    110,
+    6
+   ],
+   "colors": {
+    "wall": "#cbb393"
+   }
+  },
+  {
+   "type": "church",
+   "name": {
+    "en": "Mission Dolores",
+    "tr": "Dolores Misyonu"
+   },
+   "at": [
+    37.76439,
+    -122.42703
+   ],
+   "built": 1791,
+   "rise_s": 5,
+   "size_m": [
+    40,
+    12,
+    13
+   ],
+   "scale": 2.0,
+   "colors": {
+    "wall": "#efe7d8",
+    "roof": "#a5543a"
+   }
+  },
+  {
+   "type": "fort",
+   "name": {
+    "en": "Castillo de San Joaquín",
+    "tr": "Castillo de San Joaquín"
+   },
+   "at": [
+    37.8104,
+    -122.477
+   ],
+   "built": 1794,
+   "removed": 1855,
+   "rise_s": 4,
+   "size_m": [
+    60,
+    40,
+    5
+   ],
+   "colors": {
+    "wall": "#b79f7d"
+   }
+  },
+  {
+   "type": "clocktower",
+   "name": {
+    "en": "Ferry Building",
+    "tr": "Ferry Building"
+   },
+   "at": [
+    37.7955,
+    -122.3937
+   ],
+   "built": 1898.5,
+   "rise_s": 5,
+   "size_m": [
+    14,
+    14,
+    75
+   ],
+   "scale": 1.4,
+   "colors": {
+    "wall": "#ece4d4",
+    "roof": "#7a8288"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Ferry Building hall",
+    "tr": "Ferry Building salonu"
+   },
+   "at": [
+    37.7955,
+    -122.3937
+   ],
+   "built": 1898.5,
+   "rise_s": 5,
+   "size_m": [
+    200,
+    40,
+    14
+   ],
+   "rot_deg": -45,
+   "colors": {
+    "wall": "#ece4d4",
+    "roof": "#7a8288"
+   }
+  },
+  {
+   "type": "domechurch",
+   "name": {
+    "en": "City Hall",
+    "tr": "Belediye Sarayı"
+   },
+   "at": [
+    37.7793,
+    -122.4193
+   ],
+   "built": 1914.5,
+   "rise_s": 6,
+   "size_m": [
+    120,
+    90,
+    93
+   ],
+   "scale": 1.3,
+   "colors": {
+    "wall": "#ece6d8",
+    "roof": "#d4bb72",
+    "lantern": true
+   }
+  },
+  {
+   "type": "temple",
+   "name": {
+    "en": "Palace of Fine Arts",
+    "tr": "Güzel Sanatlar Sarayı"
+   },
+   "at": [
+    37.8029,
+    -122.4484
+   ],
+   "built": 1914.6,
+   "rise_s": 5,
+   "size_m": [
+    60,
+    60,
+    30
+   ],
+   "scale": 1.3,
+   "colors": {
+    "wall": "#d9b99a",
+    "roof": "#c79b78"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Coit Tower",
+    "tr": "Coit Kulesi"
+   },
+   "at": [
+    37.8024,
+    -122.4058
+   ],
+   "built": 1933.75,
+   "rise_s": 5,
+   "size_m": [
+    12,
+    12,
+    64
+   ],
+   "scale": 1.4,
+   "colors": {
+    "wall": "#efe9dc",
+    "roof": "#efe9dc"
+   }
+  },
+  {
+   "type": "fort",
+   "name": {
+    "en": "Alcatraz",
+    "tr": "Alcatraz"
+   },
+   "at": [
+    37.8267,
+    -122.423
+   ],
+   "built": 1934.6,
+   "rise_s": 4,
+   "size_m": [
+    160,
+    50,
+    14
+   ],
+   "rot_deg": 20,
+   "colors": {
+    "wall": "#d9d4c8"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Golden Gate Bridge south tower",
+    "tr": "Golden Gate güney kulesi"
+   },
+   "at": [
+    37.8108,
+    -122.4774
+   ],
+   "built": 1937.3,
+   "rise_s": 6,
+   "size_m": [
+    20,
+    20,
+    220
+   ],
+   "colors": {
+    "wall": "#c0362c",
+    "roof": "#c0362c"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Golden Gate Bridge north tower",
+    "tr": "Golden Gate kuzey kulesi"
+   },
+   "at": [
+    37.8268,
+    -122.4793
+   ],
+   "built": 1937.3,
+   "rise_s": 6,
+   "size_m": [
+    20,
+    20,
+    220
+   ],
+   "colors": {
+    "wall": "#c0362c",
+    "roof": "#c0362c"
+   }
+  },
+  {
+   "type": "spire_tower",
+   "name": {
+    "en": "Transamerica Pyramid",
+    "tr": "Transamerica Piramidi"
+   },
+   "at": [
+    37.7952,
+    -122.4028
+   ],
+   "built": 1971.5,
+   "rise_s": 8,
+   "size_m": [
+    45,
+    45,
+    260
+   ],
+   "scale": 1.2,
+   "colors": {
+    "wall": "#eef0f0"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Salesforce Tower",
+    "tr": "Salesforce Kulesi"
+   },
+   "at": [
+    37.7898,
+    -122.3968
+   ],
+   "built": 2017.5,
+   "rise_s": 8,
+   "size_m": [
+    50,
+    50,
+    326
+   ],
+   "colors": {
+    "wall": "#b9c3c9"
+   }
+  }
+ ],
+ "fires": [
+  {
+   "year": 1851.35,
+   "poly": [
+    [
+     37.7935,
+     -122.39773
+    ],
+    [
+     37.79499,
+     -122.39837
+    ],
+    [
+     37.79608,
+     -122.40011
+    ],
+    [
+     37.79648,
+     -122.4025
+    ],
+    [
+     37.79608,
+     -122.40489
+    ],
+    [
+     37.79499,
+     -122.40663
+    ],
+    [
+     37.7935,
+     -122.40727
+    ],
+    [
+     37.79201,
+     -122.40663
+    ],
+    [
+     37.79092,
+     -122.40489
+    ],
+    [
+     37.79052,
+     -122.4025
+    ],
+    [
+     37.79092,
+     -122.40011
+    ],
+    [
+     37.79201,
+     -122.39837
+    ]
+   ],
+   "duration_s": 6,
+   "plumes": 5
+  },
+  {
+   "year": 1906.3,
+   "poly": [
+    [
+     37.808,
+     -122.425
+    ],
+    [
+     37.8075,
+     -122.412
+    ],
+    [
+     37.8065,
+     -122.404
+    ],
+    [
+     37.798,
+     -122.396
+    ],
+    [
+     37.79,
+     -122.388
+    ],
+    [
+     37.78,
+     -122.39
+    ],
+    [
+     37.772,
+     -122.399
+    ],
+    [
+     37.76,
+     -122.412
+    ],
+    [
+     37.758,
+     -122.423
+    ],
+    [
+     37.77,
+     -122.422
+    ],
+    [
+     37.78,
+     -122.4225
+    ],
+    [
+     37.788,
+     -122.424
+    ],
+    [
+     37.796,
+     -122.4245
+    ],
+    [
+     37.804,
+     -122.4255
+    ]
+   ],
+   "duration_s": 9,
+   "plumes": 12
+  }
+ ],
+ "smoke": [
+  {
+   "at": [
+    37.79,
+    -122.405
+   ],
+   "from": 1906.3,
+   "to": 1906.6,
+   "scale": 1.6
+  },
+  {
+   "at": [
+    37.775,
+    -122.41
+   ],
+   "from": 1906.3,
+   "to": 1906.6,
+   "scale": 1.3
+  }
+ ],
+ "timed_water": [],
+ "open_spaces": [
+  {
+   "name": "Golden Gate Park (≈)",
+   "poly": [
+    [
+     37.765,
+     -122.5105
+    ],
+    [
+     37.765,
+     -122.4545
+    ],
+    [
+     37.7735,
+     -122.4545
+    ],
+    [
+     37.7735,
+     -122.5105
+    ]
+   ]
+  },
+  {
+   "name": "Panhandle (≈)",
+   "poly": [
+    [
+     37.771,
+     -122.4545
+    ],
+    [
+     37.771,
+     -122.442
+    ],
+    [
+     37.7735,
+     -122.442
+    ],
+    [
+     37.7735,
+     -122.4545
+    ]
+   ]
+  },
+  {
+   "name": "Presidio (≈)",
+   "poly": [
+    [
+     37.8075,
+     -122.48
+    ],
+    [
+     37.806,
+     -122.448
+    ],
+    [
+     37.799,
+     -122.4475
+    ],
+    [
+     37.788,
+     -122.4475
+    ],
+    [
+     37.786,
+     -122.47
+    ],
+    [
+     37.788,
+     -122.485
+    ],
+    [
+     37.799,
+     -122.485
+    ]
+   ]
+  },
+  {
+   "name": "Lincoln Park (≈)",
+   "poly": [
+    [
+     37.7845,
+     -122.49104
+    ],
+    [
+     37.78599,
+     -122.49211
+    ],
+    [
+     37.78708,
+     -122.49502
+    ],
+    [
+     37.78748,
+     -122.499
+    ],
+    [
+     37.78708,
+     -122.50298
+    ],
+    [
+     37.78599,
+     -122.50589
+    ],
+    [
+     37.7845,
+     -122.50696
+    ],
+    [
+     37.78301,
+     -122.50589
+    ],
+    [
+     37.78192,
+     -122.50298
+    ],
+    [
+     37.78152,
+     -122.499
+    ],
+    [
+     37.78192,
+     -122.49502
+    ],
+    [
+     37.78301,
+     -122.49211
+    ]
+   ]
+  },
+  {
+   "name": "Twin Peaks / Mount Sutro (≈)",
+   "poly": [
+    [
+     37.762,
+     -122.462
+    ],
+    [
+     37.764,
+     -122.45
+    ],
+    [
+     37.756,
+     -122.442
+    ],
+    [
+     37.747,
+     -122.444
+    ],
+    [
+     37.746,
+     -122.457
+    ],
+    [
+     37.753,
+     -122.465
+    ]
+   ]
+  },
+  {
+   "name": "Mount Davidson (≈)",
+   "poly": [
+    [
+     37.7385,
+     -122.44939
+    ],
+    [
+     37.74052,
+     -122.45036
+    ],
+    [
+     37.74177,
+     -122.45292
+    ],
+    [
+     37.74177,
+     -122.45608
+    ],
+    [
+     37.74052,
+     -122.45864
+    ],
+    [
+     37.7385,
+     -122.45961
+    ],
+    [
+     37.73648,
+     -122.45864
+    ],
+    [
+     37.73523,
+     -122.45608
+    ],
+    [
+     37.73523,
+     -122.45292
+    ],
+    [
+     37.73648,
+     -122.45036
+    ]
+   ]
+  },
+  {
+   "name": "McLaren Park (≈)",
+   "poly": [
+    [
+     37.7185,
+     -122.40877
+    ],
+    [
+     37.72076,
+     -122.41014
+    ],
+    [
+     37.72242,
+     -122.41389
+    ],
+    [
+     37.72302,
+     -122.419
+    ],
+    [
+     37.72242,
+     -122.42411
+    ],
+    [
+     37.72076,
+     -122.42786
+    ],
+    [
+     37.7185,
+     -122.42923
+    ],
+    [
+     37.71624,
+     -122.42786
+    ],
+    [
+     37.71458,
+     -122.42411
+    ],
+    [
+     37.71398,
+     -122.419
+    ],
+    [
+     37.71458,
+     -122.41389
+    ],
+    [
+     37.71624,
+     -122.41014
+    ]
+   ]
+  },
+  {
+   "name": "Lake Merced (≈)",
+   "poly": [
+    [
+     37.724,
+     -122.47422
+    ],
+    [
+     37.72792,
+     -122.47569
+    ],
+    [
+     37.73107,
+     -122.47979
+    ],
+    [
+     37.73282,
+     -122.48571
+    ],
+    [
+     37.73282,
+     -122.49229
+    ],
+    [
+     37.73107,
+     -122.49821
+    ],
+    [
+     37.72792,
+     -122.50231
+    ],
+    [
+     37.724,
+     -122.50378
+    ],
+    [
+     37.72008,
+     -122.50231
+    ],
+    [
+     37.71693,
+     -122.49821
+    ],
+    [
+     37.71518,
+     -122.49229
+    ],
+    [
+     37.71518,
+     -122.48571
+    ],
+    [
+     37.71693,
+     -122.47979
+    ],
+    [
+     37.72008,
+     -122.47569
+    ]
+   ]
+  },
+  {
+   "name": "San Bruno Mountain (≈)",
+   "poly": [
+    [
+     37.68407,
+     -122.40502
+    ],
+    [
+     37.68871,
+     -122.40685
+    ],
+    [
+     37.69321,
+     -122.41386
+    ],
+    [
+     37.69668,
+     -122.42466
+    ],
+    [
+     37.69842,
+     -122.43711
+    ],
+    [
+     37.69811,
+     -122.44875
+    ],
+    [
+     37.69579,
+     -122.45727
+    ],
+    [
+     37.69193,
+     -122.46098
+    ],
+    [
+     37.68729,
+     -122.45915
+    ],
+    [
+     37.68279,
+     -122.45214
+    ],
+    [
+     37.67932,
+     -122.44134
+    ],
+    [
+     37.67758,
+     -122.42889
+    ],
+    [
+     37.67789,
+     -122.41725
+    ],
+    [
+     37.68021,
+     -122.40873
+    ]
+   ]
+  },
+  {
+   "name": "Portsmouth Square (≈)",
+   "poly": [
+    [
+     37.7947,
+     -122.40479
+    ],
+    [
+     37.79499,
+     -122.40494
+    ],
+    [
+     37.79511,
+     -122.4053
+    ],
+    [
+     37.79499,
+     -122.40566
+    ],
+    [
+     37.7947,
+     -122.40581
+    ],
+    [
+     37.79441,
+     -122.40566
+    ],
+    [
+     37.79429,
+     -122.4053
+    ],
+    [
+     37.79441,
+     -122.40494
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "en": "SAN FRANCISCO BAY",
+    "tr": "SAN FRANCISCO KÖRFEZİ"
+   },
+   "at": [
+    37.795,
+    -122.35
+   ],
+   "kind": "water",
+   "to": 1776.4
+  },
+  {
+   "text": {
+    "en": "PACIFIC OCEAN",
+    "tr": "BÜYÜK OKYANUS"
+   },
+   "at": [
+    37.76,
+    -122.54
+   ],
+   "kind": "water",
+   "to": 1776.4
+  },
+  {
+   "text": {
+    "en": "GOLDEN GATE",
+    "tr": "GOLDEN GATE"
+   },
+   "at": [
+    37.815,
+    -122.49
+   ],
+   "kind": "water",
+   "from": 1769,
+   "to": 1776.4
+  },
+  {
+   "text": {
+    "en": "Petlenuc",
+    "tr": "Petlenuc"
+   },
+   "at": [
+    37.8035,
+    -122.46
+   ],
+   "kind": "place",
+   "from": 1760,
+   "to": 1768.9,
+   "now": {
+    "en": "Crissy Field",
+    "tr": "Crissy Field"
+   }
+  },
+  {
+   "text": {
+    "en": "Chutchui",
+    "tr": "Chutchui"
+   },
+   "at": [
+    37.7625,
+    -122.418
+   ],
+   "kind": "place",
+   "from": 1760,
+   "to": 1768.9,
+   "now": {
+    "en": "the Mission District",
+    "tr": "Mission Mahallesi"
+   }
+  },
+  {
+   "text": {
+    "en": "Tubsinthe",
+    "tr": "Tubsinthe"
+   },
+   "at": [
+    37.715,
+    -122.388
+   ],
+   "kind": "place",
+   "from": 1769,
+   "to": 1776.4,
+   "now": {
+    "en": "Candlestick Point",
+    "tr": "Candlestick Point"
+   }
+  },
+  {
+   "text": {
+    "en": "Amuctac",
+    "tr": "Amuctac"
+   },
+   "at": [
+    37.7165,
+    -122.406
+   ],
+   "kind": "place",
+   "from": 1769,
+   "to": 1776.4,
+   "now": {
+    "en": "Visitacion Valley",
+    "tr": "Visitacion Valley"
+   }
+  },
+  {
+   "text": {
+    "en": "El Presidio",
+    "tr": "El Presidio"
+   },
+   "at": [
+    37.7981,
+    -122.4658
+   ],
+   "kind": "place",
+   "from": 1776.45,
+   "to": 1776.9,
+   "now": {
+    "en": "a national park (since 1994)",
+    "tr": "milli park (1994'ten beri)"
+   },
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Mission Dolores",
+    "tr": "Dolores Misyonu"
+   },
+   "at": [
+    37.76439,
+    -122.42703
+   ],
+   "kind": "place",
+   "from": 1777,
+   "to": 1793.9,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Castillo de San Joaquín",
+    "tr": "Castillo de San Joaquín"
+   },
+   "at": [
+    37.8104,
+    -122.477
+   ],
+   "kind": "place",
+   "from": 1794,
+   "to": 1820.9,
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Plaza of Yerba Buena",
+    "tr": "Yerba Buena Meydanı"
+   },
+   "at": [
+    37.7947,
+    -122.4053
+   ],
+   "kind": "place",
+   "from": 1835,
+   "to": 1846.9,
+   "now": {
+    "en": "Portsmouth Square",
+    "tr": "Portsmouth Meydanı"
+   },
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Yerba Buena Cove",
+    "tr": "Yerba Buena Koyu"
+   },
+   "at": [
+    37.79306,
+    -122.39611
+   ],
+   "kind": "water",
+   "from": 1839,
+   "to": 1851.9,
+   "now": {
+    "en": "the Financial District",
+    "tr": "Finans Bölgesi"
+   }
+  },
+  {
+   "text": {
+    "en": "ship Niantic",
+    "tr": "Niantic gemisi"
+   },
+   "at": [
+    37.795,
+    -122.401
+   ],
+   "kind": "place",
+   "from": 1852,
+   "to": 1859.9,
+   "now": {
+    "en": "corner of Clay and Sansome",
+    "tr": "Clay ve Sansome köşesi"
+   },
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Mission Bay",
+    "tr": "Mission Koyu"
+   },
+   "at": [
+    37.771,
+    -122.392
+   ],
+   "kind": "water",
+   "from": 1867,
+   "to": 1869.9,
+   "now": {
+    "en": "UCSF Mission Bay campus",
+    "tr": "UCSF Mission Bay kampüsü"
+   }
+  },
+  {
+   "text": {
+    "en": "Outside Lands",
+    "tr": "Dış Topraklar"
+   },
+   "at": [
+    37.765,
+    -122.49
+   ],
+   "kind": "region",
+   "from": 1870,
+   "to": 1872.9,
+   "now": {
+    "en": "Richmond and Sunset",
+    "tr": "Richmond ve Sunset"
+   }
+  },
+  {
+   "text": {
+    "en": "Clay Street",
+    "tr": "Clay Sokağı"
+   },
+   "at": [
+    37.7938,
+    -122.4095
+   ],
+   "kind": "place",
+   "from": 1873,
+   "to": 1879.9,
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Ferry Building",
+    "tr": "Ferry Building"
+   },
+   "at": [
+    37.7955,
+    -122.3937
+   ],
+   "kind": "place",
+   "from": 1898,
+   "to": 1905.9,
+   "lift_m": 110
+  },
+  {
+   "text": {
+    "en": "City Hall",
+    "tr": "Belediye Sarayı"
+   },
+   "at": [
+    37.7793,
+    -122.4193
+   ],
+   "kind": "place",
+   "from": 1912,
+   "to": 1914.9,
+   "lift_m": 140
+  },
+  {
+   "text": {
+    "en": "World's Fair grounds",
+    "tr": "Dünya Fuarı alanı"
+   },
+   "at": [
+    37.803,
+    -122.436
+   ],
+   "kind": "place",
+   "from": 1915,
+   "to": 1915.95,
+   "now": {
+    "en": "the Marina District",
+    "tr": "Marina Mahallesi"
+   },
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Palace of Fine Arts",
+    "tr": "Güzel Sanatlar Sarayı"
+   },
+   "at": [
+    37.8029,
+    -122.4484
+   ],
+   "kind": "place",
+   "from": 1916,
+   "to": 1932.9,
+   "lift_m": 50
+  },
+  {
+   "text": {
+    "en": "Coit Tower",
+    "tr": "Coit Kulesi"
+   },
+   "at": [
+    37.8024,
+    -122.4058
+   ],
+   "kind": "place",
+   "from": 1933,
+   "to": 1933.9,
+   "lift_m": 110
+  },
+  {
+   "text": {
+    "en": "Alcatraz",
+    "tr": "Alcatraz"
+   },
+   "at": [
+    37.8267,
+    -122.423
+   ],
+   "kind": "place",
+   "from": 1934,
+   "to": 1936.85,
+   "lift_m": 40
+  },
+  {
+   "text": {
+    "en": "Oakland",
+    "tr": "Oakland"
+   },
+   "at": [
+    37.8044,
+    -122.2712
+   ],
+   "kind": "place",
+   "from": 1936.86,
+   "to": 1937.39
+  },
+  {
+   "text": {
+    "en": "Yerba Buena Island",
+    "tr": "Yerba Buena Adası"
+   },
+   "at": [
+    37.81,
+    -122.365
+   ],
+   "kind": "region",
+   "from": 1936.86,
+   "to": 1937.39
+  },
+  {
+   "text": {
+    "en": "Golden Gate Bridge",
+    "tr": "Golden Gate Köprüsü"
+   },
+   "at": [
+    37.8197,
+    -122.4786
+   ],
+   "kind": "place",
+   "from": 1937.4,
+   "to": 1944.9,
+   "lift_m": 250
+  },
+  {
+   "text": {
+    "en": "Embarcadero Freeway",
+    "tr": "Embarcadero Otoyolu"
+   },
+   "at": [
+    37.799,
+    -122.3975
+   ],
+   "kind": "place",
+   "from": 1959,
+   "to": 1971.9,
+   "now": {
+    "en": "palm-lined Embarcadero",
+    "tr": "palmiyeli Embarcadero"
+   },
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Montgomery Block",
+    "tr": "Montgomery Bloğu"
+   },
+   "at": [
+    37.7952,
+    -122.4028
+   ],
+   "kind": "place",
+   "from": 1959,
+   "to": 1971.9,
+   "now": {
+    "en": "Transamerica Pyramid",
+    "tr": "Transamerica Piramidi"
+   },
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Transamerica Pyramid",
+    "tr": "Transamerica Piramidi"
+   },
+   "at": [
+    37.7952,
+    -122.4028
+   ],
+   "kind": "place",
+   "from": 1972,
+   "to": 1988.9,
+   "lift_m": 330
+  },
+  {
+   "text": {
+    "en": "Marina",
+    "tr": "Marina"
+   },
+   "at": [
+    37.803,
+    -122.436
+   ],
+   "kind": "place",
+   "from": 1989,
+   "to": 1990.9,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "The Embarcadero",
+    "tr": "Embarcadero"
+   },
+   "at": [
+    37.799,
+    -122.3975
+   ],
+   "kind": "place",
+   "from": 1991,
+   "to": 2016.9,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Salesforce Tower",
+    "tr": "Salesforce Kulesi"
+   },
+   "at": [
+    37.7898,
+    -122.3968
+   ],
+   "kind": "place",
+   "from": 2017,
+   "to": 2019.9,
+   "lift_m": 400
+  },
+  {
+   "text": {
+    "en": "Financial District",
+    "tr": "Finans Bölgesi"
+   },
+   "at": [
+    37.793,
+    -122.399
+   ],
+   "kind": "place",
+   "from": 2020,
+   "lift_m": 80
+  },
+  {
+   "text": {
+    "en": "Chinatown",
+    "tr": "Chinatown"
+   },
+   "at": [
+    37.795,
+    -122.407
+   ],
+   "kind": "place",
+   "from": 2020,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Mission District",
+    "tr": "Mission Mahallesi"
+   },
+   "at": [
+    37.76,
+    -122.415
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Marina",
+    "tr": "Marina"
+   },
+   "at": [
+    37.803,
+    -122.436
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Richmond",
+    "tr": "Richmond"
+   },
+   "at": [
+    37.78,
+    -122.483
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Sunset",
+    "tr": "Sunset"
+   },
+   "at": [
+    37.753,
+    -122.492
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Mission Bay",
+    "tr": "Mission Bay"
+   },
+   "at": [
+    37.771,
+    -122.392
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Presidio",
+    "tr": "Presidio"
+   },
+   "at": [
+    37.7981,
+    -122.4658
+   ],
+   "kind": "place",
+   "from": 2020
+  }
+ ],
+ "youtube": {
+  "title": {
+   "en": "San Francisco: 250 Years in 9 Minutes (3D Timelapse)",
+   "tr": "San Francisco: 9 Dakikada 250 Yıl (3D Timelapse)"
+  },
+  "description": {
+   "en": "In 1776 Spanish soldiers and colonists founded the Presidio and Mission Dolores on land where 160 to 300 Yelamu Ohlone people lived. Watch the village of Yerba Buena grow around its plaza, the US flag go up in 1846, the Gold Rush turn 1,000 people into 25,000 in two years, ships fill the cove before it is buried under downtown, and the fire of 1851. Then the cable cars, Golden Gate Park, the Ferry Building, the earthquake and fire of 1906, the 1915 world's fair, Coit Tower, Alcatraz, the Bay Bridge and the Golden Gate Bridge, the waterfront freeway that came down after 1989, the Transamerica Pyramid and Salesforce Tower — up to about 845,700 people today, with the year and the population on screen.",
+   "tr": "1776'da İspanyol askerleri ve yerleşimciler, 160 ila 300 Yelamu Ohlone'nin yaşadığı topraklarda Presidio'yu ve Dolores Misyonu'nu kurdu. Yerba Buena köyünün meydanı çevresinde büyümesini, 1846'da ABD bayrağının çekilmesini, Altına Hücum'un iki yılda 1.000 kişiyi 25.000'e çıkarmasını, koyun gemilerle dolup şehir merkezinin altında kalmasını ve 1851 yangınını izleyin. Ardından kablolu tramvaylar, Golden Gate Parkı, Ferry Building, 1906 depremi ve yangını, 1915 dünya fuarı, Coit Kulesi, Alcatraz, Bay ve Golden Gate köprüleri, 1989'dan sonra yıkılan kıyı otoyolu, Transamerica Piramidi ve Salesforce Kulesi — bugünkü yaklaşık 845.700 kişiye kadar; yıl ve nüfus ekranda."
+  },
+  "tags": [
+   "san francisco history",
+   "history of san francisco",
+   "1906 earthquake",
+   "3d timelapse",
+   "city evolution",
+   "how san francisco grew",
+   "san francisco timelapse",
+   "gold rush",
+   "golden gate bridge",
+   "mission dolores",
+   "yerba buena",
+   "urban history"
+  ],
+  "hashtags": [
+   "#SanFrancisco",
+   "#History",
+   "#Timelapse"
+  ],
+  "playlist": {
+   "en": "Cities of North America",
+   "tr": "Kuzey Amerika Şehirleri"
+  },
+  "thumb": {
+   "line1": {
+    "en": "San Francisco",
+    "tr": "San Francisco"
+   },
+   "line2": {
+    "en": "1776 → TODAY",
+    "tr": "1776 → BUGÜN"
+   },
+   "line3": {
+    "en": "From a presidio to a world city",
+    "tr": "Bir garnizondan dünya şehrine"
+   },
+   "extra": "&pitch=32&az=0&cam=37.7920,-122.4000,4.5",
+   "style": "v2"
+  }
+ },
+ "sources": [
+  {
+   "title": "History of San Francisco — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_San_Francisco"
+  },
+  {
+   "title": "Timeline of San Francisco — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_San_Francisco"
+  },
+  {
+   "title": "Spanish Period: 1776 to 1822 — Presidio of San Francisco (NPS)",
+   "url": "https://www.nps.gov/prsf/learn/historyculture/spanish-period.htm"
+  },
+  {
+   "title": "Presidio of San Francisco — Wikipedia (Wikiwand)",
+   "url": "https://www.wikiwand.com/en/Presidio_of_San_Francisco"
+  },
+  {
+   "title": "Founding of Mission Dolores — Museum of the City of San Francisco",
+   "url": "https://sfmuseum.org/hist5/misdolor.html"
+  },
+  {
+   "title": "Mission San Francisco de Asís — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mission_San_Francisco_de_As%C3%ADs"
+  },
+  {
+   "title": "Yelamu — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yelamu"
+  },
+  {
+   "title": "Portsmouth Square — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Portsmouth_Square"
+  },
+  {
+   "title": "Capture of Yerba Buena — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Capture_of_Yerba_Buena"
+  },
+  {
+   "title": "Buried Ships of San Francisco — San Francisco Maritime NHP (NPS)",
+   "url": "https://www.nps.gov/safr/learn/historyculture/buried-ships-of-san-francisco.htm"
+  },
+  {
+   "title": "Yerba Buena Cove — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yerba_Buena_Cove"
+  },
+  {
+   "title": "Walking on Water: A History of Mission Bay — UCSF",
+   "url": "https://www.ucsf.edu/news/2007/11/104460/walking-water-history-mission-bay"
+  },
+  {
+   "title": "Bay Area Census: San Francisco 1860–1940 — MTC/ABAG",
+   "url": "https://census.bayareametro.gov/historical-data/1860-1940/san_francisco"
+  },
+  {
+   "title": "San Francisco city population 1860–2020 — MTC library",
+   "url": "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf"
+  },
+  {
+   "title": "E-1 Population Estimates, May 2026 press release — California Department of Finance",
+   "url": "https://dof.ca.gov/media/docs/forecasting/Demographics/estimates/E-1_2026_Press_Release.pdf"
+  },
+  {
+   "title": "Outside Lands — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Outside_Lands"
+  },
+  {
+   "title": "Golden Gate Park — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Golden_Gate_Park"
+  },
+  {
+   "title": "150 Years Ago Today – The Cable Car is Born — SFMTA",
+   "url": "https://www.sfmta.com/en/node/28633"
+  },
+  {
+   "title": "Clay Street Hill Railroad — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Clay_Street_Hill_Railroad"
+  },
+  {
+   "title": "San Francisco Ferry Building — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/San_Francisco_Ferry_Building"
+  },
+  {
+   "title": "1906 earthquake: casualties and damage — USGS",
+   "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/casualties.php"
+  },
+  {
+   "title": "The Panama-Pacific International Exhibition — Golden Gate NRA (NPS)",
+   "url": "https://www.nps.gov/goga/learn/historyculture/ppie.htm"
+  },
+  {
+   "title": "1915 Panama-Pacific International Exposition — Presidio (NPS)",
+   "url": "https://home.nps.gov/prsf/learn/historyculture/1915-panama-pacific-international-exposition.htm"
+  },
+  {
+   "title": "Marina District, San Francisco — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marina_District,_San_Francisco"
+  },
+  {
+   "title": "San Francisco City Hall #5 — Pacific Coast Architecture Database",
+   "url": "https://pcad.lib.washington.edu/building/7455"
+  },
+  {
+   "title": "Coit Tower — Wikipedia (Wikiwand)",
+   "url": "https://www.wikiwand.com/en/articles/Coit_Tower"
+  },
+  {
+   "title": "U.S. Penitentiary Alcatraz — NPS",
+   "url": "https://www.nps.gov/alca/learn/historyculture/us-penitentiary-alcatraz.htm"
+  },
+  {
+   "title": "Two Bay Area Bridges: Golden Gate and San Francisco-Oakland Bay — FHWA",
+   "url": "https://www.fhwa.dot.gov/infrastructure/2bridges.cfm"
+  },
+  {
+   "title": "Golden Gate Bridge — Wikipedia (Wikiwand)",
+   "url": "https://wikiwand.com/en/Golden_Gate_Bridge"
+  },
+  {
+   "title": "California State Route 480 (Embarcadero Freeway) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/California_State_Route_480"
+  },
+  {
+   "title": "Transamerica Pyramid — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Transamerica_Pyramid"
+  },
+  {
+   "title": "Salesforce Tower — The Skyscraper Center (CTBUH)",
+   "url": "https://www.skyscrapercenter.com/building/salesforce-tower/290"
+  }
+ ]
+}
