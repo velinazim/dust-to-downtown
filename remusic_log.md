@@ -46,3 +46,4 @@
 - 2026-12-23 The Great Fire of Moscow, 1812 — in 50 Seconds #shorts → https://youtube.com/shorts/v38ZSW6W6_U (eski -4W12ESeZF4 takvimden alındı, gizli) · ilgili video: Moscow: 880 Years in 10 Minutes (3D Timelapse) (https://youtu.be/iTswH28wITI)
 - 2026-12-15 Moscow: 880 Years in 10 Minutes (3D Timelapse) → https://youtu.be/_SFnpERHghY (eski Wdp37ZZQWsc takvimden alındı, gizli)
 - 2026-12-18 San Francisco: 250 Years in 9 Minutes (3D Timelapse) → https://youtu.be/5Vr1gIZ8rNA (eski B8FG5VJUi3s takvimden alındı, gizli)
+- 2026-12-24 San Francisco: 250 Years in 50 Seconds #shorts → https://youtube.com/shorts/1pe1UmyrZbM (eski CITZwkTtWDY takvimden alındı, gizli) · ilgili video: San Francisco: 250 Years in 9 Minutes (3D Timelapse) (https://youtu.be/5Vr1gIZ8rNA)

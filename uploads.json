@@ -1574,18 +1574,6 @@
   "music": "piano-2026-11-09"
  },
  {
-  "key": "san-francisco:short:whole",
-  "slug": "san-francisco",
-  "kind": "short",
-  "video_id": "CITZwkTtWDY",
-  "link": "https://youtube.com/shorts/CITZwkTtWDY",
-  "title": "San Francisco: 250 Years in 50 Seconds #shorts",
-  "publish_at": "2026-12-24T23:30:00Z",
-  "uploaded": "2026-12-12T09:23:16Z",
-  "thumbnail": "none",
-  "playlist": "added"
- },
- {
   "key": "san-francisco:short:quake-1906",
   "slug": "san-francisco",
   "kind": "short",
@@ -1636,6 +1624,35 @@
   "thumbnail": "ok",
   "playlist": "added",
   "replaces": "B8FG5VJUi3s",
+  "music": "piano-2026-11-09"
+ },
+ {
+  "key": "san-francisco:short:whole:replaced",
+  "slug": "san-francisco",
+  "kind": "short",
+  "video_id": "CITZwkTtWDY",
+  "link": "https://youtube.com/shorts/CITZwkTtWDY",
+  "title": "San Francisco: 250 Years in 50 Seconds #shorts",
+  "publish_at": "2026-12-24T23:30:00Z",
+  "uploaded": "2026-12-12T09:23:16Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaced_by": "1pe1UmyrZbM",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "san-francisco:short:whole",
+  "slug": "san-francisco",
+  "kind": "short",
+  "video_id": "1pe1UmyrZbM",
+  "link": "https://youtube.com/shorts/1pe1UmyrZbM",
+  "title": "San Francisco: 250 Years in 50 Seconds #shorts",
+  "publish_at": "2026-12-24T23:30:00Z",
+  "uploaded": "2026-12-13T00:18:31Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaces": "CITZwkTtWDY",
   "music": "piano-2026-11-09"
  }
 ]
