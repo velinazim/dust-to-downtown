@@ -1574,18 +1574,6 @@
   "music": "piano-2026-11-09"
  },
  {
-  "key": "san-francisco:long",
-  "slug": "san-francisco",
-  "kind": "long",
-  "video_id": "B8FG5VJUi3s",
-  "link": "https://youtu.be/B8FG5VJUi3s",
-  "title": "San Francisco: 250 Years in 9 Minutes (3D Timelapse)",
-  "publish_at": "2026-12-18T23:30:00Z",
-  "uploaded": "2026-12-12T09:06:08Z",
-  "thumbnail": "ok",
-  "playlist": "added"
- },
- {
   "key": "san-francisco:short:whole",
   "slug": "san-francisco",
   "kind": "short",
@@ -1620,5 +1608,34 @@
   "uploaded": "2026-12-12T09:23:23Z",
   "thumbnail": "none",
   "playlist": "added"
+ },
+ {
+  "key": "san-francisco:long:replaced",
+  "slug": "san-francisco",
+  "kind": "long",
+  "video_id": "B8FG5VJUi3s",
+  "link": "https://youtu.be/B8FG5VJUi3s",
+  "title": "San Francisco: 250 Years in 9 Minutes (3D Timelapse)",
+  "publish_at": "2026-12-18T23:30:00Z",
+  "uploaded": "2026-12-12T09:06:08Z",
+  "thumbnail": "ok",
+  "playlist": "added",
+  "replaced_by": "5Vr1gIZ8rNA",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "san-francisco:long",
+  "slug": "san-francisco",
+  "kind": "long",
+  "video_id": "5Vr1gIZ8rNA",
+  "link": "https://youtu.be/5Vr1gIZ8rNA",
+  "title": "San Francisco: 250 Years in 9 Minutes (3D Timelapse)",
+  "publish_at": "2026-12-18T23:30:00Z",
+  "uploaded": "2026-12-13T00:18:03Z",
+  "thumbnail": "ok",
+  "playlist": "added",
+  "replaces": "B8FG5VJUi3s",
+  "music": "piano-2026-11-09"
  }
 ]
