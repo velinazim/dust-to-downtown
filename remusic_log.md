@@ -48,3 +48,4 @@
 - 2026-12-18 San Francisco: 250 Years in 9 Minutes (3D Timelapse) → https://youtu.be/5Vr1gIZ8rNA (eski B8FG5VJUi3s takvimden alındı, gizli)
 - 2026-12-24 San Francisco: 250 Years in 50 Seconds #shorts → https://youtube.com/shorts/1pe1UmyrZbM (eski CITZwkTtWDY takvimden alındı, gizli) · ilgili video: San Francisco: 250 Years in 9 Minutes (3D Timelapse) (https://youtu.be/5Vr1gIZ8rNA)
 - 2026-12-26 The 1906 San Francisco Earthquake — in 50 Seconds #shorts → https://youtube.com/shorts/rpd4NZVipxQ (eski py-S3NlJJ44 takvimden alındı, gizli) · ilgili video: San Francisco: 250 Years in 9 Minutes (3D Timelapse) (https://youtu.be/5Vr1gIZ8rNA)
+- 2026-12-27 How the Gold Rush Built San Francisco: 1846–1860 in 50 Seconds #shorts → https://youtube.com/shorts/fi8uiMrGlq4 (eski TdAuF4mT0GQ takvimden alındı, gizli) · ilgili video: San Francisco: 250 Years in 9 Minutes (3D Timelapse) (https://youtu.be/5Vr1gIZ8rNA)

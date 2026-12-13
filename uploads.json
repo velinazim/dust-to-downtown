@@ -1574,18 +1574,6 @@
   "music": "piano-2026-11-09"
  },
  {
-  "key": "san-francisco:short:gold-rush",
-  "slug": "san-francisco",
-  "kind": "short",
-  "video_id": "TdAuF4mT0GQ",
-  "link": "https://youtube.com/shorts/TdAuF4mT0GQ",
-  "title": "How the Gold Rush Built San Francisco: 1846–1860 in 50 Seconds #shorts",
-  "publish_at": "2026-12-27T23:30:00Z",
-  "uploaded": "2026-12-12T09:23:23Z",
-  "thumbnail": "none",
-  "playlist": "added"
- },
- {
   "key": "san-francisco:long:replaced",
   "slug": "san-francisco",
   "kind": "long",
@@ -1670,6 +1658,35 @@
   "thumbnail": "none",
   "playlist": "added",
   "replaces": "py-S3NlJJ44",
+  "music": "piano-2026-11-09"
+ },
+ {
+  "key": "san-francisco:short:gold-rush:replaced",
+  "slug": "san-francisco",
+  "kind": "short",
+  "video_id": "TdAuF4mT0GQ",
+  "link": "https://youtube.com/shorts/TdAuF4mT0GQ",
+  "title": "How the Gold Rush Built San Francisco: 1846–1860 in 50 Seconds #shorts",
+  "publish_at": "2026-12-27T23:30:00Z",
+  "uploaded": "2026-12-12T09:23:23Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaced_by": "fi8uiMrGlq4",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "san-francisco:short:gold-rush",
+  "slug": "san-francisco",
+  "kind": "short",
+  "video_id": "fi8uiMrGlq4",
+  "link": "https://youtube.com/shorts/fi8uiMrGlq4",
+  "title": "How the Gold Rush Built San Francisco: 1846–1860 in 50 Seconds #shorts",
+  "publish_at": "2026-12-27T23:30:00Z",
+  "uploaded": "2026-12-13T00:18:46Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaces": "TdAuF4mT0GQ",
   "music": "piano-2026-11-09"
  }
 ]
