@@ -1574,18 +1574,6 @@
   "music": "piano-2026-11-09"
  },
  {
-  "key": "san-francisco:short:quake-1906",
-  "slug": "san-francisco",
-  "kind": "short",
-  "video_id": "py-S3NlJJ44",
-  "link": "https://youtube.com/shorts/py-S3NlJJ44",
-  "title": "The 1906 San Francisco Earthquake — in 50 Seconds #shorts",
-  "publish_at": "2026-12-26T23:30:00Z",
-  "uploaded": "2026-12-12T09:23:21Z",
-  "thumbnail": "none",
-  "playlist": "added"
- },
- {
   "key": "san-francisco:short:gold-rush",
   "slug": "san-francisco",
   "kind": "short",
@@ -1653,6 +1641,35 @@
   "thumbnail": "none",
   "playlist": "added",
   "replaces": "CITZwkTtWDY",
+  "music": "piano-2026-11-09"
+ },
+ {
+  "key": "san-francisco:short:quake-1906:replaced",
+  "slug": "san-francisco",
+  "kind": "short",
+  "video_id": "py-S3NlJJ44",
+  "link": "https://youtube.com/shorts/py-S3NlJJ44",
+  "title": "The 1906 San Francisco Earthquake — in 50 Seconds #shorts",
+  "publish_at": "2026-12-26T23:30:00Z",
+  "uploaded": "2026-12-12T09:23:21Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaced_by": "rpd4NZVipxQ",
+  "unscheduled": true,
+  "reason": "old music (remusic)"
+ },
+ {
+  "key": "san-francisco:short:quake-1906",
+  "slug": "san-francisco",
+  "kind": "short",
+  "video_id": "rpd4NZVipxQ",
+  "link": "https://youtube.com/shorts/rpd4NZVipxQ",
+  "title": "The 1906 San Francisco Earthquake — in 50 Seconds #shorts",
+  "publish_at": "2026-12-26T23:30:00Z",
+  "uploaded": "2026-12-13T00:18:38Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "replaces": "py-S3NlJJ44",
   "music": "piano-2026-11-09"
  }
 ]
