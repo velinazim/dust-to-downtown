@@ -13,6 +13,10 @@ A token made for the wrong channel (e.g. The Before Atlas) stops the run before 
 import datetime as dt, json, os, sys, time
 import requests
 
+# Every new render already carries the current tools/music.py soundtrack. Recording this marker keeps the
+# "Re-music" action (tools/remusic.py) from re-uploading fresh videos as duplicates (owner report 14.12.2026).
+MUSIC_TAG = 'piano-2026-11-09'
+
 TOKEN_URL = 'https://oauth2.googleapis.com/token'
 API = 'https://www.googleapis.com/youtube/v3'
 UPLOAD = 'https://www.googleapis.com/upload/youtube/v3/videos'
@@ -203,7 +207,7 @@ def cmd_upload(ep, repo):
         uploads.append(done)
         uploads.append({'key': key, 'slug': meta['slug'], 'kind': meta['kind'], 'video_id': vid, 'link': f'https://youtu.be/{vid}',
                         'title': meta['title'], 'publish_at': at, 'uploaded': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'thumbnail': th,
-                        'playlist': pl, 'replaces': done['video_id']})
+                        'playlist': pl, 'replaces': done['video_id'], 'music': MUSIC_TAG})
         json.dump(uploads, open(up_path, 'w'), indent=1, ensure_ascii=False)
         print(f'replaced {key}: https://youtu.be/{vid} publish_at={at} thumbnail={th} playlist={pl}')
         if meta['kind'] == 'long':
@@ -227,7 +231,7 @@ def cmd_upload(ep, repo):
     pl = playlist(tok, vid, meta['playlist'], meta.get('playlist_desc', '')) if meta.get('playlist') else 'none'
     link = f'https://youtu.be/{vid}' if meta['kind'] == 'long' else f'https://youtube.com/shorts/{vid}'
     uploads.append({'key': key, 'slug': meta['slug'], 'kind': meta['kind'], 'video_id': vid, 'link': link, 'title': meta['title'],
-                    'publish_at': at, 'uploaded': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'thumbnail': th, 'playlist': pl})
+                    'publish_at': at, 'uploaded': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'thumbnail': th, 'playlist': pl, 'music': MUSIC_TAG})
     json.dump(uploads, open(up_path, 'w'), indent=1, ensure_ascii=False)
     print(f'uploaded {key} {link} publish_at={at} thumbnail={th} playlist={pl}')
 

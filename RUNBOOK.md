@@ -122,6 +122,11 @@ is taken off the schedule and stays private (owner deletes it in Studio). Progre
 tell the owner the new lines from `remusic_log.md` — for each new Short the line already says which long video to pick
 as "İlgili video" (the owner sets it by hand), and new long videos need their pinned comment again.
 
+**14 Dec 2026: the swap is finished and the daily schedule is OFF** (manual run only). Fresh renders already have the
+piano music and `yt_api.py upload` now writes `"music": MUSIC_TAG` into uploads.json; before that fix the daily run
+re-uploaded every new video and left a private duplicate. If the music style changes again, bump `MUSIC_TAG` in
+`tools/yt_api.py` and run the action by hand.
+
 ## E. Pacing test (12 Nov 2026, owner approved "bi deneyelim")
 
 Competitor check: the 3D city-timelapse videos with millions of views run 3–10 min, open on the finished city, then

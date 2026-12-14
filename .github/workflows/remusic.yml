@@ -2,10 +2,11 @@ name: Re-music scheduled videos
 # Owner request 9.11.2026: replace the soundtrack of every scheduled (not yet public) video with the new soft piano
 # from tools/music.py, without re-rendering. Details at the top of tools/remusic.py. Runs daily until nothing is
 # left (YouTube's daily upload quota allows only a few uploads per day); a no-op once everything is swapped.
+# 14.12.2026: daily schedule switched OFF. All old-music videos were swapped; the daily run was re-uploading every
+# fresh render (their uploads.json entries lacked the "music" marker), leaving a private duplicate each time.
+# New uploads now record the marker (tools/yt_api.py). Run by hand only if the music style changes again.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '20 8 * * *'     # just after YouTube's daily quota reset (midnight Pacific)
 concurrency:
   group: youtube-upload
   cancel-in-progress: false

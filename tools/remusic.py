@@ -20,7 +20,7 @@ import requests
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import music, yt_api  # noqa: E402
 
-MUSIC_TAG = 'piano-2026-11-09'
+MUSIC_TAG = yt_api.MUSIC_TAG   # one source of truth; new uploads record it too
 GH = 'https://api.github.com'
 WORK = os.environ.get('REMUSIC_WORK', '/tmp/remusic')
 
