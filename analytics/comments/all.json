@@ -147,11 +147,17 @@
  "UgyIOG51sqqlhL4cZOl4AaABAg": {
   "video": "ZSbF0eETeiw",
   "text": "Now it’s turned into a Hell hole",
-  "likes": 1,
-  "replies": 0,
+  "likes": 2,
+  "replies": 1,
   "published": "2026-12-12T23:43:53Z",
-  "answered": false,
-  "thread": [],
+  "answered": true,
+  "thread": [
+   {
+    "who": "channel",
+    "text": "245 years from a tiny pueblo to a megacity, every era had its critics 😄 Which decade of LA would you pick to live in?",
+    "published": "2026-12-13T21:43:51Z"
+   }
+  ],
   "video_title": "Los Angeles: 245 Years in 50 Seconds #shorts"
  }
 }
