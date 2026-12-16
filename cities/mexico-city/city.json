@@ -1,0 +1,7243 @@
+{
+ "slug": "mexico-city",
+ "seed": 1325,
+ "long_ok": true,
+ "name": {
+  "en": "Mexico City",
+  "tr": "Meksiko"
+ },
+ "intro": {
+  "en": "700 Years in 9 Minutes",
+  "tr": "9 Dakikada 700 Yıl"
+ },
+ "intro_seconds": 3,
+ "cold_open": {
+  "seconds": 7,
+  "hold": 4.5,
+  "kicker": {
+   "en": "700 years · from an island in a lake to a megacity",
+   "tr": "700 yıl · göldeki bir adadan megakente"
+  },
+  "camera": {
+   "center": [
+    19.425,
+    -99.135
+   ],
+   "dist_km": 16.0
+  }
+ },
+ "people_notes": true,
+ "closing_question": {
+  "en": "When did your family's story in Mexico City begin?",
+  "tr": "Ailenizin Meksiko hikâyesi hangi yıl başladı?"
+ },
+ "music": {
+  "style": "eras"
+ },
+ "geo": {
+  "bbox": [
+   19.1,
+   -99.4,
+   19.75,
+   -98.8
+  ],
+  "cell_m": 120,
+  "core_bbox": [
+   19.33,
+   -99.2,
+   19.49,
+   -99.06
+  ],
+  "core_cell_m": 30,
+  "lakes_from": 1900
+ },
+ "view": {
+  "azimuth_deg": 270,
+  "pitch_deg": 46,
+  "fov": 34
+ },
+ "render": {
+  "vertical_exaggeration": 0.08
+ },
+ "segments": [
+  {
+   "from": 1300,
+   "to": 1324.9,
+   "seconds": 9.5,
+   "era": {
+    "en": "The Lake",
+    "tr": "Göl"
+   },
+   "city_name": {
+    "en": "Tenochtitlan",
+    "tr": "Tenochtitlan"
+   },
+   "title": {
+    "en": "A Lake in the Valley",
+    "tr": "Vadideki Göl"
+   },
+   "sub": {
+    "en": "Before 1325: a shallow lake fills the floor of the Valley of Mexico",
+    "tr": "1325'ten önce: Meksika Vadisi'nin tabanını sığ bir göl kaplar"
+   },
+   "camera": {
+    "center": [
+     19.43,
+     -99.1
+    ],
+    "dist_km": 18.0
+   }
+  },
+  {
+   "from": 1325,
+   "to": 1336.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "Mexica Tenochtitlan",
+    "tr": "Mexica Tenochtitlan"
+   },
+   "city_name": {
+    "en": "Tenochtitlan",
+    "tr": "Tenochtitlan"
+   },
+   "title": {
+    "en": "Tenochtitlan Is Founded",
+    "tr": "Tenochtitlan Kuruluyor"
+   },
+   "sub": {
+    "en": "c. 1325: the Mexica found Tenochtitlan on a small island in Lake Texcoco",
+    "tr": "y. 1325: Mexicalar Texcoco Gölü'ndeki küçük bir adada Tenochtitlan'ı kurar"
+   },
+   "camera": {
+    "center": [
+     19.437,
+     -99.133
+    ],
+    "dist_km": 3.8
+   },
+   "chapter": {
+    "en": "Tenochtitlan",
+    "tr": "Tenochtitlan"
+   }
+  },
+  {
+   "from": 1337,
+   "to": 1374.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "Mexica Tenochtitlan",
+    "tr": "Mexica Tenochtitlan"
+   },
+   "city_name": {
+    "en": "Tenochtitlan",
+    "tr": "Tenochtitlan"
+   },
+   "title": {
+    "en": "Tlatelolco",
+    "tr": "Tlatelolco"
+   },
+   "sub": {
+    "en": "1337: a breakaway group of Mexica founds Tlatelolco on the island to the north",
+    "tr": "1337: Mexicalardan ayrılan bir grup kuzeydeki adada Tlatelolco'yu kurar"
+   },
+   "camera": {
+    "center": [
+     19.443,
+     -99.135
+    ],
+    "dist_km": 4.2
+   }
+  },
+  {
+   "from": 1375,
+   "to": 1417.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "Mexica Tenochtitlan",
+    "tr": "Mexica Tenochtitlan"
+   },
+   "city_name": {
+    "en": "Tenochtitlan",
+    "tr": "Tenochtitlan"
+   },
+   "title": {
+    "en": "The Island Grows",
+    "tr": "Ada Büyüyor"
+   },
+   "sub": {
+    "en": "1375–1427: a second, larger Templo Mayor is built over the first",
+    "tr": "1375–1427: ilkinin üzerine ikinci, daha büyük Templo Mayor inşa edilir"
+   },
+   "camera": {
+    "center": [
+     19.438,
+     -99.136
+    ],
+    "dist_km": 4.8
+   }
+  },
+  {
+   "from": 1418,
+   "to": 1452.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "Mexica Tenochtitlan",
+    "tr": "Mexica Tenochtitlan"
+   },
+   "city_name": {
+    "en": "Tenochtitlan",
+    "tr": "Tenochtitlan"
+   },
+   "title": {
+    "en": "Water from Chapultepec",
+    "tr": "Chapultepec'ten Su"
+   },
+   "sub": {
+    "en": "1418: work begins on an aqueduct bringing spring water from Chapultepec",
+    "tr": "1418: Chapultepec'teki kaynaklardan su getiren bir su kemerinin yapımı başlar"
+   },
+   "camera": {
+    "center": [
+     19.432,
+     -99.155
+    ],
+    "dist_km": 6.5
+   }
+  },
+  {
+   "from": 1453,
+   "to": 1472.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "Mexica Tenochtitlan",
+    "tr": "Mexica Tenochtitlan"
+   },
+   "city_name": {
+    "en": "Tenochtitlan",
+    "tr": "Tenochtitlan"
+   },
+   "title": {
+    "en": "The Great Dike",
+    "tr": "Büyük Set"
+   },
+   "sub": {
+    "en": "c. 1453: the Dike of Nezahualcoyotl, 12 to 16 km long, is finished across the lake",
+    "tr": "y. 1453: 12–16 km uzunluğundaki Nezahualcoyotl Seti gölün ortasında tamamlanır"
+   },
+   "camera": {
+    "center": [
+     19.425,
+     -99.115
+    ],
+    "dist_km": 12.0
+   }
+  },
+  {
+   "from": 1473,
+   "to": 1486.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "Mexica Tenochtitlan",
+    "tr": "Mexica Tenochtitlan"
+   },
+   "city_name": {
+    "en": "Tenochtitlan",
+    "tr": "Tenochtitlan"
+   },
+   "title": {
+    "en": "Twin Cities",
+    "tr": "İkiz Şehirler"
+   },
+   "sub": {
+    "en": "1473: Tenochtitlan defeats Tlatelolco, whose market draws 60,000 people a day",
+    "tr": "1473: Tenochtitlan, pazarına günde 60.000 kişi gelen Tlatelolco'yu yener"
+   },
+   "camera": {
+    "center": [
+     19.445,
+     -99.135
+    ],
+    "dist_km": 4.5
+   }
+  },
+  {
+   "from": 1487,
+   "to": 1518.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "Mexica Tenochtitlan",
+    "tr": "Mexica Tenochtitlan"
+   },
+   "city_name": {
+    "en": "Tenochtitlan",
+    "tr": "Tenochtitlan"
+   },
+   "title": {
+    "en": "The Great Temple",
+    "tr": "Büyük Tapınak"
+   },
+   "sub": {
+    "en": "19 December 1487: the sixth Templo Mayor is dedicated; its shrines stand about 60 m high",
+    "tr": "19 Aralık 1487: altıncı Templo Mayor açılır; tapınakları yaklaşık 60 m yükseklikte"
+   },
+   "camera": {
+    "center": [
+     19.435,
+     -99.132
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": 1519,
+   "to": 1519.95,
+   "seconds": 12.0,
+   "era": {
+    "en": "Spanish Conquest",
+    "tr": "İspanyol Fethi"
+   },
+   "city_name": {
+    "en": "Tenochtitlan",
+    "tr": "Tenochtitlan"
+   },
+   "title": {
+    "en": "The Spaniards Arrive",
+    "tr": "İspanyollar Geliyor"
+   },
+   "sub": {
+    "en": "8 November 1519: Cortés first sees a city of 200,000 people or more",
+    "tr": "8 Kasım 1519: Cortés 200.000 ya da daha fazla kişinin yaşadığı şehri ilk kez görür"
+   },
+   "population": 200000,
+   "camera": {
+    "center": [
+     19.425,
+     -99.14
+    ],
+    "dist_km": 9.0
+   },
+   "chapter": {
+    "en": "The Conquest",
+    "tr": "Fetih"
+   }
+  },
+  {
+   "from": 1520,
+   "to": 1521.7,
+   "seconds": 13.0,
+   "era": {
+    "en": "Spanish Conquest",
+    "tr": "İspanyol Fethi"
+   },
+   "city_name": {
+    "en": "Tenochtitlan",
+    "tr": "Tenochtitlan"
+   },
+   "title": {
+    "en": "The Siege of 1521",
+    "tr": "1521 Kuşatması"
+   },
+   "sub": {
+    "en": "22 May – 13 August 1521: after a siege of over 90 days, the city falls and is destroyed",
+    "tr": "22 Mayıs – 13 Ağustos 1521: 90 günü aşan kuşatmanın ardından şehir düşer ve yıkılır"
+   },
+   "population": [
+    200000,
+    166000
+   ],
+   "camera": {
+    "center": [
+     19.437,
+     -99.135
+    ],
+    "dist_km": 6.5
+   }
+  },
+  {
+   "from": 1521.75,
+   "to": 1523.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "New Spain",
+    "tr": "Yeni İspanya"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "A Spanish City",
+    "tr": "Bir İspanyol Şehri"
+   },
+   "sub": {
+    "en": "1521–1523: a grid of 100 blocks and a main square are laid out over the ruins",
+    "tr": "1521–1523: yıkıntıların üzerine 100 bloklu bir ızgara ve bir ana meydan çizilir"
+   },
+   "population": [
+    161000,
+    43200
+   ],
+   "camera": {
+    "center": [
+     19.4335,
+     -99.134
+    ],
+    "dist_km": 3.6
+   },
+   "chapter": {
+    "en": "New Spain",
+    "tr": "Yeni İspanya"
+   }
+  },
+  {
+   "from": 1524,
+   "to": 1550.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "New Spain",
+    "tr": "Yeni İspanya"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "Palace and Church",
+    "tr": "Saray ve Kilise"
+   },
+   "sub": {
+    "en": "1522: work starts on today's National Palace; the first church follows in 1524–1532",
+    "tr": "1522: bugünkü Ulusal Saray'ın yapımı başlar; ilk kilise 1524–1532'de yapılır"
+   },
+   "population": [
+    40600,
+    25600
+   ],
+   "camera": {
+    "center": [
+     19.4335,
+     -99.133
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": 1551,
+   "to": 1572.9,
+   "seconds": 7.5,
+   "era": {
+    "en": "New Spain",
+    "tr": "Yeni İspanya"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "population": [
+    25600,
+    29100
+   ],
+   "camera": {
+    "center": [
+     19.434,
+     -99.136
+    ],
+    "dist_km": 4.5
+   }
+  },
+  {
+   "from": 1573,
+   "to": 1591.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "New Spain",
+    "tr": "Yeni İspanya"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "The Cathedral Begins",
+    "tr": "Katedral Başlıyor"
+   },
+   "sub": {
+    "en": "1573: work begins on the Metropolitan Cathedral; it will take 240 years to finish",
+    "tr": "1573: Metropolitan Katedrali'nin yapımı başlar; bitmesi 240 yıl sürecek"
+   },
+   "population": [
+    29100,
+    32400
+   ],
+   "camera": {
+    "center": [
+     19.434,
+     -99.133
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1592,
+   "to": 1606.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "New Spain",
+    "tr": "Yeni İspanya"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "The Alameda",
+    "tr": "Alameda"
+   },
+   "sub": {
+    "en": "11 January 1592: the viceroy orders a public park on the site of an Aztec market",
+    "tr": "11 Ocak 1592: genel vali eski bir Aztek pazarının yerinde halk parkı yapılmasını emreder"
+   },
+   "population": [
+    32500,
+    35400
+   ],
+   "camera": {
+    "center": [
+     19.435,
+     -99.141
+    ],
+    "dist_km": 3.2
+   }
+  },
+  {
+   "from": 1607,
+   "to": 1628.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "New Spain",
+    "tr": "Yeni İspanya"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "Draining the Lakes",
+    "tr": "Göller Kurutuluyor"
+   },
+   "sub": {
+    "en": "28 November 1607: work starts on a tunnel to carry the lakes' floodwater out of the valley",
+    "tr": "28 Kasım 1607: göllerin taşkın suyunu vadi dışına taşıyacak tünelin yapımı başlar"
+   },
+   "population": [
+    35400,
+    40200
+   ],
+   "camera": {
+    "center": [
+     19.43,
+     -99.115
+    ],
+    "dist_km": 14.0
+   }
+  },
+  {
+   "from": 1629,
+   "to": 1634.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "New Spain",
+    "tr": "Yeni İspanya"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "The Great Flood",
+    "tr": "Büyük Sel"
+   },
+   "sub": {
+    "en": "1629: rains flood the capital; scholars estimate more than 30,000 people died",
+    "tr": "1629: yağmurlar başkenti su altında bırakır; 30.000'den fazla kişinin öldüğü tahmin edilir"
+   },
+   "population": [
+    40200,
+    41600
+   ],
+   "camera": {
+    "center": [
+     19.434,
+     -99.134
+    ],
+    "dist_km": 6.5
+   }
+  },
+  {
+   "from": 1635,
+   "to": 1694.9,
+   "seconds": 7.5,
+   "era": {
+    "en": "New Spain",
+    "tr": "Yeni İspanya"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "population": [
+    41700,
+    58100
+   ],
+   "camera": {
+    "center": [
+     19.435,
+     -99.135
+    ],
+    "dist_km": 7.5
+   }
+  },
+  {
+   "from": 1695,
+   "to": 1710.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "New Spain",
+    "tr": "Yeni İspanya"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "The Basilica at Tepeyac",
+    "tr": "Tepeyac'taki Bazilika"
+   },
+   "sub": {
+    "en": "1695–1709: a basilica for Our Lady of Guadalupe rises at Tepeyac, north of the city",
+    "tr": "1695–1709: şehrin kuzeyinde, Tepeyac'ta Guadalupe Meryemi için bir bazilika yükselir"
+   },
+   "population": [
+    58100,
+    61200
+   ],
+   "camera": {
+    "center": [
+     19.465,
+     -99.125
+    ],
+    "dist_km": 6.0
+   }
+  },
+  {
+   "from": 1711,
+   "to": 1784.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "New Spain",
+    "tr": "Yeni İspanya"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "The Arches of Chapultepec",
+    "tr": "Chapultepec Kemerleri"
+   },
+   "sub": {
+    "en": "From 1711: a new aqueduct of 904 arches carries water about 4 km into the city",
+    "tr": "1711'den itibaren: 904 kemerli yeni bir su yolu suyu yaklaşık 4 km öteden şehre taşır"
+   },
+   "population": [
+    61200,
+    106000
+   ],
+   "camera": {
+    "center": [
+     19.426,
+     -99.16
+    ],
+    "dist_km": 5.0
+   }
+  },
+  {
+   "from": 1785,
+   "to": 1812.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "New Spain",
+    "tr": "Yeni İspanya"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "Chapultepec Castle",
+    "tr": "Chapultepec Şatosu"
+   },
+   "sub": {
+    "en": "August 1785: a castle is begun on Chapultepec hill; in 1790 the city has 112,926 people",
+    "tr": "Ağustos 1785: Chapultepec tepesinde şato inşaatı başlar; 1790'da şehirde 112.926 kişi yaşar"
+   },
+   "population": [
+    106000,
+    126000
+   ],
+   "camera": {
+    "center": [
+     19.425,
+     -99.165
+    ],
+    "dist_km": 6.0
+   }
+  },
+  {
+   "from": 1813,
+   "to": 1823.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "New Spain",
+    "tr": "Yeni İspanya"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "The Cathedral Is Finished",
+    "tr": "Katedral Tamamlanıyor"
+   },
+   "sub": {
+    "en": "1813: Manuel Tolsá completes the cathedral, 240 years after work began",
+    "tr": "1813: Manuel Tolsá katedrali, yapımı başladıktan 240 yıl sonra tamamlar"
+   },
+   "population": [
+    124000,
+    141000
+   ],
+   "camera": {
+    "center": [
+     19.434,
+     -99.133
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": 1824,
+   "to": 1842.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "Independent Mexico",
+    "tr": "Bağımsız Meksika"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "A Federal Capital",
+    "tr": "Federal Başkent"
+   },
+   "sub": {
+    "en": "1824: the Federal District is created around the capital of independent Mexico",
+    "tr": "1824: bağımsız Meksika'nın başkenti çevresinde Federal Bölge kurulur"
+   },
+   "population": [
+    141000,
+    176000
+   ],
+   "camera": {
+    "center": [
+     19.432,
+     -99.14
+    ],
+    "dist_km": 7.0
+   },
+   "chapter": {
+    "en": "Independent Mexico",
+    "tr": "Bağımsız Meksika"
+   }
+  },
+  {
+   "from": 1843,
+   "to": 1846.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "Independent Mexico",
+    "tr": "Bağımsız Meksika"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "The Zócalo",
+    "tr": "Zócalo"
+   },
+   "sub": {
+    "en": "1843: the Parián market is demolished; a monument's lone base later names the square",
+    "tr": "1843: Parián çarşısı yıkılır; yalnız kalan bir anıt kaidesi meydana sonradan adını verir"
+   },
+   "population": [
+    176000,
+    185000
+   ],
+   "camera": {
+    "center": [
+     19.433,
+     -99.133
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1847,
+   "to": 1847.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "Independent Mexico",
+    "tr": "Bağımsız Meksika"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "The US Army Takes the City",
+    "tr": "ABD Ordusu Şehri Alıyor"
+   },
+   "sub": {
+    "en": "13 September 1847: US forces storm Chapultepec Castle; the city falls two days later",
+    "tr": "13 Eylül 1847: ABD kuvvetleri Chapultepec Şatosu'na saldırır; şehir iki gün sonra düşer"
+   },
+   "population": [
+    185000,
+    187000
+   ],
+   "camera": {
+    "center": [
+     19.426,
+     -99.16
+    ],
+    "dist_km": 7.0
+   }
+  },
+  {
+   "from": 1848,
+   "to": 1863.9,
+   "seconds": 6.5,
+   "era": {
+    "en": "Independent Mexico",
+    "tr": "Bağımsız Meksika"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "population": [
+    187000,
+    225000
+   ],
+   "camera": {
+    "center": [
+     19.43,
+     -99.145
+    ],
+    "dist_km": 7.5
+   }
+  },
+  {
+   "from": 1864,
+   "to": 1871.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "Independent Mexico",
+    "tr": "Bağımsız Meksika"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "The Empress's Avenue",
+    "tr": "İmparatoriçe Bulvarı"
+   },
+   "sub": {
+    "en": "1864–1867: Emperor Maximilian builds an avenue from the castle towards the city",
+    "tr": "1864–1867: İmparator Maximilian şatodan şehre doğru bir bulvar yaptırır"
+   },
+   "population": [
+    226000,
+    248000
+   ],
+   "camera": {
+    "center": [
+     19.429,
+     -99.162
+    ],
+    "dist_km": 5.0
+   }
+  },
+  {
+   "from": 1872,
+   "to": 1899.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "Porfiriato",
+    "tr": "Porfirio Díaz Dönemi"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "Paseo de la Reforma",
+    "tr": "Paseo de la Reforma"
+   },
+   "sub": {
+    "en": "1872: the avenue is renamed Paseo de la Reforma; a Columbus monument follows in 1877",
+    "tr": "1872: bulvarın adı Paseo de la Reforma olur; 1877'de bir Kolomb anıtı eklenir"
+   },
+   "population": [
+    248000,
+    344000
+   ],
+   "camera": {
+    "center": [
+     19.43,
+     -99.158
+    ],
+    "dist_km": 6.0
+   },
+   "chapter": {
+    "en": "Reforma and the Porfiriato",
+    "tr": "Reforma ve Porfiriato"
+   }
+  },
+  {
+   "from": 1900,
+   "to": 1901.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "Porfiriato",
+    "tr": "Porfirio Díaz Dönemi"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "Won from the Lake",
+    "tr": "Gölden Kazanılan"
+   },
+   "sub": {
+    "en": "By 1900 a new canal and tunnel drain the lakebed; the city has 344,721 people",
+    "tr": "1900'e kadar yeni bir kanal ve tünel göl yatağını kurutur; şehirde 344.721 kişi yaşar"
+   },
+   "population": [
+    345000,
+    366000
+   ],
+   "camera": {
+    "center": [
+     19.43,
+     -99.1
+    ],
+    "dist_km": 16.0
+   }
+  },
+  {
+   "from": 1902,
+   "to": 1909.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "Porfiriato",
+    "tr": "Porfirio Díaz Dönemi"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "Colonia Roma",
+    "tr": "Roma Mahallesi"
+   },
+   "sub": {
+    "en": "1902–1903: Colonia Roma is laid out on the old Romita pastures, west of the centre",
+    "tr": "1902–1903: Roma Mahallesi, merkezin batısındaki eski Romita meralarında kurulur"
+   },
+   "population": [
+    367000,
+    470000
+   ],
+   "camera": {
+    "center": [
+     19.42,
+     -99.158
+    ],
+    "dist_km": 4.2
+   }
+  },
+  {
+   "from": 1910,
+   "to": 1912.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "Porfiriato",
+    "tr": "Porfirio Díaz Dönemi"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "The Angel",
+    "tr": "Melek"
+   },
+   "sub": {
+    "en": "16 September 1910: the Angel of Independence is unveiled for the centenary",
+    "tr": "16 Eylül 1910: Bağımsızlık Meleği, yüzüncü yıl için açılır"
+   },
+   "population": [
+    471000,
+    505000
+   ],
+   "camera": {
+    "center": [
+     19.427,
+     -99.165
+    ],
+    "dist_km": 3.4
+   }
+  },
+  {
+   "from": 1913,
+   "to": 1929.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "The Revolution",
+    "tr": "Devrim"
+   },
+   "sub": {
+    "en": "9–22 February 1913: ten days of fighting in the capital, the Decena Trágica",
+    "tr": "9–22 Şubat 1913: başkentte on gün süren çatışmalar, Decena Trágica"
+   },
+   "population": [
+    507000,
+    1023000
+   ],
+   "camera": {
+    "center": [
+     19.432,
+     -99.145
+    ],
+    "dist_km": 5.0
+   },
+   "chapter": {
+    "en": "Revolution and Growth",
+    "tr": "Devrim ve Büyüme"
+   }
+  },
+  {
+   "from": 1930,
+   "to": 1933.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "A Million People",
+    "tr": "Bir Milyon İnsan"
+   },
+   "sub": {
+    "en": "1930: the census counts 1,029,068 people in Mexico City",
+    "tr": "1930: nüfus sayımı Meksiko'da 1.029.068 kişi sayar"
+   },
+   "population": [
+    1029000,
+    1176000
+   ],
+   "camera": {
+    "center": [
+     19.42,
+     -99.14
+    ],
+    "dist_km": 12.0
+   }
+  },
+  {
+   "from": 1934,
+   "to": 1937.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "Palacio de Bellas Artes",
+    "tr": "Bellas Artes Sarayı"
+   },
+   "sub": {
+    "en": "29 November 1934: the palace opens 30 years after work began; it has sunk about 4 m since",
+    "tr": "29 Kasım 1934: saray, yapımından 30 yıl sonra açılır; o günden beri yaklaşık 4 m çöktü"
+   },
+   "population": [
+    1180000,
+    1348000
+   ],
+   "camera": {
+    "center": [
+     19.435,
+     -99.142
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1938,
+   "to": 1951.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "Monument to the Revolution",
+    "tr": "Devrim Anıtı"
+   },
+   "sub": {
+    "en": "1938: the frame of an unfinished parliament becomes the Monument to the Revolution",
+    "tr": "1938: yarım kalmış bir meclis binasının iskeleti Devrim Anıtı'na dönüşür"
+   },
+   "population": [
+    1353000,
+    3690000
+   ],
+   "camera": {
+    "center": [
+     19.435,
+     -99.153
+    ],
+    "dist_km": 3.2
+   }
+  },
+  {
+   "from": 1952,
+   "to": 1955.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "Ciudad Universitaria",
+    "tr": "Ciudad Universitaria"
+   },
+   "sub": {
+    "en": "20 November 1952: the new university city is dedicated on the Pedregal lava field",
+    "tr": "20 Kasım 1952: yeni üniversite kenti Pedregal lav sahasında açılır"
+   },
+   "population": [
+    3708000,
+    4485000
+   ],
+   "camera": {
+    "center": [
+     19.35,
+     -99.175
+    ],
+    "dist_km": 11.0
+   },
+   "chapter": {
+    "en": "The Megacity",
+    "tr": "Megakent"
+   }
+  },
+  {
+   "from": 1956,
+   "to": 1962.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "The First Skyscraper",
+    "tr": "İlk Gökdelen"
+   },
+   "sub": {
+    "en": "30 April 1956: the 44-floor Torre Latinoamericana opens; it rides out the 1957 earthquake",
+    "tr": "30 Nisan 1956: 44 katlı Torre Latinoamericana açılır; 1957 depremini atlatır"
+   },
+   "population": [
+    4507000,
+    6292000
+   ],
+   "camera": {
+    "center": [
+     19.434,
+     -99.141
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1963,
+   "to": 1963.9,
+   "seconds": 12.0,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "A City on the Lakebed",
+    "tr": "Göl Yatağında Bir Şehir"
+   },
+   "sub": {
+    "en": "1963: Ciudad Nezahualcóyotl, built on the dry bed of Lake Texcoco, becomes a municipality",
+    "tr": "1963: Texcoco Gölü'nün kuru yatağındaki Ciudad Nezahualcóyotl belediye olur"
+   },
+   "population": [
+    6323000,
+    6600000
+   ],
+   "camera": {
+    "center": [
+     19.415,
+     -99.04
+    ],
+    "dist_km": 13.0
+   }
+  },
+  {
+   "from": 1964,
+   "to": 1965.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "Tlatelolco Rebuilt",
+    "tr": "Tlatelolco Yeniden"
+   },
+   "sub": {
+    "en": "1964: a vast housing complex rises around the ruins of Tlatelolco",
+    "tr": "1964: Tlatelolco kalıntılarının çevresinde dev bir konut sitesi yükselir"
+   },
+   "population": [
+    6632000,
+    7261000
+   ],
+   "camera": {
+    "center": [
+     19.451,
+     -99.138
+    ],
+    "dist_km": 3.6
+   }
+  },
+  {
+   "from": 1966,
+   "to": 1967.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "Estadio Azteca",
+    "tr": "Azteca Stadyumu"
+   },
+   "sub": {
+    "en": "29 May 1966: the Azteca stadium opens; it hosts World Cup finals in 1970 and 1986",
+    "tr": "29 Mayıs 1966: Azteca stadyumu açılır; 1970 ve 1986 Dünya Kupası finallerine ev sahipliği yapar"
+   },
+   "population": [
+    7296000,
+    7989000
+   ],
+   "camera": {
+    "center": [
+     19.32,
+     -99.15
+    ],
+    "dist_km": 8.0
+   }
+  },
+  {
+   "from": 1968,
+   "to": 1968.95,
+   "seconds": 12.0,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "1968",
+    "tr": "1968"
+   },
+   "sub": {
+    "en": "October 1968: the Tlatelolco massacre of 2 October, then the Summer Olympic Games",
+    "tr": "Ekim 1968: 2 Ekim'deki Tlatelolco katliamı, ardından Yaz Olimpiyat Oyunları"
+   },
+   "population": [
+    8027000,
+    8399000
+   ],
+   "camera": {
+    "center": [
+     19.445,
+     -99.14
+    ],
+    "dist_km": 5.5
+   }
+  },
+  {
+   "from": 1969,
+   "to": 1975.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "The Metro",
+    "tr": "Metro"
+   },
+   "sub": {
+    "en": "4 September 1969: the first Metro line opens, from Chapultepec to Zaragoza",
+    "tr": "4 Eylül 1969: ilk metro hattı Chapultepec ile Zaragoza arasında açılır"
+   },
+   "population": [
+    8419000,
+    11108000
+   ],
+   "camera": {
+    "center": [
+     19.425,
+     -99.13
+    ],
+    "dist_km": 12.0
+   }
+  },
+  {
+   "from": 1976,
+   "to": 1984.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "The New Basilica",
+    "tr": "Yeni Bazilika"
+   },
+   "sub": {
+    "en": "12 October 1976: the image of Guadalupe moves into a new basilica seating 10,000",
+    "tr": "12 Ekim 1976: Guadalupe tasviri 10.000 kişilik yeni bazilikaya taşınır"
+   },
+   "population": [
+    11151000,
+    14252000
+   ],
+   "camera": {
+    "center": [
+     19.482,
+     -99.118
+    ],
+    "dist_km": 4.0
+   }
+  },
+  {
+   "from": 1985,
+   "to": 1985.9,
+   "seconds": 13.0,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "The Earthquake of 1985",
+    "tr": "1985 Depremi"
+   },
+   "sub": {
+    "en": "19 September 1985: a magnitude 8.0 quake; 412 buildings collapse, about 10,000 die",
+    "tr": "19 Eylül 1985: 8,0 büyüklüğünde deprem; 412 bina çöker, yaklaşık 10.000 kişi ölür"
+   },
+   "population": [
+    14278000,
+    14514000
+   ],
+   "camera": {
+    "center": [
+     19.43,
+     -99.145
+    ],
+    "dist_km": 7.0
+   },
+   "chapter": {
+    "en": "Mexico City Today",
+    "tr": "Bugünün Meksiko'su"
+   }
+  },
+  {
+   "from": 1986,
+   "to": 2015.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "Santa Fe",
+    "tr": "Santa Fe"
+   },
+   "sub": {
+    "en": "From the 1980s: towers rise on old sand mines and landfills at Santa Fe, in the west",
+    "tr": "1980'lerden: batıdaki Santa Fe'de eski kum ocakları ve çöplükler üzerinde kuleler yükselir"
+   },
+   "population": [
+    14541000,
+    21092000
+   ],
+   "camera": {
+    "center": [
+     19.375,
+     -99.235
+    ],
+    "dist_km": 9.0
+   }
+  },
+  {
+   "from": 2016,
+   "to": 2019.9,
+   "seconds": 11.0,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "CDMX",
+    "tr": "CDMX"
+   },
+   "sub": {
+    "en": "2016: the Federal District becomes Mexico City, CDMX; the 246 m Torre Reforma is finished",
+    "tr": "2016: Federal Bölge Meksiko (CDMX) olur; 246 m'lik Torre Reforma tamamlanır"
+   },
+   "population": [
+    21108000,
+    21765000
+   ],
+   "camera": {
+    "center": [
+     19.426,
+     -99.17
+    ],
+    "dist_km": 4.0
+   }
+  },
+  {
+   "from": 2020,
+   "to": 2026,
+   "seconds": 16.5,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "title": {
+    "en": "Mexico City Today",
+    "tr": "Bugünün Meksiko'su"
+   },
+   "sub": {
+    "en": "9.2 million people in the city (2020) and about 22.5 million in the metro area",
+    "tr": "Şehirde 9,2 milyon (2020), metropol alanında yaklaşık 22,5 milyon kişi"
+   },
+   "population": [
+    21782000,
+    22505000
+   ],
+   "camera": {
+    "center": [
+     19.42,
+     -99.12
+    ],
+    "dist_km": 30.0
+   }
+  }
+ ],
+ "districts": [
+  {
+   "name": "Tenochtitlan, first island (≈)",
+   "style": "ancient",
+   "poly": [
+    [
+     19.4351,
+     -99.12655
+    ],
+    [
+     19.43679,
+     -99.12704
+    ],
+    [
+     19.43814,
+     -99.12841
+    ],
+    [
+     19.43889,
+     -99.1304
+    ],
+    [
+     19.43889,
+     -99.1326
+    ],
+    [
+     19.43814,
+     -99.13459
+    ],
+    [
+     19.43679,
+     -99.13596
+    ],
+    [
+     19.4351,
+     -99.13645
+    ],
+    [
+     19.43341,
+     -99.13596
+    ],
+    [
+     19.43206,
+     -99.13459
+    ],
+    [
+     19.43131,
+     -99.1326
+    ],
+    [
+     19.43131,
+     -99.1304
+    ],
+    [
+     19.43206,
+     -99.12841
+    ],
+    [
+     19.43341,
+     -99.12704
+    ]
+   ],
+   "from": 1325.5,
+   "to": 1345,
+   "density": 0.5,
+   "grain_m": 40,
+   "grow_from": [
+    19.4351,
+    -99.1315
+   ],
+   "holes": [
+    [
+     [
+      19.435,
+      -99.13001
+     ],
+     [
+      19.4359,
+      -99.1303
+     ],
+     [
+      19.43657,
+      -99.1311
+     ],
+     [
+      19.43681,
+      -99.1322
+     ],
+     [
+      19.43657,
+      -99.1333
+     ],
+     [
+      19.4359,
+      -99.1341
+     ],
+     [
+      19.435,
+      -99.13439
+     ],
+     [
+      19.4341,
+      -99.1341
+     ],
+     [
+      19.43343,
+      -99.1333
+     ],
+     [
+      19.43319,
+      -99.1322
+     ],
+     [
+      19.43343,
+      -99.1311
+     ],
+     [
+      19.4341,
+      -99.1303
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Tlatelolco, first island (≈)",
+   "style": "ancient",
+   "poly": [
+    [
+     19.45111,
+     -99.13417
+    ],
+    [
+     19.45233,
+     -99.13458
+    ],
+    [
+     19.45322,
+     -99.1357
+    ],
+    [
+     19.45355,
+     -99.13722
+    ],
+    [
+     19.45322,
+     -99.13874
+    ],
+    [
+     19.45233,
+     -99.13986
+    ],
+    [
+     19.45111,
+     -99.14027
+    ],
+    [
+     19.44989,
+     -99.13986
+    ],
+    [
+     19.449,
+     -99.13874
+    ],
+    [
+     19.44867,
+     -99.13722
+    ],
+    [
+     19.449,
+     -99.1357
+    ],
+    [
+     19.44989,
+     -99.13458
+    ]
+   ],
+   "from": 1337.5,
+   "to": 1355,
+   "density": 0.5,
+   "grain_m": 40,
+   "grow_from": [
+    19.45111,
+    -99.13722
+   ]
+  },
+  {
+   "name": "Tenochtitlan c.1400 (≈)",
+   "style": "ancient",
+   "poly": [
+    [
+     19.444,
+     -99.145
+    ],
+    [
+     19.445,
+     -99.127
+    ],
+    [
+     19.438,
+     -99.122
+    ],
+    [
+     19.427,
+     -99.124
+    ],
+    [
+     19.424,
+     -99.136
+    ],
+    [
+     19.429,
+     -99.147
+    ]
+   ],
+   "from": 1396,
+   "to": 1430,
+   "density": 0.6,
+   "grain_m": 45,
+   "grow_from": [
+    19.4351,
+    -99.1315
+   ],
+   "holes": [
+    [
+     [
+      19.435,
+      -99.13001
+     ],
+     [
+      19.4359,
+      -99.1303
+     ],
+     [
+      19.43657,
+      -99.1311
+     ],
+     [
+      19.43681,
+      -99.1322
+     ],
+     [
+      19.43657,
+      -99.1333
+     ],
+     [
+      19.4359,
+      -99.1341
+     ],
+     [
+      19.435,
+      -99.13439
+     ],
+     [
+      19.4341,
+      -99.1341
+     ],
+     [
+      19.43343,
+      -99.1333
+     ],
+     [
+      19.43319,
+      -99.1322
+     ],
+     [
+      19.43343,
+      -99.1311
+     ],
+     [
+      19.4341,
+      -99.1303
+     ]
+    ],
+    [
+     [
+      19.4351,
+      -99.12655
+     ],
+     [
+      19.43679,
+      -99.12704
+     ],
+     [
+      19.43814,
+      -99.12841
+     ],
+     [
+      19.43889,
+      -99.1304
+     ],
+     [
+      19.43889,
+      -99.1326
+     ],
+     [
+      19.43814,
+      -99.13459
+     ],
+     [
+      19.43679,
+      -99.13596
+     ],
+     [
+      19.4351,
+      -99.13645
+     ],
+     [
+      19.43341,
+      -99.13596
+     ],
+     [
+      19.43206,
+      -99.13459
+     ],
+     [
+      19.43131,
+      -99.1326
+     ],
+     [
+      19.43131,
+      -99.1304
+     ],
+     [
+      19.43206,
+      -99.12841
+     ],
+     [
+      19.43341,
+      -99.12704
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Tlatelolco c.1400 (≈)",
+   "style": "ancient",
+   "poly": [
+    [
+     19.458,
+     -99.145
+    ],
+    [
+     19.4585,
+     -99.131
+    ],
+    [
+     19.447,
+     -99.13
+    ],
+    [
+     19.446,
+     -99.144
+    ]
+   ],
+   "from": 1396,
+   "to": 1430,
+   "density": 0.6,
+   "grain_m": 45,
+   "grow_from": [
+    19.45111,
+    -99.13722
+   ],
+   "holes": [
+    [
+     [
+      19.45111,
+      -99.13417
+     ],
+     [
+      19.45233,
+      -99.13458
+     ],
+     [
+      19.45322,
+      -99.1357
+     ],
+     [
+      19.45355,
+      -99.13722
+     ],
+     [
+      19.45322,
+      -99.13874
+     ],
+     [
+      19.45233,
+      -99.13986
+     ],
+     [
+      19.45111,
+      -99.14027
+     ],
+     [
+      19.44989,
+      -99.13986
+     ],
+     [
+      19.449,
+      -99.13874
+     ],
+     [
+      19.44867,
+      -99.13722
+     ],
+     [
+      19.449,
+      -99.1357
+     ],
+     [
+      19.44989,
+      -99.13458
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Tenochtitlan 1519 (≈)",
+   "style": "ancient",
+   "poly": [
+    [
+     19.462,
+     -99.142
+    ],
+    [
+     19.46,
+     -99.122
+    ],
+    [
+     19.45,
+     -99.117
+    ],
+    [
+     19.435,
+     -99.115
+    ],
+    [
+     19.419,
+     -99.12
+    ],
+    [
+     19.412,
+     -99.135
+    ],
+    [
+     19.415,
+     -99.15
+    ],
+    [
+     19.43,
+     -99.1555
+    ],
+    [
+     19.446,
+     -99.1545
+    ],
+    [
+     19.456,
+     -99.151
+    ]
+   ],
+   "from": 1469,
+   "to": 1505,
+   "density": 0.72,
+   "grain_m": 45,
+   "grow_from": [
+    19.4351,
+    -99.1315
+   ],
+   "holes": [
+    [
+     [
+      19.435,
+      -99.13001
+     ],
+     [
+      19.4359,
+      -99.1303
+     ],
+     [
+      19.43657,
+      -99.1311
+     ],
+     [
+      19.43681,
+      -99.1322
+     ],
+     [
+      19.43657,
+      -99.1333
+     ],
+     [
+      19.4359,
+      -99.1341
+     ],
+     [
+      19.435,
+      -99.13439
+     ],
+     [
+      19.4341,
+      -99.1341
+     ],
+     [
+      19.43343,
+      -99.1333
+     ],
+     [
+      19.43319,
+      -99.1322
+     ],
+     [
+      19.43343,
+      -99.1311
+     ],
+     [
+      19.4341,
+      -99.1303
+     ]
+    ],
+    [
+     [
+      19.444,
+      -99.145
+     ],
+     [
+      19.445,
+      -99.127
+     ],
+     [
+      19.438,
+      -99.122
+     ],
+     [
+      19.427,
+      -99.124
+     ],
+     [
+      19.424,
+      -99.136
+     ],
+     [
+      19.429,
+      -99.147
+     ]
+    ],
+    [
+     [
+      19.458,
+      -99.145
+     ],
+     [
+      19.4585,
+      -99.131
+     ],
+     [
+      19.447,
+      -99.13
+     ],
+     [
+      19.446,
+      -99.144
+     ]
+    ],
+    [
+     [
+      19.4351,
+      -99.12655
+     ],
+     [
+      19.43679,
+      -99.12704
+     ],
+     [
+      19.43814,
+      -99.12841
+     ],
+     [
+      19.43889,
+      -99.1304
+     ],
+     [
+      19.43889,
+      -99.1326
+     ],
+     [
+      19.43814,
+      -99.13459
+     ],
+     [
+      19.43679,
+      -99.13596
+     ],
+     [
+      19.4351,
+      -99.13645
+     ],
+     [
+      19.43341,
+      -99.13596
+     ],
+     [
+      19.43206,
+      -99.13459
+     ],
+     [
+      19.43131,
+      -99.1326
+     ],
+     [
+      19.43131,
+      -99.1304
+     ],
+     [
+      19.43206,
+      -99.12841
+     ],
+     [
+      19.43341,
+      -99.12704
+     ]
+    ],
+    [
+     [
+      19.45111,
+      -99.13417
+     ],
+     [
+      19.45233,
+      -99.13458
+     ],
+     [
+      19.45322,
+      -99.1357
+     ],
+     [
+      19.45355,
+      -99.13722
+     ],
+     [
+      19.45322,
+      -99.13874
+     ],
+     [
+      19.45233,
+      -99.13986
+     ],
+     [
+      19.45111,
+      -99.14027
+     ],
+     [
+      19.44989,
+      -99.13986
+     ],
+     [
+      19.449,
+      -99.13874
+     ],
+     [
+      19.44867,
+      -99.13722
+     ],
+     [
+      19.449,
+      -99.1357
+     ],
+     [
+      19.44989,
+      -99.13458
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Tlacopan (≈)",
+   "style": "ancient",
+   "poly": [
+    [
+     19.459,
+     -99.18271
+    ],
+    [
+     19.46086,
+     -99.18353
+    ],
+    [
+     19.46201,
+     -99.18568
+    ],
+    [
+     19.46201,
+     -99.18832
+    ],
+    [
+     19.46086,
+     -99.19047
+    ],
+    [
+     19.459,
+     -99.19129
+    ],
+    [
+     19.45714,
+     -99.19047
+    ],
+    [
+     19.45599,
+     -99.18832
+    ],
+    [
+     19.45599,
+     -99.18568
+    ],
+    [
+     19.45714,
+     -99.18353
+    ]
+   ],
+   "from": 1340,
+   "to": 1420,
+   "density": 0.4,
+   "grain_m": 50,
+   "grow_from": [
+    19.459,
+    -99.187
+   ]
+  },
+  {
+   "name": "Coyoacán (≈)",
+   "style": "ancient",
+   "poly": [
+    [
+     19.35,
+     -99.15698
+    ],
+    [
+     19.35223,
+     -99.15798
+    ],
+    [
+     19.35361,
+     -99.1606
+    ],
+    [
+     19.35361,
+     -99.16384
+    ],
+    [
+     19.35223,
+     -99.16646
+    ],
+    [
+     19.35,
+     -99.16746
+    ],
+    [
+     19.34777,
+     -99.16646
+    ],
+    [
+     19.34639,
+     -99.16384
+    ],
+    [
+     19.34639,
+     -99.1606
+    ],
+    [
+     19.34777,
+     -99.15798
+    ]
+   ],
+   "from": 1340,
+   "to": 1420,
+   "density": 0.4,
+   "grain_m": 50,
+   "grow_from": [
+    19.35,
+    -99.16222
+   ]
+  },
+  {
+   "name": "Iztapalapa (≈)",
+   "style": "ancient",
+   "poly": [
+    [
+     19.357,
+     -99.08871
+    ],
+    [
+     19.35886,
+     -99.08953
+    ],
+    [
+     19.36001,
+     -99.09168
+    ],
+    [
+     19.36001,
+     -99.09432
+    ],
+    [
+     19.35886,
+     -99.09647
+    ],
+    [
+     19.357,
+     -99.09729
+    ],
+    [
+     19.35514,
+     -99.09647
+    ],
+    [
+     19.35399,
+     -99.09432
+    ],
+    [
+     19.35399,
+     -99.09168
+    ],
+    [
+     19.35514,
+     -99.08953
+    ]
+   ],
+   "from": 1340,
+   "to": 1420,
+   "density": 0.4,
+   "grain_m": 50,
+   "grow_from": [
+    19.357,
+    -99.093
+   ]
+  },
+  {
+   "name": "Spanish traza, 100 blocks (≈)",
+   "style": "roman",
+   "poly": [
+    [
+     19.4265,
+     -99.142
+    ],
+    [
+     19.4265,
+     -99.125
+    ],
+    [
+     19.44,
+     -99.125
+    ],
+    [
+     19.44,
+     -99.142
+    ]
+   ],
+   "from": 1521.8,
+   "to": 1560,
+   "density": 0.75,
+   "grain_m": 50,
+   "grow_from": [
+    19.43278,
+    -99.13306
+   ],
+   "grid_deg": 0,
+   "holes": [
+    [
+     [
+      19.4317,
+      -99.1342
+     ],
+     [
+      19.4317,
+      -99.13192
+     ],
+     [
+      19.43386,
+      -99.13192
+     ],
+     [
+      19.43386,
+      -99.1342
+     ]
+    ],
+    [
+     [
+      19.435,
+      -99.13001
+     ],
+     [
+      19.4359,
+      -99.1303
+     ],
+     [
+      19.43657,
+      -99.1311
+     ],
+     [
+      19.43681,
+      -99.1322
+     ],
+     [
+      19.43657,
+      -99.1333
+     ],
+     [
+      19.4359,
+      -99.1341
+     ],
+     [
+      19.435,
+      -99.13439
+     ],
+     [
+      19.4341,
+      -99.1341
+     ],
+     [
+      19.43343,
+      -99.1333
+     ],
+     [
+      19.43319,
+      -99.1322
+     ],
+     [
+      19.43343,
+      -99.1311
+     ],
+     [
+      19.4341,
+      -99.1303
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Indigenous barrios (≈)",
+   "style": "ancient",
+   "poly": [
+    [
+     19.462,
+     -99.142
+    ],
+    [
+     19.46,
+     -99.122
+    ],
+    [
+     19.45,
+     -99.117
+    ],
+    [
+     19.435,
+     -99.115
+    ],
+    [
+     19.419,
+     -99.12
+    ],
+    [
+     19.412,
+     -99.135
+    ],
+    [
+     19.415,
+     -99.15
+    ],
+    [
+     19.43,
+     -99.1555
+    ],
+    [
+     19.446,
+     -99.1545
+    ],
+    [
+     19.456,
+     -99.151
+    ]
+   ],
+   "from": 1522,
+   "to": 1545,
+   "density": 0.45,
+   "grain_m": 55,
+   "grow_from": [
+    19.43,
+    -99.145
+   ],
+   "holes": [
+    [
+     [
+      19.4265,
+      -99.142
+     ],
+     [
+      19.4265,
+      -99.125
+     ],
+     [
+      19.44,
+      -99.125
+     ],
+     [
+      19.44,
+      -99.142
+     ]
+    ],
+    [
+     [
+      19.435,
+      -99.13001
+     ],
+     [
+      19.4359,
+      -99.1303
+     ],
+     [
+      19.43657,
+      -99.1311
+     ],
+     [
+      19.43681,
+      -99.1322
+     ],
+     [
+      19.43657,
+      -99.1333
+     ],
+     [
+      19.4359,
+      -99.1341
+     ],
+     [
+      19.435,
+      -99.13439
+     ],
+     [
+      19.4341,
+      -99.1341
+     ],
+     [
+      19.43343,
+      -99.1333
+     ],
+     [
+      19.43319,
+      -99.1322
+     ],
+     [
+      19.43343,
+      -99.1311
+     ],
+     [
+      19.4341,
+      -99.1303
+     ]
+    ]
+   ],
+   "fade": [
+    1560,
+    1600,
+    0.5
+   ]
+  },
+  {
+   "name": "Colonial city c.1700 (≈)",
+   "style": "roman",
+   "poly": [
+    [
+     19.45,
+     -99.148
+    ],
+    [
+     19.449,
+     -99.122
+    ],
+    [
+     19.438,
+     -99.117
+    ],
+    [
+     19.422,
+     -99.12
+    ],
+    [
+     19.417,
+     -99.133
+    ],
+    [
+     19.42,
+     -99.148
+    ],
+    [
+     19.435,
+     -99.153
+    ]
+   ],
+   "from": 1600,
+   "to": 1700,
+   "density": 0.7,
+   "grain_m": 55,
+   "grow_from": [
+    19.43278,
+    -99.13306
+   ],
+   "grid_deg": 0,
+   "holes": [
+    [
+     [
+      19.4265,
+      -99.142
+     ],
+     [
+      19.4265,
+      -99.125
+     ],
+     [
+      19.44,
+      -99.125
+     ],
+     [
+      19.44,
+      -99.142
+     ]
+    ],
+    [
+     [
+      19.4345,
+      -99.147
+     ],
+     [
+      19.4345,
+      -99.1408
+     ],
+     [
+      19.4367,
+      -99.1408
+     ],
+     [
+      19.4367,
+      -99.147
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Colonial city c.1800 (≈)",
+   "style": "roman",
+   "poly": [
+    [
+     19.456,
+     -99.16
+    ],
+    [
+     19.454,
+     -99.12
+    ],
+    [
+     19.44,
+     -99.11
+    ],
+    [
+     19.416,
+     -99.115
+    ],
+    [
+     19.411,
+     -99.135
+    ],
+    [
+     19.415,
+     -99.154
+    ],
+    [
+     19.433,
+     -99.162
+    ]
+   ],
+   "from": 1700,
+   "to": 1820,
+   "density": 0.7,
+   "grain_m": 55,
+   "grow_from": [
+    19.43278,
+    -99.13306
+   ],
+   "grid_deg": 0,
+   "holes": [
+    [
+     [
+      19.45,
+      -99.148
+     ],
+     [
+      19.449,
+      -99.122
+     ],
+     [
+      19.438,
+      -99.117
+     ],
+     [
+      19.422,
+      -99.12
+     ],
+     [
+      19.417,
+      -99.133
+     ],
+     [
+      19.42,
+      -99.148
+     ],
+     [
+      19.435,
+      -99.153
+     ]
+    ],
+    [
+     [
+      19.4345,
+      -99.147
+     ],
+     [
+      19.4345,
+      -99.1408
+     ],
+     [
+      19.4367,
+      -99.1408
+     ],
+     [
+      19.4367,
+      -99.147
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Western colonias, 19th century (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     19.456,
+     -99.172
+    ],
+    [
+     19.456,
+     -99.155
+    ],
+    [
+     19.433,
+     -99.156
+    ],
+    [
+     19.423,
+     -99.152
+    ],
+    [
+     19.425,
+     -99.17
+    ]
+   ],
+   "from": 1850,
+   "to": 1900,
+   "density": 0.7,
+   "grain_m": 60,
+   "grow_from": [
+    19.44,
+    -99.156
+   ],
+   "grid_deg": 0
+  },
+  {
+   "name": "Colonia Roma (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     19.425,
+     -99.17
+    ],
+    [
+     19.4235,
+     -99.152
+    ],
+    [
+     19.406,
+     -99.15
+    ],
+    [
+     19.406,
+     -99.169
+    ]
+   ],
+   "from": 1903,
+   "to": 1925,
+   "density": 0.75,
+   "grain_m": 60,
+   "grow_from": [
+    19.417,
+    -99.16
+   ],
+   "grid_deg": 0
+  },
+  {
+   "name": "Condesa (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     19.42,
+     -99.182
+    ],
+    [
+     19.418,
+     -99.169
+    ],
+    [
+     19.406,
+     -99.169
+    ],
+    [
+     19.404,
+     -99.182
+    ]
+   ],
+   "from": 1910,
+   "to": 1935,
+   "density": 0.7,
+   "grain_m": 60,
+   "grow_from": [
+    19.412,
+    -99.173
+   ]
+  },
+  {
+   "name": "Inner city 1910–1950 (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     19.495,
+     -99.2
+    ],
+    [
+     19.495,
+     -99.1
+    ],
+    [
+     19.45,
+     -99.095
+    ],
+    [
+     19.395,
+     -99.1
+    ],
+    [
+     19.37,
+     -99.115
+    ],
+    [
+     19.37,
+     -99.2
+    ],
+    [
+     19.43,
+     -99.21
+    ]
+   ],
+   "from": 1905,
+   "to": 1950,
+   "density": 0.65,
+   "grain_m": 95,
+   "grow_from": [
+    19.433,
+    -99.136
+   ],
+   "holes": [
+    [
+     [
+      19.456,
+      -99.16
+     ],
+     [
+      19.454,
+      -99.12
+     ],
+     [
+      19.44,
+      -99.11
+     ],
+     [
+      19.416,
+      -99.115
+     ],
+     [
+      19.411,
+      -99.135
+     ],
+     [
+      19.415,
+      -99.154
+     ],
+     [
+      19.433,
+      -99.162
+     ]
+    ],
+    [
+     [
+      19.456,
+      -99.172
+     ],
+     [
+      19.456,
+      -99.155
+     ],
+     [
+      19.433,
+      -99.156
+     ],
+     [
+      19.423,
+      -99.152
+     ],
+     [
+      19.425,
+      -99.17
+     ]
+    ],
+    [
+     [
+      19.425,
+      -99.17
+     ],
+     [
+      19.4235,
+      -99.152
+     ],
+     [
+      19.406,
+      -99.15
+     ],
+     [
+      19.406,
+      -99.169
+     ]
+    ],
+    [
+     [
+      19.42,
+      -99.182
+     ],
+     [
+      19.418,
+      -99.169
+     ],
+     [
+      19.406,
+      -99.169
+     ],
+     [
+      19.404,
+      -99.182
+     ]
+    ],
+    [
+     [
+      19.425,
+      -99.178
+     ],
+     [
+      19.423,
+      -99.19
+     ],
+     [
+      19.418,
+      -99.202
+     ],
+     [
+      19.408,
+      -99.205
+     ],
+     [
+      19.406,
+      -99.192
+     ],
+     [
+      19.414,
+      -99.18
+     ]
+    ],
+    [
+     [
+      19.4345,
+      -99.147
+     ],
+     [
+      19.4345,
+      -99.1408
+     ],
+     [
+      19.4367,
+      -99.1408
+     ],
+     [
+      19.4367,
+      -99.147
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Metropolis 1945–1980 (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     19.56,
+     -99.26
+    ],
+    [
+     19.56,
+     -99.03
+    ],
+    [
+     19.47,
+     -98.99
+    ],
+    [
+     19.37,
+     -99.0
+    ],
+    [
+     19.3,
+     -99.05
+    ],
+    [
+     19.29,
+     -99.22
+    ],
+    [
+     19.36,
+     -99.27
+    ]
+   ],
+   "from": 1945,
+   "to": 1980,
+   "density": 0.55,
+   "grain_m": 150,
+   "grow_from": [
+    19.433,
+    -99.136
+   ],
+   "holes": [
+    [
+     [
+      19.495,
+      -99.2
+     ],
+     [
+      19.495,
+      -99.1
+     ],
+     [
+      19.45,
+      -99.095
+     ],
+     [
+      19.395,
+      -99.1
+     ],
+     [
+      19.37,
+      -99.115
+     ],
+     [
+      19.37,
+      -99.2
+     ],
+     [
+      19.43,
+      -99.21
+     ]
+    ],
+    [
+     [
+      19.425,
+      -99.178
+     ],
+     [
+      19.423,
+      -99.19
+     ],
+     [
+      19.418,
+      -99.202
+     ],
+     [
+      19.408,
+      -99.205
+     ],
+     [
+      19.406,
+      -99.192
+     ],
+     [
+      19.414,
+      -99.18
+     ]
+    ],
+    [
+     [
+      19.525,
+      -99.16
+     ],
+     [
+      19.545,
+      -99.115
+     ],
+     [
+      19.58,
+      -99.07
+     ],
+     [
+      19.61,
+      -99.08
+     ],
+     [
+      19.59,
+      -99.145
+     ],
+     [
+      19.55,
+      -99.175
+     ]
+    ],
+    [
+     [
+      19.343,
+      -99.07752
+     ],
+     [
+      19.34662,
+      -99.07893
+     ],
+     [
+      19.34927,
+      -99.08276
+     ],
+     [
+      19.35023,
+      -99.088
+     ],
+     [
+      19.34927,
+      -99.09324
+     ],
+     [
+      19.34662,
+      -99.09707
+     ],
+     [
+      19.343,
+      -99.09848
+     ],
+     [
+      19.33938,
+      -99.09707
+     ],
+     [
+      19.33673,
+      -99.09324
+     ],
+     [
+      19.33577,
+      -99.088
+     ],
+     [
+      19.33673,
+      -99.08276
+     ],
+     [
+      19.33938,
+      -99.07893
+     ]
+    ],
+    [
+     [
+      19.3216,
+      -98.9756
+     ],
+     [
+      19.32674,
+      -98.98058
+     ],
+     [
+      19.32956,
+      -98.99237
+     ],
+     [
+      19.32949,
+      -99.00865
+     ],
+     [
+      19.32656,
+      -99.02619
+     ],
+     [
+      19.32133,
+      -99.04151
+     ],
+     [
+      19.31485,
+      -99.05157
+     ],
+     [
+      19.3084,
+      -99.0544
+     ],
+     [
+      19.30326,
+      -99.04942
+     ],
+     [
+      19.30044,
+      -99.03763
+     ],
+     [
+      19.30051,
+      -99.02135
+     ],
+     [
+      19.30344,
+      -99.00381
+     ],
+     [
+      19.30867,
+      -98.98849
+     ],
+     [
+      19.31515,
+      -98.97843
+     ]
+    ],
+    [
+     [
+      19.265,
+      -99.33
+     ],
+     [
+      19.29,
+      -99.23
+     ],
+     [
+      19.265,
+      -99.15
+     ],
+     [
+      19.235,
+      -99.08
+     ],
+     [
+      19.2,
+      -99.08
+     ],
+     [
+      19.2,
+      -99.33
+     ]
+    ],
+    [
+     [
+      19.45,
+      -99.34
+     ],
+     [
+      19.4,
+      -99.295
+     ],
+     [
+      19.33,
+      -99.29
+     ],
+     [
+      19.28,
+      -99.3
+     ],
+     [
+      19.28,
+      -99.34
+     ]
+    ],
+    [
+     [
+      19.315,
+      -99.18262
+     ],
+     [
+      19.31907,
+      -99.18428
+     ],
+     [
+      19.32205,
+      -99.18881
+     ],
+     [
+      19.32314,
+      -99.195
+     ],
+     [
+      19.32205,
+      -99.20119
+     ],
+     [
+      19.31907,
+      -99.20572
+     ],
+     [
+      19.315,
+      -99.20738
+     ],
+     [
+      19.31093,
+      -99.20572
+     ],
+     [
+      19.30795,
+      -99.20119
+     ],
+     [
+      19.30686,
+      -99.195
+     ],
+     [
+      19.30795,
+      -99.18881
+     ],
+     [
+      19.31093,
+      -99.18428
+     ]
+    ],
+    [
+     [
+      19.452,
+      -99.082
+     ],
+     [
+      19.445,
+      -99.056
+     ],
+     [
+      19.423,
+      -99.06
+     ],
+     [
+      19.42,
+      -99.09
+     ],
+     [
+      19.436,
+      -99.096
+     ]
+    ],
+    [
+     [
+      19.475,
+      -98.9638
+     ],
+     [
+      19.48834,
+      -98.96739
+     ],
+     [
+      19.49904,
+      -98.97743
+     ],
+     [
+      19.50498,
+      -98.99195
+     ],
+     [
+      19.50498,
+      -99.00805
+     ],
+     [
+      19.49904,
+      -99.02257
+     ],
+     [
+      19.48834,
+      -99.03261
+     ],
+     [
+      19.475,
+      -99.0362
+     ],
+     [
+      19.46166,
+      -99.03261
+     ],
+     [
+      19.45096,
+      -99.02257
+     ],
+     [
+      19.44502,
+      -99.00805
+     ],
+     [
+      19.44502,
+      -98.99195
+     ],
+     [
+      19.45096,
+      -98.97743
+     ],
+     [
+      19.46166,
+      -98.96739
+     ]
+    ],
+    [
+     [
+      19.275,
+      -99.06023
+     ],
+     [
+      19.28133,
+      -99.06355
+     ],
+     [
+      19.28596,
+      -99.07262
+     ],
+     [
+      19.28766,
+      -99.085
+     ],
+     [
+      19.28596,
+      -99.09738
+     ],
+     [
+      19.28133,
+      -99.10645
+     ],
+     [
+      19.275,
+      -99.10977
+     ],
+     [
+      19.26867,
+      -99.10645
+     ],
+     [
+      19.26404,
+      -99.09738
+     ],
+     [
+      19.26234,
+      -99.085
+     ],
+     [
+      19.26404,
+      -99.07262
+     ],
+     [
+      19.26867,
+      -99.06355
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Metropolis 1970–2010 (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     19.66,
+     -99.32
+    ],
+    [
+     19.66,
+     -98.95
+    ],
+    [
+     19.54,
+     -98.9
+    ],
+    [
+     19.4,
+     -98.91
+    ],
+    [
+     19.28,
+     -98.96
+    ],
+    [
+     19.22,
+     -99.05
+    ],
+    [
+     19.23,
+     -99.24
+    ],
+    [
+     19.33,
+     -99.33
+    ]
+   ],
+   "from": 1970,
+   "to": 2010,
+   "density": 0.45,
+   "grain_m": 230,
+   "grow_from": [
+    19.433,
+    -99.136
+   ],
+   "holes": [
+    [
+     [
+      19.56,
+      -99.26
+     ],
+     [
+      19.56,
+      -99.03
+     ],
+     [
+      19.47,
+      -98.99
+     ],
+     [
+      19.37,
+      -99.0
+     ],
+     [
+      19.3,
+      -99.05
+     ],
+     [
+      19.29,
+      -99.22
+     ],
+     [
+      19.36,
+      -99.27
+     ]
+    ],
+    [
+     [
+      19.425,
+      -99.178
+     ],
+     [
+      19.423,
+      -99.19
+     ],
+     [
+      19.418,
+      -99.202
+     ],
+     [
+      19.408,
+      -99.205
+     ],
+     [
+      19.406,
+      -99.192
+     ],
+     [
+      19.414,
+      -99.18
+     ]
+    ],
+    [
+     [
+      19.525,
+      -99.16
+     ],
+     [
+      19.545,
+      -99.115
+     ],
+     [
+      19.58,
+      -99.07
+     ],
+     [
+      19.61,
+      -99.08
+     ],
+     [
+      19.59,
+      -99.145
+     ],
+     [
+      19.55,
+      -99.175
+     ]
+    ],
+    [
+     [
+      19.343,
+      -99.07752
+     ],
+     [
+      19.34662,
+      -99.07893
+     ],
+     [
+      19.34927,
+      -99.08276
+     ],
+     [
+      19.35023,
+      -99.088
+     ],
+     [
+      19.34927,
+      -99.09324
+     ],
+     [
+      19.34662,
+      -99.09707
+     ],
+     [
+      19.343,
+      -99.09848
+     ],
+     [
+      19.33938,
+      -99.09707
+     ],
+     [
+      19.33673,
+      -99.09324
+     ],
+     [
+      19.33577,
+      -99.088
+     ],
+     [
+      19.33673,
+      -99.08276
+     ],
+     [
+      19.33938,
+      -99.07893
+     ]
+    ],
+    [
+     [
+      19.3216,
+      -98.9756
+     ],
+     [
+      19.32674,
+      -98.98058
+     ],
+     [
+      19.32956,
+      -98.99237
+     ],
+     [
+      19.32949,
+      -99.00865
+     ],
+     [
+      19.32656,
+      -99.02619
+     ],
+     [
+      19.32133,
+      -99.04151
+     ],
+     [
+      19.31485,
+      -99.05157
+     ],
+     [
+      19.3084,
+      -99.0544
+     ],
+     [
+      19.30326,
+      -99.04942
+     ],
+     [
+      19.30044,
+      -99.03763
+     ],
+     [
+      19.30051,
+      -99.02135
+     ],
+     [
+      19.30344,
+      -99.00381
+     ],
+     [
+      19.30867,
+      -98.98849
+     ],
+     [
+      19.31515,
+      -98.97843
+     ]
+    ],
+    [
+     [
+      19.265,
+      -99.33
+     ],
+     [
+      19.29,
+      -99.23
+     ],
+     [
+      19.265,
+      -99.15
+     ],
+     [
+      19.235,
+      -99.08
+     ],
+     [
+      19.2,
+      -99.08
+     ],
+     [
+      19.2,
+      -99.33
+     ]
+    ],
+    [
+     [
+      19.45,
+      -99.34
+     ],
+     [
+      19.4,
+      -99.295
+     ],
+     [
+      19.33,
+      -99.29
+     ],
+     [
+      19.28,
+      -99.3
+     ],
+     [
+      19.28,
+      -99.34
+     ]
+    ],
+    [
+     [
+      19.315,
+      -99.18262
+     ],
+     [
+      19.31907,
+      -99.18428
+     ],
+     [
+      19.32205,
+      -99.18881
+     ],
+     [
+      19.32314,
+      -99.195
+     ],
+     [
+      19.32205,
+      -99.20119
+     ],
+     [
+      19.31907,
+      -99.20572
+     ],
+     [
+      19.315,
+      -99.20738
+     ],
+     [
+      19.31093,
+      -99.20572
+     ],
+     [
+      19.30795,
+      -99.20119
+     ],
+     [
+      19.30686,
+      -99.195
+     ],
+     [
+      19.30795,
+      -99.18881
+     ],
+     [
+      19.31093,
+      -99.18428
+     ]
+    ],
+    [
+     [
+      19.452,
+      -99.082
+     ],
+     [
+      19.445,
+      -99.056
+     ],
+     [
+      19.423,
+      -99.06
+     ],
+     [
+      19.42,
+      -99.09
+     ],
+     [
+      19.436,
+      -99.096
+     ]
+    ],
+    [
+     [
+      19.475,
+      -98.9638
+     ],
+     [
+      19.48834,
+      -98.96739
+     ],
+     [
+      19.49904,
+      -98.97743
+     ],
+     [
+      19.50498,
+      -98.99195
+     ],
+     [
+      19.50498,
+      -99.00805
+     ],
+     [
+      19.49904,
+      -99.02257
+     ],
+     [
+      19.48834,
+      -99.03261
+     ],
+     [
+      19.475,
+      -99.0362
+     ],
+     [
+      19.46166,
+      -99.03261
+     ],
+     [
+      19.45096,
+      -99.02257
+     ],
+     [
+      19.44502,
+      -99.00805
+     ],
+     [
+      19.44502,
+      -98.99195
+     ],
+     [
+      19.45096,
+      -98.97743
+     ],
+     [
+      19.46166,
+      -98.96739
+     ]
+    ],
+    [
+     [
+      19.275,
+      -99.06023
+     ],
+     [
+      19.28133,
+      -99.06355
+     ],
+     [
+      19.28596,
+      -99.07262
+     ],
+     [
+      19.28766,
+      -99.085
+     ],
+     [
+      19.28596,
+      -99.09738
+     ],
+     [
+      19.28133,
+      -99.10645
+     ],
+     [
+      19.275,
+      -99.10977
+     ],
+     [
+      19.26867,
+      -99.10645
+     ],
+     [
+      19.26404,
+      -99.09738
+     ],
+     [
+      19.26234,
+      -99.085
+     ],
+     [
+      19.26404,
+      -99.07262
+     ],
+     [
+      19.26867,
+      -99.06355
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Tlatelolco housing (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     19.45098,
+     -99.1369
+    ],
+    [
+     19.45259,
+     -99.13745
+    ],
+    [
+     19.45403,
+     -99.13948
+    ],
+    [
+     19.45494,
+     -99.14245
+    ],
+    [
+     19.45506,
+     -99.14558
+    ],
+    [
+     19.45435,
+     -99.14801
+    ],
+    [
+     19.45302,
+     -99.1491
+    ],
+    [
+     19.45141,
+     -99.14855
+    ],
+    [
+     19.44997,
+     -99.14652
+    ],
+    [
+     19.44906,
+     -99.14355
+    ],
+    [
+     19.44894,
+     -99.14042
+    ],
+    [
+     19.44965,
+     -99.13799
+    ]
+   ],
+   "from": 1964,
+   "to": 1965.5,
+   "density": 0.6,
+   "grain_m": 80,
+   "grow_from": [
+    19.45111,
+    -99.13722
+   ],
+   "holes": [
+    [
+     [
+      19.45111,
+      -99.13608
+     ],
+     [
+      19.45175,
+      -99.13641
+     ],
+     [
+      19.45201,
+      -99.13722
+     ],
+     [
+      19.45175,
+      -99.13803
+     ],
+     [
+      19.45111,
+      -99.13836
+     ],
+     [
+      19.45047,
+      -99.13803
+     ],
+     [
+      19.45021,
+      -99.13722
+     ],
+     [
+      19.45047,
+      -99.13641
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Reforma towers (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     19.43,
+     -99.161
+    ],
+    [
+     19.429,
+     -99.156
+    ],
+    [
+     19.423,
+     -99.17
+    ],
+    [
+     19.422,
+     -99.178
+    ],
+    [
+     19.4245,
+     -99.1785
+    ]
+   ],
+   "from": 1990,
+   "to": 2020,
+   "density": 0.35,
+   "grain_m": 90,
+   "grow_from": [
+    19.427,
+    -99.16771
+   ]
+  },
+  {
+   "name": "Santa Fe (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     19.37162,
+     -99.24764
+    ],
+    [
+     19.3749,
+     -99.25066
+    ],
+    [
+     19.37623,
+     -99.256
+    ],
+    [
+     19.37524,
+     -99.26221
+    ],
+    [
+     19.37221,
+     -99.26763
+    ],
+    [
+     19.36794,
+     -99.27082
+    ],
+    [
+     19.36357,
+     -99.27091
+    ],
+    [
+     19.36029,
+     -99.26789
+    ],
+    [
+     19.35896,
+     -99.26255
+    ],
+    [
+     19.35995,
+     -99.25634
+    ],
+    [
+     19.36298,
+     -99.25092
+    ],
+    [
+     19.36725,
+     -99.24773
+    ]
+   ],
+   "from": 1988,
+   "to": 2015,
+   "density": 0.35,
+   "grain_m": 110,
+   "grow_from": [
+    19.367596,
+    -99.259275
+   ]
+  }
+ ],
+ "walls": [
+  {
+   "name": "Dike of Nezahualcoyotl (≈ line)",
+   "path": [
+    [
+     19.488,
+     -99.104
+    ],
+    [
+     19.46,
+     -99.1
+    ],
+    [
+     19.43,
+     -99.0975
+    ],
+    [
+     19.395,
+     -99.095
+    ],
+    [
+     19.362,
+     -99.0935
+    ]
+   ],
+   "built": 1453,
+   "removed": 1650,
+   "height": "low",
+   "towers_m": 0,
+   "double": false,
+   "moat": false
+  }
+ ],
+ "roads": [
+  {
+   "name": "Causeway to Tepeyac (≈) → Calzada de los Misterios",
+   "path": [
+    [
+     19.456,
+     -99.135
+    ],
+    [
+     19.47,
+     -99.127
+    ],
+    [
+     19.486,
+     -99.1185
+    ]
+   ],
+   "from": 1430,
+   "kind": "road",
+   "width_m": 14
+  },
+  {
+   "name": "Causeway to Tlacopan (≈) → Calzada México-Tacuba",
+   "path": [
+    [
+     19.438,
+     -99.153
+    ],
+    [
+     19.4395,
+     -99.16
+    ],
+    [
+     19.441,
+     -99.166
+    ],
+    [
+     19.45,
+     -99.177
+    ],
+    [
+     19.459,
+     -99.187
+    ]
+   ],
+   "from": 1430,
+   "kind": "road",
+   "width_m": 14
+  },
+  {
+   "name": "Causeway to Iztapalapa (≈) → San Antonio Abad / Tlalpan",
+   "path": [
+    [
+     19.414,
+     -99.134
+    ],
+    [
+     19.398,
+     -99.137
+    ],
+    [
+     19.372,
+     -99.141
+    ],
+    [
+     19.362,
+     -99.118
+    ],
+    [
+     19.357,
+     -99.093
+    ]
+   ],
+   "from": 1430,
+   "kind": "road",
+   "width_m": 14
+  },
+  {
+   "name": "Causeway branch to Coyoacán (≈)",
+   "path": [
+    [
+     19.372,
+     -99.141
+    ],
+    [
+     19.356,
+     -99.156
+    ]
+   ],
+   "from": 1430,
+   "kind": "road",
+   "width_m": 12
+  },
+  {
+   "name": "Paseo de la Reforma (≈)",
+   "path": [
+    [
+     19.4367,
+     -99.1475
+    ],
+    [
+     19.433,
+     -99.155
+    ],
+    [
+     19.427,
+     -99.1677
+    ],
+    [
+     19.424,
+     -99.174
+    ],
+    [
+     19.4215,
+     -99.1785
+    ]
+   ],
+   "from": 1864.5,
+   "kind": "avenue",
+   "width_m": 40
+  },
+  {
+   "name": "Airport runway (≈)",
+   "path": [
+    [
+     19.425,
+     -99.086
+    ],
+    [
+     19.447,
+     -99.06
+    ]
+   ],
+   "from": 1931.4,
+   "kind": "motorway",
+   "width_m": 50
+  }
+ ],
+ "landmarks": [
+  {
+   "type": "box",
+   "name": {
+    "en": "Templo Mayor (early)",
+    "tr": "Templo Mayor (erken)"
+   },
+   "at": [
+    19.4351,
+    -99.1315
+   ],
+   "built": 1326,
+   "removed": 1454.5,
+   "rise_s": 4,
+   "size_m": [
+    40,
+    34,
+    10
+   ],
+   "colors": {
+    "wall": "#e8ddc6",
+    "roof": "#d7c6a4"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Templo Mayor (early, top)",
+    "tr": "Templo Mayor (erken, üst)"
+   },
+   "at": [
+    19.4351,
+    -99.1315
+   ],
+   "built": 1326,
+   "removed": 1454.5,
+   "rise_s": 4,
+   "size_m": [
+    24,
+    20,
+    18
+   ],
+   "colors": {
+    "wall": "#e8ddc6",
+    "roof": "#d7c6a4"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Templo Mayor",
+    "tr": "Templo Mayor"
+   },
+   "at": [
+    19.4351,
+    -99.1315
+   ],
+   "built": 1454.5,
+   "removed": 1521.6,
+   "rise_s": 4,
+   "size_m": [
+    100,
+    80,
+    12
+   ],
+   "colors": {
+    "wall": "#e8ddc6",
+    "roof": "#d7c6a4"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Templo Mayor tier 2",
+    "tr": "Templo Mayor 2. kat"
+   },
+   "at": [
+    19.4351,
+    -99.1315
+   ],
+   "built": 1454.5,
+   "removed": 1521.6,
+   "rise_s": 4,
+   "size_m": [
+    82,
+    64,
+    24
+   ],
+   "colors": {
+    "wall": "#e8ddc6",
+    "roof": "#d7c6a4"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Templo Mayor tier 3",
+    "tr": "Templo Mayor 3. kat"
+   },
+   "at": [
+    19.4351,
+    -99.1315
+   ],
+   "built": 1454.5,
+   "removed": 1521.6,
+   "rise_s": 4,
+   "size_m": [
+    64,
+    50,
+    36
+   ],
+   "colors": {
+    "wall": "#e8ddc6",
+    "roof": "#d7c6a4"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Templo Mayor tier 4",
+    "tr": "Templo Mayor 4. kat"
+   },
+   "at": [
+    19.4351,
+    -99.1315
+   ],
+   "built": 1487,
+   "removed": 1521.6,
+   "rise_s": 4,
+   "size_m": [
+    46,
+    38,
+    46
+   ],
+   "colors": {
+    "wall": "#e8ddc6",
+    "roof": "#d7c6a4"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Shrine of Huitzilopochtli",
+    "tr": "Huitzilopochtli tapınağı"
+   },
+   "at": [
+    19.435009562826703,
+    -99.1315
+   ],
+   "built": 1487,
+   "removed": 1521.6,
+   "rise_s": 4,
+   "size_m": [
+    14,
+    12,
+    60
+   ],
+   "colors": {
+    "wall": "#efe7d6",
+    "roof": "#a8473a"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Shrine of Tlaloc",
+    "tr": "Tlaloc tapınağı"
+   },
+   "at": [
+    19.435190437173294,
+    -99.1315
+   ],
+   "built": 1487,
+   "removed": 1521.6,
+   "rise_s": 4,
+   "size_m": [
+    14,
+    12,
+    60
+   ],
+   "colors": {
+    "wall": "#efe7d6",
+    "roof": "#3f6f99"
+   }
+  },
+  {
+   "type": "palace",
+   "name": {
+    "en": "National Palace",
+    "tr": "Ulusal Saray"
+   },
+   "at": [
+    19.4326,
+    -99.1314
+   ],
+   "built": 1522.5,
+   "rise_s": 6,
+   "size_m": [
+    200,
+    170,
+    18
+   ],
+   "rot_deg": 90,
+   "colors": {
+    "wall": "#9c4a3c",
+    "roof": "#7d6c5d"
+   }
+  },
+  {
+   "type": "church",
+   "name": {
+    "en": "First cathedral",
+    "tr": "İlk katedral"
+   },
+   "at": [
+    19.4336,
+    -99.1338
+   ],
+   "built": 1524.5,
+   "removed": 1645,
+   "rise_s": 4,
+   "size_m": [
+    60,
+    20,
+    16
+   ],
+   "scale": 1.4,
+   "rot_deg": 90,
+   "colors": {
+    "wall": "#d9cdb5",
+    "roof": "#8a6f62"
+   }
+  },
+  {
+   "type": "cathedral",
+   "name": {
+    "en": "Metropolitan Cathedral",
+    "tr": "Metropolitan Katedrali"
+   },
+   "at": [
+    19.4344,
+    -99.1331
+   ],
+   "built": 1573.5,
+   "rise_s": 30,
+   "size_m": [
+    128,
+    59,
+    67
+   ],
+   "rot_deg": 90,
+   "scale": 1.2,
+   "colors": {
+    "wall": "#c9b89a",
+    "roof": "#8d8f92"
+   }
+  },
+  {
+   "type": "aqueduct",
+   "name": {
+    "en": "Aztec aqueduct (≈ route)",
+    "tr": "Aztek su yolu (≈ güzergâh)"
+   },
+   "at": [
+    19.4295,
+    -99.165
+   ],
+   "built": 1418.3,
+   "removed": 1521.6,
+   "rise_s": 5,
+   "size_m": [
+    2700,
+    5,
+    6
+   ],
+   "rot_deg": -15,
+   "colors": {
+    "wall": "#cbb393"
+   }
+  },
+  {
+   "type": "aqueduct",
+   "name": {
+    "en": "Chapultepec aqueduct, 904 arches",
+    "tr": "Chapultepec su kemeri, 904 kemer"
+   },
+   "at": [
+    19.42415,
+    -99.15975
+   ],
+   "built": 1711.3,
+   "removed": 1890,
+   "rise_s": 8,
+   "size_m": [
+    3700,
+    7,
+    12
+   ],
+   "rot_deg": -9,
+   "colors": {
+    "wall": "#d8c7a4"
+   }
+  },
+  {
+   "type": "domechurch",
+   "name": {
+    "en": "Old Basilica of Guadalupe",
+    "tr": "Eski Guadalupe Bazilikası"
+   },
+   "at": [
+    19.4843,
+    -99.1182
+   ],
+   "built": 1695.3,
+   "rise_s": 8,
+   "size_m": [
+    70,
+    40,
+    38
+   ],
+   "scale": 1.5,
+   "colors": {
+    "wall": "#d8c4a4",
+    "roof": "#c7a14a",
+    "towers": true
+   }
+  },
+  {
+   "type": "castle",
+   "name": {
+    "en": "Chapultepec Castle",
+    "tr": "Chapultepec Şatosu"
+   },
+   "at": [
+    19.4205,
+    -99.1815
+   ],
+   "built": 1785.7,
+   "rise_s": 8,
+   "size_m": [
+    130,
+    60,
+    20
+   ],
+   "scale": 1.3,
+   "colors": {
+    "wall": "#e6dccb",
+    "roof": "#8a6f62"
+   }
+  },
+  {
+   "type": "column",
+   "name": {
+    "en": "Angel of Independence",
+    "tr": "Bağımsızlık Meleği"
+   },
+   "at": [
+    19.427,
+    -99.16771
+   ],
+   "built": 1902.0,
+   "rise_s": 10,
+   "size_m": [
+    10,
+    10,
+    45
+   ],
+   "scale": 2.0,
+   "colors": {
+    "wall": "#e9e3d4",
+    "roof": "#d4af37"
+   }
+  },
+  {
+   "type": "domechurch",
+   "name": {
+    "en": "Palacio de Bellas Artes",
+    "tr": "Bellas Artes Sarayı"
+   },
+   "at": [
+    19.4353,
+    -99.1414
+   ],
+   "built": 1904.8,
+   "rise_s": 22,
+   "size_m": [
+    110,
+    80,
+    50
+   ],
+   "scale": 1.3,
+   "colors": {
+    "wall": "#efeae0",
+    "roof": "#d98a3c"
+   }
+  },
+  {
+   "type": "domechurch",
+   "name": {
+    "en": "Monument to the Revolution",
+    "tr": "Devrim Anıtı"
+   },
+   "at": [
+    19.4361,
+    -99.1546
+   ],
+   "built": 1937.6,
+   "rise_s": 5,
+   "size_m": [
+    45,
+    45,
+    67
+   ],
+   "scale": 1.4,
+   "colors": {
+    "wall": "#9b8f80",
+    "roof": "#3f5a4a",
+    "lantern": true
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Ciudad Universitaria library",
+    "tr": "Ciudad Universitaria kütüphanesi"
+   },
+   "at": [
+    19.3334,
+    -99.1871
+   ],
+   "built": 1952.2,
+   "rise_s": 5,
+   "size_m": [
+    60,
+    40,
+    50
+   ],
+   "scale": 1.6,
+   "colors": {
+    "wall": "#b98a52",
+    "roof": "#8a8f92"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Torre Latinoamericana",
+    "tr": "Torre Latinoamericana"
+   },
+   "at": [
+    19.43389,
+    -99.14056
+   ],
+   "built": 1955.2,
+   "rise_s": 8,
+   "size_m": [
+    40,
+    40,
+    166
+   ],
+   "scale": 1.3,
+   "colors": {
+    "wall": "#9fb0b8"
+   }
+  },
+  {
+   "type": "stadium",
+   "name": {
+    "en": "Estadio Azteca",
+    "tr": "Azteca Stadyumu"
+   },
+   "at": [
+    19.30306,
+    -99.15056
+   ],
+   "built": 1965.7,
+   "rise_s": 6,
+   "size_m": [
+    290,
+    250,
+    45
+   ],
+   "colors": {
+    "wall": "#d9d6cf",
+    "roof": "#8f9497"
+   }
+  },
+  {
+   "type": "dome_arena",
+   "name": {
+    "en": "New Basilica of Guadalupe",
+    "tr": "Yeni Guadalupe Bazilikası"
+   },
+   "at": [
+    19.4836,
+    -99.1163
+   ],
+   "built": 1975.6,
+   "rise_s": 6,
+   "size_m": [
+    100,
+    100,
+    42
+   ],
+   "colors": {
+    "wall": "#d9d6cf",
+    "roof": "#3f6f62"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Airport terminal",
+    "tr": "Havalimanı terminali"
+   },
+   "at": [
+    19.43611,
+    -99.07194
+   ],
+   "built": 1952.8,
+   "rise_s": 5,
+   "size_m": [
+    400,
+    90,
+    20
+   ],
+   "rot_deg": -40,
+   "colors": {
+    "wall": "#d9d9d6",
+    "roof": "#9a9c9e"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Torre Reforma",
+    "tr": "Torre Reforma"
+   },
+   "at": [
+    19.424639,
+    -99.174333
+   ],
+   "built": 2015.4,
+   "rise_s": 8,
+   "size_m": [
+    50,
+    50,
+    246
+   ],
+   "scale": 1.2,
+   "colors": {
+    "wall": "#b7a58c"
+   }
+  }
+ ],
+ "fires": [
+  {
+   "year": 1521.45,
+   "poly": [
+    [
+     19.462,
+     -99.142
+    ],
+    [
+     19.46,
+     -99.122
+    ],
+    [
+     19.45,
+     -99.117
+    ],
+    [
+     19.435,
+     -99.115
+    ],
+    [
+     19.419,
+     -99.12
+    ],
+    [
+     19.412,
+     -99.135
+    ],
+    [
+     19.415,
+     -99.15
+    ],
+    [
+     19.43,
+     -99.1555
+    ],
+    [
+     19.446,
+     -99.1545
+    ],
+    [
+     19.456,
+     -99.151
+    ]
+   ],
+   "duration_s": 9,
+   "plumes": 12
+  }
+ ],
+ "smoke": [
+  {
+   "at": [
+    19.4351,
+    -99.1315
+   ],
+   "from": 1521.45,
+   "to": 1521.7,
+   "scale": 1.6
+  },
+  {
+   "at": [
+    19.45111,
+    -99.13722
+   ],
+   "from": 1521.45,
+   "to": 1521.7,
+   "scale": 1.3
+  }
+ ],
+ "timed_water": [
+  {
+   "name": "Island grows (chinampas) (≈ dry by 1395) #1",
+   "fill": true,
+   "from": 1300,
+   "to": 1395,
+   "poly": [
+    [
+     19.427,
+     -99.124
+    ],
+    [
+     19.424,
+     -99.136
+    ],
+    [
+     19.429,
+     -99.147
+    ],
+    [
+     19.444,
+     -99.145
+    ],
+    [
+     19.445,
+     -99.127
+    ],
+    [
+     19.438,
+     -99.122
+    ]
+   ]
+  },
+  {
+   "name": "Island grows (chinampas) (≈ dry by 1395) #2",
+   "fill": true,
+   "from": 1300,
+   "to": 1395,
+   "poly": [
+    [
+     19.446,
+     -99.144
+    ],
+    [
+     19.458,
+     -99.145
+    ],
+    [
+     19.45839,
+     -99.13395
+    ],
+    [
+     19.45609,
+     -99.13527
+    ],
+    [
+     19.45583,
+     -99.13522
+    ],
+    [
+     19.45572,
+     -99.13498
+    ],
+    [
+     19.45586,
+     -99.13476
+    ],
+    [
+     19.45842,
+     -99.1333
+    ],
+    [
+     19.4585,
+     -99.131
+    ],
+    [
+     19.447,
+     -99.13
+    ]
+   ]
+  },
+  {
+   "name": "Island grows (chinampas) (≈ dry by 1468) #1",
+   "fill": true,
+   "from": 1300,
+   "to": 1468,
+   "poly": [
+    [
+     19.45,
+     -99.117
+    ],
+    [
+     19.435,
+     -99.115
+    ],
+    [
+     19.419,
+     -99.12
+    ],
+    [
+     19.41247,
+     -99.134
+    ],
+    [
+     19.414,
+     -99.13372
+    ],
+    [
+     19.41423,
+     -99.13385
+    ],
+    [
+     19.41426,
+     -99.13411
+    ],
+    [
+     19.41408,
+     -99.13427
+    ],
+    [
+     19.41217,
+     -99.13463
+    ],
+    [
+     19.412,
+     -99.135
+    ],
+    [
+     19.415,
+     -99.15
+    ],
+    [
+     19.43,
+     -99.1555
+    ],
+    [
+     19.43814,
+     -99.15499
+    ],
+    [
+     19.43772,
+     -99.153
+    ],
+    [
+     19.4378,
+     -99.1528
+    ],
+    [
+     19.438,
+     -99.15272
+    ],
+    [
+     19.43817,
+     -99.15278
+    ],
+    [
+     19.43827,
+     -99.15291
+    ],
+    [
+     19.43871,
+     -99.15496
+    ],
+    [
+     19.446,
+     -99.1545
+    ],
+    [
+     19.456,
+     -99.151
+    ],
+    [
+     19.462,
+     -99.142
+    ],
+    [
+     19.46104,
+     -99.13244
+    ],
+    [
+     19.45839,
+     -99.13395
+    ],
+    [
+     19.458,
+     -99.145
+    ],
+    [
+     19.446,
+     -99.144
+    ],
+    [
+     19.447,
+     -99.13
+    ],
+    [
+     19.4585,
+     -99.131
+    ],
+    [
+     19.45842,
+     -99.1333
+    ],
+    [
+     19.46098,
+     -99.13183
+    ],
+    [
+     19.46,
+     -99.122
+    ]
+   ]
+  },
+  {
+   "name": "West lake (≈ dry by 1700) #1",
+   "fill": true,
+   "from": 1300,
+   "to": 1700,
+   "poly": [
+    [
+     19.44,
+     -99.172
+    ],
+    [
+     19.44763,
+     -99.17454
+    ],
+    [
+     19.44075,
+     -99.16613
+    ],
+    [
+     19.43923,
+     -99.16007
+    ],
+    [
+     19.43814,
+     -99.15499
+    ],
+    [
+     19.43,
+     -99.1555
+    ],
+    [
+     19.415,
+     -99.15
+    ],
+    [
+     19.413,
+     -99.14
+    ],
+    [
+     19.39,
+     -99.14
+    ],
+    [
+     19.39,
+     -99.1708
+    ],
+    [
+     19.395,
+     -99.172
+    ],
+    [
+     19.42,
+     -99.173
+    ]
+   ]
+  },
+  {
+   "name": "West lake (≈ dry by 1700) #2",
+   "fill": true,
+   "from": 1300,
+   "to": 1700,
+   "poly": [
+    [
+     19.458,
+     -99.178
+    ],
+    [
+     19.475,
+     -99.1695
+    ],
+    [
+     19.475,
+     -99.14
+    ],
+    [
+     19.4618,
+     -99.14
+    ],
+    [
+     19.462,
+     -99.142
+    ],
+    [
+     19.456,
+     -99.151
+    ],
+    [
+     19.446,
+     -99.1545
+    ],
+    [
+     19.43871,
+     -99.15496
+    ],
+    [
+     19.43977,
+     -99.15994
+    ],
+    [
+     19.44126,
+     -99.16587
+    ],
+    [
+     19.44862,
+     -99.17487
+    ]
+   ]
+  },
+  {
+   "name": "North lake (≈ dry by 1790) #1",
+   "fill": true,
+   "from": 1300,
+   "to": 1790,
+   "poly": [
+    [
+     19.475,
+     -99.10186
+    ],
+    [
+     19.48804,
+     -99.10372
+    ],
+    [
+     19.48822,
+     -99.10383
+    ],
+    [
+     19.48828,
+     -99.10401
+    ],
+    [
+     19.48817,
+     -99.10422
+    ],
+    [
+     19.48796,
+     -99.10428
+    ],
+    [
+     19.475,
+     -99.10243
+    ],
+    [
+     19.475,
+     -99.12403
+    ],
+    [
+     19.48587,
+     -99.11825
+    ],
+    [
+     19.48613,
+     -99.11825
+    ],
+    [
+     19.48628,
+     -99.1185
+    ],
+    [
+     19.48613,
+     -99.11875
+    ],
+    [
+     19.475,
+     -99.12466
+    ],
+    [
+     19.475,
+     -99.1695
+    ],
+    [
+     19.478,
+     -99.168
+    ],
+    [
+     19.494,
+     -99.148
+    ],
+    [
+     19.495,
+     -99.125
+    ],
+    [
+     19.49857,
+     -99.1
+    ],
+    [
+     19.475,
+     -99.1
+    ]
+   ]
+  },
+  {
+   "name": "East lake by the city (≈ dry by 1800) #1",
+   "fill": true,
+   "from": 1300,
+   "to": 1800,
+   "poly": [
+    [
+     19.412,
+     -99.135
+    ],
+    [
+     19.41217,
+     -99.13463
+    ],
+    [
+     19.39805,
+     -99.13728
+    ],
+    [
+     19.39,
+     -99.13851
+    ],
+    [
+     19.39,
+     -99.14
+    ],
+    [
+     19.413,
+     -99.14
+    ]
+   ]
+  },
+  {
+   "name": "East lake by the city (≈ dry by 1800) #2",
+   "fill": true,
+   "from": 1300,
+   "to": 1800,
+   "poly": [
+    [
+     19.419,
+     -99.12
+    ],
+    [
+     19.435,
+     -99.115
+    ],
+    [
+     19.45,
+     -99.117
+    ],
+    [
+     19.46,
+     -99.122
+    ],
+    [
+     19.46098,
+     -99.13183
+    ],
+    [
+     19.46986,
+     -99.12676
+    ],
+    [
+     19.475,
+     -99.12403
+    ],
+    [
+     19.475,
+     -99.10243
+    ],
+    [
+     19.45997,
+     -99.10028
+    ],
+    [
+     19.45663,
+     -99.1
+    ],
+    [
+     19.39,
+     -99.1
+    ],
+    [
+     19.39,
+     -99.13795
+    ],
+    [
+     19.39795,
+     -99.13672
+    ],
+    [
+     19.41247,
+     -99.134
+    ]
+   ]
+  },
+  {
+   "name": "East lake by the city (≈ dry by 1800) #3",
+   "fill": true,
+   "from": 1300,
+   "to": 1800,
+   "poly": [
+    [
+     19.4618,
+     -99.14
+    ],
+    [
+     19.475,
+     -99.14
+    ],
+    [
+     19.475,
+     -99.12466
+    ],
+    [
+     19.47014,
+     -99.12725
+    ],
+    [
+     19.46104,
+     -99.13244
+    ]
+   ]
+  },
+  {
+   "name": "East lake by the city (≈ dry by 1800) #4",
+   "fill": true,
+   "from": 1300,
+   "to": 1800,
+   "poly": [
+    [
+     19.475,
+     -99.1
+    ],
+    [
+     19.46198,
+     -99.1
+    ],
+    [
+     19.475,
+     -99.10186
+    ]
+   ]
+  },
+  {
+   "name": "South lake (≈ dry by 1850) #1",
+   "fill": true,
+   "from": 1300,
+   "to": 1850,
+   "poly": [
+    [
+     19.345,
+     -99.155
+    ],
+    [
+     19.37,
+     -99.166
+    ],
+    [
+     19.39,
+     -99.1708
+    ],
+    [
+     19.39,
+     -99.13851
+    ],
+    [
+     19.37213,
+     -99.14126
+    ],
+    [
+     19.35619,
+     -99.1562
+    ],
+    [
+     19.35596,
+     -99.15628
+    ],
+    [
+     19.35575,
+     -99.15612
+    ],
+    [
+     19.35573,
+     -99.15594
+    ],
+    [
+     19.35581,
+     -99.1558
+    ],
+    [
+     19.37166,
+     -99.14093
+    ],
+    [
+     19.36173,
+     -99.11808
+    ],
+    [
+     19.35715,
+     -99.09519
+    ],
+    [
+     19.356,
+     -99.1
+    ]
+   ]
+  },
+  {
+   "name": "South lake (≈ dry by 1850) #2",
+   "fill": true,
+   "from": 1300,
+   "to": 1850,
+   "poly": [
+    [
+     19.39,
+     -99.09505
+    ],
+    [
+     19.38883,
+     -99.095
+    ],
+    [
+     19.35769,
+     -99.095
+    ],
+    [
+     19.36227,
+     -99.11792
+    ],
+    [
+     19.37217,
+     -99.14069
+    ],
+    [
+     19.39,
+     -99.13795
+    ]
+   ]
+  },
+  {
+   "name": "Lake Texcoco, west (≈ dry by 1900) #1",
+   "fill": true,
+   "from": 1300,
+   "to": 1900,
+   "poly": [
+    [
+     19.3578,
+     -99.045
+    ],
+    [
+     19.362,
+     -99.075
+    ],
+    [
+     19.35746,
+     -99.0939
+    ],
+    [
+     19.35869,
+     -99.1
+    ],
+    [
+     19.45663,
+     -99.1
+    ],
+    [
+     19.42998,
+     -99.09778
+    ],
+    [
+     19.39498,
+     -99.09528
+    ],
+    [
+     19.36199,
+     -99.09378
+    ],
+    [
+     19.36179,
+     -99.09369
+    ],
+    [
+     19.36172,
+     -99.09349
+    ],
+    [
+     19.36181,
+     -99.09329
+    ],
+    [
+     19.36201,
+     -99.09322
+    ],
+    [
+     19.39502,
+     -99.09472
+    ],
+    [
+     19.43002,
+     -99.09722
+    ],
+    [
+     19.46002,
+     -99.09972
+    ],
+    [
+     19.46198,
+     -99.1
+    ],
+    [
+     19.49857,
+     -99.1
+    ],
+    [
+     19.5,
+     -99.09
+    ],
+    [
+     19.5,
+     -99.045
+    ]
+   ]
+  },
+  {
+   "name": "Lake Texcoco, west (≈ dry by 1900) #2",
+   "fill": true,
+   "from": 1300,
+   "to": 1900,
+   "poly": [
+    [
+     19.356,
+     -99.1
+    ],
+    [
+     19.35811,
+     -99.1
+    ],
+    [
+     19.35715,
+     -99.09519
+    ]
+   ]
+  },
+  {
+   "name": "Lake Texcoco, middle (≈ dry by 1950) #1",
+   "fill": true,
+   "from": 1300,
+   "to": 1950,
+   "poly": [
+    [
+     19.3578,
+     -99.045
+    ],
+    [
+     19.5,
+     -99.045
+    ],
+    [
+     19.5,
+     -98.985
+    ],
+    [
+     19.37833,
+     -98.985
+    ],
+    [
+     19.37,
+     -98.99
+    ],
+    [
+     19.355,
+     -99.025
+    ]
+   ]
+  },
+  {
+   "name": "Lake Texcoco, north (≈ dry by 1962) #1",
+   "fill": true,
+   "from": 1300,
+   "to": 1962,
+   "poly": [
+    [
+     19.615,
+     -99.01
+    ],
+    [
+     19.6,
+     -98.96
+    ],
+    [
+     19.56,
+     -98.925
+    ],
+    [
+     19.51,
+     -98.905
+    ],
+    [
+     19.5,
+     -98.909
+    ],
+    [
+     19.5,
+     -99.09
+    ],
+    [
+     19.53,
+     -99.062
+    ],
+    [
+     19.58,
+     -99.042
+    ]
+   ]
+  },
+  {
+   "name": "Lake Texcoco, east (≈ dry by 1975) #1",
+   "fill": true,
+   "from": 1300,
+   "to": 1975,
+   "poly": [
+    [
+     19.4,
+     -98.972
+    ],
+    [
+     19.37833,
+     -98.985
+    ],
+    [
+     19.5,
+     -98.985
+    ],
+    [
+     19.5,
+     -98.909
+    ],
+    [
+     19.46,
+     -98.925
+    ],
+    [
+     19.43,
+     -98.96
+    ]
+   ]
+  }
+ ],
+ "open_spaces": [
+  {
+   "name": "Chapultepec (≈)",
+   "poly": [
+    [
+     19.425,
+     -99.178
+    ],
+    [
+     19.423,
+     -99.19
+    ],
+    [
+     19.418,
+     -99.202
+    ],
+    [
+     19.408,
+     -99.205
+    ],
+    [
+     19.406,
+     -99.192
+    ],
+    [
+     19.414,
+     -99.18
+    ]
+   ]
+  },
+  {
+   "name": "Sierra de Guadalupe (≈)",
+   "poly": [
+    [
+     19.525,
+     -99.16
+    ],
+    [
+     19.545,
+     -99.115
+    ],
+    [
+     19.58,
+     -99.07
+    ],
+    [
+     19.61,
+     -99.08
+    ],
+    [
+     19.59,
+     -99.145
+    ],
+    [
+     19.55,
+     -99.175
+    ]
+   ]
+  },
+  {
+   "name": "Cerro de la Estrella (≈)",
+   "poly": [
+    [
+     19.343,
+     -99.07752
+    ],
+    [
+     19.34662,
+     -99.07893
+    ],
+    [
+     19.34927,
+     -99.08276
+    ],
+    [
+     19.35023,
+     -99.088
+    ],
+    [
+     19.34927,
+     -99.09324
+    ],
+    [
+     19.34662,
+     -99.09707
+    ],
+    [
+     19.343,
+     -99.09848
+    ],
+    [
+     19.33938,
+     -99.09707
+    ],
+    [
+     19.33673,
+     -99.09324
+    ],
+    [
+     19.33577,
+     -99.088
+    ],
+    [
+     19.33673,
+     -99.08276
+    ],
+    [
+     19.33938,
+     -99.07893
+    ]
+   ]
+  },
+  {
+   "name": "Sierra de Santa Catarina (≈)",
+   "poly": [
+    [
+     19.3216,
+     -98.9756
+    ],
+    [
+     19.32674,
+     -98.98058
+    ],
+    [
+     19.32956,
+     -98.99237
+    ],
+    [
+     19.32949,
+     -99.00865
+    ],
+    [
+     19.32656,
+     -99.02619
+    ],
+    [
+     19.32133,
+     -99.04151
+    ],
+    [
+     19.31485,
+     -99.05157
+    ],
+    [
+     19.3084,
+     -99.0544
+    ],
+    [
+     19.30326,
+     -99.04942
+    ],
+    [
+     19.30044,
+     -99.03763
+    ],
+    [
+     19.30051,
+     -99.02135
+    ],
+    [
+     19.30344,
+     -99.00381
+    ],
+    [
+     19.30867,
+     -98.98849
+    ],
+    [
+     19.31515,
+     -98.97843
+    ]
+   ]
+  },
+  {
+   "name": "Ajusco foothills (≈)",
+   "poly": [
+    [
+     19.265,
+     -99.33
+    ],
+    [
+     19.29,
+     -99.23
+    ],
+    [
+     19.265,
+     -99.15
+    ],
+    [
+     19.235,
+     -99.08
+    ],
+    [
+     19.2,
+     -99.08
+    ],
+    [
+     19.2,
+     -99.33
+    ]
+   ]
+  },
+  {
+   "name": "Western hills (≈)",
+   "poly": [
+    [
+     19.45,
+     -99.34
+    ],
+    [
+     19.4,
+     -99.295
+    ],
+    [
+     19.33,
+     -99.29
+    ],
+    [
+     19.28,
+     -99.3
+    ],
+    [
+     19.28,
+     -99.34
+    ]
+   ]
+  },
+  {
+   "name": "Pedregal reserve (≈)",
+   "poly": [
+    [
+     19.315,
+     -99.18262
+    ],
+    [
+     19.31907,
+     -99.18428
+    ],
+    [
+     19.32205,
+     -99.18881
+    ],
+    [
+     19.32314,
+     -99.195
+    ],
+    [
+     19.32205,
+     -99.20119
+    ],
+    [
+     19.31907,
+     -99.20572
+    ],
+    [
+     19.315,
+     -99.20738
+    ],
+    [
+     19.31093,
+     -99.20572
+    ],
+    [
+     19.30795,
+     -99.20119
+    ],
+    [
+     19.30686,
+     -99.195
+    ],
+    [
+     19.30795,
+     -99.18881
+    ],
+    [
+     19.31093,
+     -99.18428
+    ]
+   ]
+  },
+  {
+   "name": "Airport (≈)",
+   "poly": [
+    [
+     19.452,
+     -99.082
+    ],
+    [
+     19.445,
+     -99.056
+    ],
+    [
+     19.423,
+     -99.06
+    ],
+    [
+     19.42,
+     -99.09
+    ],
+    [
+     19.436,
+     -99.096
+    ]
+   ]
+  },
+  {
+   "name": "Lake Texcoco remnant (≈)",
+   "poly": [
+    [
+     19.475,
+     -98.9638
+    ],
+    [
+     19.48834,
+     -98.96739
+    ],
+    [
+     19.49904,
+     -98.97743
+    ],
+    [
+     19.50498,
+     -98.99195
+    ],
+    [
+     19.50498,
+     -99.00805
+    ],
+    [
+     19.49904,
+     -99.02257
+    ],
+    [
+     19.48834,
+     -99.03261
+    ],
+    [
+     19.475,
+     -99.0362
+    ],
+    [
+     19.46166,
+     -99.03261
+    ],
+    [
+     19.45096,
+     -99.02257
+    ],
+    [
+     19.44502,
+     -99.00805
+    ],
+    [
+     19.44502,
+     -98.99195
+    ],
+    [
+     19.45096,
+     -98.97743
+    ],
+    [
+     19.46166,
+     -98.96739
+    ]
+   ]
+  },
+  {
+   "name": "Xochimilco wetlands (≈)",
+   "poly": [
+    [
+     19.275,
+     -99.06023
+    ],
+    [
+     19.28133,
+     -99.06355
+    ],
+    [
+     19.28596,
+     -99.07262
+    ],
+    [
+     19.28766,
+     -99.085
+    ],
+    [
+     19.28596,
+     -99.09738
+    ],
+    [
+     19.28133,
+     -99.10645
+    ],
+    [
+     19.275,
+     -99.10977
+    ],
+    [
+     19.26867,
+     -99.10645
+    ],
+    [
+     19.26404,
+     -99.09738
+    ],
+    [
+     19.26234,
+     -99.085
+    ],
+    [
+     19.26404,
+     -99.07262
+    ],
+    [
+     19.26867,
+     -99.06355
+    ]
+   ]
+  },
+  {
+   "name": "Zócalo",
+   "poly": [
+    [
+     19.4317,
+     -99.1342
+    ],
+    [
+     19.4317,
+     -99.13192
+    ],
+    [
+     19.43386,
+     -99.13192
+    ],
+    [
+     19.43386,
+     -99.1342
+    ]
+   ]
+  },
+  {
+   "name": "Alameda Central (≈)",
+   "poly": [
+    [
+     19.4345,
+     -99.147
+    ],
+    [
+     19.4345,
+     -99.1408
+    ],
+    [
+     19.4367,
+     -99.1408
+    ],
+    [
+     19.4367,
+     -99.147
+    ]
+   ]
+  },
+  {
+   "name": "Sacred precinct (≈)",
+   "poly": [
+    [
+     19.435,
+     -99.13001
+    ],
+    [
+     19.4359,
+     -99.1303
+    ],
+    [
+     19.43657,
+     -99.1311
+    ],
+    [
+     19.43681,
+     -99.1322
+    ],
+    [
+     19.43657,
+     -99.1333
+    ],
+    [
+     19.4359,
+     -99.1341
+    ],
+    [
+     19.435,
+     -99.13439
+    ],
+    [
+     19.4341,
+     -99.1341
+    ],
+    [
+     19.43343,
+     -99.1333
+    ],
+    [
+     19.43319,
+     -99.1322
+    ],
+    [
+     19.43343,
+     -99.1311
+    ],
+    [
+     19.4341,
+     -99.1303
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "en": "LAKE TEXCOCO",
+    "tr": "TEXCOCO GÖLÜ"
+   },
+   "at": [
+    19.44,
+    -99.03
+   ],
+   "kind": "water",
+   "to": 1453
+  },
+  {
+   "text": {
+    "en": "Tenochtitlan",
+    "tr": "Tenochtitlan"
+   },
+   "at": [
+    19.4351,
+    -99.1315
+   ],
+   "kind": "place",
+   "from": 1325,
+   "to": 1336.9,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Tlatelolco",
+    "tr": "Tlatelolco"
+   },
+   "at": [
+    19.45111,
+    -99.13722
+   ],
+   "kind": "place",
+   "from": 1337,
+   "to": 1374.9,
+   "now": {
+    "en": "Plaza de las Tres Culturas",
+    "tr": "Üç Kültür Meydanı"
+   },
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Templo Mayor",
+    "tr": "Templo Mayor"
+   },
+   "at": [
+    19.4351,
+    -99.1315
+   ],
+   "kind": "place",
+   "from": 1375,
+   "to": 1417.9,
+   "now": {
+    "en": "Templo Mayor Museum",
+    "tr": "Templo Mayor Müzesi"
+   },
+   "lift_m": 40
+  },
+  {
+   "text": {
+    "en": "Chapultepec springs",
+    "tr": "Chapultepec kaynakları"
+   },
+   "at": [
+    19.4215,
+    -99.177
+   ],
+   "kind": "place",
+   "from": 1418,
+   "to": 1452.9,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Causeway to Tlacopan",
+    "tr": "Tlacopan geçidi"
+   },
+   "at": [
+    19.446,
+    -99.172
+   ],
+   "kind": "place",
+   "from": 1418,
+   "to": 1452.9,
+   "now": {
+    "en": "Calzada México-Tacuba",
+    "tr": "Calzada México-Tacuba"
+   },
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Dike of Nezahualcoyotl",
+    "tr": "Nezahualcoyotl Seti"
+   },
+   "at": [
+    19.43,
+    -99.0975
+   ],
+   "kind": "place",
+   "from": 1453,
+   "to": 1472.9,
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Causeway to Iztapalapa",
+    "tr": "Iztapalapa geçidi"
+   },
+   "at": [
+    19.39,
+    -99.139
+   ],
+   "kind": "place",
+   "from": 1453,
+   "to": 1472.9,
+   "now": {
+    "en": "Calzada San Antonio Abad",
+    "tr": "Calzada San Antonio Abad"
+   },
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Tlatelolco market",
+    "tr": "Tlatelolco pazarı"
+   },
+   "at": [
+    19.45111,
+    -99.13722
+   ],
+   "kind": "place",
+   "from": 1473,
+   "to": 1486.9,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Templo Mayor",
+    "tr": "Templo Mayor"
+   },
+   "at": [
+    19.4351,
+    -99.1315
+   ],
+   "kind": "place",
+   "from": 1487,
+   "to": 1518.9,
+   "lift_m": 80
+  },
+  {
+   "text": {
+    "en": "Causeway to Tepeyac",
+    "tr": "Tepeyac geçidi"
+   },
+   "at": [
+    19.472,
+    -99.126
+   ],
+   "kind": "place",
+   "from": 1519,
+   "to": 1519.95,
+   "now": {
+    "en": "Calzada de los Misterios",
+    "tr": "Calzada de los Misterios"
+   },
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Moctezuma's palace",
+    "tr": "Moctezuma'nın sarayı"
+   },
+   "at": [
+    19.4326,
+    -99.1314
+   ],
+   "kind": "place",
+   "from": 1519,
+   "to": 1519.95,
+   "now": {
+    "en": "National Palace",
+    "tr": "Ulusal Saray"
+   },
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Plaza Mayor",
+    "tr": "Plaza Mayor"
+   },
+   "at": [
+    19.43278,
+    -99.13306
+   ],
+   "kind": "place",
+   "from": 1521.75,
+   "to": 1523.9,
+   "now": {
+    "en": "the Zócalo",
+    "tr": "Zócalo"
+   },
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "National Palace",
+    "tr": "Ulusal Saray"
+   },
+   "at": [
+    19.4326,
+    -99.1314
+   ],
+   "kind": "place",
+   "from": 1524,
+   "to": 1550.9,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Metropolitan Cathedral",
+    "tr": "Metropolitan Katedrali"
+   },
+   "at": [
+    19.4344,
+    -99.1331
+   ],
+   "kind": "place",
+   "from": 1573,
+   "to": 1591.9,
+   "lift_m": 60
+  },
+  {
+   "text": {
+    "en": "Old Aztec market",
+    "tr": "Eski Aztek pazarı"
+   },
+   "at": [
+    19.43556,
+    -99.14389
+   ],
+   "kind": "place",
+   "from": 1592,
+   "to": 1606.9,
+   "now": {
+    "en": "Alameda Central",
+    "tr": "Alameda Central"
+   },
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "LAKE TEXCOCO",
+    "tr": "TEXCOCO GÖLÜ"
+   },
+   "at": [
+    19.44,
+    -99.03
+   ],
+   "kind": "water",
+   "from": 1607,
+   "to": 1634.9
+  },
+  {
+   "text": {
+    "en": "Tepeyac",
+    "tr": "Tepeyac"
+   },
+   "at": [
+    19.487,
+    -99.118
+   ],
+   "kind": "place",
+   "from": 1695,
+   "to": 1710.9,
+   "lift_m": 60
+  },
+  {
+   "text": {
+    "en": "Chapultepec aqueduct",
+    "tr": "Chapultepec su kemeri"
+   },
+   "at": [
+    19.424,
+    -99.16
+   ],
+   "kind": "place",
+   "from": 1711,
+   "to": 1784.9,
+   "now": {
+    "en": "Avenida Chapultepec",
+    "tr": "Chapultepec Caddesi"
+   },
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Chapultepec Castle",
+    "tr": "Chapultepec Şatosu"
+   },
+   "at": [
+    19.4205,
+    -99.1815
+   ],
+   "kind": "place",
+   "from": 1785,
+   "to": 1812.9,
+   "lift_m": 40
+  },
+  {
+   "text": {
+    "en": "Plaza de la Constitución",
+    "tr": "Anayasa Meydanı"
+   },
+   "at": [
+    19.43278,
+    -99.13306
+   ],
+   "kind": "place",
+   "from": 1843,
+   "to": 1846.9,
+   "now": {
+    "en": "the Zócalo",
+    "tr": "Zócalo"
+   },
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Chapultepec Castle",
+    "tr": "Chapultepec Şatosu"
+   },
+   "at": [
+    19.4205,
+    -99.1815
+   ],
+   "kind": "place",
+   "from": 1847,
+   "to": 1847.9,
+   "lift_m": 40
+  },
+  {
+   "text": {
+    "en": "Paseo de la Emperatriz",
+    "tr": "İmparatoriçe Bulvarı"
+   },
+   "at": [
+    19.43,
+    -99.16
+   ],
+   "kind": "place",
+   "from": 1864,
+   "to": 1871.9,
+   "now": {
+    "en": "Paseo de la Reforma",
+    "tr": "Paseo de la Reforma"
+   },
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Paseo de la Reforma",
+    "tr": "Paseo de la Reforma"
+   },
+   "at": [
+    19.43,
+    -99.16
+   ],
+   "kind": "place",
+   "from": 1872,
+   "to": 1899.9,
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Llanos de Balbuena",
+    "tr": "Balbuena Ovaları"
+   },
+   "at": [
+    19.43611,
+    -99.07194
+   ],
+   "kind": "place",
+   "from": 1900,
+   "to": 1901.9,
+   "now": {
+    "en": "Mexico City airport",
+    "tr": "Meksiko havalimanı"
+   }
+  },
+  {
+   "text": {
+    "en": "LAKE TEXCOCO",
+    "tr": "TEXCOCO GÖLÜ"
+   },
+   "at": [
+    19.45,
+    -98.97
+   ],
+   "kind": "water",
+   "from": 1900,
+   "to": 1901.9
+  },
+  {
+   "text": {
+    "en": "Romita pastures",
+    "tr": "Romita meraları"
+   },
+   "at": [
+    19.417,
+    -99.16
+   ],
+   "kind": "place",
+   "from": 1902,
+   "to": 1909.9,
+   "now": {
+    "en": "Colonia Roma",
+    "tr": "Roma Mahallesi"
+   },
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Angel of Independence",
+    "tr": "Bağımsızlık Meleği"
+   },
+   "at": [
+    19.427,
+    -99.16771
+   ],
+   "kind": "place",
+   "from": 1910,
+   "to": 1912.9,
+   "lift_m": 70
+  },
+  {
+   "text": {
+    "en": "Palacio de Bellas Artes",
+    "tr": "Bellas Artes Sarayı"
+   },
+   "at": [
+    19.4353,
+    -99.1414
+   ],
+   "kind": "place",
+   "from": 1934,
+   "to": 1937.9,
+   "lift_m": 70
+  },
+  {
+   "text": {
+    "en": "Unfinished parliament",
+    "tr": "Yarım kalan meclis"
+   },
+   "at": [
+    19.4361,
+    -99.1546
+   ],
+   "kind": "place",
+   "from": 1938,
+   "to": 1951.9,
+   "now": {
+    "en": "Monument to the Revolution",
+    "tr": "Devrim Anıtı"
+   },
+   "lift_m": 90
+  },
+  {
+   "text": {
+    "en": "Ciudad Universitaria",
+    "tr": "Ciudad Universitaria"
+   },
+   "at": [
+    19.3334,
+    -99.1871
+   ],
+   "kind": "place",
+   "from": 1952,
+   "to": 1955.9,
+   "lift_m": 60
+  },
+  {
+   "text": {
+    "en": "Torre Latinoamericana",
+    "tr": "Torre Latinoamericana"
+   },
+   "at": [
+    19.43389,
+    -99.14056
+   ],
+   "kind": "place",
+   "from": 1956,
+   "to": 1962.9,
+   "lift_m": 230
+  },
+  {
+   "text": {
+    "en": "Old bed of Lake Texcoco",
+    "tr": "Eski Texcoco Gölü yatağı"
+   },
+   "at": [
+    19.40806,
+    -99.01861
+   ],
+   "kind": "place",
+   "from": 1963,
+   "to": 1963.9,
+   "now": {
+    "en": "Ciudad Nezahualcóyotl",
+    "tr": "Ciudad Nezahualcóyotl"
+   }
+  },
+  {
+   "text": {
+    "en": "Tlatelolco",
+    "tr": "Tlatelolco"
+   },
+   "at": [
+    19.45111,
+    -99.13722
+   ],
+   "kind": "place",
+   "from": 1964,
+   "to": 1965.9,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Estadio Azteca",
+    "tr": "Azteca Stadyumu"
+   },
+   "at": [
+    19.30306,
+    -99.15056
+   ],
+   "kind": "place",
+   "from": 1966,
+   "to": 1967.9,
+   "lift_m": 60
+  },
+  {
+   "text": {
+    "en": "Tlatelolco",
+    "tr": "Tlatelolco"
+   },
+   "at": [
+    19.45111,
+    -99.13722
+   ],
+   "kind": "place",
+   "from": 1968,
+   "to": 1968.95,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Basilica of Guadalupe",
+    "tr": "Guadalupe Bazilikası"
+   },
+   "at": [
+    19.484,
+    -99.117
+   ],
+   "kind": "place",
+   "from": 1976,
+   "to": 1984.9,
+   "lift_m": 60
+  },
+  {
+   "text": {
+    "en": "Centro Histórico",
+    "tr": "Tarihî Merkez"
+   },
+   "at": [
+    19.433,
+    -99.136
+   ],
+   "kind": "place",
+   "from": 1985,
+   "to": 1985.9,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Sand mines and landfills",
+    "tr": "Kum ocakları ve çöplükler"
+   },
+   "at": [
+    19.367596,
+    -99.259275
+   ],
+   "kind": "place",
+   "from": 1986,
+   "to": 2015.9,
+   "now": {
+    "en": "Santa Fe business district",
+    "tr": "Santa Fe iş merkezi"
+   },
+   "lift_m": 40
+  },
+  {
+   "text": {
+    "en": "Torre Reforma",
+    "tr": "Torre Reforma"
+   },
+   "at": [
+    19.424639,
+    -99.174333
+   ],
+   "kind": "place",
+   "from": 2016,
+   "to": 2019.9,
+   "lift_m": 320
+  },
+  {
+   "text": {
+    "en": "Centro Histórico",
+    "tr": "Tarihî Merkez"
+   },
+   "at": [
+    19.433,
+    -99.136
+   ],
+   "kind": "place",
+   "from": 2020,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Roma",
+    "tr": "Roma"
+   },
+   "at": [
+    19.417,
+    -99.16
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Coyoacán",
+    "tr": "Coyoacán"
+   },
+   "at": [
+    19.35,
+    -99.16222
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Iztapalapa",
+    "tr": "Iztapalapa"
+   },
+   "at": [
+    19.36,
+    -99.06
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Gustavo A. Madero",
+    "tr": "Gustavo A. Madero"
+   },
+   "at": [
+    19.49,
+    -99.11
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Ciudad Nezahualcóyotl",
+    "tr": "Ciudad Nezahualcóyotl"
+   },
+   "at": [
+    19.40806,
+    -99.01861
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Santa Fe",
+    "tr": "Santa Fe"
+   },
+   "at": [
+    19.367596,
+    -99.259275
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Xochimilco",
+    "tr": "Xochimilco"
+   },
+   "at": [
+    19.26,
+    -99.105
+   ],
+   "kind": "place",
+   "from": 2020
+  }
+ ],
+ "youtube": {
+  "title": {
+   "en": "Mexico City: 700 Years in 9 Minutes (3D Timelapse)",
+   "tr": "Meksiko: 9 Dakikada 700 Yıl (3D Timelapse)"
+  },
+  "description": {
+   "en": "Around 1325 the Mexica founded Tenochtitlan on a small island in Lake Texcoco. Watch the island grow, Tlatelolco rise beside it, the causeways, the aqueduct from Chapultepec and the great dike, and the Templo Mayor reach its final form — a city of 200,000 or more when Cortés saw it in 1519. Then the siege of 1521, the Spanish grid on the ruins, the cathedral that took 240 years, the flood of 1629 and the long draining of the lake; Chapultepec Castle, Paseo de la Reforma, Colonia Roma, the Angel of Independence and Bellas Artes; Ciudad Universitaria, the Torre Latinoamericana, a city built on the dry lakebed, the Azteca, the Metro, the 1985 earthquake, Santa Fe and Torre Reforma — up to about 22.5 million people in the metro area today, with the year and the population on screen.",
+   "tr": "1325 civarında Mexicalar Texcoco Gölü'ndeki küçük bir adada Tenochtitlan'ı kurdu. Adanın büyümesini, yanında Tlatelolco'nun yükselmesini, geçitleri, Chapultepec'ten gelen su yolunu ve büyük seti, Templo Mayor'un son halini alışını izleyin — Cortés 1519'da gördüğünde 200.000 ya da daha fazla kişinin yaşadığı bir şehir. Ardından 1521 kuşatması, yıkıntılar üzerine çizilen İspanyol ızgarası, 240 yılda biten katedral, 1629 seli ve gölün uzun süren kurutulması; Chapultepec Şatosu, Paseo de la Reforma, Roma Mahallesi, Bağımsızlık Meleği ve Bellas Artes; Ciudad Universitaria, Torre Latinoamericana, kurumuş göl yatağında kurulan bir şehir, Azteca, metro, 1985 depremi, Santa Fe ve Torre Reforma — bugün metropol alanında yaşayan yaklaşık 22,5 milyon kişiye kadar; yıl ve nüfus ekranda."
+  },
+  "tags": [
+   "mexico city history",
+   "history of mexico city",
+   "tenochtitlan",
+   "aztec capital",
+   "3d timelapse",
+   "city evolution",
+   "how mexico city grew",
+   "mexico city timelapse",
+   "lake texcoco",
+   "templo mayor",
+   "cdmx",
+   "urban history"
+  ],
+  "hashtags": [
+   "#MexicoCity",
+   "#History",
+   "#Timelapse"
+  ],
+  "playlist": {
+   "en": "Cities of North America",
+   "tr": "Kuzey Amerika Şehirleri"
+  },
+  "thumb": {
+   "line1": {
+    "en": "Mexico City",
+    "tr": "Meksiko"
+   },
+   "line2": {
+    "en": "1325 → TODAY",
+    "tr": "1325 → BUGÜN"
+   },
+   "line3": {
+    "en": "From a lake island to a megacity",
+    "tr": "Göldeki bir adadan megakente"
+   },
+   "extra": "&pitch=32&az=270&cam=19.4330,-99.1360,4.5",
+   "style": "v2"
+  }
+ },
+ "sources": [
+  {
+   "title": "Timeline of Mexico City — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_Mexico_City"
+  },
+  {
+   "title": "History of Mexico City — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Mexico_City"
+  },
+  {
+   "title": "Tenochtitlan — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tenocha"
+  },
+  {
+   "title": "Templo Mayor — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Templo_Mayor"
+  },
+  {
+   "title": "Tlatelolco (altepetl) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tlatelolco_(altepetl)"
+  },
+  {
+   "title": "Chapultepec aqueduct — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chapultepec_aqueduct"
+  },
+  {
+   "title": "Mexico City Metropolitan Cathedral — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mexico_City_Metropolitan_Cathedral"
+  },
+  {
+   "title": "Zócalo — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Z%C3%B3calo"
+  },
+  {
+   "title": "Alameda Central — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alameda_Central"
+  },
+  {
+   "title": "Draining of Lake Texcoco — EBSCO Research Starters",
+   "url": "https://ebsco.com/research-starters/history/draining-lake-texcoco"
+  },
+  {
+   "title": "Basilica of Our Lady of Guadalupe — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Guadalupe"
+  },
+  {
+   "title": "Chapultepec Castle — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chapultepec_Castle"
+  },
+  {
+   "title": "Paseo de la Reforma — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Paseo_de_la_Reforma"
+  },
+  {
+   "title": "Calzadas, calles y avenidas que hicieron los aztecas y todavía existen — Chilango",
+   "url": "https://www.chilango.com/agenda/otros/calzadas-calles-y-avenidas-que-hicieron-los-aztecas-y-todavia-existen/"
+  },
+  {
+   "title": "Calzada de Tlalpan — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Calzada_de_Tlalpan"
+  },
+  {
+   "title": "History of Colonia Roma — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Colonia_Roma"
+  },
+  {
+   "title": "Angel of Independence — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Angel_of_Independence"
+  },
+  {
+   "title": "Palacio de Bellas Artes — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Palacio_de_Bellas_Artes"
+  },
+  {
+   "title": "Monumento a la Revolución — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Monumento_a_la_Revoluci%C3%B3n"
+  },
+  {
+   "title": "Mexico City International Airport — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mexico_City_International_Airport"
+  },
+  {
+   "title": "Construction of the Campus of Ciudad Universitaria — UNAM Instituto de Astronomía",
+   "url": "https://www.astroscu.unam.mx/apogee2_mex/index.php/venue/14-sample-data-articles/80-construction"
+  },
+  {
+   "title": "Coyoacán — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coyoacan"
+  },
+  {
+   "title": "Torre Latinoamericana — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Torre_Latinoamericana"
+  },
+  {
+   "title": "Plaza de las Tres Culturas — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Plaza_de_las_Tres_Culturas"
+  },
+  {
+   "title": "Estadio Azteca — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
+  },
+  {
+   "title": "Mexico City Metro Line 1 — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mexico_City_Metro_Line_1"
+  },
+  {
+   "title": "Ciudad Nezahualcóyotl — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ciudad_Nezahualc%C3%B3yotl"
+  },
+  {
+   "title": "1985 Mexico City earthquake — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mexican_earthquake_of_1985"
+  },
+  {
+   "title": "Santa Fe, Mexico City — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Santa_Fe,_Mexico_City"
+  },
+  {
+   "title": "Torre Reforma — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Torre_Reforma"
+  },
+  {
+   "title": "List of most populous cities in Mexico by decade — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/List_of_most_populous_cities_in_Mexico_by_decade"
+  },
+  {
+   "title": "Mexico City Metro Area Population 1950–2024 (UN estimates) — Macrotrends",
+   "url": "https://www.macrotrends.net/cities/21853/mexico-city/population"
+  },
+  {
+   "title": "Censo de Población y Vivienda 2020, Ciudad de México — INEGI",
+   "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2021/EstSociodemo/ResultCenso2020_CdMx.pdf"
+  },
+  {
+   "title": "Historic Centre of Mexico City and Xochimilco — UNESCO World Heritage",
+   "url": "https://whc.unesco.org/ES/list/412"
+  }
+ ]
+}

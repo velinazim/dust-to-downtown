@@ -1,0 +1,37 @@
+{
+ "shorts": [
+  {
+   "id": "whole",
+   "from_year": 1300, "to_year": 2026, "seconds": 50,
+   "hook": {"line1": {"en": "Mexico City", "tr": "Meksiko"}, "line2": {"en": "700 years in 50 seconds", "tr": "50 saniyede 700 yıl"}},
+   "end": {"line2": {"en": "Mexico City: 700 Years in 9 Minutes", "tr": "Meksiko: 9 Dakikada 700 Yıl"}},
+   "title": {"en": "Mexico City: 700 Years in 50 Seconds #shorts", "tr": "Meksiko: 50 Saniyede 700 Yıl #shorts"},
+   "description": {"en": "From Tenochtitlan, founded around 1325 on a small island in Lake Texcoco, to about 22.5 million people in the metro area today — the year and the population stay on screen the whole way.",
+                   "tr": "1325 civarında Texcoco Gölü'ndeki küçük bir adada kurulan Tenochtitlan'dan bugün metropol alanında yaşayan yaklaşık 22,5 milyon kişiye — yıl ve nüfus baştan sona ekranda."},
+   "tags": ["mexico city history", "history of mexico city", "tenochtitlan", "3d timelapse", "city evolution", "shorts"],
+   "hashtags": ["#MexicoCity", "#History", "#Timelapse", "#Shorts"]
+  },
+  {
+   "id": "conquest",
+   "from_year": 1487, "to_year": 1592, "seconds": 48,
+   "hook": {"line1": {"en": "Tenochtitlan falls", "tr": "Tenochtitlan düşüyor"}, "line2": {"en": "1519–1573", "tr": "1519–1573"}},
+   "end": {"line2": {"en": "Mexico City: 700 Years in 9 Minutes", "tr": "Meksiko: 9 Dakikada 700 Yıl"}},
+   "title": {"en": "How Tenochtitlan Became Mexico City: 1519–1573 in 50 Seconds #shorts", "tr": "Tenochtitlan Nasıl Meksiko Oldu: 50 Saniyede 1519–1573 #shorts"},
+   "description": {"en": "8 November 1519: Cortés first sees Tenochtitlan, a city of 200,000 people or more. After a siege of over 90 days (22 May – 13 August 1521) it falls and is destroyed. From 1521 a Spanish grid of 100 blocks and a main square — today's Zócalo — is laid over the ruins; work on today's National Palace starts in 1522, and the Metropolitan Cathedral is begun in 1573.",
+                   "tr": "8 Kasım 1519: Cortés, 200.000 ya da daha fazla kişinin yaşadığı Tenochtitlan'ı ilk kez görür. 90 günü aşan kuşatmanın ardından (22 Mayıs – 13 Ağustos 1521) şehir düşer ve yıkılır. 1521'den itibaren yıkıntıların üzerine 100 bloklu bir İspanyol ızgarası ve bugünkü Zócalo olan bir ana meydan çizilir; bugünkü Ulusal Saray'ın yapımı 1522'de başlar, Metropolitan Katedrali 1573'te başlanır."},
+   "tags": ["tenochtitlan", "fall of tenochtitlan", "aztec empire", "mexico city history", "1521", "3d timelapse", "shorts"],
+   "hashtags": ["#Tenochtitlan", "#MexicoCity", "#History", "#Shorts"]
+  },
+  {
+   "id": "megacity",
+   "from_year": 1930, "to_year": 2026, "seconds": 48,
+   "hook": {"line1": {"en": "1 million → 22", "tr": "1 milyon → 22"}, "line2": {"en": "Mexico City 1930–2026", "tr": "Meksiko 1930–2026"}},
+   "end": {"line2": {"en": "Mexico City: 700 Years in 9 Minutes", "tr": "Meksiko: 9 Dakikada 700 Yıl"}},
+   "title": {"en": "Mexico City: From 1 Million to 22 Million People in 50 Seconds #shorts", "tr": "Meksiko: 50 Saniyede 1 Milyondan 22 Milyon Kişiye #shorts"},
+   "description": {"en": "In 1930 the census counted 1,029,068 people in Mexico City. Then came Ciudad Universitaria (1952), the Torre Latinoamericana (1956), a city on the dry bed of Lake Texcoco (Ciudad Nezahualcóyotl, 1963), the Azteca (1966), the Metro (1969) and the earthquake of 1985 — and by 2024 about 22.5 million people lived in the metro area (UN estimate).",
+                   "tr": "1930'da nüfus sayımı Meksiko'da 1.029.068 kişi saydı. Ardından Ciudad Universitaria (1952), Torre Latinoamericana (1956), Texcoco Gölü'nün kuru yatağında bir şehir (Ciudad Nezahualcóyotl, 1963), Azteca (1966), metro (1969) ve 1985 depremi geldi — 2024'te metropol alanında yaklaşık 22,5 milyon kişi yaşıyordu (BM tahmini)."},
+   "tags": ["mexico city", "megacity", "mexico city growth", "cdmx", "urban growth", "3d timelapse", "shorts"],
+   "hashtags": ["#MexicoCity", "#CDMX", "#History", "#Shorts"]
+  }
+ ]
+}
