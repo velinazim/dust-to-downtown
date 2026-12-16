@@ -49,7 +49,7 @@
    -99.06
   ],
   "core_cell_m": 30,
-  "lakes_from": 1900
+  "osm_water": false
  },
  "view": {
   "azimuth_deg": 270,

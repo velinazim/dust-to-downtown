@@ -156,7 +156,7 @@ Gustavo A. Madero (1,173,351, INEGI), Ciudad Nezahualcóyotl (1,077,208, NZ), Sa
 - **Drying of the lake** (fill sheets, "to" = year the zone is drawn as land): west lake 1700, north 1790, east of the
   city 1800, south 1850 (all ≈, colonial drainage begun 1607 — EB/HMC); Lake Texcoco west 1900 (EB "by 1900 … new canal
   and tunnel"); middle 1950 (NZ: Neza area under the lake until the 20th century, 2,000 inhabitants by 1949, 40,000 by
-  1954); north 1962 and east 1975 (≈; EB: deep drainage tunnels in the 1970s). The modern OSM lakes appear from 1900 (≈).
+  1954); north 1962 and east 1975 (≈; EB: deep drainage tunnels in the 1970s). The OSM water layer is switched off (`geo.osm_water: false`): the valley has no river or lake big enough to matter at this scale today, and Overpass was unreachable on 16 Dec 2026.
 - **Causeways** (CH, TN: three causeways north, west, south): traced ≈ along the streets that follow them; shown from
   1430 (≈; they existed by 1519).
 - **Dike of Nezahualcoyotl**: ≈ north–south line east of the city between Tepeyac and Iztapalapa; shown 1453–1650 (end ≈).

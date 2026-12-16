@@ -594,7 +594,7 @@ city = {
  "closing_question": T("When did your family's story in Mexico City begin?", "Ailenizin Meksiko hikâyesi hangi yıl başladı?"),
  "music": {"style": "eras"},
  "geo": {"bbox": [19.10, -99.40, 19.75, -98.80], "cell_m": 120, "core_bbox": [19.33, -99.20, 19.49, -99.06],
-         "core_cell_m": 30, "lakes_from": 1900},
+         "core_cell_m": 30, "osm_water": False},
  "view": {"azimuth_deg": 270, "pitch_deg": 46, "fov": 34},
  "render": {"vertical_exaggeration": 0.08},
  "segments": S,
