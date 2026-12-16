@@ -1,7 +1,2 @@
-grid 526x600 @ 120 m
-elevation: zoom 11, tiles 4x5
-grid 491x591 @ 30 m
-elevation: zoom 13, tiles 4x5
-core layer 491 x 591
-wrote geo.json 526 x 600
+geo.json up to date
 maps written to cities/mexico-city/preview
