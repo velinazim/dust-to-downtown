@@ -94,11 +94,25 @@ def SL(pts):
     return LineString([(b, a) for a, b in pts])
 
 
-def rings_of(geom):
+def no_holes(geom):
+    """Split polygons with holes (a ring round an island) by a north–south line through the hole, until none is left."""
     parts = [geom] if geom.geom_type == 'Polygon' else list(getattr(geom, 'geoms', []))
     out = []
     for p in parts:
-        if p.geom_type != 'Polygon' or p.area < 3e-7: continue
+        if p.geom_type != 'Polygon': continue
+        if not p.interiors:
+            out.append(p); continue
+        cx = Polygon(p.interiors[0]).centroid.x
+        mnx, mny, mxx, mxy = p.bounds
+        for half in (box(mnx - 1, mny - 1, cx, mxy + 1), box(cx, mny - 1, mxx + 1, mxy + 1)):
+            out += no_holes(p.intersection(half))
+    return out
+
+
+def rings_of(geom):
+    out = []
+    for p in no_holes(geom):
+        if p.area < 3e-7: continue
         p = p.simplify(0.00004)
         out.append([(round(y, 5), round(x, 5)) for x, y in p.exterior.coords][:-1])
     return out
@@ -150,7 +164,7 @@ LAKE = T("The Lake", "Göl"); TEN = T("Tenochtitlan", "Tenochtitlan"); MX = T("M
 # sourced anchors (year, people) — research.md "Population"; log-interpolated between them.
 # 1519 Tenochtitlan (common estimate); 1525 Indigenous residents only (an undercount); city counts to 1950;
 # from 1950 the metropolitan area (UN estimates); 2026 holds the 2024 estimate.
-ANCH = [(1519, 200000), (1521.4, 200000), (1525, 22000), (1689, 57000), (1753, 70000), (1790, 112926), (1811, 168811),
+ANCH = [(1519, 200000), (1521.7, 200000), (1521.75, 22000), (1525, 22000), (1689, 57000), (1753, 70000), (1790, 112926), (1811, 168811),
         (1813, 123907), (1900, 344721), (1910, 471066), (1921, 615367), (1930, 1029068), (1940, 1448422),
         (1950, 2234795), (1950.01, 3365000), (1960, 5479000), (1970, 8831000), (1980, 13028000), (1985, 14278000),
         (1990, 15642000), (2000, 18457000), (2010, 20137000), (2020, 21782000), (2024, 22505000), (2026, 22505000)]
@@ -317,7 +331,7 @@ S = [
  seg(1966, 1967.9, 12, MOD, MX, T("Estadio Azteca", "Azteca Stadyumu"),
      T("29 May 1966: the Azteca stadium opens; it hosts World Cup finals in 1970 and 1986",
        "29 Mayıs 1966: Azteca stadyumu açılır; 1970 ve 1986 Dünya Kupası finallerine ev sahipliği yapar"),
-     pop=PI(1966, 1967.9), cam=(19.3200, -99.1500, 8.0)),
+     pop=PI(1966, 1967.9), cam=(19.3060, -99.1510, 5.0)),
  seg(1968, 1968.95, 13, MOD, MX, T("1968", "1968"),
      T("October 1968: the Tlatelolco massacre of 2 October, then the Summer Olympic Games",
        "Ekim 1968: 2 Ekim'deki Tlatelolco katliamı, ardından Yaz Olimpiyat Oyunları"),
@@ -337,7 +351,7 @@ S = [
  seg(1986, 2015.9, 12, TODAY, MX, T("Santa Fe", "Santa Fe"),
      T("From the 1980s: towers rise on old sand mines and landfills at Santa Fe, in the west",
        "1980'lerden: batıdaki Santa Fe'de eski kum ocakları ve çöplükler üzerinde kuleler yükselir"),
-     pop=PI(1986, 2015.9), cam=(19.3750, -99.2350, 9.0)),
+     pop=PI(1986, 2015.9), cam=(19.3690, -99.2550, 6.5)),
  seg(2016, 2019.9, 12, TODAY, MX, T("CDMX", "CDMX"),
      T("2016: the Federal District becomes Mexico City, CDMX; the 246 m Torre Reforma is finished",
        "2016: Federal Bölge Meksiko (CDMX) olur; 246 m'lik Torre Reforma tamamlanır"),
@@ -418,7 +432,7 @@ districts = [
  D("Condesa (≈)", "stone", CONDESA_P, 1910, 1935, 0.7, 60, CONDESA),
  D("Inner city 1910–1950 (≈)", "suburb", INNER, 1905, 1950, 0.65, 95, CENTRO,
    holes=[L(COL1850), L(WEST1900), L(ROMA_P), L(CONDESA_P), L(CHAPULTEPEC), L(ALAMEDA_P)]),
- D("Metropolis 1945–1980 (≈)", "suburb", MID, 1945, 1980, 0.55, 150, CENTRO, holes=[L(INNER)] + HOLES),
+ D("Metropolis 1945–1980 (≈)", "suburb", MID, 1945, 1980, 0.7, 140, CENTRO, holes=[L(INNER)] + HOLES),
  D("Metropolis 1970–2010 (≈)", "suburb", OUTER, 1970, 2010, 0.45, 230, CENTRO, holes=[L(MID)] + HOLES),
  D("Tlatelolco housing (≈)", "modern", TLAT_HOUSING, 1964, 1965.5, 0.6, 80, TLATELOLCO,
    holes=[L(oval(TLATELOLCO, 120, 100, n=8))]),
@@ -431,7 +445,7 @@ TM_C = "#e8ddc6"
 
 def tm_box(name, at, size, built, removed, wall="#e8ddc6", roof="#d7c6a4"):
     return {"type": "box", "name": name, "at": list(at), "built": built, "removed": removed, "rise_s": 4,
-            "size_m": size, "colors": {"wall": wall, "roof": roof}}
+            "size_m": size, "scale": 1.6, "colors": {"wall": wall, "roof": roof}}
 
 
 def latoff(p, m):
@@ -459,16 +473,16 @@ landmarks = [
   "colors": {"wall": "#c9b89a", "roof": "#8d8f92"}},
  {"type": "aqueduct", "name": T("Aztec aqueduct (≈ route)", "Aztek su yolu (≈ güzergâh)"),
   "at": [round((CHAP_SPRING[0] + 19.4375) / 2, 5), round((CHAP_SPRING[1] - 99.1530) / 2, 5)], "built": 1418.3,
-  "removed": 1521.6, "rise_s": 5, "size_m": [2700, 5, 6], "rot_deg": -15, "colors": {"wall": "#cbb393"}},
+  "removed": 1521.6, "rise_s": 5, "size_m": [2700, 8, 12], "rot_deg": -15, "colors": {"wall": "#cbb393"}},
  {"type": "aqueduct", "name": T("Chapultepec aqueduct, 904 arches", "Chapultepec su kemeri, 904 kemer"),
   "at": [round((CHAP_SPRING[0] + SALTO[0]) / 2, 5), round((CHAP_SPRING[1] + SALTO[1]) / 2, 5)], "built": 1711.3,
-  "removed": 1890, "rise_s": 8, "size_m": [3700, 7, 12], "rot_deg": -9, "colors": {"wall": "#d8c7a4"}},
+  "removed": 1890, "rise_s": 8, "size_m": [3700, 12, 22], "rot_deg": -9, "colors": {"wall": "#d8c7a4"}},
  {"type": "domechurch", "name": T("Old Basilica of Guadalupe", "Eski Guadalupe Bazilikası"), "at": [19.4843, -99.1182],
   "built": 1695.3, "rise_s": 8, "size_m": [70, 40, 38], "scale": 1.5, "colors": {"wall": "#d8c4a4", "roof": "#c7a14a", "towers": True}},
  {"type": "castle", "name": T("Chapultepec Castle", "Chapultepec Şatosu"), "at": list(CASTLE), "built": 1785.7,
   "rise_s": 8, "size_m": [130, 60, 20], "scale": 1.3, "colors": {"wall": "#e6dccb", "roof": "#8a6f62"}},
  {"type": "column", "name": T("Angel of Independence", "Bağımsızlık Meleği"), "at": list(ANGEL), "built": 1902.0,
-  "rise_s": 10, "size_m": [10, 10, 45], "scale": 2.0, "colors": {"wall": "#e9e3d4", "roof": "#d4af37"}},
+  "rise_s": 10, "size_m": [10, 10, 45], "scale": 3.0, "colors": {"wall": "#e9e3d4", "roof": "#d4af37"}},
  {"type": "domechurch", "name": T("Palacio de Bellas Artes", "Bellas Artes Sarayı"), "at": list(BELLAS), "built": 1904.8,
   "rise_s": 22, "size_m": [110, 80, 50], "scale": 1.3, "colors": {"wall": "#efeae0", "roof": "#d98a3c"}},
  {"type": "domechurch", "name": T("Monument to the Revolution", "Devrim Anıtı"), "at": list(REVOLUCION), "built": 1937.6,
@@ -478,7 +492,7 @@ landmarks = [
  {"type": "skyscraper", "name": T("Torre Latinoamericana", "Torre Latinoamericana"), "at": list(TORRELAT),
   "built": 1955.2, "rise_s": 8, "size_m": [40, 40, 166], "scale": 1.3, "colors": {"wall": "#9fb0b8"}},
  {"type": "stadium", "name": T("Estadio Azteca", "Azteca Stadyumu"), "at": list(AZTECA), "built": 1965.7, "rise_s": 6,
-  "size_m": [290, 250, 45], "colors": {"wall": "#d9d6cf", "roof": "#8f9497"}},
+  "size_m": [290, 250, 45], "scale": 1.5, "colors": {"wall": "#d9d6cf", "roof": "#8f9497"}},
  {"type": "dome_arena", "name": T("New Basilica of Guadalupe", "Yeni Guadalupe Bazilikası"), "at": [19.4836, -99.1163],
   "built": 1975.6, "rise_s": 6, "size_m": [100, 100, 42], "colors": {"wall": "#d9d6cf", "roof": "#3f6f62"}},
  {"type": "box", "name": T("Airport terminal", "Havalimanı terminali"), "at": list(AIRPORT), "built": 1952.8,
