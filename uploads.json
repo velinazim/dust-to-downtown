@@ -1688,5 +1688,18 @@
   "playlist": "added",
   "replaces": "TdAuF4mT0GQ",
   "music": "piano-2026-11-09"
+ },
+ {
+  "key": "mexico-city:long",
+  "slug": "mexico-city",
+  "kind": "long",
+  "video_id": "r76mfIKYmus",
+  "link": "https://youtu.be/r76mfIKYmus",
+  "title": "Mexico City: 700 Years in 9 Minutes (3D Timelapse)",
+  "publish_at": "2026-12-22T23:30:00Z",
+  "uploaded": "2026-12-16T09:51:08Z",
+  "thumbnail": "ok",
+  "playlist": "added",
+  "music": "piano-2026-11-09"
  }
 ]
