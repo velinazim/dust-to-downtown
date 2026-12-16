@@ -491,7 +491,7 @@ landmarks = [
   "built": 1952.2, "rise_s": 5, "size_m": [60, 40, 50], "scale": 1.6, "colors": {"wall": "#b98a52", "roof": "#8a8f92"}},
  {"type": "skyscraper", "name": T("Torre Latinoamericana", "Torre Latinoamericana"), "at": list(TORRELAT),
   "built": 1955.2, "rise_s": 8, "size_m": [40, 40, 166], "scale": 1.3, "colors": {"wall": "#9fb0b8"}},
- {"type": "stadium", "name": T("Estadio Azteca", "Azteca Stadyumu"), "at": list(AZTECA), "built": 1965.7, "rise_s": 6,
+ {"type": "stadium", "name": T("Estadio Azteca", "Azteca Stadyumu"), "at": list(AZTECA), "built": 1965.0, "rise_s": 4,
   "size_m": [290, 250, 45], "scale": 1.5, "colors": {"wall": "#d9d6cf", "roof": "#8f9497"}},
  {"type": "dome_arena", "name": T("New Basilica of Guadalupe", "Yeni Guadalupe Bazilikası"), "at": [19.4836, -99.1163],
   "built": 1975.6, "rise_s": 6, "size_m": [100, 100, 42], "colors": {"wall": "#d9d6cf", "roof": "#3f6f62"}},
