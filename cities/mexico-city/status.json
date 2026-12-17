@@ -3,8 +3,9 @@
  "run": "https://github.com/velinazim/dust-to-downtown/actions/runs/49750626059",
  "upload_log": "channel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded mexico-city:long https://youtu.be/r76mfIKYmus publish_at=2026-12-22T23:30:00Z thumbnail=ok playlist=added\n",
  "qa": "QA OK: 16 kare, kelime kontrol\u00fc yok (sessiz/k\u0131sa kesit)",
- "qa_checked": false,
+ "qa_checked": true,
  "shorts_rendered": "2026-12-16T10:22:15Z",
  "shorts_run": "https://github.com/velinazim/dust-to-downtown/actions/runs/49768362047",
- "shorts_upload_log": "channel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded mexico-city:short:whole https://youtube.com/shorts/GR_7nbNE4W8 publish_at=2026-12-28T23:30:00Z thumbnail=none playlist=added\nchannel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded mexico-city:short:conquest https://youtube.com/shorts/SWPUJxNnr84 publish_at=2026-12-30T23:30:00Z thumbnail=none playlist=added\n"
+ "shorts_upload_log": "channel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded mexico-city:short:whole https://youtube.com/shorts/GR_7nbNE4W8 publish_at=2026-12-28T23:30:00Z thumbnail=none playlist=added\nchannel ok: Dust to Downtown (UCTG6PEt6yT0Ih3_YgnXKFeA)\nuploaded mexico-city:short:conquest https://youtube.com/shorts/SWPUJxNnr84 publish_at=2026-12-30T23:30:00Z thumbnail=none playlist=added\n",
+ "shorts_reported": true
 }
