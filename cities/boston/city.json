@@ -16053,8 +16053,8 @@
  ],
  "youtube": {
   "title": {
-   "en": "Boston: 400 Years in 14 Minutes (3D Timelapse)",
-   "tr": "Boston: 14 Dakikada 400 Yıl (3D Timelapse)"
+   "en": "How Boston Turned the Sea Into a City (3D Timelapse)",
+   "tr": "Boston Denizi Nasıl Şehre Çevirdi? (3D Timelapse)"
   },
   "description": {
    "en": "In 1625 one English settler lived on the Shawmut Peninsula. Watch Boston grow from a Puritan town of 1630 into a colonial seaport, the city of the Tea Party and the Siege of 1775–1776, and then a city that built itself new land: the Mill Pond, the South Cove, the Back Bay, the South Boston flats and Logan Airport were all once water. With the Long Wharf, Faneuil Hall, the State House, the Great Fires of 1760 and 1872, America's first subway, the Central Artery and the Big Dig, and the year and the population on screen.",
@@ -16102,7 +16102,13 @@
     "en": "A city built on new land",
     "tr": "Yeni toprak üzerine kurulan şehir"
    },
-   "extra": "&mood=golden&pitch=30&az=0&cam=42.3560,-71.0640,6.0"
+   "extra": "&pitch=30&az=0&cam=42.3560,-71.0640,6.0",
+   "style": "v3",
+   "before_year": 1630,
+   "hook": {
+    "en": "They built it on the sea",
+    "tr": "Denizin üstüne kuruldu"
+   }
   }
  },
  "sources": [

@@ -5854,8 +5854,8 @@
  ],
  "youtube": {
   "title": {
-   "en": "Seoul: 630 Years in 8 Minutes (3D Timelapse)",
-   "tr": "Seul: 8 Dakikada 630 Yıl (3D Timelapse)"
+   "en": "How Hanyang Became Seoul (3D Timelapse)",
+   "tr": "Hanyang Nasıl Seul Oldu? (3D Timelapse)"
   },
   "description": {
    "en": "In 1394 King Taejo of Joseon moved his capital to Hanyang, between the Han River and four mountains. Watch Seoul grow from that walled royal city — Gyeongbokgung, Jongmyo, an 18.6 km wall and the Great South Gate — through the Japanese invasion of 1592, the rebuilding of the palaces, the first bridge over the Han in 1900, Japanese rule as Keijō, liberation, the Korean War, the expansion of 1963, the rise of Gangnam, Yeouido and Jamsil, the 1988 Olympics, the return of the Cheonggyecheon and the Lotte World Tower — up to about 9.3 million people today, with the year and the population on screen.",
@@ -5898,7 +5898,12 @@
     "tr": "Kraliyet başkentinden megakente"
    },
    "extra": "&pitch=30&az=0&cam=37.5720,126.9850,4.0",
-   "style": "v2"
+   "style": "v3",
+   "before_year": 1395,
+   "hook": {
+    "en": "From a walled capital",
+    "tr": "Surlu bir başkentten"
+   }
   }
  },
  "sources": [

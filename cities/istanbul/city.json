@@ -5448,8 +5448,8 @@
  ],
  "youtube": {
   "title": {
-   "en": "Istanbul: 2,700 Years in 9 Minutes (3D Timelapse, No AI)",
-   "tr": "İstanbul: 9 Dakikada 2.700 Yıl (3D Timelapse, Yapay Zekâ Yok)"
+   "en": "How a Greek Colony Became Istanbul (3D Timelapse)",
+   "tr": "Bir Yunan Kolonisi Nasıl İstanbul Oldu? (3D Timelapse)"
   },
   "description": {
    "en": "In the 7th century BC Greek colonists settled the point of land between the Golden Horn and the Sea of Marmara. Watch Byzantion become Constantine's Constantinople, rise behind the Theodosian Walls, build Hagia Sophia and survive siege after siege, until the crusaders sack it in 1204 and Mehmed II takes it in 1453. Then Ottoman Istanbul fills the peninsula with mosques, burns and rebuilds, bridges the Golden Horn and the Bosphorus, and grows into a city of over 15 million people on two continents, with the year and the population on screen.",
@@ -5494,7 +5494,12 @@
     "tr": "Byzantion'dan megakente"
    },
    "extra": "&pitch=34&az=0&cam=41.0150,28.9750,9.0",
-   "style": "v2"
+   "style": "v3",
+   "before_year": -600,
+   "hook": {
+    "en": "From a Greek colony",
+    "tr": "Bir Yunan kolonisinden"
+   }
   }
  },
  "sources": [

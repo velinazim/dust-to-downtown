@@ -7332,8 +7332,8 @@
  ],
  "youtube": {
   "title": {
-   "en": "Mexico City: 700 Years in 9 Minutes (3D Timelapse)",
-   "tr": "Meksiko: 9 Dakikada 700 Yıl (3D Timelapse)"
+   "en": "How a Lake Island Became Mexico City (3D Timelapse)",
+   "tr": "Göldeki Bir Ada Nasıl Meksiko Oldu? (3D Timelapse)"
   },
   "description": {
    "en": "Around 1325 the Mexica founded Tenochtitlan on a small island in Lake Texcoco. Watch the island grow, Tlatelolco rise beside it, the causeways, the aqueduct from Chapultepec and the great dike, and the Templo Mayor reach its final form — a city of 200,000 or more when Cortés saw it in 1519. Then the siege of 1521, the Spanish grid on the ruins, the cathedral that took 240 years, the flood of 1629 and the long draining of the lake; Chapultepec Castle, Paseo de la Reforma, Colonia Roma, the Angel of Independence and Bellas Artes; Ciudad Universitaria, the Torre Latinoamericana, a city built on the dry lakebed, the Azteca, the Metro, the 1985 earthquake, Santa Fe and Torre Reforma — up to about 22.5 million people in the metro area today, with the year and the population on screen.",
@@ -7376,7 +7376,12 @@
     "tr": "Göldeki bir adadan megakente"
    },
    "extra": "&pitch=32&az=270&cam=19.4330,-99.1360,4.5",
-   "style": "v2"
+   "style": "v3",
+   "before_year": 1325,
+   "hook": {
+    "en": "From a lake island",
+    "tr": "Göldeki bir adadan"
+   }
   }
  },
  "sources": [

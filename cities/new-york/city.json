@@ -6027,8 +6027,8 @@
  ],
  "youtube": {
   "title": {
-   "en": "New York: 400 Years in 9 Minutes (3D Timelapse, No AI)",
-   "tr": "New York: 9 Dakikada 400 Yıl (3D Timelapse, Yapay Zekâ Yok)"
+   "en": "How a Dutch Fort Became New York (3D Timelapse)",
+   "tr": "Bir Hollanda Kalesi Nasıl New York Oldu? (3D Timelapse)"
   },
   "description": {
    "en": "In 1624 about thirty Dutch families landed on Noten Eylandt, at the edge of Lenape Mannahatta. Watch New Amsterdam build a fort and a wall that became Wall Street, turn into English New York in 1664, burn in 1776, see Washington sworn in on Wall Street and push its shore out into the East River. Then the 1811 grid marches up Manhattan, the Erie Canal makes it the nation's port, immigrants arrive through Castle Garden and Ellis Island, the Brooklyn Bridge, the Statue of Liberty and the subway appear, five boroughs become one city in 1898, and the skyline climbs from Trinity's spire to the Empire State Building, the Twin Towers and One World Trade Center — with the year and the population on screen.",
@@ -6078,7 +6078,12 @@
     "tr": "Yeni Amsterdam'dan megakente"
    },
    "extra": "&pitch=34&az=0&cam=40.7150,-74.0050,7.0",
-   "style": "v2"
+   "style": "v3",
+   "before_year": 1625,
+   "hook": {
+    "en": "From a Dutch fort",
+    "tr": "Bir Hollanda kalesinden"
+   }
   }
  },
  "sources": [

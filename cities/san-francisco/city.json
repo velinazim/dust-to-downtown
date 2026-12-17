@@ -5811,8 +5811,8 @@
  ],
  "youtube": {
   "title": {
-   "en": "San Francisco: 250 Years in 9 Minutes (3D Timelapse)",
-   "tr": "San Francisco: 9 Dakikada 250 Yıl (3D Timelapse)"
+   "en": "How a Spanish Outpost Became San Francisco (3D Timelapse)",
+   "tr": "Bir İspanyol Karakolu Nasıl San Francisco Oldu? (3D Timelapse)"
   },
   "description": {
    "en": "In 1776 Spanish soldiers and colonists founded the Presidio and Mission Dolores on land where 160 to 300 Yelamu Ohlone people lived. Watch the village of Yerba Buena grow around its plaza, the US flag go up in 1846, the Gold Rush turn 1,000 people into 25,000 in two years, ships fill the cove before it is buried under downtown, and the fire of 1851. Then the cable cars, Golden Gate Park, the Ferry Building, the earthquake and fire of 1906, the 1915 world's fair, Coit Tower, Alcatraz, the Bay Bridge and the Golden Gate Bridge, the waterfront freeway that came down after 1989, the Transamerica Pyramid and Salesforce Tower — up to about 845,700 people today, with the year and the population on screen.",
@@ -5855,7 +5855,12 @@
     "tr": "Bir garnizondan dünya şehrine"
    },
    "extra": "&pitch=32&az=0&cam=37.7920,-122.4000,4.5",
-   "style": "v2"
+   "style": "v3",
+   "before_year": 1776,
+   "hook": {
+    "en": "From a Spanish outpost",
+    "tr": "Bir İspanyol karakolundan"
+   }
   }
  },
  "sources": [

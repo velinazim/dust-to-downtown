@@ -18949,8 +18949,8 @@
  ],
  "youtube": {
   "title": {
-   "en": "Los Angeles: 245 Years in 9 Minutes (3D Timelapse, No AI)",
-   "tr": "Los Angeles: 9 Dakikada 245 Yıl (3D Timelapse, Yapay Zekâ Yok)"
+   "en": "How a Tiny Pueblo Became Los Angeles (3D Timelapse)",
+   "tr": "Küçücük Bir Köy Nasıl Los Angeles Oldu? (3D Timelapse)"
   },
   "description": {
    "en": "In 1781, 44 settlers in 11 families founded a small farming town beside Yaanga, a Tongva village on the Los Angeles River. Watch the pueblo dig its Zanja Madre, survive the flood of 1815, become Mexican in 1821 and American in 1847–1850. Then the railroads arrive, the 1880s boom lays out towns like Hollywood, the city swallows the harbor in 1909, Hollywood in 1910 and the San Fernando Valley in 1915 after the aqueduct brings Owens Valley water. City Hall, the Coliseum, Union Station, the first freeway, Dodger Stadium and the downtown towers follow — up to the Wilshire Grand Center and about 3.8 million Angelenos today, with the year and the population on screen.",
@@ -18999,7 +18999,12 @@
     "tr": "El Pueblo'dan megakente"
    },
    "extra": "&pitch=34&az=0&cam=34.0520,-118.2520,6.0",
-   "style": "v2"
+   "style": "v3",
+   "before_year": 1781,
+   "hook": {
+    "en": "From a tiny pueblo",
+    "tr": "Küçücük bir köyden"
+   }
   }
  },
  "sources": [

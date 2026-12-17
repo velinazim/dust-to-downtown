@@ -6818,8 +6818,8 @@
  ],
  "youtube": {
   "title": {
-   "en": "Prague: 1,150 Years in 9 Minutes (3D Timelapse, No AI)",
-   "tr": "Prag: 9 Dakikada 1.150 Yıl (3D Timelapse, Yapay Zekâ Yok)"
+   "en": "How a Hilltop Castle Became Prague (3D Timelapse)",
+   "tr": "Tepedeki Bir Şato Nasıl Prag Oldu? (3D Timelapse)"
   },
   "description": {
    "en": "Around 880 Prince Bořivoj founded a castle on a hill above the Vltava. Watch Prague grow from that castle and a market town across the river into the Old Town, the Lesser Town and Hradčany, then Charles IV's capital with its New Town, university, cathedral and stone bridge. See the Hussite defenestration of 1419 and the battle of Vítkov Hill, the fires of 1541 and 1689, the Swedes stopped on Charles Bridge in 1648, the four towns united in 1784, the railway, the walls coming down in 1874, Greater Prague in 1922, the war, the panel estates, 1968, 1989 — up to about 1.41 million people today, with the year and the population on screen.",
@@ -6864,7 +6864,12 @@
     "tr": "Tepedeki kaleden başkente"
    },
    "extra": "&pitch=30&az=90&cam=50.0880,14.4060,3.2",
-   "style": "v2"
+   "style": "v3",
+   "before_year": 900,
+   "hook": {
+    "en": "From a hilltop castle",
+    "tr": "Tepedeki bir şatodan"
+   }
   }
  },
  "sources": [

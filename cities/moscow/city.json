@@ -9269,8 +9269,8 @@
  ],
  "youtube": {
   "title": {
-   "en": "Moscow: 880 Years in 10 Minutes (3D Timelapse)",
-   "tr": "Moskova: 10 Dakikada 880 Yıl (3D Timelapse)"
+   "en": "How a Timber Fort Became Moscow (3D Timelapse)",
+   "tr": "Ahşap Bir Kale Nasıl Moskova Oldu? (3D Timelapse)"
   },
   "description": {
    "en": "In 1147 the chronicles first named Moscow; in 1156 Yuri Dolgoruky ringed the hilltop with a timber wall. Watch the city grow from that wooden fort — the Mongol burning, the white-stone and then red-brick Kremlin, Red Square and St Basil's, the fire of 1571, three rings of walls, the move of the capital to St Petersburg, Napoleon and the fire of 1812, the Garden Ring and the Bolshoi, the railways, the Soviet capital, the metro, the Battle of Moscow, the Seven Sisters, the ring road, Ostankino, the 1980 Olympics, the rebuilt Cathedral of Christ the Saviour, New Moscow and Moscow City — up to about 13.3 million people today, with the year and the population on screen.",
@@ -9313,7 +9313,12 @@
     "tr": "Ahşap bir kaleden megakente"
    },
    "extra": "&pitch=30&az=0&cam=55.7520,37.6200,3.5",
-   "style": "v2"
+   "style": "v3",
+   "before_year": 1156,
+   "hook": {
+    "en": "From a timber fort",
+    "tr": "Ahşap bir kaleden"
+   }
   }
  },
  "sources": [

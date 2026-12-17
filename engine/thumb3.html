@@ -1,0 +1,42 @@
+<!doctype html>
+<!-- Thumbnail v3 (owner's views push, 17 Dec 2026): before | after split of the SAME camera, year badges, huge city name.
+     Opened by engine/render.py thumb (style "v3") with ?a=<before png>&b=<after png>&l1=..&y1=..&y2=..&hook=.. -->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../node_modules/@fontsource/cinzel/700.css">
+<style>
+  html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#000}
+  .pane{position:absolute;inset:0;background-size:cover;background-position:center}
+  #a{clip-path:polygon(0 0,57% 0,43% 100%,0 100%);filter:sepia(.55) saturate(.85) brightness(.92) contrast(1.05)}
+  #b{clip-path:polygon(57% 0,100% 0,100% 100%,43% 100%);filter:saturate(1.25) contrast(1.08) brightness(1.04)}
+  #cut{position:absolute;inset:0}
+  .shade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.35),rgba(0,0,0,0) 26%,rgba(0,0,0,0) 58%,rgba(0,0,0,.72))}
+  .badge{position:absolute;top:30px;font-family:Cinzel;font-weight:700;font-size:64px;line-height:1;padding:12px 24px 8px;
+         border-radius:14px;letter-spacing:.02em;box-shadow:0 6px 18px rgba(0,0,0,.55)}
+  #y1{left:34px;background:#f1e3c2;color:#3b2a14}
+  #y2{right:34px;background:#ffd84a;color:#111}
+  #l1{position:absolute;left:0;right:0;bottom:30px;text-align:center;font-family:Cinzel;font-weight:700;color:#fff;
+      letter-spacing:.03em;line-height:1;white-space:nowrap;text-shadow:0 5px 10px rgba(0,0,0,.9),0 0 34px rgba(0,0,0,.6)}
+  #hook{position:absolute;left:0;right:0;bottom:178px;text-align:center;font-family:Cinzel;font-weight:700;font-size:40px;
+        color:#ffd84a;letter-spacing:.04em;text-shadow:0 3px 8px rgba(0,0,0,.95)}
+</style></head><body>
+<div class="pane" id="a"></div><div class="pane" id="b"></div>
+<svg id="cut" viewBox="0 0 1280 720"><line x1="729.6" y1="0" x2="550.4" y2="720" stroke="#fff" stroke-width="9"/>
+  <line x1="729.6" y1="0" x2="550.4" y2="720" stroke="#ffd84a" stroke-width="3"/></svg>
+<div class="shade"></div>
+<div class="badge" id="y1"></div><div class="badge" id="y2"></div>
+<div id="hook"></div><div id="l1"></div>
+<script>
+  const Q = new URLSearchParams(location.search);
+  document.getElementById('a').style.backgroundImage = `url("${Q.get('a')}")`;
+  document.getElementById('b').style.backgroundImage = `url("${Q.get('b')}")`;
+  const lang = Q.get('lang') || 'en';
+  document.getElementById('y1').textContent = Q.get('y1') || '';
+  document.getElementById('y2').textContent = Q.get('y2') || '';
+  document.getElementById('hook').textContent = (Q.get('hook') || '').toLocaleUpperCase(lang === 'tr' ? 'tr-TR' : 'en-US');
+  const l1 = document.getElementById('l1');
+  l1.textContent = (Q.get('l1') || '').toLocaleUpperCase(lang === 'tr' ? 'tr-TR' : 'en-US');
+  window.ready = false;
+  Promise.all([document.fonts.ready, ...['a', 'b'].map(k => new Promise(r => { const i = new Image(); i.onload = i.onerror = r; i.src = Q.get(k); }))])
+    .then(() => { let s = 150; l1.style.fontSize = s + 'px'; while (l1.scrollWidth > 1200 && s > 60) { s -= 4; l1.style.fontSize = s + 'px'; }
+                  window.ready = true; });
+</script></body></html>

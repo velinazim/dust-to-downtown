@@ -7676,8 +7676,8 @@
  ],
  "youtube": {
   "title": {
-   "en": "Athens: 5,000 Years in 15 Minutes (3D Timelapse)",
-   "tr": "Atina: 15 Dakikada 5.000 Yıl (3D Timelapse)"
+   "en": "How a Hilltop Fortress Became Athens (3D Timelapse)",
+   "tr": "Tepedeki Bir Kale Nasıl Atina Oldu? (3D Timelapse)"
   },
   "description": {
    "en": "By about 3000 BC people were living on the slopes of the Acropolis. Watch Athens grow from that rock to a Mycenaean citadel, burn in the Persian invasion of 480 BC, build its walls, the Long Walls to Piraeus and the Parthenon, survive Sulla, the Heruli, Byzantine, Frankish and Ottoman rule and the explosion of 1687, shrink to a town of about 4,000 people and then become the capital of modern Greece and a city of three million: the Acropolis, the Agora, the Temple of Olympian Zeus, the Panathenaic Stadium, the Royal Palace, the 1896 and 2004 Olympics, the refugee towns of 1922, the apartment boom, the metro and the Ellinikon, with the year and the population on screen.",
@@ -7725,7 +7725,13 @@
     "en": "From the Acropolis to a city of millions",
     "tr": "Akropolis'ten milyonluk bir şehre"
    },
-   "extra": "&mood=golden&pitch=30&az=0&cam=37.9730,23.7260,4.0"
+   "extra": "&pitch=30&az=0&cam=37.9730,23.7260,4.0",
+   "style": "v3",
+   "before_year": -1300,
+   "hook": {
+    "en": "From a hilltop fortress",
+    "tr": "Tepedeki bir kaleden"
+   }
   }
  },
  "sources": [

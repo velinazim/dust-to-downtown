@@ -46,6 +46,42 @@ def duration(slug):
     return sum(s["seconds"] for s in c["segments"]) + (float(co.get("seconds", 7)) if co else 0.0)
 
 
+def thumb_v3(p, port, a, cj, t_after, langs):
+    """Thumbnail v3 (17 Dec 2026, views push): the same fixed camera (thumb.extra with &cam=) rendered at
+    thumb.before_year and at the end, shown as a diagonal before | after split with year badges and the city name
+    (engine/thumb3.html). Writes <out>/thumb_<lang>.jpg like the older styles. `out` must be inside the repo."""
+    import urllib.parse
+    import shorts as SH
+    city = json.load(open(os.path.join(ROOT, "cities", a.slug, "city.json")))
+    co = city.get("cold_open")
+    cos = float(co.get("seconds", 7)) if co else 0.0
+    segs = city["segments"]
+    by = cj.get("before_year", segs[0]["to"] if len(segs) > 1 else segs[0]["from"])
+    t_before = float(cj["t_before"]) if "t_before" in cj else cos + SH.t_of(city, by)
+    extra = a.extra or cj.get("extra", "")
+    out = os.path.abspath(a.out)
+    b, pg = open_page(p, port, a.slug, "scene", "en", 1280, 720, extra)
+    for name, t in (("thumb_a", t_before), ("thumb_b", t_after)):
+        pg.evaluate(f"window.renderAt({t})"); pg.screenshot(path=f"{out}/{name}.png")
+    b.close()
+    rel = os.path.relpath(out, ROOT).replace(os.sep, "/")
+    T = lambda v, lang: (v.get(lang) or v.get("en", "")) if isinstance(v, dict) else (v or "")
+    for lang in langs:
+        q = {"a": f"../{rel}/thumb_a.png", "b": f"../{rel}/thumb_b.png", "lang": lang,
+             "l1": T(cj.get("line1") or city.get("name"), lang),
+             "y1": T(cj.get("year1"), lang) or (f"{abs(int(by))} BC" if by < 0 else str(int(by))),
+             "y2": T(cj.get("year2"), lang) or ("BUGÜN" if lang == "tr" else "TODAY"),
+             "hook": T(cj.get("hook"), lang)}
+        bb = p.chromium.launch(args=ARGS)
+        pg = bb.new_page(viewport={"width": 1280, "height": 720}, device_scale_factor=1)
+        pg.goto(f"http://127.0.0.1:{port}/engine/thumb3.html?" + urllib.parse.urlencode(q))
+        pg.wait_for_function("window.ready === true", timeout=60000)
+        pg.screenshot(path=f"{out}/thumb_{lang}.jpg", type="jpeg", quality=90)
+        bb.close()
+    for name in ("thumb_a", "thumb_b"):
+        os.remove(f"{out}/{name}.png")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd"); ap.add_argument("slug"); ap.add_argument("out", nargs="?"); ap.add_argument("times", nargs="?")
@@ -103,6 +139,9 @@ def main():
         elif a.cmd == "thumb":
             cj = json.load(open(os.path.join(ROOT, "cities", a.slug, "city.json"))).get("youtube", {}).get("thumb", {})
             t = float(a.times) if a.times not in (None, "auto") else float(cj.get("t", round(dur * 0.93, 2)))
+            if cj.get("style") == "v3":
+                thumb_v3(p, port, a, cj, t, langs)
+                return
             b, pg = open_page(p, port, a.slug, "scene", "en", 1280, 720, a.extra or cj.get("extra", ""))
             pg.evaluate(f"window.renderAt({t})"); pg.screenshot(path=f"{a.out}/thumb_scene.png"); b.close()
             for lang in langs:

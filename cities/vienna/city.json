@@ -7299,8 +7299,8 @@
  ],
  "youtube": {
   "title": {
-   "en": "Vienna: 1,900 Years in 15 Minutes (3D Timelapse)",
-   "tr": "Viyana: 15 Dakikada 1.900 Yıl (3D Timelapse)"
+   "en": "How a Roman Camp Became Vienna (3D Timelapse)",
+   "tr": "Bir Roma Kampı Nasıl Viyana Oldu? (3D Timelapse)"
   },
   "description": {
    "en": "Around AD 100 Roman legionaries built a fortress called Vindobona above the Danube. Watch Vienna grow from that camp to a walled medieval capital, survive two Ottoman sieges in 1529 and 1683, spread its Baroque suburbs to the Linienwall, trade its walls for the Ringstrasse, straighten the Danube and become a city of two million: St Stephen's Cathedral, the Hofburg, Schönbrunn, the Belvedere, the Karlskirche, the Opera, the Riesenrad, Red Vienna, the war of 1945, UNO City and the Danube Island, with the year and the population on screen.",
@@ -7348,7 +7348,13 @@
     "en": "From Roman fort to imperial capital",
     "tr": "Roma kalesinden imparatorluk başkentine"
    },
-   "extra": "&mood=golden&pitch=30&az=0&cam=48.2080,16.3700,6.0"
+   "extra": "&pitch=30&az=0&cam=48.2080,16.3700,6.0",
+   "style": "v3",
+   "before_year": 114,
+   "hook": {
+    "en": "From a Roman camp",
+    "tr": "Bir Roma kampından"
+   }
   }
  },
  "sources": [

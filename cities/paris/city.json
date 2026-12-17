@@ -6648,8 +6648,8 @@
  ],
  "youtube": {
   "title": {
-   "en": "Paris: 2,300 Years in 15 Minutes (3D Timelapse)",
-   "tr": "Paris: 15 Dakikada 2.300 Yıl (3D Timelapse)"
+   "en": "How an Island Village Became Paris (3D Timelapse)",
+   "tr": "Bir Ada Köyü Nasıl Paris Oldu? (3D Timelapse)"
   },
   "description": {
    "en": "Around 250 BC a Gallic tribe, the Parisii, settled on the Seine. Watch Paris grow from Roman Lutetia on the left bank to a walled medieval capital, a city of kings and revolution, Haussmann's boulevards and today's city of 2.1 million: the island city, Notre-Dame, the walls of Philip Augustus and Charles V, the Louvre and the Bastille, the Pont Neuf, the Farmers-General and Thiers walls, the siege and fires of 1870–1871, the Eiffel Tower, the Périphérique and the 2019 Notre-Dame fire, with the year and the population on screen.",
@@ -6697,7 +6697,13 @@
     "en": "From a Gallic village to the City of Light",
     "tr": "Galya köyünden Işık Şehri'ne"
    },
-   "extra": "&mood=golden&pitch=30&az=0&cam=48.8600,2.3300,7.0"
+   "extra": "&pitch=30&az=0&cam=48.8600,2.3300,7.0",
+   "style": "v3",
+   "before_year": -52,
+   "hook": {
+    "en": "From an island village",
+    "tr": "Bir ada köyünden"
+   }
   }
  },
  "sources": [

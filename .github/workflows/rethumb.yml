@@ -1,0 +1,69 @@
+name: Rethumb long videos
+# Views push (17 Dec 2026): renders the v3 before|after thumbnail (city.json youtube.thumb.style = "v3") for the
+# given cities (one machine each), commits them as cities/<slug>/thumb_v3_en.jpg (+ _tr) for review, and with
+# apply=true also sets the English one on each city's live long video on YouTube.
+on:
+  workflow_dispatch:
+    inputs:
+      slugs: {description: 'comma-separated city slugs', required: true}
+      apply: {description: 'set the new thumbnails on YouTube', type: boolean, default: false}
+concurrency:
+  group: rethumb
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      slugs: ${{ steps.p.outputs.slugs }}
+    steps:
+      - id: p
+        run: echo "slugs=$(python3 -c "import json;print(json.dumps([s.strip() for s in '${{ github.event.inputs.slugs }}'.split(',') if s.strip()]))")" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        slug: ${{ fromJson(needs.plan.outputs.slugs) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - run: python3 tools/prepare_geo.py cities/${{ matrix.slug }} --if-needed
+      - run: |
+          mkdir -p thumbs_out/${{ matrix.slug }}
+          python3 engine/render.py thumb ${{ matrix.slug }} thumbs_out/${{ matrix.slug }} --langs en,tr
+      - uses: actions/upload-artifact@v4
+        with:
+          name: thumb-${{ matrix.slug }}
+          path: thumbs_out/${{ matrix.slug }}/thumb_*.jpg
+  apply:
+    needs: [plan, render]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: art}
+      - run: |
+          pip install -q requests
+          for d in art/thumb-*; do S=${d#art/thumb-}; cp "$d/thumb_en.jpg" "cities/$S/thumb_v3_en.jpg"; cp "$d/thumb_tr.jpg" "cities/$S/thumb_v3_tr.jpg"; done
+          ls cities/*/thumb_v3_en.jpg
+      - name: Set on YouTube
+        if: github.event.inputs.apply == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          for d in art/thumb-*; do S=${d#art/thumb-}; python3 tools/yt_api.py rethumb . "$S" || true; done
+      - name: Commit
+        run: |
+          git config user.name "Dust to Downtown bot"; git config user.email "velinazim0776@gmail.com"
+          git add cities/*/thumb_v3_*.jpg uploads.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "rethumb: ${{ github.event.inputs.slugs }} (apply=${{ github.event.inputs.apply }})"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 7; done

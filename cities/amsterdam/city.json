@@ -5790,8 +5790,8 @@
  ],
  "youtube": {
   "title": {
-   "en": "Amsterdam: 1,000 Years in 14 Minutes (3D Timelapse)",
-   "tr": "Amsterdam: 14 Dakikada 1.000 Yıl (3D Timelapse)"
+   "en": "How a Dam on a River Became Amsterdam (3D Timelapse)",
+   "tr": "Nehirdeki Bir Set Nasıl Amsterdam Oldu? (3D Timelapse)"
   },
   "description": {
    "en": "Around the year 1000 farmers settled a wet peat bog where the Amstel meets the IJ. Watch Amsterdam grow from a dam of about 1270 into a walled medieval town, burn in 1421 and 1452, become the busiest port of the Golden Age and dig its famous canal ring from 1613. Then the bastions fall, lakes are pumped dry, the North Sea Canal and Centraal Station arrive, and new quarters, garden cities and islands spread across the polders, with the year and the population on screen.",
@@ -5833,7 +5833,13 @@
     "en": "From a dam to a city of canals",
     "tr": "Bir bentten kanallar şehrine"
    },
-   "extra": "&mood=golden&pitch=30&az=0&cam=52.3700,4.8920,4.5"
+   "extra": "&pitch=30&az=0&cam=52.3700,4.8920,4.5",
+   "style": "v3",
+   "before_year": 1270,
+   "hook": {
+    "en": "From a dam on a river",
+    "tr": "Nehirdeki bir setten"
+   }
   }
  },
  "sources": [

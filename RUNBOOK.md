@@ -43,7 +43,9 @@ The owner cares most about **accuracy and quality**. A slower, correct episode b
 3. Write `cities/<slug>/city.json` following `CITY_SPEC.md` (**new format since 12 Nov 2026**, see section G: 8–10 min,
    cold open, thumb v2, people notes, era music). Write the subtitles yourself in
    plain English and natural Turkish (not word-for-word). Fill `youtube` and `sources`.
-3b. **Shorts.** Write `cities/<slug>/shorts.json` (format and example: `cities/london/shorts.json`, docs at the top of
+3b. **Shorts.** **Since 17 Dec 2026 (section J): ONE Short per city, the `whole` one only** — the event/era Shorts
+   averaged ~200 views against ~1,100 for `whole`. The rest of this step is the old 3-Short rule, kept for reference.
+   Write `cities/<slug>/shorts.json` (format and example: `cities/london/shorts.json`, docs at the top of
    `tools/shorts.py`): **3 Shorts**, strongest first — (1) `whole`: the whole timeline in 50 s, (2) and (3) the two
    most dramatic stretches of this city's history (a fire, a siege, a boom), 45–50 s each, every one ≤ 59 s with hold.
    Hook line 1 ≤ 22 characters, facts in titles/descriptions only from research.md. Only as many as fit before the
@@ -175,3 +177,18 @@ light and colours, buildings filling their plots, small trees, `fleets` (moving 
 lands on branch `test-renders` for the owner to judge. It is not in the queue, not uploaded, not stock: the daily run
 skips it (do not QA/re-render/upload it unless the owner says so). If the owner likes it, v3 becomes the format for new
 episodes (ask first).
+
+## J. Views push (17 Dec 2026, owner: "izlenmeyi arttıracak her türlü değişikliğe varım")
+Studio data (28 days): long videos get **~2 % thumbnail CTR** (healthy 4–10 %) and **15–23 % average view**
+(1:19–2:15 of 9–10 min); Shorts make almost all views, `whole` ~1,100 each, event Shorts ~200; 14 subscribers in total.
+Changes for every NEW episode (and applied to all live long videos on 17 Dec):
+- **Title**: "How <humble origin> Became <City> (3D Timelapse)" (e.g. "How a Lake Island Became Mexico City (3D
+  Timelapse)"); TR "<Köken> Nasıl <Şehir> Oldu? (3D Timelapse)". The origin must come from research.md. No "No AI".
+- **Thumbnail v3**: `youtube.thumb.style = "v3"`, `before_year` (the first year with a visible settlement),
+  `hook` {en,tr} (≤ 26 chars, "From a lake island"), `extra` with a fixed `&cam=` so before and after share the camera,
+  daylight (no mood=golden). engine/render.py renders a diagonal before|after split (engine/thumb3.html) with year
+  badges and the city name. Look at `thumb_v3_en.jpg` after rendering: the "before" half must show something
+  (a fort, a village); if it is empty land, raise `before_year`.
+- **Shorts**: only the `whole` Short (step 3b).
+- Old live videos: the "Rethumb long videos" action (`rethumb.yml`, inputs slugs + apply) re-renders and sets v3
+  thumbnails; titles were changed with a retitle request (section C).

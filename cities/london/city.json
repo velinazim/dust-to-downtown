@@ -4781,8 +4781,8 @@
  ],
  "youtube": {
   "title": {
-   "en": "London: 2,000 Years in 14 Minutes (3D Timelapse)",
-   "tr": "Londra: 14 Dakikada 2.000 Yıl (3D Timelapse)"
+   "en": "How a Roman Trading Post Became London (3D Timelapse)",
+   "tr": "Bir Roma Ticaret Karakolu Nasıl Londra Oldu? (3D Timelapse)"
   },
   "description": {
    "en": "Around AD 47 the Romans built a port where the Thames could be bridged. Watch London grow from a timber trading town into a city of 9 million: Boudica's fire, the Roman wall, Saxon Lundenwic, the Tower, Old London Bridge, the Black Death, the Great Fire of 1666, the docks, the railways, the Blitz and today's skyline, with the year and the population on screen the whole way.",
@@ -4829,7 +4829,13 @@
     "en": "From a Roman bridge to a megacity",
     "tr": "Bir Roma köprüsünden megakente"
    },
-   "extra": "&mood=golden&pitch=30&az=-6&cam=51.5065,-0.0960,7.5"
+   "extra": "&pitch=30&az=-6&cam=51.5065,-0.0960,7.5",
+   "style": "v3",
+   "before_year": 47,
+   "hook": {
+    "en": "From a Roman trading post",
+    "tr": "Bir Roma ticaret karakolundan"
+   }
   }
  },
  "sources": [

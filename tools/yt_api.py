@@ -375,3 +375,16 @@ if __name__ == '__main__':
         cmd_setup(sys.argv[2])
     elif c == 'publish':
         cmd_publish(sys.argv[2])
+    elif c == 'rethumb':   # rethumb <repo> <slug>: set cities/<slug>/thumb_v3_en.jpg on the slug's live long video
+        repo, slug = sys.argv[2], sys.argv[3]
+        check_channel(token(), repo)
+        up_path = os.path.join(repo, 'uploads.json')
+        U = json.load(open(up_path, encoding='utf-8'))
+        live = [u for u in U if u.get('key') == f'{slug}:long']
+        img = os.path.join(repo, 'cities', slug, 'thumb_v3_en.jpg')
+        if not live or not os.path.exists(img):
+            sys.exit(f'rethumb {slug}: no live long video or no {img}')
+        res = set_thumb(token(), live[-1]['video_id'], img)
+        live[-1]['thumbnail'] = res if res != 'ok' else 'v3'
+        json.dump(U, open(up_path, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+        print(f'rethumb {slug} {live[-1]["video_id"]}: {res}')
