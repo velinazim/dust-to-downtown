@@ -5,18 +5,19 @@
 <link rel="stylesheet" href="../node_modules/@fontsource/cinzel/700.css">
 <style>
   html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#000}
-  .pane{position:absolute;inset:0;background-size:cover;background-position:center}
-  #a{clip-path:polygon(0 0,57% 0,43% 100%,0 100%);filter:sepia(.55) saturate(.85) brightness(.92) contrast(1.05)}
-  #b{clip-path:polygon(57% 0,100% 0,100% 100%,43% 100%);filter:saturate(1.25) contrast(1.08) brightness(1.04)}
+  .pane{position:absolute;inset:0;background-size:1280px 720px;background-repeat:no-repeat}
+  /* each half shows the CENTRE of its render (the camera aims at the old core), not the image's left/right side */
+  #a{background-position:-300px 0;clip-path:polygon(0 0,57% 0,43% 100%,0 100%);filter:sepia(.55) saturate(.85) brightness(.92) contrast(1.05)}
+  #b{background-position:300px 0;clip-path:polygon(57% 0,100% 0,100% 100%,43% 100%);filter:saturate(1.25) contrast(1.08) brightness(1.04)}
   #cut{position:absolute;inset:0}
-  .shade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.35),rgba(0,0,0,0) 26%,rgba(0,0,0,0) 58%,rgba(0,0,0,.72))}
+  .shade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.35),rgba(0,0,0,0) 26%,rgba(0,0,0,0) 50%,rgba(0,0,0,.8))}
   .badge{position:absolute;top:30px;font-family:Cinzel;font-weight:700;font-size:64px;line-height:1;padding:12px 24px 8px;
          border-radius:14px;letter-spacing:.02em;box-shadow:0 6px 18px rgba(0,0,0,.55)}
   #y1{left:34px;background:#f1e3c2;color:#3b2a14}
   #y2{right:34px;background:#ffd84a;color:#111}
   #l1{position:absolute;left:0;right:0;bottom:30px;text-align:center;font-family:Cinzel;font-weight:700;color:#fff;
       letter-spacing:.03em;line-height:1;white-space:nowrap;text-shadow:0 5px 10px rgba(0,0,0,.9),0 0 34px rgba(0,0,0,.6)}
-  #hook{position:absolute;left:0;right:0;bottom:178px;text-align:center;font-family:Cinzel;font-weight:700;font-size:40px;
+  #hook{position:absolute;left:0;right:0;bottom:178px;text-align:center;font-family:Cinzel;font-weight:700;font-size:46px;
         color:#ffd84a;letter-spacing:.04em;text-shadow:0 3px 8px rgba(0,0,0,.95)}
 </style></head><body>
 <div class="pane" id="a"></div><div class="pane" id="b"></div>
