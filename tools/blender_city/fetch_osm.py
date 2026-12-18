@@ -45,13 +45,13 @@ def main():
     H = '[out:json][timeout:360];'
     out = {}
     print('buildings', flush=True)
-    out['buildings'] = run(H + f'(way["building"]({b});relation["building"]["type"="multipolygon"]({b}););out tags geom;')
+    out['buildings'] = run(H + f'(way["building"]({b});relation["building"]["type"="multipolygon"]({b}););out geom;')
     print('roads', flush=True)
-    out['roads'] = run(H + f'way["highway"~"^(motorway|trunk|primary|secondary|tertiary|residential|unclassified|living_street|pedestrian|service)$"]({g});out tags geom;')
+    out['roads'] = run(H + f'way["highway"~"^(motorway|trunk|primary|secondary|tertiary|residential|unclassified|living_street|pedestrian|service)$"]({g});out geom;')
     print('green', flush=True)
-    out['green'] = run(H + f'(way["leisure"~"^(park|garden|pitch|golf_course)$"]({g});way["landuse"~"^(grass|forest|park|recreation_ground|meadow|orchard|village_green|cemetery)$"]({g});way["natural"~"^(wood|scrub|grassland|beach|sand)$"]({g});relation["landuse"~"^(forest|grass)$"]({g});relation["leisure"="park"]({g}););out tags geom;')
+    out['green'] = run(H + f'(way["leisure"~"^(park|garden|pitch|golf_course)$"]({g});way["landuse"~"^(grass|forest|park|recreation_ground|meadow|orchard|village_green|cemetery)$"]({g});way["natural"~"^(wood|scrub|grassland|beach|sand)$"]({g});relation["landuse"~"^(forest|grass)$"]({g});relation["leisure"="park"]({g}););out geom;')
     print('water', flush=True)
-    out['water'] = run(H + f'(way["natural"="water"]({g});relation["natural"="water"]({g});way["waterway"~"^(river|stream|canal)$"]({g}););out tags geom;')
+    out['water'] = run(H + f'(way["natural"="water"]({g});relation["natural"="water"]({g});way["waterway"~"^(river|stream|canal)$"]({g}););out geom;')
     out['config'] = cfg
     import gzip
     with gzip.open(sys.argv[2], 'wt') as f: json.dump(out, f)
