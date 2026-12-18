@@ -1,0 +1,1032 @@
+{
+ "config": {
+  "slug": "moscow",
+  "center": [
+   55.7515,
+   37.6175
+  ],
+  "build_half_km": 3.2,
+  "ground_half_km": 5.5,
+  "mode": "full",
+  "fps": 30,
+  "seconds": 60,
+  "samples": 16,
+  "stills": [],
+  "vertical_exaggeration": 0.6,
+  "camera": {
+   "az0": -30,
+   "az1": 40,
+   "dist_keys": [
+    [
+     0,
+     1500
+    ],
+    [
+     15,
+     1900
+    ],
+    [
+     32,
+     2900
+    ],
+    [
+     48,
+     4000
+    ],
+    [
+     60,
+     4600
+    ]
+   ],
+   "el_keys": [
+    [
+     0,
+     40
+    ],
+    [
+     60,
+     34
+    ]
+   ],
+   "target_keys": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     30,
+     0,
+     0
+    ],
+    [
+     60,
+     0,
+     -200
+    ]
+   ]
+  },
+  "sun_az": -45,
+  "terrain_cell_m": 20.0
+ },
+ "log": {
+  "water_km2": 5.71,
+  "water_tris": [
+   9966,
+   9828
+  ],
+  "street_tris": [
+   819676,
+   706422
+  ],
+  "street_pieces": 19445,
+  "buildings": 16887,
+  "buildings_dated": 1384,
+  "kremlin_towers_osm": 20,
+  "bld": [
+   782985,
+   432599
+  ],
+  "domes": 818,
+  "houses_fill": 28482,
+  "houses": 90398,
+  "yard_trees": 70692,
+  "trees": 492067
+ },
+ "timeline": {
+  "years": [
+   1147.0,
+   1156.0,
+   1237.0,
+   1238.3,
+   1339.0,
+   1367.0,
+   1380.0,
+   1475.0,
+   1485.0,
+   1496.0,
+   1505.0,
+   1520.0,
+   1535.0,
+   1547.0,
+   1555.0,
+   1571.35,
+   1571.6,
+   1585.0,
+   1591.0,
+   1610.0,
+   1613.0,
+   1654.0,
+   1692.0,
+   1712.0,
+   1731.0,
+   1775.0,
+   1812.0,
+   1812.72,
+   1812.9,
+   1825.0,
+   1851.0,
+   1882.0,
+   1900.0,
+   1914.0,
+   1919.0,
+   1924.0,
+   1931.0,
+   1934.0,
+   1935.0,
+   1941.0,
+   1942.1,
+   1947.0,
+   1954.0,
+   1960.0,
+   1967.0,
+   1980.0,
+   1991.0,
+   2002.0,
+   2012.0,
+   2017.0,
+   2026.0,
+   2026.0
+  ],
+  "frac": [
+   0.0,
+   0.015081666223093995,
+   0.0711189638455054,
+   0.08182065282172792,
+   0.1451133337944926,
+   0.17100273608129532,
+   0.18835971515990696,
+   0.25236060777663005,
+   0.26801110221360347,
+   0.28423042486445627,
+   0.2993120910875503,
+   0.31780672659392073,
+   0.33630136210029116,
+   0.35308951296502333,
+   0.367602350974238,
+   0.3868649045693455,
+   0.3969693239209947,
+   0.41060330182208704,
+   0.4239784834035428,
+   0.4447484317654309,
+   0.4564171287052484,
+   0.4897012977724835,
+   0.5212789821980803,
+   0.5426177587738479,
+   0.5633877071357358,
+   0.5983783608446092,
+   0.6293872170563266,
+   0.6397589856684992,
+   0.6498235870451768,
+   0.6666686207312971,
+   0.6914203665903409,
+   0.719016253518782,
+   0.7392173736667906,
+   0.7571431809592817,
+   0.7699495343268581,
+   0.7827558876944345,
+   0.7966998974897697,
+   0.8083685944295873,
+   0.818899634941646,
+   0.8322748165231018,
+   0.8428627398565484,
+   0.8516616779396657,
+   0.8656056877350009,
+   0.8789808693164567,
+   0.892924879111792,
+   0.9102818581904035,
+   0.9265011808412564,
+   0.9427205034921092,
+   0.9583709979290826,
+   0.971177351296659,
+   0.986259017519753,
+   1.0000000000000004
+  ]
+ },
+ "segments": [
+  {
+   "year": 1147,
+   "era": {
+    "en": "Rus'",
+    "tr": "Rus"
+   },
+   "title": {
+    "en": "First Mention",
+    "tr": "İlk Kayıt"
+   },
+   "chapter": {
+    "en": "A Wooden Fort",
+    "tr": "Ahşap Bir Kale"
+   },
+   "pop": null
+  },
+  {
+   "year": 1156,
+   "era": {
+    "en": "Rus'",
+    "tr": "Rus"
+   },
+   "title": {
+    "en": "A Timber Fort",
+    "tr": "Ahşap Bir Kale"
+   },
+   "chapter": null,
+   "pop": null
+  },
+  {
+   "year": 1237,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "title": {
+    "en": "The Mongols",
+    "tr": "Moğollar"
+   },
+   "chapter": null,
+   "pop": null
+  },
+  {
+   "year": 1238.3,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "title": null,
+   "chapter": null,
+   "pop": null
+  },
+  {
+   "year": 1339,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "title": {
+    "en": "Walls of Oak",
+    "tr": "Meşe Surlar"
+   },
+   "chapter": null,
+   "pop": null
+  },
+  {
+   "year": 1367,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "title": {
+    "en": "The White-Stone Kremlin",
+    "tr": "Beyaz Taş Kremlin"
+   },
+   "chapter": {
+    "en": "The Stone Kremlin",
+    "tr": "Taş Kremlin"
+   },
+   "pop": null
+  },
+  {
+   "year": 1380,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "title": {
+    "en": "Kulikovo",
+    "tr": "Kulikovo"
+   },
+   "chapter": null,
+   "pop": null
+  },
+  {
+   "year": 1475,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "title": {
+    "en": "The Dormition Cathedral",
+    "tr": "Uspenski Katedrali"
+   },
+   "chapter": null,
+   "pop": null
+  },
+  {
+   "year": 1485,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "title": {
+    "en": "Red Brick Walls",
+    "tr": "Kırmızı Tuğla Surlar"
+   },
+   "chapter": null,
+   "pop": null
+  },
+  {
+   "year": 1496,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "title": {
+    "en": "Red Square",
+    "tr": "Kızıl Meydan"
+   },
+   "chapter": null,
+   "pop": [
+    100000,
+    100000
+   ]
+  },
+  {
+   "year": 1505,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "title": {
+    "en": "Ivan the Great",
+    "tr": "Büyük İvan"
+   },
+   "chapter": null,
+   "pop": [
+    100000,
+    100000
+   ]
+  },
+  {
+   "year": 1520,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "title": {
+    "en": "100,000 People",
+    "tr": "100.000 Kişi"
+   },
+   "chapter": {
+    "en": "Walls and Fires",
+    "tr": "Surlar ve Yangınlar"
+   },
+   "pop": [
+    100000,
+    100000
+   ]
+  },
+  {
+   "year": 1535,
+   "era": {
+    "en": "Grand Principality",
+    "tr": "Büyük Prenslik"
+   },
+   "title": {
+    "en": "The Kitay-gorod Wall",
+    "tr": "Kitay-gorod Suru"
+   },
+   "chapter": null,
+   "pop": [
+    100000,
+    100000
+   ]
+  },
+  {
+   "year": 1547,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "title": {
+    "en": "The Fires of 1547",
+    "tr": "1547 Yangınları"
+   },
+   "chapter": null,
+   "pop": [
+    100000,
+    100000
+   ]
+  },
+  {
+   "year": 1555,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "title": {
+    "en": "St Basil's Cathedral",
+    "tr": "Aziz Vasil Katedrali"
+   },
+   "chapter": null,
+   "pop": [
+    100000,
+    100000
+   ]
+  },
+  {
+   "year": 1571.35,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "title": {
+    "en": "Moscow Burns",
+    "tr": "Moskova Yanıyor"
+   },
+   "chapter": null,
+   "pop": [
+    99300,
+    97300
+   ]
+  },
+  {
+   "year": 1571.6,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "title": null,
+   "chapter": null,
+   "pop": [
+    95900,
+    38200
+   ]
+  },
+  {
+   "year": 1585,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "title": {
+    "en": "The White City",
+    "tr": "Beyaz Şehir"
+   },
+   "chapter": {
+    "en": "Three Rings of Walls",
+    "tr": "Üç Sur Halkası"
+   },
+   "pop": [
+    40500,
+    54800
+   ]
+  },
+  {
+   "year": 1591,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "title": {
+    "en": "The Outer Rampart",
+    "tr": "Dış Sur"
+   },
+   "chapter": null,
+   "pop": [
+    58200,
+    108000
+   ]
+  },
+  {
+   "year": 1610,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "title": {
+    "en": "Occupation",
+    "tr": "İşgal"
+   },
+   "chapter": {
+    "en": "Tsars' Moscow",
+    "tr": "Çarların Moskova'sı"
+   },
+   "pop": [
+    109000,
+    112000
+   ]
+  },
+  {
+   "year": 1613,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "title": {
+    "en": "The Earth Rampart",
+    "tr": "Toprak Sur"
+   },
+   "chapter": null,
+   "pop": [
+    112000,
+    158000
+   ]
+  },
+  {
+   "year": 1654,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "title": {
+    "en": "Plague",
+    "tr": "Veba"
+   },
+   "chapter": null,
+   "pop": [
+    160000,
+    187000
+   ]
+  },
+  {
+   "year": 1692,
+   "era": {
+    "en": "Tsardom",
+    "tr": "Çarlık"
+   },
+   "title": {
+    "en": "The Sukharev Tower",
+    "tr": "Suharev Kulesi"
+   },
+   "chapter": null,
+   "pop": [
+    186000,
+    165000
+   ]
+  },
+  {
+   "year": 1712,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "title": {
+    "en": "The Capital Moves",
+    "tr": "Başkent Taşınıyor"
+   },
+   "chapter": {
+    "en": "The Second City",
+    "tr": "İkinci Şehir"
+   },
+   "pop": [
+    164000,
+    147000
+   ]
+  },
+  {
+   "year": 1731,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "title": {
+    "en": "The Customs Rampart",
+    "tr": "Gümrük Suru"
+   },
+   "chapter": null,
+   "pop": [
+    146000,
+    175000
+   ]
+  },
+  {
+   "year": 1775,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "title": {
+    "en": "The First Boulevard",
+    "tr": "İlk Bulvar"
+   },
+   "chapter": null,
+   "pop": [
+    177000,
+    275000
+   ]
+  },
+  {
+   "year": 1812,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "title": {
+    "en": "Napoleon",
+    "tr": "Napolyon"
+   },
+   "chapter": {
+    "en": "Fire and Rebirth",
+    "tr": "Yangın ve Yeniden Doğuş"
+   },
+   "pop": [
+    277000,
+    279000
+   ]
+  },
+  {
+   "year": 1812.72,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "title": {
+    "en": "Three-Quarters Burn",
+    "tr": "Dörtte Üçü Yanıyor"
+   },
+   "chapter": null,
+   "pop": [
+    279000,
+    279000
+   ]
+  },
+  {
+   "year": 1812.9,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "title": {
+    "en": "The Garden Ring",
+    "tr": "Bahçe Halkası"
+   },
+   "chapter": null,
+   "pop": [
+    279000,
+    307000
+   ]
+  },
+  {
+   "year": 1825,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "title": {
+    "en": "The Bolshoi",
+    "tr": "Bolşoy"
+   },
+   "chapter": null,
+   "pop": [
+    309000,
+    428000
+   ]
+  },
+  {
+   "year": 1851,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "title": {
+    "en": "The Railway",
+    "tr": "Demiryolu"
+   },
+   "chapter": {
+    "en": "Railways and Factories",
+    "tr": "Demiryolları ve Fabrikalar"
+   },
+   "pop": [
+    435000,
+    738000
+   ]
+  },
+  {
+   "year": 1882,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "title": {
+    "en": "Christ the Saviour",
+    "tr": "Kurtarıcı İsa"
+   },
+   "chapter": null,
+   "pop": [
+    753000,
+    1007000
+   ]
+  },
+  {
+   "year": 1900,
+   "era": {
+    "en": "Russian Empire",
+    "tr": "Rus İmparatorluğu"
+   },
+   "title": {
+    "en": "One Million",
+    "tr": "Bir Milyon"
+   },
+   "chapter": null,
+   "pop": [
+    1024000,
+    1816000
+   ]
+  },
+  {
+   "year": 1914,
+   "era": {
+    "en": "War and Revolution",
+    "tr": "Savaş ve Devrim"
+   },
+   "title": {
+    "en": "Capital Again",
+    "tr": "Yeniden Başkent"
+   },
+   "chapter": {
+    "en": "Soviet Capital",
+    "tr": "Sovyet Başkenti"
+   },
+   "pop": [
+    1898000,
+    1187000
+   ]
+  },
+  {
+   "year": 1919,
+   "era": {
+    "en": "Soviet Russia",
+    "tr": "Sovyet Rusya"
+   },
+   "title": {
+    "en": "The Civil War",
+    "tr": "İç Savaş"
+   },
+   "chapter": null,
+   "pop": [
+    1172000,
+    1444000
+   ]
+  },
+  {
+   "year": 1924,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "title": {
+    "en": "The Mausoleum",
+    "tr": "Anıtmezar"
+   },
+   "chapter": null,
+   "pop": [
+    1617000,
+    2528000
+   ]
+  },
+  {
+   "year": 1931,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "title": {
+    "en": "The Cathedral Is Blown Up",
+    "tr": "Katedral Havaya Uçuruluyor"
+   },
+   "chapter": null,
+   "pop": [
+    2670000,
+    2980000
+   ]
+  },
+  {
+   "year": 1934,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "title": {
+    "en": "Walls Come Down",
+    "tr": "Surlar Yıkılıyor"
+   },
+   "chapter": null,
+   "pop": [
+    3148000,
+    3307000
+   ]
+  },
+  {
+   "year": 1935,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "title": {
+    "en": "The Metro",
+    "tr": "Metro"
+   },
+   "chapter": null,
+   "pop": [
+    3325000,
+    4183000
+   ]
+  },
+  {
+   "year": 1941,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "title": {
+    "en": "The Battle of Moscow",
+    "tr": "Moskova Muharebesi"
+   },
+   "chapter": {
+    "en": "War and Skyscrapers",
+    "tr": "Savaş ve Gökdelenler"
+   },
+   "pop": [
+    4224000,
+    4268000
+   ]
+  },
+  {
+   "year": 1942.1,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "title": null,
+   "chapter": null,
+   "pop": [
+    4270000,
+    4438000
+   ]
+  },
+  {
+   "year": 1947,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "title": {
+    "en": "The Seven Sisters",
+    "tr": "Yedi Kız Kardeş"
+   },
+   "chapter": null,
+   "pop": [
+    4482000,
+    4756000
+   ]
+  },
+  {
+   "year": 1954,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "title": {
+    "en": "Luzhniki",
+    "tr": "Lujniki"
+   },
+   "chapter": null,
+   "pop": [
+    4803000,
+    5046000
+   ]
+  },
+  {
+   "year": 1960,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "title": {
+    "en": "The Ring Road",
+    "tr": "Çevre Yolu"
+   },
+   "chapter": {
+    "en": "The Big Expansion",
+    "tr": "Büyük Genişleme"
+   },
+   "pop": [
+    5194000,
+    6182000
+   ]
+  },
+  {
+   "year": 1967,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "title": {
+    "en": "Ostankino",
+    "tr": "Ostankino"
+   },
+   "chapter": null,
+   "pop": [
+    6364000,
+    7831000
+   ]
+  },
+  {
+   "year": 1980,
+   "era": {
+    "en": "Soviet Union",
+    "tr": "Sovyetler Birliği"
+   },
+   "title": {
+    "en": "The Olympics",
+    "tr": "Olimpiyatlar"
+   },
+   "chapter": null,
+   "pop": [
+    7920000,
+    8884000
+   ]
+  },
+  {
+   "year": 1991,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "title": {
+    "en": "The Cathedral Returns",
+    "tr": "Katedral Geri Dönüyor"
+   },
+   "chapter": {
+    "en": "Moscow Today",
+    "tr": "Bugünün Moskova'sı"
+   },
+   "pop": [
+    9000000,
+    10249000
+   ]
+  },
+  {
+   "year": 2002,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "title": {
+    "en": "Zaryadye",
+    "tr": "Zaryadye"
+   },
+   "chapter": null,
+   "pop": [
+    10383000,
+    11633000
+   ]
+  },
+  {
+   "year": 2012,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "title": {
+    "en": "New Moscow",
+    "tr": "Yeni Moskova"
+   },
+   "chapter": null,
+   "pop": [
+    11764000,
+    12302000
+   ]
+  },
+  {
+   "year": 2017,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "title": {
+    "en": "Moscow City",
+    "tr": "Moskova City"
+   },
+   "chapter": null,
+   "pop": [
+    12441000,
+    13300000
+   ]
+  },
+  {
+   "year": 2026,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "title": {
+    "en": "Moscow Today",
+    "tr": "Bugünün Moskova'sı"
+   },
+   "chapter": null,
+   "pop": [
+    13300000,
+    13300000
+   ]
+  }
+ ],
+ "name": {
+  "en": "Moscow",
+  "tr": "Moskova"
+ },
+ "intro": {
+  "en": "880 Years in 10 Minutes",
+  "tr": "10 Dakikada 880 Yıl"
+ }
+}
