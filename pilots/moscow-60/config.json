@@ -1,11 +1,15 @@
 {
  "slug": "moscow",
- "center": [55.7515, 37.6175],
+ "center": [
+  55.7515,
+  37.6175
+ ],
  "build_half_km": 3.2,
  "ground_half_km": 5.5,
  "mode": "osm",
  "fps": 30,
  "seconds": 60,
  "samples": 16,
- "stills": []
+ "stills": [],
+ "vertical_exaggeration": 0.6
 }

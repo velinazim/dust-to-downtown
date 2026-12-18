@@ -179,7 +179,8 @@ class Settle:
                 continue
             gx, gy = P.xy(*d.get('grow_from', d['poly'][0]))
             dist = np.hypot(xx - gx, yy - gy)
-            dmax = max(np.hypot(*(np.asarray(poly.exterior.coords) - [gx, gy]).T).max(), 50.0)
+            bx = np.asarray(shapely.get_coordinates(poly))
+            dmax = max(np.hypot(*(bx - [gx, gy]).T).max(), 50.0)
             yr = d['from'] + (d['to'] - d['from']) * np.clip(dist / dmax, 0, 1) ** 0.85
             m = inside & (yr < by)
             by[m] = yr[m]
@@ -343,7 +344,7 @@ def main():
     z[in_water] = -3.0
     # smooth a bit
     from scipy.ndimage import gaussian_filter
-    z = gaussian_filter(z, 0.8)
+    z = gaussian_filter(z, 2.5)
     z[in_water] = np.minimum(z[in_water], -2.0)
     ZX, ZY, ZZ = gx, gx, z
 
@@ -570,6 +571,33 @@ def main():
                     return False
         return True
 
+    def add_house(q, ang, yb):
+        yin = max(yb, float(S.at(q.x, q.y))) + RNG.uniform(0, 12)
+        hit = BT.query(q.buffer(4))
+        if len(hit):
+            yout = float(np.min(byin[hit]))
+        else:
+            hit = BT.query(q.buffer(18))
+            yout = float(np.min(byin[hit])) if len(hit) else 1935.0 + RNG.uniform(0, 25)
+        if yout <= yin + 3:
+            return False
+        occ[(int(q.x // cellsz), int(q.y // cellsz))] = 1
+        wdt, dpt = RNG.uniform(9, 12.5), RNG.uniform(9, 12.5)
+        hgt = RNG.uniform(6, 8.5)
+        fire = None
+        for fy, fp in fires:
+            if yin < fy < yout and fp.contains(q):
+                fire = fy
+        segs = [(yin, yout)] if fire is None else [(yin, fire), (fire + RNG.uniform(1.5, 12), yout)]
+        for a_, b_ in segs:
+            if b_ - a_ < 1:
+                continue
+            stone = a_ >= 1780 or (a_ > 1600 and RNG.random() < 0.08)
+            hx.append(q.x); hy.append(q.y); hrot.append(ang)
+            hw_.append(wdt * (1.15 if stone else 1)); hd_.append(dpt); hh_.append(hgt * (1.5 if stone else 1))
+            hyin.append(a_); hyout.append(b_); hvar.append(1 if stone else 0)
+        return True
+
     order = RNG.permutation(len(street_lines))
     for si in order:
         seg, w, yb, hw = street_lines[si]
@@ -609,33 +637,34 @@ def main():
                         continue
                     q2 = par.interpolate(min(t + 1, PL))
                     ang = math.atan2(q2.y - q.y, q2.x - q.x)
-                    yin = max(yb, float(S.at(q.x, q.y))) + RNG.uniform(0, 12)
-                    # replaced by a real building?
-                    hit = BT.query(q.buffer(4))
-                    yout = NEVER
-                    if len(hit):
-                        yout = float(np.min(byin[hit]))
-                    else:
-                        hit = BT.query(q.buffer(18))
-                        yout = float(np.min(byin[hit])) if len(hit) else 1935.0 + RNG.uniform(0, 25)
-                    if yout <= yin + 3:
-                        continue
-                    k = (int(q.x // cellsz), int(q.y // cellsz))
-                    occ[k] = 1
-                    wdt, dpt = RNG.uniform(7, 11), RNG.uniform(7, 11)
-                    hgt = RNG.uniform(5, 7.5)
-                    fire = None
-                    for fy, fp in fires:
-                        if yin < fy < yout and fp.contains(q):
-                            fire = fy
-                    segs = [(yin, yout)] if fire is None else [(yin, fire), (fire + RNG.uniform(1.5, 12), yout)]
-                    for a, b in segs:
-                        if b - a < 1:
-                            continue
-                        stone = a >= 1780 or (a > 1600 and RNG.random() < 0.08)
-                        hx.append(q.x); hy.append(q.y); hrot.append(ang)
-                        hw_.append(wdt * (1.15 if stone else 1)); hd_.append(dpt); hh_.append(hgt * (1.5 if stone else 1))
-                        hyin.append(a); hyout.append(b); hvar.append(1 if stone else 0)
+                    add_house(q, ang, yb)
+    # interior fill: settled ground far from any street (the Kremlin hill, back yards)
+    sp = 15.0
+    ax = np.arange(-BH, BH, sp)
+    cx, cy = np.meshgrid(ax, ax)
+    cx = (cx + RNG.uniform(-5, 5, cx.shape)).ravel()
+    cy = (cy + RNG.uniform(-5, 5, cy.shape)).ravel()
+    cb = S.at(cx, cy)
+    cd = S.at(cx, cy, 'dens')
+    m = (cb < 1900) & (RNG.random(len(cx)) < cd * 0.75)
+    nfill = 0
+    for x, y in zip(cx[m], cy[m]):
+        if not free(x, y):
+            continue
+        q = Point(x, y)
+        if OPEN.contains(q):
+            continue
+        near = STREETS.query(q.buffer(10))
+        if any(street_lines[j][0].distance(q) < street_w[j] / 2 + 4 for j in near):
+            continue
+        j = STREETS.nearest(q)
+        seg = street_lines[j][0]
+        d = seg.project(q)
+        p1, p2 = seg.interpolate(max(d - 1, 0)), seg.interpolate(min(d + 1, seg.length))
+        ang = math.atan2(p2.y - p1.y, p2.x - p1.x) if seg.distance(q) < 80 else RNG.uniform(0, 3.14)
+        if add_house(q, ang, float(S.at(x, y))):
+            nfill += 1
+    log['houses_fill'] = nfill
     hx, hy = np.array(hx), np.array(hy)
     n = len(hx)
     hvar = np.array(hvar)
@@ -710,7 +739,7 @@ def main():
     X_, Y_, YIN, YOUT = X_[m], Y_[m], YIN[m], YOUT[m]
     nt = len(X_)
     var = (RNG.random(nt) < 0.35).astype(np.int32)  # 1 = conifer
-    sc = RNG.uniform(0.75, 1.3, nt)
+    sc = RNG.uniform(1.0, 1.6, nt)
     tcol = pick([('#3f6b2f', 3), ('#4d7a35', 3), ('#5d8a3c', 2), ('#35592a', 2), ('#6b8f45', 1)], nt)
     np.savez_compressed(os.path.join(out, 'trees.npz'), x=X_, y=Y_, z=zat(X_, Y_), yin=YIN, yout=YOUT, var=var, s=sc,
                         col=tcol, rot=RNG.uniform(0, 6.283, nt))

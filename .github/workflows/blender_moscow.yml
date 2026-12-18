@@ -36,3 +36,104 @@ jobs:
           cd out && ls -la && git init -q && git checkout -q -b blender-moscow-out && git add -A
           git -c user.name="Dust to Downtown bot" -c user.email="velinazim0776@gmail.com" commit -qm "osm (${{ github.run_id }})"
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" blender-moscow-out
+  prep:
+    needs: mode
+    if: needs.mode.outputs.mode == 'stills' || needs.mode.outputs.mode == 'full'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: pip install -q numpy scipy shapely mapbox-earcut
+      - name: Build scene
+        run: mkdir -p sc && python3 -u tools/blender_city/build.py $CFG pilots/moscow-60/osm.json.gz sc | tee sc/build_log.txt
+      - uses: actions/upload-artifact@v4
+        with: {name: scene, path: sc/, retention-days: 3}
+  stills:
+    needs: [mode, prep]
+    if: needs.mode.outputs.mode == 'stills'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - name: Blender (bpy)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 > /dev/null
+          pip install -q bpy==5.3.0 numpy pillow
+      - uses: actions/download-artifact@v4
+        with: {name: scene, path: sc}
+      - name: Render stills
+        run: |
+          F=$(python3 -c "import json;print(','.join(map(str,json.load(open('$CFG'))['stills'])))")
+          S=$(python3 -c "import json;print(json.load(open('$CFG'))['samples'])")
+          mkdir -p out
+          python3 tools/blender_city/render.py sc fr --frames $F --samples $S 2>&1 | grep -E "^frame|scene built|Error|Traceback|line " | tee out/log.txt || true
+          python3 tools/blender_city/stills.py sc fr out
+          cp sc/meta.json sc/build_log.txt out/
+      - name: Push stills
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          cd out && git init -q && git checkout -q -b blender-moscow-out && git add -A
+          git -c user.name="Dust to Downtown bot" -c user.email="velinazim0776@gmail.com" commit -qm "stills (${{ github.run_id }})"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" blender-moscow-out
+  render:
+    needs: [mode, prep]
+    if: needs.mode.outputs.mode == 'full'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - name: Blender (bpy)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 > /dev/null
+          pip install -q bpy==5.3.0 numpy
+      - uses: actions/download-artifact@v4
+        with: {name: scene, path: sc}
+      - name: Render my frames
+        run: |
+          S=$(python3 -c "import json;print(json.load(open('$CFG'))['samples'])")
+          mkdir -p fr
+          python3 tools/blender_city/render.py sc fr --start ${{ matrix.job }} --step $JOBS --samples $S 2>&1 | grep -E "^frame|scene built|Error|Traceback" | tee fr/log_${{ matrix.job }}.txt
+      - uses: actions/upload-artifact@v4
+        with: {name: 'frames-${{ matrix.job }}', path: fr/, retention-days: 2, compression-level: 0}
+  join:
+    needs: [mode, prep, render]
+    if: always() && needs.mode.outputs.mode == 'full' && needs.prep.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          pip install -q pillow numpy scipy
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null)
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'frames-*', path: fr, merge-multiple: true}
+      - uses: actions/download-artifact@v4
+        with: {name: scene, path: sc}
+      - name: Assemble
+        run: |
+          mkdir -p out
+          python3 tools/music.py 60 music.wav 1147 || true
+          python3 tools/blender_city/assemble.py sc fr out/moscow_blender_60s.mp4 --music music.wav
+          python3 tools/video_qa.py out/moscow_blender_60s.mp4 --silent --frames 16 --out qa || true
+          cp qa/qa_sheet.jpg out/ 2>/dev/null || true
+          cat fr/log_*.txt > out/render_log.txt || true
+          cp sc/meta.json out/
+      - name: Push video
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          cd out && ls -la && git init -q && git checkout -q -b blender-moscow-out && git add -A
+          git -c user.name="Dust to Downtown bot" -c user.email="velinazim0776@gmail.com" commit -qm "video (${{ github.run_id }})"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" blender-moscow-out

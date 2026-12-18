@@ -20,19 +20,20 @@ def bbox(lat, lon, half_km):
 
 def run(q):
     last = None
-    for attempt in range(3):
+    for attempt in range(8):
         for url in SERVERS:
             try:
                 r = requests.post(url, data={'data': q}, headers=UA, timeout=400)
                 if r.status_code == 200:
                     els = r.json().get('elements', [])
                     print('  ', url.split('/')[2], len(els), 'elements', flush=True)
+                    time.sleep(15)
                     return els
                 last = f'{url} {r.status_code}'
             except Exception as ex:  # noqa: BLE001
                 last = f'{url} {ex}'
             print('   retry:', last, flush=True)
-            time.sleep(10)
+            time.sleep(25)
     raise SystemExit('overpass failed: ' + str(last))
 
 

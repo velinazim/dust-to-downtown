@@ -83,6 +83,7 @@ def points_mesh(name, x, y, z):
 def add_attr(me, name, vals, domain='POINT'):
     vals = np.asarray(vals, np.float32)
     if vals.ndim == 2:
+        vals = np.where(vals <= 0.04045, vals / 12.92, ((vals + 0.055) / 1.055) ** 2.4)  # sRGB -> linear
         a = me.attributes.new(name, 'FLOAT_VECTOR', domain)
         a.data.foreach_set('vector', vals[:, :3].ravel())
     else:
@@ -406,7 +407,7 @@ def build(sd, meta):
         f = math_node(nt, 'DIVIDE', math_node(nt, 'SUBTRACT', Y.outputs[0], by.outputs['Fac']), 15.0, clamp=True)
         urb = math_node(nt, 'DIVIDE', math_node(nt, 'SUBTRACT', Y.outputs[0], 1880.0), 80.0, clamp=True)
         yard = mix_col(nt, urb, hexc('#b7a57a'), hexc('#a8a397'))
-        col = mix_col(nt, math_node(nt, 'MULTIPLY', f, 0.85), grass, yard)
+        col = mix_col(nt, math_node(nt, "MULTIPLY", f, 0.45), grass, yard)
         nt.links.new(col, b.inputs['Base Color'])
         b.inputs['Roughness'].default_value = 0.95
     mground = mat_basic('ground', m_ground)
@@ -547,7 +548,7 @@ def build(sd, meta):
     sc.render.image_settings.color_depth = '8'
     try:
         sc.view_settings.view_transform = 'AgX'
-        sc.view_settings.look = cfg.get('look', 'AgX - Medium High Contrast')
+        sc.view_settings.look = cfg.get('look', 'AgX - Punchy')
     except Exception:  # noqa: BLE001
         pass
     sc.view_settings.exposure = cfg.get('exposure', 0.15)
