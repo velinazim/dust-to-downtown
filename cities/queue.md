@@ -23,6 +23,7 @@ Order (12 Nov 2026, owner approved): by demand measured on YouTube — the most-
 - [x] moscow — Moscow (wooden Kremlin 1147 → 1812 fire → Soviet rebuild → today; viewer request 6 Dec 2026)
 - [x] san-francisco — San Francisco (Mission 1776 → 1906 fire → today)
 - [x] mexico-city — Mexico City (Tenochtitlan → today)
+- [ ] helsinki — Helsinki (1550 founding → 1812 capital → today; viewer request 18 Dec 2026)
 - [ ] las-vegas — Las Vegas (1905 → today)
 - [ ] lisbon — Lisbon (Olisipo → 1755 earthquake → today)
 - [ ] tokyo — Tokyo (Edo → today)
