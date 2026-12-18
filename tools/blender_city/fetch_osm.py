@@ -52,8 +52,6 @@ def main():
     out['green'] = run(H + f'(way["leisure"~"^(park|garden|pitch|golf_course)$"]({g});way["landuse"~"^(grass|forest|park|recreation_ground|meadow|orchard|village_green|cemetery)$"]({g});way["natural"~"^(wood|scrub|grassland|beach|sand)$"]({g});relation["landuse"~"^(forest|grass)$"]({g});relation["leisure"="park"]({g}););out tags geom;')
     print('water', flush=True)
     out['water'] = run(H + f'(way["natural"="water"]({g});relation["natural"="water"]({g});way["waterway"~"^(river|stream|canal)$"]({g}););out tags geom;')
-    print('rail', flush=True)
-    out['rail'] = run(H + f'way["railway"~"^(rail|light_rail|tram)$"]({g});out tags geom;')
     out['config'] = cfg
     import gzip
     with gzip.open(sys.argv[2], 'wt') as f: json.dump(out, f)
