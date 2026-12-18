@@ -1,0 +1,44 @@
+name: Blender Moscow 60s pilot (join only)
+# Re-joins the frames of an earlier "Blender Moscow 60s pilot" run (pilots/moscow-60/join.json: {"run_id": ...})
+# without rendering again. Keeps the video under GitHub's 100 MB file limit.
+on:
+  push:
+    branches: [blender-moscow]
+    paths: ['pilots/moscow-60/join.json']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          pip install -q pillow numpy scipy
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null)
+          echo "RUN=$(python3 -c "import json;print(json.load(open('pilots/moscow-60/join.json'))['run_id'])")" >> $GITHUB_ENV
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'frames-*', path: fr, merge-multiple: true, run-id: '${{ env.RUN }}', github-token: '${{ github.token }}'}
+      - uses: actions/download-artifact@v4
+        with: {name: scene, path: sc, run-id: '${{ env.RUN }}', github-token: '${{ github.token }}'}
+      - name: Assemble
+        run: |
+          mkdir -p out
+          python3 tools/music.py 60 music.wav 1147 || true
+          CRF=21 python3 tools/blender_city/assemble.py sc fr out/moscow_blender_60s.mp4 --music music.wav
+          S=$(stat -c %s out/moscow_blender_60s.mp4); echo "size $S"
+          if [ "$S" -gt 95000000 ]; then CRF=25 python3 tools/blender_city/assemble.py sc fr out/moscow_blender_60s.mp4 --music music.wav; fi
+          ls -la out
+          python3 tools/video_qa.py out/moscow_blender_60s.mp4 --silent --frames 16 --out qa || true
+          cp qa/qa_sheet.jpg out/ 2>/dev/null || true
+          cat fr/log_*.txt > out/render_log.txt || true
+          cp sc/meta.json out/
+      - name: Push video
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          cd out && git init -q && git checkout -q -b blender-moscow-out && git add -A
+          git -c user.name="Dust to Downtown bot" -c user.email="velinazim0776@gmail.com" commit -qm "video (${{ github.run_id }})"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" blender-moscow-out

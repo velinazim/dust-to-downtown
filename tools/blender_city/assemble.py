@@ -125,7 +125,7 @@ def main():
     if a.music and os.path.exists(a.music):
         cmd += ['-i', a.music, '-shortest', '-c:a', 'aac', '-b:a', '192k',
                 '-af', f'afade=t=out:st={info.total - 3}:d=3']
-    cmd += ['-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', a.out]
+    cmd += ['-c:v', 'libx264', '-preset', 'slow', '-crf', os.environ.get('CRF', '21'), '-pix_fmt', 'yuv420p', '-movflags', '+faststart', a.out]
     subprocess.run(cmd, check=True)
     print('video', a.out, 'missing frames', len(missing), missing[:20])
 
