@@ -340,12 +340,12 @@ def main():
     wl = float(np.percentile(elev[in_water], 30)) if in_water.any() else float(elev.min())
     z = (elev - wl) * vex
     z = np.maximum(z, 0.8)
-    z[near_w] = np.minimum(z[near_w], 2.5 + 0.0 * z[near_w])
-    z[in_water] = -3.0
+    z[near_w] = np.minimum(z[near_w], 3.0)
+    z[in_water] = -8.0
     # smooth a bit
     from scipy.ndimage import gaussian_filter
     z = gaussian_filter(z, 2.5)
-    z[in_water] = np.minimum(z[in_water], -2.0)
+    z[in_water] = np.minimum(z[in_water], -4.0)
     ZX, ZY, ZZ = gx, gx, z
 
     def zat(x, y):
@@ -383,7 +383,8 @@ def main():
             xy = xy[(np.abs(xy) <= GH).all(1)]
             if len(xy) < 2:
                 continue
-        w = widths[hw] * (1.0 if hw != 'service' else 1.0)
+        w = widths[hw]
+        is_bridge = tags.get('bridge') in ('yes', 'viaduct')
         line = LineString(xy)
         # split into ~60 m pieces so streets grow with the city
         L = line.length
@@ -399,11 +400,15 @@ def main():
                 yb = max(yb, 1935.0) if hw == 'motorway' else yb
             if hw == 'service':
                 yb = max(yb, 1880.0)
+            if is_bridge:
+                yb = max(yb, 1880.0 if hw in ('footway', 'pedestrian') else 1700.0)
             poly = seg.buffer(w / 2, cap_style='flat')
             for p in flat_polys(poly):
                 v, t = tri_poly(p)
                 if len(t):
                     zz = zat(v[:, 0], v[:, 1]) + 0.25 + (0.1 if hw in ('primary', 'trunk', 'secondary') else 0)
+                    if is_bridge:
+                        zz = np.maximum(zz, 7.0)
                     st.add(np.c_[v, zz], t, {}, {'yin': yb, 'cls': list(widths).index(hw)})
             if hw != 'service':
                 street_lines.append((seg, w, yb, hw))
@@ -453,12 +458,29 @@ def main():
     log['buildings'] = len(bld)
     log['buildings_dated'] = sum(1 for b in bld if parse_year(b[5].get('start_date')))
 
+    # Kremlin towers (OSM) give the real outline of the brick Kremlin wall
+    kc = P.xy(55.7517, 37.6175)
+    ktow = [b for b in bld if 'башня' in (b[5].get('name', '') or '').lower() and math.hypot(b[0].centroid.x - kc[0], b[0].centroid.y - kc[1]) < 520]
+    kpath = None
+    if len(ktow) >= 12:
+        order = ['боровицк', 'водовзвод', 'благовещ', 'тайницк', 'первая безым', 'вторая безым', 'петровск',
+                 'беклемиш', 'константино', 'набатн', 'царск', 'спасск', 'сенатск', 'никольск', 'угловая арсен',
+                 'средняя арсен', 'троицк', 'комендант', 'оружейн']
+        seq = []
+        for key in order:
+            for b in ktow:
+                if key in (b[5].get('name', '') or '').lower():
+                    seq.append((b[0].centroid.x, b[0].centroid.y))
+                    break
+        kpath = np.array(seq + seq[:1]) if len(seq) >= 15 else None
+    log['kremlin_towers_osm'] = len(ktow)
+    ktow_ids = set(id(b) for b in ktow)
     # palettes by era
     def wall_cols(yrs, hs, n):
         out_c = np.zeros((n, 3))
         eras = [
-            (0, 1850, [('#e9e1cf', 3), ('#e3c98f', 3), ('#d9b3a2', 1), ('#cfd5c0', 1), ('#efeae0', 2)]),
-            (1850, 1925, [('#e0c27f', 3), ('#d8a596', 2), ('#bfcba8', 1), ('#ebe4d6', 3), ('#a9573f', 2), ('#c6866a', 1)]),
+            (0, 1850, [('#efe6cf', 3), ('#e8c77f', 3), ('#dfa593', 1), ('#c9d8b4', 1), ('#f3eee2', 2)]),
+            (1850, 1925, [('#e6c170', 3), ('#de9f8c', 2), ('#b9cf9c', 1), ('#efe7d6', 3), ('#b0533a', 2), ('#cf8463', 1)]),
             (1925, 1960, [('#cbb79a', 3), ('#d6c3a0', 2), ('#bfae94', 2), ('#e1d6c2', 1), ('#b77d5f', 1)]),
             (1960, 1995, [('#cfccc4', 4), ('#e4e1da', 3), ('#b9b6ae', 2), ('#d8c9b4', 1)]),
             (1995, 3000, [('#9fb0bc', 2), ('#d9d2c4', 3), ('#b5a493', 2), ('#7f95a6', 1), ('#e6e1d8', 2)]),
@@ -472,7 +494,7 @@ def main():
     def roof_cols(yrs, n):
         out_c = np.zeros((n, 3))
         old = yrs < 1925
-        out_c[old] = pick([('#53704f', 3), ('#6e6f6c', 3), ('#8a4f3c', 2), ('#7d8580', 1)], int(old.sum()))
+        out_c[old] = pick([('#4f7a4c', 3), ('#6e6f6c', 2), ('#9a4b34', 3), ('#7d8580', 1)], int(old.sum()))
         out_c[~old] = pick([('#5f605e', 4), ('#77746e', 3), ('#4e5a55', 1), ('#8a8680', 1)], int((~old).sum()))
         return out_c
 
@@ -486,51 +508,79 @@ def main():
     for i, (p, yr, h, btype, is_church, tags) in enumerate(bld):
         c = p.centroid
         z0 = float(zat(c.x, c.y)) - 0.5
-        if is_church:
-            h = min(h, 22.0) if h > 22 and btype not in ('cathedral',) and 'height' not in tags else h
+        nm = tags.get('name', '') or ''
+        bell = 'олокольн' in nm or btype == 'bell_tower' or tags.get('tower:type') == 'bell_tower'
+        H = h
+        if id(bld[i]) in ktow_ids:
+            yk = yr if parse_year(tags.get('start_date')) else 1485.5 + RNG.uniform(0, 10)
+            body = max(min(H * 0.6, 40.0), 14.0)
+            r = extrude(p.simplify(0.4), z0, body)
+            if r is None:
+                continue
+            V, T, top, kind = r
+            bm.add(V, T, {'yin': yk, 'yout': NEVER, 'h': body, 'top': top}, {'col': hexrgb('#b5533f')})
+            mrr = np.asarray(p.minimum_rotated_rectangle.exterior.coords)[:4]
+            cs = np.c_[mrr, np.full(4, z0 + body)]
+            apex = np.array([[c.x, c.y, z0 + max(H, body + 10)]])
+            bm.add(np.r_[cs, apex], np.array([[0, 1, 4], [1, 2, 4], [2, 3, 4], [3, 0, 4]]),
+                   {'yin': yk, 'yout': NEVER, 'h': max(H, body + 10), 'top': np.ones(5)}, {'col': hexrgb('#3f6b4f')})
+            continue
+        if is_church or bell:
+            body = H * (0.78 if bell else 0.5)
+            body = min(body, 70.0 if bell else 24.0)
+            h = max(body, 6.0)
         r = extrude(p.simplify(0.4), z0, h)
         if r is None:
             continue
         V, T, top, kind = r
         fc = np.where(kind[:, None] > 0.5, rcol[i], wcol[i])
-        if is_church:
-            fc = np.where(kind[:, None] > 0.5, hexrgb('#6f8f6a'), hexrgb('#efe9dc'))
+        if is_church or bell:
+            fc = np.where(kind[:, None] > 0.5, hexrgb('#6f8f6a'), hexrgb('#f1ebdf'))
         bm.add(V, T, {'yin': yr, 'yout': NEVER, 'h': h, 'top': top}, {'col': fc})
-        if is_church and p.area > 40:
-            rr = float(np.clip(math.sqrt(p.area) * 0.2, 2.2, 9.0))
+        if (is_church or bell) and p.area > 30:
+            rr = float(np.clip((H - h) / 3.9, 1.8, 11.0)) if H > h + 4 else float(np.clip(math.sqrt(p.area) * 0.2, 2.0, 9.0))
+            if bell:
+                rr = float(np.clip(math.sqrt(p.area) * 0.32, 2.0, 7.0))
             col = pick(dome_pal, 1)[0]
             domes.append((c.x, c.y, z0 + h, rr, yr, *col))
-            if p.area > 300:
+            if p.area > 300 and not bell:
                 mrr = p.minimum_rotated_rectangle
                 pts = np.asarray(mrr.exterior.coords)[:4]
+                multi = 'Василия' in nm or 'Покрова' in nm
                 for q in pts:
-                    qq = c.x + (q[0] - c.x) * 0.55, c.y + (q[1] - c.y) * 0.55
-                    domes.append((qq[0], qq[1], z0 + h, rr * 0.55, yr, *col))
+                    qq = c.x + (q[0] - c.x) * 0.5, c.y + (q[1] - c.y) * 0.5
+                    cc = pick(dome_pal + [('#c0392b', 2), ('#2e86c1', 2)], 1)[0] if multi else col
+                    domes.append((qq[0], qq[1], z0 + h, rr * (0.75 if multi else 0.55), yr, *cc))
     # ---- walls and towers from city.json
     wall_h = {'low': 6.0, 'mid': 9.0, 'high': 15.0}
     for w in city.get('walls', []):
-        path = LineString(P.ll_list(w['path']))
         nm = w['name'].lower()
+        path = LineString(kpath) if (kpath is not None and nm.startswith('kremlin')) else LineString(P.ll_list(w['path']))
         col = '#9b7a55' if ('timber' in nm or 'oak' in nm or 'earth' in nm) else '#ece6d6' if ('white' in nm) else '#b5533f' if 'brick' in nm else '#ddd3bd'
         if 'rampart' in nm:
             col = '#8f8a5c'
         h = wall_h.get(w.get('height', 'mid'), 9.0)
         thick = 4.0 if h < 10 else 6.0
         yout = float(w.get('removed', NEVER))
-        poly = path.buffer(thick / 2, cap_style='flat', join_style='mitre')
-        for p in flat_polys(poly):
-            z0 = float(zat(p.centroid.x, p.centroid.y)) - 1
-            r = extrude(p, z0, h)
-            if r:
-                V, T, top, kind = r
-                bm.add(V, T, {'yin': w['built'], 'yout': yout, 'h': h, 'top': top}, {'col': hexrgb(col)})
+        L = path.length
+        nseg = max(1, int(L // 18))
+        for k in range(nseg):
+            piece = shapely.ops.substring(path, L * k / nseg, min(L, L * (k + 1) / nseg + 1.5))
+            for p in flat_polys(piece.buffer(thick / 2, cap_style='flat', join_style='mitre')):
+                z0 = float(np.min(zat(*np.asarray(p.exterior.coords).T))) - 1
+                r = extrude(p, z0, h + 1)
+                if r:
+                    V, T, top, kind = r
+                    bm.add(V, T, {'yin': w['built'], 'yout': yout, 'h': h + 1, 'top': top}, {'col': hexrgb(col)})
         tm = w.get('towers_m', 0) or 0
+        if kpath is not None and 'brick' in nm and nm.startswith('kremlin'):
+            tm = 0
         if tm > 0:
             L = path.length
             n = max(3, int(L // tm))
             for k in range(n):
                 q = path.interpolate(L * k / n)
-                ts = thick * 2.3
+                ts = thick * 2.9
                 tp = Polygon([(q.x - ts / 2, q.y - ts / 2), (q.x + ts / 2, q.y - ts / 2), (q.x + ts / 2, q.y + ts / 2), (q.x - ts / 2, q.y + ts / 2)])
                 th = h * (2.6 if 'brick' in nm else 1.6)
                 z0 = float(zat(q.x, q.y)) - 1
@@ -539,7 +589,7 @@ def main():
                     V, T, top, kind = r
                     bm.add(V, T, {'yin': w['built'], 'yout': yout, 'h': th, 'top': top}, {'col': hexrgb(col)})
                     # pyramid roof
-                    apex = np.array([[q.x, q.y, z0 + th + ts * 1.1]])
+                    apex = np.array([[q.x, q.y, z0 + th + ts * 1.6]])
                     cs = np.c_[np.asarray(tp.exterior.coords)[:4], np.full(4, z0 + th)]
                     VV = np.r_[cs, apex]
                     TT = np.array([[0, 1, 4], [1, 2, 4], [2, 3, 4], [3, 0, 4]])
@@ -598,6 +648,7 @@ def main():
             hyin.append(a_); hyout.append(b_); hvar.append(1 if stone else 0)
         return True
 
+    KREM = Polygon(kpath) if kpath is not None else None
     order = RNG.permutation(len(street_lines))
     for si in order:
         seg, w, yb, hw = street_lines[si]
@@ -731,6 +782,26 @@ def main():
         m = (np.abs(gx2) < TH) & (np.abs(gy2) < TH)
         gx2, gy2 = gx2[m], gy2[m]
     g2yin = np.maximum(S.at(gx2, gy2).astype(float) + 60, 1830) + RNG.uniform(0, 40, len(gx2)) if len(gx2) else np.zeros(0)
+    # courtyard and street trees of the 20th-century city: free ground between buildings and streets
+    sp2 = 9.0
+    a2 = np.arange(-BH, BH, sp2)
+    qx, qy = np.meshgrid(a2, a2)
+    qx = (qx + RNG.uniform(-3.5, 3.5, qx.shape)).ravel()
+    qy = (qy + RNG.uniform(-3.5, 3.5, qy.shape)).ravel()
+    m = RNG.random(len(qx)) < 0.33
+    qx, qy = qx[m], qy[m]
+    pts = shapely.points(qx, qy)
+    bad = np.zeros(len(qx), bool)
+    hitb = BT.query(shapely.buffer(pts, 3.0), predicate='intersects')[0]
+    bad[hitb] = True
+    hits = STREETS.query(shapely.buffer(pts, 6.0), predicate='intersects')[0]
+    bad[hits] = True
+    bad |= shapely.contains_xy(WATER.buffer(4), qx, qy)
+    qx, qy = qx[~bad], qy[~bad]
+    cyin = np.maximum(S.at(qx, qy).astype(float), 1890) + RNG.uniform(40, 90, len(qx))
+    cyin = np.minimum(cyin, 2015)
+    log['yard_trees'] = len(qx)
+    rx, ry, ryin = np.r_[rx, qx], np.r_[ry, qy], np.r_[ryin, cyin]
     X_ = np.r_[tx, rx, gx2]
     Y_ = np.r_[ty, ry, gy2]
     YIN = np.r_[tyin, ryin, g2yin]

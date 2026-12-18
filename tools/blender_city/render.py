@@ -406,7 +406,7 @@ def build(sd, meta):
         # settled ground: (Y - by)/15 clamp -> earthy yard colour; later urban grey
         f = math_node(nt, 'DIVIDE', math_node(nt, 'SUBTRACT', Y.outputs[0], by.outputs['Fac']), 15.0, clamp=True)
         urb = math_node(nt, 'DIVIDE', math_node(nt, 'SUBTRACT', Y.outputs[0], 1880.0), 80.0, clamp=True)
-        yard = mix_col(nt, urb, hexc('#b7a57a'), hexc('#a8a397'))
+        yard = mix_col(nt, urb, hexc('#bba878'), hexc('#c2bdae'))
         col = mix_col(nt, math_node(nt, "MULTIPLY", f, 0.45), grass, yard)
         nt.links.new(col, b.inputs['Base Color'])
         b.inputs['Roughness'].default_value = 0.95

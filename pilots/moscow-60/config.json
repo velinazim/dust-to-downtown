@@ -6,10 +6,65 @@
  ],
  "build_half_km": 3.2,
  "ground_half_km": 5.5,
- "mode": "osm",
+ "mode": "full",
  "fps": 30,
  "seconds": 60,
  "samples": 16,
  "stills": [],
- "vertical_exaggeration": 0.6
+ "vertical_exaggeration": 0.6,
+ "camera": {
+  "az0": -30,
+  "az1": 40,
+  "dist_keys": [
+   [
+    0,
+    1500
+   ],
+   [
+    15,
+    1900
+   ],
+   [
+    32,
+    2900
+   ],
+   [
+    48,
+    4000
+   ],
+   [
+    60,
+    4600
+   ]
+  ],
+  "el_keys": [
+   [
+    0,
+    40
+   ],
+   [
+    60,
+    34
+   ]
+  ],
+  "target_keys": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    30,
+    0,
+    0
+   ],
+   [
+    60,
+    0,
+    -200
+   ]
+  ]
+ },
+ "sun_az": -45,
+ "terrain_cell_m": 20.0
 }

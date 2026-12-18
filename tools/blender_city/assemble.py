@@ -16,10 +16,10 @@ F = lambda n, s: ImageFont.truetype(os.path.join(HERE, 'fonts', n), s)
 
 def fmt_pop(p):
     if p >= 1e6:
-        return f'≈ {p / 1e6:.1f} million'.replace('.0 ', ' ')
+        return f'{p / 1e6:.1f} million'.replace('.0 ', ' ')
     if p >= 1e4:
-        return f'≈ {int(round(p, -3)):,}'
-    return f'≈ {int(round(p, -2)):,}'
+        return f'{int(round(p, -3)):,}'
+    return f'{int(round(p, -2)):,}'
 
 
 class Info:
