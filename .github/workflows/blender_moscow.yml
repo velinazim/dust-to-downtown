@@ -1,0 +1,38 @@
+name: Blender Moscow 60s pilot
+# Owner test (18 Dec 2026, "1 dakikalık deneme"): a 60 s Moscow timelapse rendered with Blender (Cycles) from a new,
+# more detailed scene (real street network + houses along streets, real footprints later, trees, walls, landmarks).
+# Runs on pushes to branch blender-moscow. Results are force-pushed to branch blender-moscow-out.
+# Nothing here touches main, the queue or YouTube.
+on:
+  push:
+    branches: [blender-moscow]
+    paths: ['pilots/moscow-60/config.json', '.github/workflows/blender_moscow.yml', 'tools/blender_city/**']
+permissions:
+  contents: write
+env:
+  CFG: pilots/moscow-60/config.json
+  JOBS: 20
+jobs:
+  mode:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.m.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: echo "mode=$(python3 -c "import json;print(json.load(open('$CFG'))['mode'])")" >> $GITHUB_OUTPUT
+  osm:
+    needs: mode
+    if: needs.mode.outputs.mode == 'osm'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - run: mkdir -p out && python3 -u tools/blender_city/fetch_osm.py $CFG out/osm.json.gz
+      - name: Push
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          cd out && ls -la && git init -q && git checkout -q -b blender-moscow-out && git add -A
+          git -c user.name="Dust to Downtown bot" -c user.email="velinazim0776@gmail.com" commit -qm "osm (${{ github.run_id }})"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" blender-moscow-out
