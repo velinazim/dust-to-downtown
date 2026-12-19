@@ -1727,5 +1727,18 @@
   "thumbnail": "none",
   "playlist": "added",
   "music": "piano-2026-11-09"
+ },
+ {
+  "key": "helsinki:long",
+  "slug": "helsinki",
+  "kind": "long",
+  "video_id": "ytYA4kvHSOo",
+  "link": "https://youtu.be/ytYA4kvHSOo",
+  "title": "How a Small Wooden Town Became Helsinki (3D Timelapse)",
+  "publish_at": "2026-12-25T23:30:00Z",
+  "uploaded": "2026-12-19T09:03:29Z",
+  "thumbnail": "ok",
+  "playlist": "added",
+  "music": "piano-2026-11-09"
  }
 ]
