@@ -250,7 +250,7 @@ S = [
  seg(1982, 1990.9, 13, IND, T("The Metro", "Metro"),
      T("1982: the Metro opens between Hakaniemi and Itäkeskus; it reaches Kamppi in 1983",
        "1982: metro Hakaniemi ile Itäkeskus arasında açılır; 1983'te Kamppi'ye ulaşır"),
-     cam=(60.1950, 25.0150, 13.0)),
+     cam=(60.2060, 25.0100, 12.0)),
  seg(1991, 2007.9, 12, TODAY, T("World Heritage", "Dünya Mirası"),
      T("1991: Suomenlinna becomes a UNESCO World Heritage Site; 2000: European Capital of Culture",
        "1991: Suomenlinna UNESCO Dünya Mirası olur; 2000: Avrupa Kültür Başkenti"),
@@ -287,7 +287,7 @@ ESPL = rect(60.1667, 24.9440, 60.1675, 24.9520)
 MKT = rect(60.1668, 24.9522, 60.1683, 24.9545)
 EMPIRE = [(60.1640, 24.9390), (60.1640, 24.9600), (60.1670, 24.9640), (60.1760, 24.9640), (60.1765, 24.9480),
           (60.1700, 24.9390)]
-KLUUVI_BAY = [(60.1762, 24.9452), (60.1756, 24.9490), (60.1732, 24.9482), (60.1712, 24.9472), (60.1696, 24.9464),
+KLUUVI_BAY = [(60.1769, 24.9446), (60.1767, 24.9488), (60.1756, 24.9490), (60.1732, 24.9482), (60.1712, 24.9472), (60.1696, 24.9464),
               (60.1688, 24.9452), (60.1694, 24.9434), (60.1712, 24.9440), (60.1735, 24.9443), (60.1752, 24.9440)]
 WEST1850 = [(60.1630, 24.9260), (60.1640, 24.9390), (60.1700, 24.9390), (60.1725, 24.9370), (60.1720, 24.9260)]
 KATAJA = [(60.1660, 24.9615), (60.1665, 24.9760), (60.1705, 24.9760), (60.1712, 24.9620)]
@@ -313,6 +313,7 @@ TOOLONLAHTI_PARK = oval((60.1800, 24.9370), 250, 180, n=10)
 JATKA_P = [(60.1520, 24.9060), (60.1505, 24.9160), (60.1560, 24.9220), (60.1600, 24.9170), (60.1590, 24.9070)]
 SVEA = oval(SUOMENLINNA, 650, 300, rot_deg=80, n=14)
 PASILA_E = oval((60.1990, 24.9380), 500, 330, n=12)
+KSA_LAND = [(60.1815, 24.9720), (60.1820, 24.9860), (60.1905, 24.9860), (60.1900, 24.9720)]
 KALASATAMA_P = oval((60.1860, 24.9790), 450, 300, rot_deg=60, n=12)
 
 
@@ -389,9 +390,9 @@ landmarks = [
 ]
 
 bridges = [
- {"name": "Pitkäsilta (wooden)", "path": [[60.1757, 24.9500], [60.1771, 24.9500]], "built": 1651, "removed": 1911.5,
+ {"name": "Pitkäsilta (wooden)", "path": [[60.1757, 24.9530], [60.1784, 24.9530]], "built": 1651, "removed": 1911.5,
   "style": "wood", "width_m": 10},
- {"name": "Pitkäsilta (stone)", "path": [[60.1757, 24.9500], [60.1771, 24.9500]], "built": 1911.6, "style": "stone",
+ {"name": "Pitkäsilta (stone)", "path": [[60.1757, 24.9530], [60.1784, 24.9530]], "built": 1911.6, "style": "stone",
   "width_m": 20},
 ]
 
@@ -404,6 +405,7 @@ roads = [
 timed_water = [
  {"name": "Kluuvi bay (≈, filled; land by 1862)", "fill": True, "from": 1540, "to": 1861.5, "poly": L(KLUUVI_BAY)},
  {"name": "Jätkäsaari harbour fill (≈)", "fill": True, "from": 1540, "to": 1925, "poly": L(JATKA_P)},
+ {"name": "Sörnäinen harbour fill (≈)", "fill": True, "from": 1540, "to": 1880, "poly": L(KSA_LAND)},
 ]
 
 fires = [
@@ -505,6 +507,7 @@ city = {
  "districts": districts,
  "walls": [], "roads": roads, "bridges": bridges, "landmarks": landmarks, "fires": fires, "smoke": smoke,
  "timed_water": timed_water,
+ "geo_edits": [{"op": "land", "poly": L(JATKA_P)}, {"op": "land", "poly": L(KSA_LAND)}],
  "open_spaces": [{"name": n, "poly": L(p)} for n, p in [
   ("Senate Square", SQ), ("Esplanadi (≈)", ESPL), ("Market Square (≈)", MKT), ("Observatory Hill (≈)", OBS),
   ("Kaivopuisto (≈)", KAIVO), ("Central Park (≈)", CENTRAL_PARK), ("Hietaniemi (≈)", HIETANIEMI),

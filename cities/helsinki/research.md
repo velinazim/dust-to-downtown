@@ -123,7 +123,13 @@ Tripla ≈ 60.1985, 24.9330 · Itäkeskus ≈ 60.2100, 25.0800 · Vuosaari harbo
 - Vironniemi town 1640: southern Kruununhaka up to about Vironkatu (KRU); 18th-century town drawn a little larger.
 - Sveaborg: a stone district on the Suomenlinna islands + a fort landmark; walls not traced.
 - Kluuvi bay: water from the start, land from 1862 (timed_water fill, ≈ shoreline from the 1820 comparison map, CMP/KLU).
-- Jätkäsaari: sea/islands, filled for the West Harbour from 1913 (fill ≈ dry by 1925).
+- Jätkäsaari: sea/islands, filled for the West Harbour from 1913 (fill ≈ dry by 1925). Made land with geo_edits because the
+  terrain tiles show this low fill as sea.
+- Sörnäinen harbour / Kalasatama: modern filled land (GRO: Sompasaari was sea in the 19th century); drawn as land via
+  geo_edits, water until ≈1880 (industry at the harbour from the 1860s, KAL) — exact filling dates not found.
+- Terrain: the AWS terrain tiles put the Gulf at ≈17 m here, so `sea_level_m` = 19.5; the coastline is therefore
+  approximate (very low shore land may read as sea).
+- Pitkäsilta drawn ≈200 m east of its real line (60.17639, 24.95), where the 30 m terrain grid has the strait.
 - Empire centre (1812 plan), Kamppi/Kluuvi, Katajanokka, Ullanlinna/Punavuori, Kallio/Sörnäinen, Töölö, suburbs and the
   post-1946 / 1960s+ rings are simplified areas from the descriptions above.
 
