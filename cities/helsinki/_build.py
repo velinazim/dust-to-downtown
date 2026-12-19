@@ -313,7 +313,8 @@ TOOLONLAHTI_PARK = oval((60.1800, 24.9370), 250, 180, n=10)
 JATKA_P = [(60.1520, 24.9060), (60.1505, 24.9160), (60.1560, 24.9220), (60.1600, 24.9170), (60.1590, 24.9070)]
 SVEA = oval(SUOMENLINNA, 650, 300, rot_deg=80, n=14)
 PASILA_E = oval((60.1990, 24.9380), 500, 330, n=12)
-KSA_LAND = [(60.1815, 24.9720), (60.1820, 24.9860), (60.1905, 24.9860), (60.1900, 24.9720)]
+KSA_LAND = [(60.1815, 24.9720), (60.1812, 24.9800), (60.1830, 24.9850), (60.1870, 24.9860), (60.1900, 24.9830),
+            (60.1905, 24.9720)]
 KALASATAMA_P = oval((60.1860, 24.9790), 450, 300, rot_deg=60, n=12)
 
 
@@ -405,7 +406,6 @@ roads = [
 timed_water = [
  {"name": "Kluuvi bay (≈, filled; land by 1862)", "fill": True, "from": 1540, "to": 1861.5, "poly": L(KLUUVI_BAY)},
  {"name": "Jätkäsaari harbour fill (≈)", "fill": True, "from": 1540, "to": 1925, "poly": L(JATKA_P)},
- {"name": "Sörnäinen harbour fill (≈)", "fill": True, "from": 1540, "to": 1880, "poly": L(KSA_LAND)},
 ]
 
 fires = [
