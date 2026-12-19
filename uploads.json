@@ -1740,5 +1740,18 @@
   "thumbnail": "ok",
   "playlist": "added",
   "music": "piano-2026-11-09"
+ },
+ {
+  "key": "helsinki:short:whole",
+  "slug": "helsinki",
+  "kind": "short",
+  "video_id": "YMBIBI1m7lI",
+  "link": "https://youtube.com/shorts/YMBIBI1m7lI",
+  "title": "Helsinki: 476 Years in 50 Seconds #shorts",
+  "publish_at": "2026-12-31T23:30:00Z",
+  "uploaded": "2026-12-19T09:21:33Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "music": "piano-2026-11-09"
  }
 ]
