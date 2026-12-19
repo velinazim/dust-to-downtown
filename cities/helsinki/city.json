@@ -52,7 +52,8 @@
   "rivers_keep": [
    "Vantaa",
    "Vantaanjoki"
-  ]
+  ],
+  "sea_level_m": 19.5
  },
  "view": {
   "azimuth_deg": 0,
@@ -60,7 +61,7 @@
   "fov": 34
  },
  "render": {
-  "vertical_exaggeration": 1.6
+  "vertical_exaggeration": 0.5
  },
  "segments": [
   {
