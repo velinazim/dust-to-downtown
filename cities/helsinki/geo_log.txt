@@ -1,0 +1,15 @@
+  rivers: overpass-api.de -> 502
+  rivers: overpass.kumi.systems -> Expecting value: line 1 column 1 (char 0)
+  rivers: overpass.private.coffee -> 504
+  rivers: overpass-api.de -> 502
+  rivers: overpass.kumi.systems -> Expecting value: line 1 column 1 (char 0)
+  rivers: overpass.private.coffee -> Expecting value: line 1 column 1 (char 0)
+osm rivers: kept 0, skipped 60 -> 0 outer / 0 inner rings
+osm lakes: 27 lakes >= 0.02 km2, 0 islands in them
+grid 322x289 @ 100 m
+elevation: zoom 11, tiles 4x4
+grid 204x333 @ 30 m
+elevation: zoom 12, tiles 2x3
+core layer 204 x 333
+wrote geo.json 322 x 289
+maps written to cities/helsinki/preview
