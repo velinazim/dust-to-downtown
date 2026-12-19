@@ -1,0 +1,4855 @@
+{
+ "slug": "helsinki",
+ "seed": 1550,
+ "long_ok": true,
+ "name": {
+  "en": "Helsinki",
+  "tr": "Helsinki"
+ },
+ "intro": {
+  "en": "476 Years in 9 Minutes",
+  "tr": "9 Dakikada 476 Yıl"
+ },
+ "intro_seconds": 3,
+ "cold_open": {
+  "seconds": 7,
+  "hold": 4.5,
+  "kicker": {
+   "en": "476 years · from a wooden town to a Nordic capital",
+   "tr": "476 yıl · ahşap bir kasabadan Kuzey'in başkentine"
+  },
+  "camera": {
+   "center": [
+    60.168,
+    24.95
+   ],
+   "dist_km": 11.0
+  }
+ },
+ "people_notes": true,
+ "closing_question": {
+  "en": "When did your family's story in Helsinki begin?",
+  "tr": "Ailenizin Helsinki hikâyesi hangi yıl başladı?"
+ },
+ "music": {
+  "style": "eras"
+ },
+ "geo": {
+  "bbox": [
+   60.08,
+   24.68,
+   60.34,
+   25.26
+  ],
+  "cell_m": 100,
+  "core_bbox": [
+   60.135,
+   24.89,
+   60.225,
+   25.0
+  ],
+  "core_cell_m": 30,
+  "rivers_keep": [
+   "Vantaa",
+   "Vantaanjoki"
+  ]
+ },
+ "view": {
+  "azimuth_deg": 0,
+  "pitch_deg": 46,
+  "fov": 34
+ },
+ "render": {
+  "vertical_exaggeration": 1.6
+ },
+ "segments": [
+  {
+   "from": 1540,
+   "to": 1549.9,
+   "seconds": 8.5,
+   "era": {
+    "en": "Swedish Realm",
+    "tr": "İsveç Krallığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Rapids at the River Mouth",
+    "tr": "Nehir Ağzındaki Çağlayan"
+   },
+   "sub": {
+    "en": "Before 1550: the farm village of Forsby stands by the rapids at the mouth of the Vantaa",
+    "tr": "1550'den önce: Vantaa'nın ağzındaki çağlayanın yanında Forsby köyü vardır"
+   },
+   "camera": {
+    "center": [
+     60.214,
+     24.978
+    ],
+    "dist_km": 3.2
+   }
+  },
+  {
+   "from": 1550,
+   "to": 1568.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Swedish Realm",
+    "tr": "İsveç Krallığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Helsingfors Is Founded",
+    "tr": "Helsingfors Kuruluyor"
+   },
+   "sub": {
+    "en": "12 June 1550: Gustav Vasa founds a town here to rival Tallinn; about 800 people move in",
+    "tr": "12 Haziran 1550: Gustav Vasa, Tallinn'e rakip bir kasaba kurar; yaklaşık 800 kişi taşınır"
+   },
+   "population": [
+    800,
+    900
+   ],
+   "camera": {
+    "center": [
+     60.2145,
+     24.977
+    ],
+    "dist_km": 2.8
+   },
+   "chapter": {
+    "en": "Founded at the Rapids",
+    "tr": "Çağlayanda Kuruluş"
+   }
+  },
+  {
+   "from": 1569,
+   "to": 1569.9,
+   "seconds": 10.5,
+   "era": {
+    "en": "Swedish Realm",
+    "tr": "İsveç Krallığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "A Town of Wood",
+    "tr": "Ahşap Bir Kasaba"
+   },
+   "sub": {
+    "en": "1569: the town gets its charter; it is about 800 by 200 metres, all of wood",
+    "tr": "1569: kasaba imtiyazlarını alır; yaklaşık 800'e 200 metre, tamamen ahşap"
+   },
+   "population": [
+    900,
+    910
+   ],
+   "camera": {
+    "center": [
+     60.215,
+     24.9765
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1570,
+   "to": 1615.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Swedish Realm",
+    "tr": "İsveç Krallığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Fire and Hard Times",
+    "tr": "Yangın ve Zor Yıllar"
+   },
+   "sub": {
+    "en": "1570: fire; by the 1570s trade has slumped and houses stand empty",
+    "tr": "1570: yangın; 1570'lerde ticaret çöker, evler boş kalır"
+   },
+   "population": [
+    910,
+    1210
+   ],
+   "camera": {
+    "center": [
+     60.214,
+     24.977
+    ],
+    "dist_km": 3.2
+   }
+  },
+  {
+   "from": 1616,
+   "to": 1639.9,
+   "seconds": 6.5,
+   "era": {
+    "en": "Swedish Realm",
+    "tr": "İsveç Krallığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "population": [
+    1210,
+    1410
+   ],
+   "camera": {
+    "center": [
+     60.195,
+     24.968
+    ],
+    "dist_km": 8.0
+   }
+  },
+  {
+   "from": 1640,
+   "to": 1653.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Swedish Realm",
+    "tr": "İsveç Krallığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "A New Site: Vironniemi",
+    "tr": "Yeni Yer: Vironniemi"
+   },
+   "sub": {
+    "en": "1640: the town moves 5 km south to the Vironniemi headland, for a deeper harbour",
+    "tr": "1640: kasaba daha derin bir liman için 5 km güneye, Vironniemi burnuna taşınır"
+   },
+   "population": [
+    1410,
+    1540
+   ],
+   "camera": {
+    "center": [
+     60.1705,
+     24.9545
+    ],
+    "dist_km": 3.0
+   },
+   "chapter": {
+    "en": "Vironniemi",
+    "tr": "Vironniemi"
+   }
+  },
+  {
+   "from": 1654,
+   "to": 1694.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Swedish Realm",
+    "tr": "İsveç Krallığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "The Fire of 1654",
+    "tr": "1654 Yangını"
+   },
+   "sub": {
+    "en": "5 August 1654: fire destroys about three quarters of the town's buildings",
+    "tr": "5 Ağustos 1654: yangın kasabadaki binaların yaklaşık dörtte üçünü yok eder"
+   },
+   "population": [
+    1540,
+    2000
+   ],
+   "camera": {
+    "center": [
+     60.1705,
+     24.954
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1695,
+   "to": 1709.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Swedish Realm",
+    "tr": "İsveç Krallığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "The Great Famine",
+    "tr": "Büyük Kıtlık"
+   },
+   "sub": {
+    "en": "1695–1697: famine; about 14% of the town's roughly 2,000 people die",
+    "tr": "1695–1697: kıtlık; kasabanın yaklaşık 2.000 kişisinin %14 kadarı ölür"
+   },
+   "population": [
+    2000,
+    1160
+   ],
+   "camera": {
+    "center": [
+     60.17,
+     24.9545
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1710,
+   "to": 1712.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Swedish Realm",
+    "tr": "İsveç Krallığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Plague",
+    "tr": "Veba"
+   },
+   "sub": {
+    "en": "1710: plague kills the greater part of the town's inhabitants",
+    "tr": "1710: veba kasaba halkının büyük kısmını öldürür"
+   },
+   "population": [
+    1160,
+    1060
+   ],
+   "camera": {
+    "center": [
+     60.17,
+     24.954
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": 1713,
+   "to": 1721.9,
+   "seconds": 12.5,
+   "era": {
+    "en": "Swedish Realm",
+    "tr": "İsveç Krallığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Burned in the Great War",
+    "tr": "Büyük Savaşta Yakıldı"
+   },
+   "sub": {
+    "en": "May 1713: retreating Swedish troops burn the town; rebuilding starts after the 1721 peace",
+    "tr": "Mayıs 1713: geri çekilen İsveç birlikleri kasabayı yakar; 1721 barışından sonra yeniden inşa"
+   },
+   "population": [
+    1050,
+    800
+   ],
+   "camera": {
+    "center": [
+     60.17,
+     24.954
+    ],
+    "dist_km": 3.2
+   },
+   "chapter": {
+    "en": "War and the Sea Fortress",
+    "tr": "Savaş ve Deniz Kalesi"
+   }
+  },
+  {
+   "from": 1722,
+   "to": 1747.9,
+   "seconds": 10.5,
+   "era": {
+    "en": "Swedish Realm",
+    "tr": "İsveç Krallığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Rebuilding",
+    "tr": "Yeniden İnşa"
+   },
+   "sub": {
+    "en": "1722: only about 800 people; 1727: a church on the Great Square; 1743: the herring fair",
+    "tr": "1722: yalnızca 800 kadar kişi; 1727: Büyük Meydan'da bir kilise; 1743: ringa panayırı"
+   },
+   "population": [
+    800,
+    1400
+   ],
+   "camera": {
+    "center": [
+     60.1695,
+     24.952
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1748,
+   "to": 1756.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Swedish Realm",
+    "tr": "İsveç Krallığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Sveaborg",
+    "tr": "Sveaborg"
+   },
+   "sub": {
+    "en": "January 1748: Sweden begins the sea fortress of Sveaborg on the islands off the town",
+    "tr": "Ocak 1748: İsveç, kasabanın açığındaki adalarda Sveaborg deniz kalesine başlar"
+   },
+   "population": [
+    1400,
+    1630
+   ],
+   "camera": {
+    "center": [
+     60.154,
+     24.972
+    ],
+    "dist_km": 6.0
+   }
+  },
+  {
+   "from": 1757,
+   "to": 1787.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Swedish Realm",
+    "tr": "İsveç Krallığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "A Fortress Town",
+    "tr": "Bir Kale Kasabası"
+   },
+   "sub": {
+    "en": "Up to 6,000–8,000 builders work on the fortress; the town's population triples",
+    "tr": "Kalede 6.000–8.000'e varan işçi çalışır; kasabanın nüfusu üçe katlanır"
+   },
+   "population": [
+    1630,
+    2780
+   ],
+   "camera": {
+    "center": [
+     60.147,
+     24.98
+    ],
+    "dist_km": 3.8
+   }
+  },
+  {
+   "from": 1788,
+   "to": 1807.9,
+   "seconds": 6.5,
+   "era": {
+    "en": "Swedish Realm",
+    "tr": "İsveç Krallığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "population": [
+    2780,
+    3920
+   ],
+   "camera": {
+    "center": [
+     60.16,
+     24.962
+    ],
+    "dist_km": 6.0
+   }
+  },
+  {
+   "from": 1808,
+   "to": 1808.95,
+   "seconds": 13.5,
+   "era": {
+    "en": "Swedish Realm",
+    "tr": "İsveç Krallığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "The Finnish War",
+    "tr": "Fin Savaşı"
+   },
+   "sub": {
+    "en": "1808: Russia takes the town; Sveaborg surrenders on 3 May; a fire burns a quarter of the town",
+    "tr": "1808: Rusya kasabayı alır; Sveaborg 3 Mayıs'ta teslim olur; yangın kasabanın çeyreğini yakar"
+   },
+   "population": [
+    3930,
+    3990
+   ],
+   "camera": {
+    "center": [
+     60.16,
+     24.965
+    ],
+    "dist_km": 6.5
+   }
+  },
+  {
+   "from": 1809,
+   "to": 1811.9,
+   "seconds": 9.5,
+   "era": {
+    "en": "Grand Duchy of Finland",
+    "tr": "Finlandiya Büyük Dükalığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "A Grand Duchy",
+    "tr": "Bir Büyük Dükalık"
+   },
+   "sub": {
+    "en": "1809: Finland becomes a Grand Duchy of the Russian Empire; 1810: about 4,000 people",
+    "tr": "1809: Finlandiya, Rus İmparatorluğu'nun Büyük Dükalığı olur; 1810: yaklaşık 4.000 kişi"
+   },
+   "population": [
+    4000,
+    4470
+   ],
+   "camera": {
+    "center": [
+     60.169,
+     24.952
+    ],
+    "dist_km": 4.0
+   }
+  },
+  {
+   "from": 1812,
+   "to": 1817.9,
+   "seconds": 13.5,
+   "era": {
+    "en": "Grand Duchy of Finland",
+    "tr": "Finlandiya Büyük Dükalığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "A New Capital",
+    "tr": "Yeni Başkent"
+   },
+   "sub": {
+    "en": "1812: Helsinki becomes the capital; Ehrenström's plan lays out a new stone city",
+    "tr": "1812: Helsinki başkent olur; Ehrenström'ün planı yeni bir taş şehir çizer"
+   },
+   "population": [
+    4490,
+    6040
+   ],
+   "camera": {
+    "center": [
+     60.169,
+     24.95
+    ],
+    "dist_km": 3.2
+   },
+   "chapter": {
+    "en": "Capital of the Grand Duchy",
+    "tr": "Büyük Dükalığın Başkenti"
+   }
+  },
+  {
+   "from": 1818,
+   "to": 1829.9,
+   "seconds": 12.5,
+   "era": {
+    "en": "Grand Duchy of Finland",
+    "tr": "Finlandiya Büyük Dükalığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Senate Square",
+    "tr": "Senato Meydanı"
+   },
+   "sub": {
+    "en": "From 1818: Engel builds the Senate; the old church on the Great Square is pulled down",
+    "tr": "1818'den itibaren: Engel Senato binasını yapar; Büyük Meydan'daki eski kilise yıkılır"
+   },
+   "population": [
+    6080,
+    11000
+   ],
+   "camera": {
+    "center": [
+     60.1695,
+     24.9525
+    ],
+    "dist_km": 2.2
+   }
+  },
+  {
+   "from": 1830,
+   "to": 1847.9,
+   "seconds": 12.5,
+   "era": {
+    "en": "Grand Duchy of Finland",
+    "tr": "Finlandiya Büyük Dükalığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "St Nicholas' Church",
+    "tr": "Aziz Nikolaos Kilisesi"
+   },
+   "sub": {
+    "en": "1830: work starts on St Nicholas' Church; the university's main building opens in 1832",
+    "tr": "1830: Aziz Nikolaos Kilisesi'nin yapımı başlar; üniversitenin ana binası 1832'de açılır"
+   },
+   "population": [
+    11100,
+    19400
+   ],
+   "camera": {
+    "center": [
+     60.17,
+     24.9515
+    ],
+    "dist_km": 2.2
+   }
+  },
+  {
+   "from": 1848,
+   "to": 1851.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Grand Duchy of Finland",
+    "tr": "Finlandiya Büyük Dükalığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Draining Kluuvi Bay",
+    "tr": "Kluuvi Koyu Kurutuluyor"
+   },
+   "sub": {
+    "en": "1849: a dam and a pump empty Kluuvi bay; its basin is filled with sand",
+    "tr": "1849: bir set ve pompa Kluuvi koyunu boşaltır; çukur kumla doldurulur"
+   },
+   "population": [
+    19400,
+    21000
+   ],
+   "camera": {
+    "center": [
+     60.172,
+     24.9465
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1852,
+   "to": 1854.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Grand Duchy of Finland",
+    "tr": "Finlandiya Büyük Dükalığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "The Church Is Finished",
+    "tr": "Kilise Tamamlanıyor"
+   },
+   "sub": {
+    "en": "15 February 1852: St Nicholas' Church is inaugurated after 22 years of work",
+    "tr": "15 Şubat 1852: Aziz Nikolaos Kilisesi 22 yıllık çalışmanın ardından açılır"
+   },
+   "population": [
+    21000,
+    21400
+   ],
+   "camera": {
+    "center": [
+     60.1702,
+     24.9522
+    ],
+    "dist_km": 2.0
+   }
+  },
+  {
+   "from": 1855,
+   "to": 1855.95,
+   "seconds": 11.5,
+   "era": {
+    "en": "Grand Duchy of Finland",
+    "tr": "Finlandiya Büyük Dükalığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Sveaborg Under Fire",
+    "tr": "Sveaborg Ateş Altında"
+   },
+   "sub": {
+    "en": "9–10 August 1855: an Anglo-French fleet shells Sveaborg for 47 hours",
+    "tr": "9–10 Ağustos 1855: bir İngiliz-Fransız filosu Sveaborg'u 47 saat bombalar"
+   },
+   "population": [
+    21500,
+    21600
+   ],
+   "camera": {
+    "center": [
+     60.15,
+     24.976
+    ],
+    "dist_km": 5.0
+   }
+  },
+  {
+   "from": 1856,
+   "to": 1861.9,
+   "seconds": 6.5,
+   "era": {
+    "en": "Grand Duchy of Finland",
+    "tr": "Finlandiya Büyük Dükalığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "population": [
+    21600,
+    23700
+   ],
+   "camera": {
+    "center": [
+     60.168,
+     24.948
+    ],
+    "dist_km": 4.5
+   }
+  },
+  {
+   "from": 1862,
+   "to": 1867.9,
+   "seconds": 12.5,
+   "era": {
+    "en": "Grand Duchy of Finland",
+    "tr": "Finlandiya Büyük Dükalığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "The Railway Arrives",
+    "tr": "Demiryolu Geliyor"
+   },
+   "sub": {
+    "en": "1862: the first railway, to Hämeenlinna, starts from a station on the dried bay",
+    "tr": "1862: Hämeenlinna'ya giden ilk demiryolu, kurutulan koydaki istasyondan başlar"
+   },
+   "population": [
+    23700,
+    28800
+   ],
+   "camera": {
+    "center": [
+     60.174,
+     24.942
+    ],
+    "dist_km": 3.2
+   },
+   "chapter": {
+    "en": "Railways and Industry",
+    "tr": "Demiryolu ve Sanayi"
+   }
+  },
+  {
+   "from": 1868,
+   "to": 1869.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Grand Duchy of Finland",
+    "tr": "Finlandiya Büyük Dükalığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Uspenski Cathedral",
+    "tr": "Uspenski Katedrali"
+   },
+   "sub": {
+    "en": "1868: the Orthodox Uspenski Cathedral is completed on the hill of Katajanokka",
+    "tr": "1868: Ortodoks Uspenski Katedrali Katajanokka tepesinde tamamlanır"
+   },
+   "population": [
+    28900,
+    30800
+   ],
+   "camera": {
+    "center": [
+     60.1684,
+     24.959
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1870,
+   "to": 1886.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Grand Duchy of Finland",
+    "tr": "Finlandiya Büyük Dükalığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Factories and Workers",
+    "tr": "Fabrikalar ve İşçiler"
+   },
+   "sub": {
+    "en": "1870: a railway to St Petersburg; industry grows at Sörnäinen, workers settle in Kallio",
+    "tr": "1870: St. Petersburg demiryolu; Sörnäinen'de sanayi büyür, işçiler Kallio'ya yerleşir"
+   },
+   "population": [
+    30900,
+    54900
+   ],
+   "camera": {
+    "center": [
+     60.18,
+     24.958
+    ],
+    "dist_km": 5.0
+   }
+  },
+  {
+   "from": 1887,
+   "to": 1899.9,
+   "seconds": 10.5,
+   "era": {
+    "en": "Grand Duchy of Finland",
+    "tr": "Finlandiya Büyük Dükalığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "The Ateneum",
+    "tr": "Ateneum"
+   },
+   "sub": {
+    "en": "1887: the Ateneum rises on Railway Square; by 1890 the city has 61,530 people",
+    "tr": "1887: Ateneum Demiryolu Meydanı'nda yükselir; 1890'da şehirde 61.530 kişi yaşar"
+   },
+   "population": [
+    55100,
+    93200
+   ],
+   "camera": {
+    "center": [
+     60.1705,
+     24.944
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1900,
+   "to": 1911.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Grand Duchy of Finland",
+    "tr": "Finlandiya Büyük Dükalığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Electric Trams",
+    "tr": "Elektrikli Tramvay"
+   },
+   "sub": {
+    "en": "1900: electric trams start running; the city has about 93,600 people",
+    "tr": "1900: elektrikli tramvaylar çalışmaya başlar; şehirde yaklaşık 93.600 kişi yaşar"
+   },
+   "population": [
+    93600,
+    147000
+   ],
+   "camera": {
+    "center": [
+     60.172,
+     24.945
+    ],
+    "dist_km": 6.0
+   }
+  },
+  {
+   "from": 1912,
+   "to": 1912.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Grand Duchy of Finland",
+    "tr": "Finlandiya Büyük Dükalığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "The Long Bridge",
+    "tr": "Uzun Köprü"
+   },
+   "sub": {
+    "en": "1912: a stone Long Bridge replaces the wooden ones that crossed here since 1651",
+    "tr": "1912: 1651'den beri buradaki ahşap köprülerin yerini taş Uzun Köprü alır"
+   },
+   "population": [
+    147000,
+    152000
+   ],
+   "camera": {
+    "center": [
+     60.1765,
+     24.95
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1913,
+   "to": 1916.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Grand Duchy of Finland",
+    "tr": "Finlandiya Büyük Dükalığı"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "The West Harbour",
+    "tr": "Batı Limanı"
+   },
+   "sub": {
+    "en": "1913: work starts on a new harbour, filling the sea around the Jätkäsaari islands",
+    "tr": "1913: Jätkäsaari adaları çevresindeki deniz doldurularak yeni bir limanın yapımı başlar"
+   },
+   "population": [
+    152000,
+    174000
+   ],
+   "camera": {
+    "center": [
+     60.158,
+     24.92
+    ],
+    "dist_km": 3.6
+   }
+  },
+  {
+   "from": 1917,
+   "to": 1918.9,
+   "seconds": 12.5,
+   "era": {
+    "en": "Independent Finland",
+    "tr": "Bağımsız Finlandiya"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Independence",
+    "tr": "Bağımsızlık"
+   },
+   "sub": {
+    "en": "1917: Finland becomes independent; 13 April 1918: German troops take the city from the Reds",
+    "tr": "1917: Finlandiya bağımsız olur; 13 Nisan 1918: Alman birlikleri şehri Kızıllardan alır"
+   },
+   "population": [
+    175000,
+    187000
+   ],
+   "camera": {
+    "center": [
+     60.17,
+     24.948
+    ],
+    "dist_km": 6.0
+   },
+   "chapter": {
+    "en": "Independent Finland",
+    "tr": "Bağımsız Finlandiya"
+   }
+  },
+  {
+   "from": 1919,
+   "to": 1929.9,
+   "seconds": 12.5,
+   "era": {
+    "en": "Independent Finland",
+    "tr": "Bağımsız Finlandiya"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Central Station",
+    "tr": "Merkez İstasyonu"
+   },
+   "sub": {
+    "en": "1919: Eliel Saarinen's granite Central Station opens; the city has 187,544 people",
+    "tr": "1919: Eliel Saarinen'in granit Merkez İstasyonu açılır; şehirde 187.544 kişi yaşar"
+   },
+   "population": [
+    188000,
+    206000
+   ],
+   "camera": {
+    "center": [
+     60.1722,
+     24.9414
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1930,
+   "to": 1937.9,
+   "seconds": 8.5,
+   "era": {
+    "en": "Independent Finland",
+    "tr": "Bağımsız Finlandiya"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "200,000 People",
+    "tr": "200.000 İnsan"
+   },
+   "sub": {
+    "en": "1930: the city reaches 200,000 people; new stone blocks fill Töölö",
+    "tr": "1930: şehir 200.000 kişiye ulaşır; Töölö yeni taş bloklarla dolar"
+   },
+   "population": [
+    206000,
+    240000
+   ],
+   "camera": {
+    "center": [
+     60.18,
+     24.935
+    ],
+    "dist_km": 7.0
+   }
+  },
+  {
+   "from": 1938,
+   "to": 1938.95,
+   "seconds": 11.5,
+   "era": {
+    "en": "Independent Finland",
+    "tr": "Bağımsız Finlandiya"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "The Olympic Stadium",
+    "tr": "Olimpiyat Stadı"
+   },
+   "sub": {
+    "en": "1934–1938: a stadium with a 72-metre tower is built for the 1940 Games",
+    "tr": "1934–1938: 1940 Oyunları için 72 metrelik kuleli bir stat inşa edilir"
+   },
+   "population": [
+    240000,
+    245000
+   ],
+   "camera": {
+    "center": [
+     60.187,
+     24.9275
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1939,
+   "to": 1943.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Independent Finland",
+    "tr": "Bağımsız Finlandiya"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "The Winter War",
+    "tr": "Kış Savaşı"
+   },
+   "sub": {
+    "en": "30 November 1939: the Soviet Union attacks Finland and Helsinki is bombed",
+    "tr": "30 Kasım 1939: Sovyetler Birliği Finlandiya'ya saldırır, Helsinki bombalanır"
+   },
+   "population": [
+    245000,
+    270000
+   ],
+   "camera": {
+    "center": [
+     60.172,
+     24.95
+    ],
+    "dist_km": 9.0
+   },
+   "chapter": {
+    "en": "War and the Olympics",
+    "tr": "Savaş ve Olimpiyatlar"
+   }
+  },
+  {
+   "from": 1944,
+   "to": 1945.9,
+   "seconds": 12.5,
+   "era": {
+    "en": "Independent Finland",
+    "tr": "Bağımsız Finlandiya"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "The Great Raids",
+    "tr": "Büyük Hava Saldırıları"
+   },
+   "sub": {
+    "en": "February 1944: three great air raids; only 530 of some 16,500 bombs hit the inner city",
+    "tr": "Şubat 1944: üç büyük hava saldırısı; 16.500 kadar bombanın yalnızca 530'u şehir merkezine düşer"
+   },
+   "population": [
+    271000,
+    276000
+   ],
+   "camera": {
+    "center": [
+     60.165,
+     24.96
+    ],
+    "dist_km": 12.0
+   }
+  },
+  {
+   "from": 1946,
+   "to": 1951.9,
+   "seconds": 12.5,
+   "era": {
+    "en": "Independent Finland",
+    "tr": "Bağımsız Finlandiya"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Greater Helsinki",
+    "tr": "Büyük Helsinki"
+   },
+   "sub": {
+    "en": "1946: the city's area grows fivefold, and 51,000 new residents join it",
+    "tr": "1946: şehrin yüzölçümü beş katına çıkar ve 51.000 yeni sakin katılır"
+   },
+   "population": [
+    327000,
+    379000
+   ],
+   "camera": {
+    "center": [
+     60.21,
+     24.97
+    ],
+    "dist_km": 24.0
+   }
+  },
+  {
+   "from": 1952,
+   "to": 1952.95,
+   "seconds": 12.5,
+   "era": {
+    "en": "Independent Finland",
+    "tr": "Bağımsız Finlandiya"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "The 1952 Olympics",
+    "tr": "1952 Olimpiyatları"
+   },
+   "sub": {
+    "en": "19 July 1952: the Summer Olympics open with 69 nations; athletes live in Käpylä",
+    "tr": "19 Temmuz 1952: Yaz Olimpiyatları 69 ülkeyle açılır; sporcular Käpylä'da kalır"
+   },
+   "population": [
+    379000,
+    384000
+   ],
+   "camera": {
+    "center": [
+     60.198,
+     24.94
+    ],
+    "dist_km": 6.0
+   }
+  },
+  {
+   "from": 1953,
+   "to": 1966.9,
+   "seconds": 10.5,
+   "era": {
+    "en": "Independent Finland",
+    "tr": "Bağımsız Finlandiya"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Forest Suburbs",
+    "tr": "Orman Banliyöleri"
+   },
+   "sub": {
+    "en": "From the 1960s: new suburbs rise in the east; Helsinki passes half a million people",
+    "tr": "1960'lardan itibaren: doğuda yeni banliyöler yükselir; Helsinki yarım milyonu geçer"
+   },
+   "population": [
+    385000,
+    468000
+   ],
+   "camera": {
+    "center": [
+     60.205,
+     25.03
+    ],
+    "dist_km": 18.0
+   },
+   "chapter": {
+    "en": "Suburbs and the Metro",
+    "tr": "Banliyöler ve Metro"
+   }
+  },
+  {
+   "from": 1967,
+   "to": 1972.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Independent Finland",
+    "tr": "Bağımsız Finlandiya"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Finlandia Hall",
+    "tr": "Finlandia Salonu"
+   },
+   "sub": {
+    "en": "2 December 1971: Alvar Aalto's white Finlandia Hall is completed by Töölö Bay",
+    "tr": "2 Aralık 1971: Alvar Aalto'nun beyaz Finlandia Salonu Töölö Koyu kıyısında tamamlanır"
+   },
+   "population": [
+    469000,
+    510000
+   ],
+   "camera": {
+    "center": [
+     60.1757,
+     24.934
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1973,
+   "to": 1981.9,
+   "seconds": 10.5,
+   "era": {
+    "en": "Independent Finland",
+    "tr": "Bağımsız Finlandiya"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "East Pasila",
+    "tr": "Doğu Pasila"
+   },
+   "sub": {
+    "en": "1970s–1980s: a new district, East Pasila, is built beside the rail yard",
+    "tr": "1970'ler–1980'ler: demiryolu sahasının yanında yeni bir semt, Doğu Pasila kurulur"
+   },
+   "population": [
+    511000,
+    513000
+   ],
+   "camera": {
+    "center": [
+     60.1985,
+     24.936
+    ],
+    "dist_km": 4.0
+   }
+  },
+  {
+   "from": 1982,
+   "to": 1990.9,
+   "seconds": 12.5,
+   "era": {
+    "en": "Independent Finland",
+    "tr": "Bağımsız Finlandiya"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "The Metro",
+    "tr": "Metro"
+   },
+   "sub": {
+    "en": "1982: the Metro opens between Hakaniemi and Itäkeskus; it reaches Kamppi in 1983",
+    "tr": "1982: metro Hakaniemi ile Itäkeskus arasında açılır; 1983'te Kamppi'ye ulaşır"
+   },
+   "population": [
+    513000,
+    515000
+   ],
+   "camera": {
+    "center": [
+     60.195,
+     25.015
+    ],
+    "dist_km": 13.0
+   }
+  },
+  {
+   "from": 1991,
+   "to": 2007.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "World Heritage",
+    "tr": "Dünya Mirası"
+   },
+   "sub": {
+    "en": "1991: Suomenlinna becomes a UNESCO World Heritage Site; 2000: European Capital of Culture",
+    "tr": "1991: Suomenlinna UNESCO Dünya Mirası olur; 2000: Avrupa Kültür Başkenti"
+   },
+   "population": [
+    515000,
+    582000
+   ],
+   "camera": {
+    "center": [
+     60.146,
+     24.984
+    ],
+    "dist_km": 3.8
+   },
+   "chapter": {
+    "en": "Helsinki Today",
+    "tr": "Bugünün Helsinki'si"
+   }
+  },
+  {
+   "from": 2008,
+   "to": 2009.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "The Harbours Move Out",
+    "tr": "Limanlar Taşınıyor"
+   },
+   "sub": {
+    "en": "November 2008: the cargo port moves to Vuosaari, freeing Jätkäsaari and Kalasatama",
+    "tr": "Kasım 2008: yük limanı Vuosaari'ye taşınır; Jätkäsaari ve Kalasatama boşalır"
+   },
+   "population": [
+    583000,
+    589000
+   ],
+   "camera": {
+    "center": [
+     60.18,
+     25.03
+    ],
+    "dist_km": 16.0
+   }
+  },
+  {
+   "from": 2010,
+   "to": 2017.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "New Waterfronts",
+    "tr": "Yeni Kıyılar"
+   },
+   "sub": {
+    "en": "From 2010: homes on Jätkäsaari, towers at Kalasatama; 2017: the West Metro opens",
+    "tr": "2010'dan itibaren: Jätkäsaari'de konutlar, Kalasatama'da kuleler; 2017: Batı Metrosu açılır"
+   },
+   "population": [
+    589000,
+    642000
+   ],
+   "camera": {
+    "center": [
+     60.17,
+     24.945
+    ],
+    "dist_km": 7.5
+   }
+  },
+  {
+   "from": 2018,
+   "to": 2019.9,
+   "seconds": 11.5,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Oodi",
+    "tr": "Oodi"
+   },
+   "sub": {
+    "en": "5 December 2018: the Oodi central library opens; 2019: the Tripla mall at Pasila",
+    "tr": "5 Aralık 2018: Oodi merkez kütüphanesi açılır; 2019: Pasila'da Tripla alışveriş merkezi"
+   },
+   "population": [
+    642000,
+    656000
+   ],
+   "camera": {
+    "center": [
+     60.1765,
+     24.938
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 2020,
+   "to": 2026,
+   "seconds": 17.5,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "title": {
+    "en": "Helsinki Today",
+    "tr": "Bugünün Helsinki'si"
+   },
+   "sub": {
+    "en": "August 2026: the city passes 700,000 people; 1.6 million live in the Helsinki Region",
+    "tr": "Ağustos 2026: şehir 700.000 kişiyi geçer; Helsinki Bölgesi'nde 1,6 milyon kişi yaşar"
+   },
+   "population": [
+    657000,
+    700000
+   ],
+   "camera": {
+    "center": [
+     60.19,
+     24.975
+    ],
+    "dist_km": 26.0
+   }
+  }
+ ],
+ "districts": [
+  {
+   "name": "Helsingfors 1550 (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     60.21707,
+     24.98242
+    ],
+    [
+     60.21719,
+     24.98138
+    ],
+    [
+     60.21687,
+     24.97938
+    ],
+    [
+     60.21618,
+     24.97681
+    ],
+    [
+     60.21526,
+     24.97417
+    ],
+    [
+     60.21429,
+     24.972
+    ],
+    [
+     60.21345,
+     24.97072
+    ],
+    [
+     60.21293,
+     24.97058
+    ],
+    [
+     60.21281,
+     24.97162
+    ],
+    [
+     60.21313,
+     24.97362
+    ],
+    [
+     60.21382,
+     24.97619
+    ],
+    [
+     60.21474,
+     24.97883
+    ],
+    [
+     60.21571,
+     24.981
+    ],
+    [
+     60.21655,
+     24.98228
+    ]
+   ],
+   "from": 1550.4,
+   "to": 1562,
+   "density": 0.55,
+   "grain_m": 40,
+   "grow_from": [
+    60.215,
+    24.9765
+   ],
+   "fade": [
+    1640,
+    1660,
+    0.03
+   ]
+  },
+  {
+   "name": "Vironniemi town 1640 (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     60.1683,
+     24.9478
+    ],
+    [
+     60.1682,
+     24.9575
+    ],
+    [
+     60.17,
+     24.9605
+    ],
+    [
+     60.1735,
+     24.9598
+    ],
+    [
+     60.174,
+     24.951
+    ],
+    [
+     60.1722,
+     24.9472
+    ]
+   ],
+   "from": 1640.4,
+   "to": 1652,
+   "density": 0.55,
+   "grain_m": 45,
+   "grow_from": [
+    60.1705,
+    24.953
+   ]
+  },
+  {
+   "name": "Town rebuilt after 1654 (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     60.1683,
+     24.9478
+    ],
+    [
+     60.1682,
+     24.9575
+    ],
+    [
+     60.17,
+     24.9605
+    ],
+    [
+     60.1735,
+     24.9598
+    ],
+    [
+     60.174,
+     24.951
+    ],
+    [
+     60.1722,
+     24.9472
+    ]
+   ],
+   "from": 1655,
+   "to": 1680,
+   "density": 0.6,
+   "grain_m": 45,
+   "grow_from": [
+    60.1705,
+    24.953
+   ]
+  },
+  {
+   "name": "Town rebuilt after 1721 (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     60.1672,
+     24.9448
+    ],
+    [
+     60.1668,
+     24.9585
+    ],
+    [
+     60.169,
+     24.962
+    ],
+    [
+     60.1745,
+     24.9612
+    ],
+    [
+     60.1752,
+     24.95
+    ],
+    [
+     60.1725,
+     24.945
+    ]
+   ],
+   "from": 1721.5,
+   "to": 1747,
+   "density": 0.6,
+   "grain_m": 45,
+   "grow_from": [
+    60.1705,
+    24.953
+   ],
+   "holes": [
+    [
+     [
+      60.1688,
+      24.9505
+     ],
+     [
+      60.1688,
+      24.952
+     ],
+     [
+      60.17,
+      24.952
+     ],
+     [
+      60.17,
+      24.9505
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Sveaborg (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     60.1494,
+     24.98648
+    ],
+    [
+     60.14903,
+     24.98396
+    ],
+    [
+     60.14759,
+     24.98154
+    ],
+    [
+     60.14536,
+     24.97969
+    ],
+    [
+     60.14278,
+     24.97878
+    ],
+    [
+     60.14037,
+     24.979
+    ],
+    [
+     60.1386,
+     24.98029
+    ],
+    [
+     60.13782,
+     24.9824
+    ],
+    [
+     60.13819,
+     24.98492
+    ],
+    [
+     60.13963,
+     24.98734
+    ],
+    [
+     60.14186,
+     24.98919
+    ],
+    [
+     60.14444,
+     24.9901
+    ],
+    [
+     60.14685,
+     24.98988
+    ],
+    [
+     60.14862,
+     24.98859
+    ]
+   ],
+   "from": 1748.3,
+   "to": 1790,
+   "density": 0.45,
+   "grain_m": 55,
+   "grow_from": [
+    60.14361,
+    24.98444
+   ]
+  },
+  {
+   "name": "Town after 1808 (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     60.1695,
+     24.95565
+    ],
+    [
+     60.17022,
+     24.9551
+    ],
+    [
+     60.17075,
+     24.95358
+    ],
+    [
+     60.17095,
+     24.9515
+    ],
+    [
+     60.17075,
+     24.94942
+    ],
+    [
+     60.17022,
+     24.9479
+    ],
+    [
+     60.1695,
+     24.94735
+    ],
+    [
+     60.16878,
+     24.9479
+    ],
+    [
+     60.16825,
+     24.94942
+    ],
+    [
+     60.16805,
+     24.9515
+    ],
+    [
+     60.16825,
+     24.95358
+    ],
+    [
+     60.16878,
+     24.9551
+    ]
+   ],
+   "from": 1809,
+   "to": 1811,
+   "density": 0.45,
+   "grain_m": 45,
+   "grow_from": [
+    60.1695,
+    24.9515
+   ]
+  },
+  {
+   "name": "Empire centre, 1812 plan (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     60.164,
+     24.939
+    ],
+    [
+     60.164,
+     24.96
+    ],
+    [
+     60.167,
+     24.964
+    ],
+    [
+     60.176,
+     24.964
+    ],
+    [
+     60.1765,
+     24.948
+    ],
+    [
+     60.17,
+     24.939
+    ]
+   ],
+   "from": 1812.5,
+   "to": 1850,
+   "density": 0.75,
+   "grain_m": 55,
+   "grow_from": [
+    60.1694,
+    24.9525
+   ],
+   "grid_deg": 0,
+   "holes": [
+    [
+     [
+      60.1688,
+      24.9515
+     ],
+     [
+      60.1688,
+      24.9535
+     ],
+     [
+      60.17,
+      24.9535
+     ],
+     [
+      60.17,
+      24.9515
+     ]
+    ],
+    [
+     [
+      60.1667,
+      24.944
+     ],
+     [
+      60.1667,
+      24.952
+     ],
+     [
+      60.1675,
+      24.952
+     ],
+     [
+      60.1675,
+      24.944
+     ]
+    ],
+    [
+     [
+      60.1668,
+      24.9522
+     ],
+     [
+      60.1668,
+      24.9545
+     ],
+     [
+      60.1683,
+      24.9545
+     ],
+     [
+      60.1683,
+      24.9522
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Kluuvi and Kamppi (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     60.163,
+     24.926
+    ],
+    [
+     60.164,
+     24.939
+    ],
+    [
+     60.17,
+     24.939
+    ],
+    [
+     60.1725,
+     24.937
+    ],
+    [
+     60.172,
+     24.926
+    ]
+   ],
+   "from": 1850,
+   "to": 1895,
+   "density": 0.7,
+   "grain_m": 60,
+   "grow_from": [
+    60.169,
+    24.938
+   ],
+   "grid_deg": 0
+  },
+  {
+   "name": "Sörnäinen industry (≈)",
+   "style": "industrial",
+   "poly": [
+    [
+     60.18,
+     24.965
+    ],
+    [
+     60.181,
+     24.982
+    ],
+    [
+     60.19,
+     24.982
+    ],
+    [
+     60.188,
+     24.969
+    ]
+   ],
+   "from": 1865,
+   "to": 1900,
+   "density": 0.6,
+   "grain_m": 80,
+   "grow_from": [
+    60.185,
+    24.972
+   ]
+  },
+  {
+   "name": "Kallio workers' houses (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     60.1775,
+     24.942
+    ],
+    [
+     60.178,
+     24.964
+    ],
+    [
+     60.187,
+     24.97
+    ],
+    [
+     60.192,
+     24.96
+    ],
+    [
+     60.191,
+     24.942
+    ]
+   ],
+   "from": 1870,
+   "to": 1900,
+   "density": 0.55,
+   "grain_m": 60,
+   "grow_from": [
+    60.184,
+    24.95
+   ]
+  },
+  {
+   "name": "Ullanlinna and Punavuori (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     60.1545,
+     24.928
+    ],
+    [
+     60.1545,
+     24.952
+    ],
+    [
+     60.16,
+     24.956
+    ],
+    [
+     60.1645,
+     24.952
+    ],
+    [
+     60.164,
+     24.928
+    ]
+   ],
+   "from": 1880,
+   "to": 1915,
+   "density": 0.75,
+   "grain_m": 60,
+   "grow_from": [
+    60.161,
+    24.94
+   ],
+   "grid_deg": 0,
+   "holes": [
+    [
+     [
+      60.1625,
+      24.95757
+     ],
+     [
+      60.16314,
+      24.95698
+     ],
+     [
+      60.16353,
+      24.95545
+     ],
+     [
+      60.16353,
+      24.95355
+     ],
+     [
+      60.16314,
+      24.95202
+     ],
+     [
+      60.1625,
+      24.95143
+     ],
+     [
+      60.16186,
+      24.95202
+     ],
+     [
+      60.16147,
+      24.95355
+     ],
+     [
+      60.16147,
+      24.95545
+     ],
+     [
+      60.16186,
+      24.95698
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Katajanokka (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     60.166,
+     24.9615
+    ],
+    [
+     60.1665,
+     24.976
+    ],
+    [
+     60.1705,
+     24.976
+    ],
+    [
+     60.1712,
+     24.962
+    ]
+   ],
+   "from": 1890,
+   "to": 1912,
+   "density": 0.7,
+   "grain_m": 60,
+   "grow_from": [
+    60.168,
+    24.968
+   ],
+   "holes": [
+    [
+     [
+      60.1684,
+      24.96106
+     ],
+     [
+      60.16872,
+      24.96069
+     ],
+     [
+      60.16885,
+      24.9598
+     ],
+     [
+      60.16872,
+      24.95891
+     ],
+     [
+      60.1684,
+      24.95854
+     ],
+     [
+      60.16808,
+      24.95891
+     ],
+     [
+      60.16795,
+      24.9598
+     ],
+     [
+      60.16808,
+      24.96069
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Kallio in stone (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     60.1775,
+     24.942
+    ],
+    [
+     60.178,
+     24.964
+    ],
+    [
+     60.187,
+     24.97
+    ],
+    [
+     60.192,
+     24.96
+    ],
+    [
+     60.191,
+     24.942
+    ]
+   ],
+   "from": 1905,
+   "to": 1930,
+   "density": 0.75,
+   "grain_m": 60,
+   "grow_from": [
+    60.184,
+    24.95
+   ],
+   "grid_deg": 0
+  },
+  {
+   "name": "West Harbour (≈)",
+   "style": "industrial",
+   "poly": [
+    [
+     60.152,
+     24.906
+    ],
+    [
+     60.1505,
+     24.916
+    ],
+    [
+     60.156,
+     24.922
+    ],
+    [
+     60.16,
+     24.917
+    ],
+    [
+     60.159,
+     24.907
+    ]
+   ],
+   "from": 1926,
+   "to": 1940,
+   "density": 0.5,
+   "grain_m": 90,
+   "grow_from": [
+    60.15524,
+    24.91171
+   ]
+  },
+  {
+   "name": "Töölö (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     60.176,
+     24.912
+    ],
+    [
+     60.177,
+     24.93
+    ],
+    [
+     60.185,
+     24.931
+    ],
+    [
+     60.195,
+     24.925
+    ],
+    [
+     60.194,
+     24.91
+    ],
+    [
+     60.185,
+     24.905
+    ]
+   ],
+   "from": 1910,
+   "to": 1940,
+   "density": 0.7,
+   "grain_m": 60,
+   "grow_from": [
+    60.183,
+    24.923
+   ],
+   "holes": [
+    [
+     [
+      60.187,
+      24.93071
+     ],
+     [
+      60.1878,
+      24.93002
+     ],
+     [
+      60.18829,
+      24.92822
+     ],
+     [
+      60.18829,
+      24.92598
+     ],
+     [
+      60.1878,
+      24.92418
+     ],
+     [
+      60.187,
+      24.92349
+     ],
+     [
+      60.1862,
+      24.92418
+     ],
+     [
+      60.18571,
+      24.92598
+     ],
+     [
+      60.18571,
+      24.92822
+     ],
+     [
+      60.1862,
+      24.93002
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Inner suburbs 1915–1955 (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     60.15,
+     24.87
+    ],
+    [
+     60.23,
+     24.87
+    ],
+    [
+     60.235,
+     25.03
+    ],
+    [
+     60.195,
+     25.04
+    ],
+    [
+     60.16,
+     25.01
+    ]
+   ],
+   "from": 1915,
+   "to": 1955,
+   "density": 0.6,
+   "grain_m": 85,
+   "grow_from": [
+    60.18,
+    24.95
+   ],
+   "holes": [
+    [
+     [
+      60.154,
+      24.905
+     ],
+     [
+      60.196,
+      24.905
+     ],
+     [
+      60.196,
+      24.983
+     ],
+     [
+      60.164,
+      24.98
+     ],
+     [
+      60.154,
+      24.955
+     ]
+    ],
+    [
+     [
+      60.19,
+      24.92
+     ],
+     [
+      60.192,
+      24.928
+     ],
+     [
+      60.21,
+      24.925
+     ],
+     [
+      60.25,
+      24.925
+     ],
+     [
+      60.26,
+      24.915
+     ],
+     [
+      60.24,
+      24.905
+     ],
+     [
+      60.21,
+      24.908
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Greater Helsinki 1946–1985 (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     60.14,
+     24.78
+    ],
+    [
+     60.295,
+     24.78
+    ],
+    [
+     60.305,
+     25.1
+    ],
+    [
+     60.255,
+     25.21
+    ],
+    [
+     60.19,
+     25.21
+    ],
+    [
+     60.175,
+     25.05
+    ]
+   ],
+   "from": 1946.2,
+   "to": 1985,
+   "density": 0.55,
+   "grain_m": 140,
+   "grow_from": [
+    60.2,
+    24.96
+   ],
+   "holes": [
+    [
+     [
+      60.15,
+      24.87
+     ],
+     [
+      60.23,
+      24.87
+     ],
+     [
+      60.235,
+      25.03
+     ],
+     [
+      60.195,
+      25.04
+     ],
+     [
+      60.16,
+      25.01
+     ]
+    ],
+    [
+     [
+      60.19,
+      24.92
+     ],
+     [
+      60.192,
+      24.928
+     ],
+     [
+      60.21,
+      24.925
+     ],
+     [
+      60.25,
+      24.925
+     ],
+     [
+      60.26,
+      24.915
+     ],
+     [
+      60.24,
+      24.905
+     ],
+     [
+      60.21,
+      24.908
+     ]
+    ],
+    [
+     [
+      60.195,
+      25.035
+     ],
+     [
+      60.245,
+      25.035
+     ],
+     [
+      60.25,
+      25.16
+     ],
+     [
+      60.215,
+      25.17
+     ],
+     [
+      60.195,
+      25.1
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "East Helsinki suburbs (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     60.195,
+     25.035
+    ],
+    [
+     60.245,
+     25.035
+    ],
+    [
+     60.25,
+     25.16
+    ],
+    [
+     60.215,
+     25.17
+    ],
+    [
+     60.195,
+     25.1
+    ]
+   ],
+   "from": 1960,
+   "to": 1990,
+   "density": 0.5,
+   "grain_m": 110,
+   "grow_from": [
+    60.21,
+    25.08
+   ]
+  },
+  {
+   "name": "Region 1965–2015 (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     60.13,
+     24.705
+    ],
+    [
+     60.325,
+     24.705
+    ],
+    [
+     60.325,
+     25.245
+    ],
+    [
+     60.17,
+     25.245
+    ],
+    [
+     60.13,
+     25.1
+    ]
+   ],
+   "from": 1965,
+   "to": 2015,
+   "density": 0.4,
+   "grain_m": 200,
+   "grow_from": [
+    60.2,
+    24.96
+   ],
+   "holes": [
+    [
+     [
+      60.14,
+      24.78
+     ],
+     [
+      60.295,
+      24.78
+     ],
+     [
+      60.305,
+      25.1
+     ],
+     [
+      60.255,
+      25.21
+     ],
+     [
+      60.19,
+      25.21
+     ],
+     [
+      60.175,
+      25.05
+     ]
+    ],
+    [
+     [
+      60.3,
+      24.92
+     ],
+     [
+      60.3,
+      25.0
+     ],
+     [
+      60.33,
+      25.0
+     ],
+     [
+      60.33,
+      24.92
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "East Pasila (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     60.199,
+     24.94703
+    ],
+    [
+     60.20049,
+     24.94582
+    ],
+    [
+     60.20158,
+     24.94251
+    ],
+    [
+     60.20198,
+     24.938
+    ],
+    [
+     60.20158,
+     24.93349
+    ],
+    [
+     60.20049,
+     24.93018
+    ],
+    [
+     60.199,
+     24.92897
+    ],
+    [
+     60.19751,
+     24.93018
+    ],
+    [
+     60.19642,
+     24.93349
+    ],
+    [
+     60.19602,
+     24.938
+    ],
+    [
+     60.19642,
+     24.94251
+    ],
+    [
+     60.19751,
+     24.94582
+    ]
+   ],
+   "from": 1972,
+   "to": 1988,
+   "density": 0.5,
+   "grain_m": 90,
+   "grow_from": [
+    60.1985,
+    24.933
+   ]
+  },
+  {
+   "name": "Jätkäsaari (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     60.152,
+     24.906
+    ],
+    [
+     60.1505,
+     24.916
+    ],
+    [
+     60.156,
+     24.922
+    ],
+    [
+     60.16,
+     24.917
+    ],
+    [
+     60.159,
+     24.907
+    ]
+   ],
+   "from": 2010,
+   "to": 2025,
+   "density": 0.6,
+   "grain_m": 80,
+   "grow_from": [
+    60.15524,
+    24.91171
+   ]
+  },
+  {
+   "name": "Kalasatama (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     60.18952,
+     24.98306
+    ],
+    [
+     60.18973,
+     24.98017
+    ],
+    [
+     60.18894,
+     24.97697
+    ],
+    [
+     60.18736,
+     24.97431
+    ],
+    [
+     60.18541,
+     24.97291
+    ],
+    [
+     60.18363,
+     24.97314
+    ],
+    [
+     60.18248,
+     24.97494
+    ],
+    [
+     60.18227,
+     24.97783
+    ],
+    [
+     60.18306,
+     24.98103
+    ],
+    [
+     60.18464,
+     24.98369
+    ],
+    [
+     60.18659,
+     24.98509
+    ],
+    [
+     60.18837,
+     24.98486
+    ]
+   ],
+   "from": 2010,
+   "to": 2026,
+   "density": 0.4,
+   "grain_m": 100,
+   "grow_from": [
+    60.18472,
+    24.98056
+   ]
+  }
+ ],
+ "walls": [],
+ "roads": [
+  {
+   "name": "Railway to Hämeenlinna (≈ line)",
+   "path": [
+    [
+     60.1728,
+     24.941
+    ],
+    [
+     60.179,
+     24.938
+    ],
+    [
+     60.187,
+     24.935
+    ],
+    [
+     60.199,
+     24.9345
+    ],
+    [
+     60.215,
+     24.937
+    ],
+    [
+     60.238,
+     24.952
+    ],
+    [
+     60.255,
+     24.98
+    ],
+    [
+     60.275,
+     25.02
+    ],
+    [
+     60.292,
+     25.044
+    ],
+    [
+     60.324,
+     25.06
+    ]
+   ],
+   "from": 1861.5,
+   "kind": "rail",
+   "width_m": 14
+  }
+ ],
+ "bridges": [
+  {
+   "name": "Pitkäsilta (wooden)",
+   "path": [
+    [
+     60.1757,
+     24.95
+    ],
+    [
+     60.1771,
+     24.95
+    ]
+   ],
+   "built": 1651,
+   "removed": 1911.5,
+   "style": "wood",
+   "width_m": 10
+  },
+  {
+   "name": "Pitkäsilta (stone)",
+   "path": [
+    [
+     60.1757,
+     24.95
+    ],
+    [
+     60.1771,
+     24.95
+    ]
+   ],
+   "built": 1911.6,
+   "style": "stone",
+   "width_m": 20
+  }
+ ],
+ "landmarks": [
+  {
+   "type": "church",
+   "name": {
+    "en": "Ulrika Eleonora Church",
+    "tr": "Ulrika Eleonora Kilisesi"
+   },
+   "at": [
+    60.1695,
+    24.9512
+   ],
+   "built": 1727.3,
+   "removed": 1827,
+   "rise_s": 4,
+   "size_m": [
+    36,
+    16,
+    14
+   ],
+   "scale": 1.4,
+   "rot_deg": 90,
+   "colors": {
+    "wall": "#9b6a4a",
+    "roof": "#5a4a40"
+   }
+  },
+  {
+   "type": "fort",
+   "name": {
+    "en": "Sveaborg",
+    "tr": "Sveaborg"
+   },
+   "at": [
+    60.146,
+    24.983
+   ],
+   "built": 1748.3,
+   "rise_s": 10,
+   "size_m": [
+    260,
+    160,
+    14
+   ],
+   "scale": 1.3,
+   "rot_deg": 80,
+   "colors": {
+    "wall": "#b7aa95",
+    "roof": "#6f6a62"
+   }
+  },
+  {
+   "type": "palace",
+   "name": {
+    "en": "Senate",
+    "tr": "Senato"
+   },
+   "at": [
+    60.169,
+    24.954
+   ],
+   "built": 1818.3,
+   "rise_s": 8,
+   "size_m": [
+    90,
+    60,
+    18
+   ],
+   "rot_deg": 90,
+   "colors": {
+    "wall": "#e7cf9b",
+    "roof": "#6d7477"
+   }
+  },
+  {
+   "type": "palace",
+   "name": {
+    "en": "University main building",
+    "tr": "Üniversite ana binası"
+   },
+   "at": [
+    60.1693,
+    24.9497
+   ],
+   "built": 1828.5,
+   "rise_s": 8,
+   "size_m": [
+    90,
+    55,
+    18
+   ],
+   "rot_deg": 90,
+   "colors": {
+    "wall": "#e7cf9b",
+    "roof": "#6d7477"
+   }
+  },
+  {
+   "type": "domechurch",
+   "name": {
+    "en": "St Nicholas' Church",
+    "tr": "Aziz Nikolaos Kilisesi"
+   },
+   "at": [
+    60.17028,
+    24.95222
+   ],
+   "built": 1830.3,
+   "rise_s": 30,
+   "size_m": [
+    70,
+    70,
+    62
+   ],
+   "scale": 1.3,
+   "colors": {
+    "wall": "#f2efe6",
+    "roof": "#4f8f74",
+    "lantern": true
+   }
+  },
+  {
+   "type": "cathedral",
+   "name": {
+    "en": "Uspenski Cathedral",
+    "tr": "Uspenski Katedrali"
+   },
+   "at": [
+    60.1684,
+    24.9598
+   ],
+   "built": 1864.5,
+   "rise_s": 14,
+   "size_m": [
+    70,
+    35,
+    40
+   ],
+   "scale": 1.3,
+   "rot_deg": 90,
+   "colors": {
+    "wall": "#9a4a3a",
+    "roof": "#4f7f68"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "First railway station",
+    "tr": "İlk tren istasyonu"
+   },
+   "at": [
+    60.1712,
+    24.9425
+   ],
+   "built": 1862.1,
+   "removed": 1915,
+   "rise_s": 4,
+   "size_m": [
+    90,
+    25,
+    12
+   ],
+   "scale": 1.3,
+   "colors": {
+    "wall": "#d8c7a4",
+    "roof": "#6d6d6d"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "Central Station",
+    "tr": "Merkez İstasyonu"
+   },
+   "at": [
+    60.17194,
+    24.94139
+   ],
+   "built": 1915.5,
+   "rise_s": 10,
+   "size_m": [
+    140,
+    60,
+    20
+   ],
+   "scale": 1.3,
+   "colors": {
+    "wall": "#b9b2a5",
+    "roof": "#3f6f62"
+   }
+  },
+  {
+   "type": "clocktower",
+   "name": {
+    "en": "Central Station clock tower",
+    "tr": "Merkez İstasyonu saat kulesi"
+   },
+   "at": [
+    60.17165,
+    24.9422
+   ],
+   "built": 1916.5,
+   "rise_s": 6,
+   "size_m": [
+    12,
+    12,
+    48
+   ],
+   "scale": 1.3,
+   "colors": {
+    "wall": "#b9b2a5",
+    "roof": "#3f6f62"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Ateneum",
+    "tr": "Ateneum"
+   },
+   "at": [
+    60.17,
+    24.9443
+   ],
+   "built": 1886.0,
+   "rise_s": 6,
+   "size_m": [
+    80,
+    45,
+    20
+   ],
+   "scale": 1.3,
+   "colors": {
+    "wall": "#e3d6bd",
+    "roof": "#6d7477"
+   }
+  },
+  {
+   "type": "stadium",
+   "name": {
+    "en": "Olympic Stadium",
+    "tr": "Olimpiyat Stadı"
+   },
+   "at": [
+    60.187,
+    24.9271
+   ],
+   "built": 1934.5,
+   "rise_s": 8,
+   "size_m": [
+    240,
+    170,
+    25
+   ],
+   "scale": 1.3,
+   "colors": {
+    "wall": "#ece9e2",
+    "roof": "#8f9497"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Stadium tower",
+    "tr": "Stat kulesi"
+   },
+   "at": [
+    60.1862,
+    24.9282
+   ],
+   "built": 1936.5,
+   "rise_s": 6,
+   "size_m": [
+    10,
+    10,
+    72
+   ],
+   "scale": 1.2,
+   "colors": {
+    "wall": "#f2f0ea",
+    "roof": "#c9c6bd"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Finlandia Hall",
+    "tr": "Finlandia Salonu"
+   },
+   "at": [
+    60.1757,
+    24.9335
+   ],
+   "built": 1968.0,
+   "rise_s": 8,
+   "size_m": [
+    160,
+    50,
+    25
+   ],
+   "scale": 1.3,
+   "rot_deg": 75,
+   "colors": {
+    "wall": "#f6f5f0",
+    "roof": "#2c2c2c"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Oodi library",
+    "tr": "Oodi kütüphanesi"
+   },
+   "at": [
+    60.1738,
+    24.9381
+   ],
+   "built": 2017.0,
+   "rise_s": 6,
+   "size_m": [
+    120,
+    40,
+    18
+   ],
+   "scale": 1.3,
+   "rot_deg": 0,
+   "colors": {
+    "wall": "#c8a477",
+    "roof": "#dfe6e8"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Tripla",
+    "tr": "Tripla"
+   },
+   "at": [
+    60.1985,
+    24.931
+   ],
+   "built": 2018.0,
+   "rise_s": 6,
+   "size_m": [
+    300,
+    110,
+    30
+   ],
+   "scale": 1.1,
+   "rot_deg": 90,
+   "colors": {
+    "wall": "#9fa7ad",
+    "roof": "#7d8387"
+   }
+  },
+  {
+   "type": "harbor",
+   "name": {
+    "en": "Vuosaari Harbour",
+    "tr": "Vuosaari Limanı"
+   },
+   "at": [
+    60.224,
+    25.19
+   ],
+   "built": 2007.0,
+   "rise_s": 6,
+   "size_m": [
+    900,
+    400,
+    10
+   ],
+   "colors": {
+    "wall": "#8a8f92",
+    "roof": "#c0502e"
+   }
+  }
+ ],
+ "fires": [
+  {
+   "year": 1570.3,
+   "poly": [
+    [
+     60.21707,
+     24.98242
+    ],
+    [
+     60.21719,
+     24.98138
+    ],
+    [
+     60.21687,
+     24.97938
+    ],
+    [
+     60.21618,
+     24.97681
+    ],
+    [
+     60.21526,
+     24.97417
+    ],
+    [
+     60.21429,
+     24.972
+    ],
+    [
+     60.21345,
+     24.97072
+    ],
+    [
+     60.21293,
+     24.97058
+    ],
+    [
+     60.21281,
+     24.97162
+    ],
+    [
+     60.21313,
+     24.97362
+    ],
+    [
+     60.21382,
+     24.97619
+    ],
+    [
+     60.21474,
+     24.97883
+    ],
+    [
+     60.21571,
+     24.981
+    ],
+    [
+     60.21655,
+     24.98228
+    ]
+   ],
+   "duration_s": 6,
+   "plumes": 5
+  },
+  {
+   "year": 1654.6,
+   "poly": [
+    [
+     60.1683,
+     24.9478
+    ],
+    [
+     60.1682,
+     24.9575
+    ],
+    [
+     60.17,
+     24.9605
+    ],
+    [
+     60.1735,
+     24.9598
+    ],
+    [
+     60.174,
+     24.951
+    ],
+    [
+     60.1722,
+     24.9472
+    ]
+   ],
+   "duration_s": 7,
+   "plumes": 7
+  },
+  {
+   "year": 1713.4,
+   "poly": [
+    [
+     60.1683,
+     24.9478
+    ],
+    [
+     60.1682,
+     24.9575
+    ],
+    [
+     60.17,
+     24.9605
+    ],
+    [
+     60.1735,
+     24.9598
+    ],
+    [
+     60.174,
+     24.951
+    ],
+    [
+     60.1722,
+     24.9472
+    ]
+   ],
+   "duration_s": 7,
+   "plumes": 7
+  },
+  {
+   "year": 1808.85,
+   "poly": [
+    [
+     60.1695,
+     24.95565
+    ],
+    [
+     60.17022,
+     24.9551
+    ],
+    [
+     60.17075,
+     24.95358
+    ],
+    [
+     60.17095,
+     24.9515
+    ],
+    [
+     60.17075,
+     24.94942
+    ],
+    [
+     60.17022,
+     24.9479
+    ],
+    [
+     60.1695,
+     24.94735
+    ],
+    [
+     60.16878,
+     24.9479
+    ],
+    [
+     60.16825,
+     24.94942
+    ],
+    [
+     60.16805,
+     24.9515
+    ],
+    [
+     60.16825,
+     24.95358
+    ],
+    [
+     60.16878,
+     24.9551
+    ]
+   ],
+   "duration_s": 6,
+   "plumes": 5
+  }
+ ],
+ "smoke": [
+  {
+   "at": [
+    60.145,
+    24.984
+   ],
+   "from": 1855.6,
+   "to": 1855.75,
+   "scale": 1.4
+  },
+  {
+   "at": [
+    60.145,
+    24.984
+   ],
+   "from": 1808.1,
+   "to": 1808.33,
+   "scale": 1.0
+  }
+ ],
+ "timed_water": [
+  {
+   "name": "Kluuvi bay (≈, filled; land by 1862)",
+   "fill": true,
+   "from": 1540,
+   "to": 1861.5,
+   "poly": [
+    [
+     60.1762,
+     24.9452
+    ],
+    [
+     60.1756,
+     24.949
+    ],
+    [
+     60.1732,
+     24.9482
+    ],
+    [
+     60.1712,
+     24.9472
+    ],
+    [
+     60.1696,
+     24.9464
+    ],
+    [
+     60.1688,
+     24.9452
+    ],
+    [
+     60.1694,
+     24.9434
+    ],
+    [
+     60.1712,
+     24.944
+    ],
+    [
+     60.1735,
+     24.9443
+    ],
+    [
+     60.1752,
+     24.944
+    ]
+   ]
+  },
+  {
+   "name": "Jätkäsaari harbour fill (≈)",
+   "fill": true,
+   "from": 1540,
+   "to": 1925,
+   "poly": [
+    [
+     60.152,
+     24.906
+    ],
+    [
+     60.1505,
+     24.916
+    ],
+    [
+     60.156,
+     24.922
+    ],
+    [
+     60.16,
+     24.917
+    ],
+    [
+     60.159,
+     24.907
+    ]
+   ]
+  }
+ ],
+ "open_spaces": [
+  {
+   "name": "Senate Square",
+   "poly": [
+    [
+     60.1688,
+     24.9515
+    ],
+    [
+     60.1688,
+     24.9535
+    ],
+    [
+     60.17,
+     24.9535
+    ],
+    [
+     60.17,
+     24.9515
+    ]
+   ]
+  },
+  {
+   "name": "Esplanadi (≈)",
+   "poly": [
+    [
+     60.1667,
+     24.944
+    ],
+    [
+     60.1667,
+     24.952
+    ],
+    [
+     60.1675,
+     24.952
+    ],
+    [
+     60.1675,
+     24.944
+    ]
+   ]
+  },
+  {
+   "name": "Market Square (≈)",
+   "poly": [
+    [
+     60.1668,
+     24.9522
+    ],
+    [
+     60.1668,
+     24.9545
+    ],
+    [
+     60.1683,
+     24.9545
+    ],
+    [
+     60.1683,
+     24.9522
+    ]
+   ]
+  },
+  {
+   "name": "Observatory Hill (≈)",
+   "poly": [
+    [
+     60.1625,
+     24.95757
+    ],
+    [
+     60.16314,
+     24.95698
+    ],
+    [
+     60.16353,
+     24.95545
+    ],
+    [
+     60.16353,
+     24.95355
+    ],
+    [
+     60.16314,
+     24.95202
+    ],
+    [
+     60.1625,
+     24.95143
+    ],
+    [
+     60.16186,
+     24.95202
+    ],
+    [
+     60.16147,
+     24.95355
+    ],
+    [
+     60.16147,
+     24.95545
+    ],
+    [
+     60.16186,
+     24.95698
+    ]
+   ]
+  },
+  {
+   "name": "Kaivopuisto (≈)",
+   "poly": [
+    [
+     60.1545,
+     24.952
+    ],
+    [
+     60.155,
+     24.96
+    ],
+    [
+     60.159,
+     24.962
+    ],
+    [
+     60.16,
+     24.956
+    ]
+   ]
+  },
+  {
+   "name": "Central Park (≈)",
+   "poly": [
+    [
+     60.19,
+     24.92
+    ],
+    [
+     60.192,
+     24.928
+    ],
+    [
+     60.21,
+     24.925
+    ],
+    [
+     60.25,
+     24.925
+    ],
+    [
+     60.26,
+     24.915
+    ],
+    [
+     60.24,
+     24.905
+    ],
+    [
+     60.21,
+     24.908
+    ]
+   ]
+  },
+  {
+   "name": "Hietaniemi (≈)",
+   "poly": [
+    [
+     60.172,
+     24.92432
+    ],
+    [
+     60.17333,
+     24.92311
+    ],
+    [
+     60.17415,
+     24.91995
+    ],
+    [
+     60.17415,
+     24.91605
+    ],
+    [
+     60.17333,
+     24.91289
+    ],
+    [
+     60.172,
+     24.91168
+    ],
+    [
+     60.17067,
+     24.91289
+    ],
+    [
+     60.16985,
+     24.91605
+    ],
+    [
+     60.16985,
+     24.91995
+    ],
+    [
+     60.17067,
+     24.92311
+    ]
+   ]
+  },
+  {
+   "name": "Töölö Bay park (≈)",
+   "poly": [
+    [
+     60.18,
+     24.94151
+    ],
+    [
+     60.18096,
+     24.94065
+    ],
+    [
+     60.18155,
+     24.9384
+    ],
+    [
+     60.18155,
+     24.9356
+    ],
+    [
+     60.18096,
+     24.93335
+    ],
+    [
+     60.18,
+     24.93249
+    ],
+    [
+     60.17904,
+     24.93335
+    ],
+    [
+     60.17845,
+     24.9356
+    ],
+    [
+     60.17845,
+     24.9384
+    ],
+    [
+     60.17904,
+     24.94065
+    ]
+   ]
+  },
+  {
+   "name": "Helsinki Airport (≈)",
+   "poly": [
+    [
+     60.3,
+     24.92
+    ],
+    [
+     60.3,
+     25.0
+    ],
+    [
+     60.33,
+     25.0
+    ],
+    [
+     60.33,
+     24.92
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "en": "GULF OF FINLAND",
+    "tr": "FİNLANDİYA KÖRFEZİ"
+   },
+   "at": [
+    60.125,
+    24.95
+   ],
+   "kind": "water",
+   "to": 1640
+  },
+  {
+   "text": {
+    "en": "Forsby",
+    "tr": "Forsby"
+   },
+   "at": [
+    60.215,
+    24.9765
+   ],
+   "kind": "place",
+   "from": 1540,
+   "to": 1549.9,
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Helsingfors",
+    "tr": "Helsingfors"
+   },
+   "at": [
+    60.215,
+    24.9765
+   ],
+   "kind": "place",
+   "from": 1550,
+   "to": 1568.9,
+   "now": {
+    "en": "Vanhakaupunki (Old Town)",
+    "tr": "Vanhakaupunki (Eski Şehir)"
+   },
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "King's manor",
+    "tr": "Kral çiftliği"
+   },
+   "at": [
+    60.217,
+    24.979
+   ],
+   "kind": "place",
+   "from": 1569,
+   "to": 1615.9,
+   "now": {
+    "en": "Museum of Technology",
+    "tr": "Teknoloji Müzesi"
+   },
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Vironniemi",
+    "tr": "Vironniemi"
+   },
+   "at": [
+    60.1712,
+    24.9545
+   ],
+   "kind": "place",
+   "from": 1640,
+   "to": 1653.9,
+   "now": {
+    "en": "Kruununhaka",
+    "tr": "Kruununhaka"
+   },
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Great Square",
+    "tr": "Büyük Meydan"
+   },
+   "at": [
+    60.1694,
+    24.9525
+   ],
+   "kind": "place",
+   "from": 1722,
+   "to": 1747.9,
+   "now": {
+    "en": "Senate Square",
+    "tr": "Senato Meydanı"
+   },
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Sveaborg",
+    "tr": "Sveaborg"
+   },
+   "at": [
+    60.14361,
+    24.98444
+   ],
+   "kind": "place",
+   "from": 1748,
+   "to": 1787.9,
+   "now": {
+    "en": "Suomenlinna",
+    "tr": "Suomenlinna"
+   },
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Ulrikasborg",
+    "tr": "Ulrikasborg"
+   },
+   "at": [
+    60.1565,
+    24.948
+   ],
+   "kind": "place",
+   "from": 1788,
+   "to": 1807.9,
+   "now": {
+    "en": "Ullanlinna",
+    "tr": "Ullanlinna"
+   },
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Sveaborg",
+    "tr": "Sveaborg"
+   },
+   "at": [
+    60.14361,
+    24.98444
+   ],
+   "kind": "place",
+   "from": 1808,
+   "to": 1808.95,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Fishing piers",
+    "tr": "Balıkçı iskeleleri"
+   },
+   "at": [
+    60.1675,
+    24.953
+   ],
+   "kind": "place",
+   "from": 1812,
+   "to": 1817.9,
+   "now": {
+    "en": "Market Square",
+    "tr": "Pazar Meydanı"
+   },
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Senate",
+    "tr": "Senato"
+   },
+   "at": [
+    60.169,
+    24.954
+   ],
+   "kind": "place",
+   "from": 1818,
+   "to": 1829.9,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "St Nicholas' Church",
+    "tr": "Aziz Nikolaos Kilisesi"
+   },
+   "at": [
+    60.17028,
+    24.95222
+   ],
+   "kind": "place",
+   "from": 1830,
+   "to": 1847.9,
+   "now": {
+    "en": "Helsinki Cathedral",
+    "tr": "Helsinki Katedrali"
+   },
+   "lift_m": 70
+  },
+  {
+   "text": {
+    "en": "Kluuvi bay",
+    "tr": "Kluuvi koyu"
+   },
+   "at": [
+    60.1722,
+    24.9462
+   ],
+   "kind": "place",
+   "from": 1848,
+   "to": 1851.9,
+   "now": {
+    "en": "Railway Square & Kaisaniemi",
+    "tr": "Demiryolu Meydanı ve Kaisaniemi"
+   },
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "St Nicholas' Church",
+    "tr": "Aziz Nikolaos Kilisesi"
+   },
+   "at": [
+    60.17028,
+    24.95222
+   ],
+   "kind": "place",
+   "from": 1852,
+   "to": 1854.9,
+   "lift_m": 80
+  },
+  {
+   "text": {
+    "en": "Sveaborg",
+    "tr": "Sveaborg"
+   },
+   "at": [
+    60.14361,
+    24.98444
+   ],
+   "kind": "place",
+   "from": 1855,
+   "to": 1855.95,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Railway station",
+    "tr": "Tren istasyonu"
+   },
+   "at": [
+    60.1712,
+    24.9425
+   ],
+   "kind": "place",
+   "from": 1862,
+   "to": 1867.9,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Uspenski Cathedral",
+    "tr": "Uspenski Katedrali"
+   },
+   "at": [
+    60.1684,
+    24.9598
+   ],
+   "kind": "place",
+   "from": 1868,
+   "to": 1869.9,
+   "lift_m": 60
+  },
+  {
+   "text": {
+    "en": "Sörnäinen Harbour",
+    "tr": "Sörnäinen Limanı"
+   },
+   "at": [
+    60.1855,
+    24.976
+   ],
+   "kind": "place",
+   "from": 1870,
+   "to": 1886.9,
+   "now": {
+    "en": "Kalasatama",
+    "tr": "Kalasatama"
+   },
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Kallio",
+    "tr": "Kallio"
+   },
+   "at": [
+    60.184,
+    24.95
+   ],
+   "kind": "place",
+   "from": 1870,
+   "to": 1886.9,
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Ateneum",
+    "tr": "Ateneum"
+   },
+   "at": [
+    60.17,
+    24.9443
+   ],
+   "kind": "place",
+   "from": 1887,
+   "to": 1899.9,
+   "lift_m": 35
+  },
+  {
+   "text": {
+    "en": "Kamppi barracks",
+    "tr": "Kamppi kışlası"
+   },
+   "at": [
+    60.1685,
+    24.932
+   ],
+   "kind": "place",
+   "from": 1900,
+   "to": 1911.9,
+   "now": {
+    "en": "Kamppi bus station",
+    "tr": "Kamppi otogarı"
+   },
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Long Bridge (Pitkäsilta)",
+    "tr": "Uzun Köprü (Pitkäsilta)"
+   },
+   "at": [
+    60.17639,
+    24.95
+   ],
+   "kind": "place",
+   "from": 1912,
+   "to": 1912.9,
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Busholmen",
+    "tr": "Busholmen"
+   },
+   "at": [
+    60.15524,
+    24.91171
+   ],
+   "kind": "place",
+   "from": 1913,
+   "to": 1916.9,
+   "now": {
+    "en": "Jätkäsaari",
+    "tr": "Jätkäsaari"
+   },
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Suomenlinna",
+    "tr": "Suomenlinna"
+   },
+   "at": [
+    60.14361,
+    24.98444
+   ],
+   "kind": "place",
+   "from": 1917,
+   "to": 1918.9,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Central Station",
+    "tr": "Merkez İstasyonu"
+   },
+   "at": [
+    60.17194,
+    24.94139
+   ],
+   "kind": "place",
+   "from": 1919,
+   "to": 1929.9,
+   "lift_m": 60
+  },
+  {
+   "text": {
+    "en": "Töölö",
+    "tr": "Töölö"
+   },
+   "at": [
+    60.183,
+    24.923
+   ],
+   "kind": "place",
+   "from": 1930,
+   "to": 1937.9
+  },
+  {
+   "text": {
+    "en": "Olympic Stadium",
+    "tr": "Olimpiyat Stadı"
+   },
+   "at": [
+    60.187,
+    24.9271
+   ],
+   "kind": "place",
+   "from": 1938,
+   "to": 1938.95,
+   "lift_m": 90
+  },
+  {
+   "text": {
+    "en": "Senate Square",
+    "tr": "Senato Meydanı"
+   },
+   "at": [
+    60.1694,
+    24.9525
+   ],
+   "kind": "place",
+   "from": 1939,
+   "to": 1945.9,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Annexed in 1946",
+    "tr": "1946'da katılan bölgeler"
+   },
+   "at": [
+    60.25,
+    25.0
+   ],
+   "kind": "region",
+   "from": 1946,
+   "to": 1951.9
+  },
+  {
+   "text": {
+    "en": "Olympic Village, Käpylä",
+    "tr": "Olimpiyat Köyü, Käpylä"
+   },
+   "at": [
+    60.212,
+    24.953
+   ],
+   "kind": "place",
+   "from": 1952,
+   "to": 1952.95,
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Olympic Stadium",
+    "tr": "Olimpiyat Stadı"
+   },
+   "at": [
+    60.187,
+    24.9271
+   ],
+   "kind": "place",
+   "from": 1952,
+   "to": 1952.95,
+   "lift_m": 90
+  },
+  {
+   "text": {
+    "en": "Itäkeskus",
+    "tr": "Itäkeskus"
+   },
+   "at": [
+    60.21,
+    25.08
+   ],
+   "kind": "place",
+   "from": 1953,
+   "to": 1966.9
+  },
+  {
+   "text": {
+    "en": "Finlandia Hall",
+    "tr": "Finlandia Salonu"
+   },
+   "at": [
+    60.1757,
+    24.9335
+   ],
+   "kind": "place",
+   "from": 1967,
+   "to": 1972.9,
+   "lift_m": 40
+  },
+  {
+   "text": {
+    "en": "East Pasila",
+    "tr": "Doğu Pasila"
+   },
+   "at": [
+    60.199,
+    24.939
+   ],
+   "kind": "place",
+   "from": 1973,
+   "to": 1981.9,
+   "lift_m": 10
+  },
+  {
+   "text": {
+    "en": "Itäkeskus",
+    "tr": "Itäkeskus"
+   },
+   "at": [
+    60.21,
+    25.08
+   ],
+   "kind": "place",
+   "from": 1982,
+   "to": 1990.9
+  },
+  {
+   "text": {
+    "en": "Hakaniemi",
+    "tr": "Hakaniemi"
+   },
+   "at": [
+    60.179,
+    24.951
+   ],
+   "kind": "place",
+   "from": 1982,
+   "to": 1990.9
+  },
+  {
+   "text": {
+    "en": "Suomenlinna",
+    "tr": "Suomenlinna"
+   },
+   "at": [
+    60.14361,
+    24.98444
+   ],
+   "kind": "place",
+   "from": 1991,
+   "to": 2007.9,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Vuosaari Harbour",
+    "tr": "Vuosaari Limanı"
+   },
+   "at": [
+    60.224,
+    25.19
+   ],
+   "kind": "place",
+   "from": 2008,
+   "to": 2009.9,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Jätkäsaari",
+    "tr": "Jätkäsaari"
+   },
+   "at": [
+    60.15524,
+    24.91171
+   ],
+   "kind": "place",
+   "from": 2010,
+   "to": 2017.9
+  },
+  {
+   "text": {
+    "en": "Kalasatama",
+    "tr": "Kalasatama"
+   },
+   "at": [
+    60.18472,
+    24.98056
+   ],
+   "kind": "place",
+   "from": 2010,
+   "to": 2017.9
+  },
+  {
+   "text": {
+    "en": "Oodi",
+    "tr": "Oodi"
+   },
+   "at": [
+    60.1738,
+    24.9381
+   ],
+   "kind": "place",
+   "from": 2018,
+   "to": 2019.9,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "GULF OF FINLAND",
+    "tr": "FİNLANDİYA KÖRFEZİ"
+   },
+   "at": [
+    60.115,
+    24.97
+   ],
+   "kind": "water",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Kruununhaka",
+    "tr": "Kruununhaka"
+   },
+   "at": [
+    60.1725,
+    24.956
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Kallio",
+    "tr": "Kallio"
+   },
+   "at": [
+    60.184,
+    24.95
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Töölö",
+    "tr": "Töölö"
+   },
+   "at": [
+    60.183,
+    24.923
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Pasila",
+    "tr": "Pasila"
+   },
+   "at": [
+    60.1985,
+    24.933
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Kalasatama",
+    "tr": "Kalasatama"
+   },
+   "at": [
+    60.18472,
+    24.98056
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Jätkäsaari",
+    "tr": "Jätkäsaari"
+   },
+   "at": [
+    60.15524,
+    24.91171
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Suomenlinna",
+    "tr": "Suomenlinna"
+   },
+   "at": [
+    60.14361,
+    24.98444
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Itäkeskus",
+    "tr": "Itäkeskus"
+   },
+   "at": [
+    60.21,
+    25.08
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Vuosaari",
+    "tr": "Vuosaari"
+   },
+   "at": [
+    60.224,
+    25.19
+   ],
+   "kind": "place",
+   "from": 2020
+  },
+  {
+   "text": {
+    "en": "Vanhakaupunki",
+    "tr": "Vanhakaupunki"
+   },
+   "at": [
+    60.21633,
+    24.981
+   ],
+   "kind": "place",
+   "from": 2020
+  }
+ ],
+ "youtube": {
+  "title": {
+   "en": "How a Small Wooden Town Became Helsinki (3D Timelapse)",
+   "tr": "Küçük Ahşap Bir Kasaba Nasıl Helsinki Oldu? (3D Timelapse)"
+  },
+  "description": {
+   "en": "In 1550 the Swedish king Gustav Vasa founded a small wooden town at the rapids of the Vantaa river, to rival Tallinn. Watch it fail, move to the Vironniemi headland in 1640, burn in 1654 and 1713, survive famine and plague, and grow beside the sea fortress of Sveaborg. Then the war of 1808, the new capital of 1812 with Engel's Senate Square and St Nicholas' Church, the draining of Kluuvi bay, the railway, Uspenski Cathedral, Kallio and the stone city; independence, Saarinen's Central Station, the Olympic Stadium, the raids of 1944, the annexation of 1946, the 1952 Olympics, the suburbs, Finlandia Hall and the Metro; Jätkäsaari, Kalasatama and Oodi — up to more than 700,000 people today, with the year and the population on screen.",
+   "tr": "1550'de İsveç kralı Gustav Vasa, Tallinn'e rakip olsun diye Vantaa nehrinin çağlayanında küçük ahşap bir kasaba kurdu. Kasabanın tutunamayışını, 1640'ta Vironniemi burnuna taşınmasını, 1654 ve 1713'te yanmasını, kıtlık ve vebayı atlatmasını, Sveaborg deniz kalesinin yanında büyümesini izleyin. Ardından 1808 savaşı, Engel'in Senato Meydanı ve Aziz Nikolaos Kilisesi ile 1812'nin yeni başkenti, Kluuvi koyunun kurutulması, demiryolu, Uspenski Katedrali, Kallio ve taş şehir; bağımsızlık, Saarinen'in Merkez İstasyonu, Olimpiyat Stadı, 1944 saldırıları, 1946 ilhakı, 1952 Olimpiyatları, banliyöler, Finlandia Salonu ve metro; Jätkäsaari, Kalasatama ve Oodi — bugün 700.000'i aşan nüfusa kadar; yıl ve nüfus ekranda."
+  },
+  "tags": [
+   "helsinki history",
+   "history of helsinki",
+   "helsingfors",
+   "suomenlinna",
+   "3d timelapse",
+   "city evolution",
+   "how helsinki grew",
+   "helsinki timelapse",
+   "finland history",
+   "senate square",
+   "urban history"
+  ],
+  "hashtags": [
+   "#Helsinki",
+   "#History",
+   "#Timelapse"
+  ],
+  "playlist": {
+   "en": "Cities of Europe",
+   "tr": "Avrupa Şehirleri"
+  },
+  "thumb": {
+   "line1": {
+    "en": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "line2": {
+    "en": "1550 → TODAY",
+    "tr": "1550 → BUGÜN"
+   },
+   "line3": {
+    "en": "From a small wooden town to a capital",
+    "tr": "Küçük ahşap bir kasabadan başkente"
+   },
+   "extra": "&pitch=32&az=0&cam=60.1620,24.9620,4.5",
+   "style": "v3",
+   "before_year": 1760,
+   "hook": {
+    "en": "From a small wooden town",
+    "tr": "Küçük ahşap bir kasabadan"
+   }
+  }
+ },
+ "sources": [
+  {
+   "title": "Timeline of Helsinki — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_Helsinki"
+  },
+  {
+   "title": "History of Helsinki — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Helsinki"
+  },
+  {
+   "title": "1550 – Founding Helsinki — Helsinki City Museum (historia.hel.fi)",
+   "url": "https://historia.hel.fi/en/kaannekohdat/origins-and-16th-century/1550-founding-helsinki"
+  },
+  {
+   "title": "Demographic trends in Helsinki — historia.hel.fi",
+   "url": "https://historia.hel.fi/en/ilmiot/helsinki-residents/demographic-trends-in-helsinki"
+  },
+  {
+   "title": "A growing Helsinki, a changing environment — historia.hel.fi",
+   "url": "https://historia.hel.fi/en/ilmiot/changing-urban-environment/a-growing-helsinki-a-changing-environment"
+  },
+  {
+   "title": "Kruununhaka – a city district of social strata — historia.hel.fi",
+   "url": "https://historia.hel.fi/en/alueet/southern/kruununhaka-a-city-district-of-social-strata"
+  },
+  {
+   "title": "The Senate Square — historia.hel.fi",
+   "url": "https://historia.hel.fi/en/alueet/southern/the-senate-square"
+  },
+  {
+   "title": "1812 – Capital City — historia.hel.fi",
+   "url": "https://historia.hel.fi/en/kaannekohdat/1800-luku/1812-capital-city"
+  },
+  {
+   "title": "Turning Helsinki into a fortified city — historia.hel.fi",
+   "url": "https://historia.hel.fi/en/kaannekohdat/18th-century/turning-helsinki-into-a-fortified-city"
+  },
+  {
+   "title": "The great raids against Helsinki 1944 — historia.hel.fi",
+   "url": "https://historia.hel.fi/en/kaannekohdat/20th-century/the-great-raids-against-helsinki-1944"
+  },
+  {
+   "title": "The 1952 Summer Olympics in Helsinki — historia.hel.fi",
+   "url": "https://historia.hel.fi/en/kaannekohdat/20th-century/the-1952-summer-olympics-in-helsinki"
+  },
+  {
+   "title": "Comparison map of the Helsinki peninsula 1820/2019 — historia.hel.fi",
+   "url": "https://historia.hel.fi/en/media/200"
+  },
+  {
+   "title": "Suomenlinna — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Suomenlinna"
+  },
+  {
+   "title": "Vanhakaupunki — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vanhakaupunki"
+  },
+  {
+   "title": "Vanhankaupunginkoski rapids — Out in the Nature",
+   "url": "https://www.outinthenature.com/vanhankaupunginkoski-rapids/"
+  },
+  {
+   "title": "Vanhankaupunginkoski — AroundUs",
+   "url": "https://aroundus.com/p/10333670-vanhankaupunginkoski"
+  },
+  {
+   "title": "Helsinki Cathedral — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Helsinki_Cathedral"
+  },
+  {
+   "title": "Senate Square — ermakvagus.com",
+   "url": "https://ermakvagus.com/Europe/Finland/helsinki/senate.html"
+  },
+  {
+   "title": "Market Square, Helsinki — Wikiwand",
+   "url": "https://www.wikiwand.com/en/articles/Market_Square,_Helsinki"
+  },
+  {
+   "title": "Uspenski Cathedral — Finnish Architecture",
+   "url": "https://finnisharchitecture.fi/uspenski-cathedral/"
+  },
+  {
+   "title": "Helsinki Central railway station — Wikiwand",
+   "url": "https://wikiwand.com/EN/Helsinki_Central_railway_station"
+  },
+  {
+   "title": "Kluuvinlahti — Wikipedia (fi, via Wikiwand)",
+   "url": "https://wikiwand.com/fi/Kluuvinlahti"
+  },
+  {
+   "title": "Pitkäsilta — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pitk%C3%A4silta"
+  },
+  {
+   "title": "Kallio — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kallio"
+  },
+  {
+   "title": "Kamppi — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kamppi"
+  },
+  {
+   "title": "Ullanlinna — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ullanlinna"
+  },
+  {
+   "title": "Kalasatama — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kalasatama"
+  },
+  {
+   "title": "Jätkäsaari — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/J%C3%A4tk%C3%A4saari"
+  },
+  {
+   "title": "Pasila — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pasila"
+  },
+  {
+   "title": "East Helsinki — Wikiwand",
+   "url": "https://wikiwand.com/EN/East_Helsinki"
+  },
+  {
+   "title": "North Helsinki — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/North_Helsinki"
+  },
+  {
+   "title": "Helsinki Olympic Stadium — Wikiwand",
+   "url": "https://www.wikiwand.com/en/articles/Helsinki_Olympic_Stadium"
+  },
+  {
+   "title": "Finlandia Hall — Structurae",
+   "url": "https://structurae.net/en/structures/finlandia-hall"
+  },
+  {
+   "title": "Helsinki metro with its many twists — Finnish Heritage Agency",
+   "url": "https://museovirasto.fi/en/collection-and-information-services/the_picture_collections/whats-on/articles-in-kamera-magazine-2016/helsinki-metro-with-its-many-twists"
+  },
+  {
+   "title": "Helsinki Central Library Oodi — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Helsinki_Central_Library_Oodi"
+  },
+  {
+   "title": "Helsinki's population exceeded 700,000 — City of Helsinki",
+   "url": "https://www.hel.fi/en/news/helsinkis-population-exceeded-700000"
+  },
+  {
+   "title": "Helsinki Facts and Figures 2026 — City of Helsinki",
+   "url": "https://www.hel.fi/static/kanslia/Kaupunkitieto/26_6_24_Helsinki_Facts_and_Figures_2026_taskutilasto.pdf"
+  }
+ ]
+}

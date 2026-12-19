@@ -1,0 +1,15 @@
+{
+ "shorts": [
+  {
+   "id": "whole",
+   "from_year": 1540, "to_year": 2026, "seconds": 50,
+   "hook": {"line1": {"en": "Helsinki", "tr": "Helsinki"}, "line2": {"en": "476 years in 50 seconds", "tr": "50 saniyede 476 yıl"}},
+   "end": {"line2": {"en": "Helsinki: 476 Years in 9 Minutes", "tr": "Helsinki: 9 Dakikada 476 Yıl"}},
+   "title": {"en": "Helsinki: 476 Years in 50 Seconds #shorts", "tr": "Helsinki: 50 Saniyede 476 Yıl #shorts"},
+   "description": {"en": "From a wooden town of about 800 people, founded by Gustav Vasa at the rapids of the Vantaa in 1550, to more than 700,000 people today — the year and the population stay on screen the whole way.",
+                   "tr": "1550'de Gustav Vasa'nın Vantaa çağlayanında kurduğu, yaklaşık 800 kişilik ahşap bir kasabadan bugün 700.000'i aşan nüfusa — yıl ve nüfus baştan sona ekranda."},
+   "tags": ["helsinki history", "history of helsinki", "helsingfors", "3d timelapse", "city evolution", "shorts"],
+   "hashtags": ["#Helsinki", "#History", "#Timelapse", "#Shorts"]
+  }
+ ]
+}
