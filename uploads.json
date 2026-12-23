@@ -1753,5 +1753,18 @@
   "thumbnail": "none",
   "playlist": "added",
   "music": "piano-2026-11-09"
+ },
+ {
+  "key": "las-vegas:long",
+  "slug": "las-vegas",
+  "kind": "long",
+  "video_id": "nuCopj_VDns",
+  "link": "https://youtu.be/nuCopj_VDns",
+  "title": "How a Desert Spring Became Las Vegas (3D Timelapse)",
+  "publish_at": "2026-12-29T23:30:00Z",
+  "uploaded": "2026-12-23T09:27:05Z",
+  "thumbnail": "ok",
+  "playlist": "added",
+  "music": "piano-2026-11-09"
  }
 ]
