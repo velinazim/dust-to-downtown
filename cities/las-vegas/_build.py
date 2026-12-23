@@ -544,7 +544,7 @@ city = {
   "playlist_desc": T("North American cities rebuilt in 3D, from the first house to the skyline.", "Kuzey Amerika şehirleri 3D olarak, ilk evden siluete."),
   "thumb": {"line1": T("Las Vegas", "Las Vegas"), "line2": T("1829 → TODAY", "1829 → BUGÜN"),
             "line3": T("From a desert spring to the Strip", "Çöldeki bir pınardan Strip'e"),
-            "extra": "&pitch=34&az=90&cam=36.1350,-115.1600,5.5", "style": "v3", "before_year": 1906,
+            "extra": "&pitch=34&az=90&cam=36.1530,-115.1560,7.0", "style": "v3", "before_year": 1925,
             "hook": T("From a desert spring", "Çöldeki bir pınardan")},
  },
  "sources": [],
