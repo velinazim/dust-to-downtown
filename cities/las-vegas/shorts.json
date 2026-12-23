@@ -1,0 +1,15 @@
+{
+ "shorts": [
+  {
+   "id": "whole",
+   "from_year": 1829, "to_year": 2026, "seconds": 50,
+   "hook": {"line1": {"en": "Las Vegas", "tr": "Las Vegas"}, "line2": {"en": "197 years in 50 seconds", "tr": "50 saniyede 197 yıl"}},
+   "end": {"line2": {"en": "How a Desert Spring Became Las Vegas", "tr": "Çöldeki Bir Pınar Nasıl Las Vegas Oldu?"}},
+   "title": {"en": "Las Vegas: 197 Years in 50 Seconds #shorts", "tr": "Las Vegas: 50 Saniyede 197 Yıl #shorts"},
+   "description": {"en": "From the springs that traders named Las Vegas in 1829, the railroad land auction of 15 May 1905 and the first Strip resort in 1941 to about 2.4 million people in Clark County today — the year and the population stay on screen the whole way.",
+                   "tr": "1829'da tüccarların Las Vegas adını verdiği pınarlardan, 15 Mayıs 1905 demiryolu arsa müzayedesinden ve 1941'deki ilk Strip otelinden bugün Clark County'de yaşayan yaklaşık 2,4 milyon kişiye — yıl ve nüfus baştan sona ekranda."},
+   "tags": ["las vegas history", "history of las vegas", "las vegas strip", "3d timelapse", "city evolution", "shorts"],
+   "hashtags": ["#LasVegas", "#History", "#Timelapse", "#Shorts"]
+  }
+ ]
+}

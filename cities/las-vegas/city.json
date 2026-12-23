@@ -1,0 +1,5941 @@
+{
+ "slug": "las-vegas",
+ "seed": 1905,
+ "long_ok": true,
+ "name": {
+  "en": "Las Vegas",
+  "tr": "Las Vegas"
+ },
+ "intro": {
+  "en": "197 Years in 9 Minutes",
+  "tr": "9 Dakikada 197 Yıl"
+ },
+ "intro_seconds": 3,
+ "cold_open": {
+  "seconds": 7,
+  "hold": 4.5,
+  "kicker": {
+   "en": "197 years · from a desert spring to the Strip",
+   "tr": "197 yıl · çöldeki bir pınardan Strip'e"
+  },
+  "camera": {
+   "center": [
+    36.13,
+    -115.165
+   ],
+   "dist_km": 14.0
+  }
+ },
+ "people_notes": true,
+ "closing_question": {
+  "en": "When did your family's story in Las Vegas begin?",
+  "tr": "Ailenizin Las Vegas hikâyesi hangi yıl başladı?"
+ },
+ "music": {
+  "style": "eras"
+ },
+ "geo": {
+  "bbox": [
+   35.88,
+   -115.5,
+   36.42,
+   -114.92
+  ],
+  "cell_m": 120,
+  "core_bbox": [
+   36.07,
+   -115.21,
+   36.2,
+   -115.12
+  ],
+  "core_cell_m": 30,
+  "lakes_from": 1998
+ },
+ "view": {
+  "azimuth_deg": 90,
+  "pitch_deg": 46,
+  "fov": 34
+ },
+ "render": {
+  "vertical_exaggeration": 0.4
+ },
+ "segments": [
+  {
+   "from": 1829,
+   "to": 1843.9,
+   "seconds": 12,
+   "era": {
+    "en": "The Meadows",
+    "tr": "Çayırlar"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "The Meadows",
+    "tr": "Çayırlar"
+   },
+   "sub": {
+    "en": "1829: traders on the Old Spanish Trail name the Nuwuvi springs and meadows Las Vegas",
+    "tr": "1829: Eski İspanyol Yolu'ndaki tüccarlar Nuwuvi pınarlarına ve çayırlarına Las Vegas der"
+   },
+   "camera": {
+    "center": [
+     36.176,
+     -115.165
+    ],
+    "dist_km": 7.0
+   },
+   "chapter": {
+    "en": "The Meadows",
+    "tr": "Çayırlar"
+   }
+  },
+  {
+   "from": 1844,
+   "to": 1854.9,
+   "seconds": 11,
+   "era": {
+    "en": "The Meadows",
+    "tr": "Çayırlar"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Frémont Camps Here",
+    "tr": "Frémont Burada Konaklar"
+   },
+   "sub": {
+    "en": "May 1844: John C. Frémont's US expedition camps at the springs and maps the trail",
+    "tr": "Mayıs 1844: John C. Frémont'un ABD seferi pınarlarda konaklar ve yolu haritaya geçirir"
+   },
+   "camera": {
+    "center": [
+     36.175,
+     -115.18
+    ],
+    "dist_km": 5.0
+   }
+  },
+  {
+   "from": 1855,
+   "to": 1856.9,
+   "seconds": 11,
+   "era": {
+    "en": "The Meadows",
+    "tr": "Çayırlar"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "The Mormon Fort",
+    "tr": "Mormon Kalesi"
+   },
+   "sub": {
+    "en": "June 1855: 30 Mormon settlers led by William Bringhurst build an adobe fort by the creek",
+    "tr": "Haziran 1855: Bringhurst önderliğindeki 30 Mormon yerleşimci derenin yanına kerpiç kale yapar"
+   },
+   "camera": {
+    "center": [
+     36.18,
+     -115.135
+    ],
+    "dist_km": 2.6
+   },
+   "chapter": {
+    "en": "Fort and Ranch",
+    "tr": "Kale ve Çiftlik"
+   }
+  },
+  {
+   "from": 1857,
+   "to": 1864.9,
+   "seconds": 11,
+   "era": {
+    "en": "The Meadows",
+    "tr": "Çayırlar"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "The Fort Is Abandoned",
+    "tr": "Kale Terk Ediliyor"
+   },
+   "sub": {
+    "en": "March 1857: crop failures and disputes send the settlers home; the fort stands empty",
+    "tr": "Mart 1857: kötü hasat ve anlaşmazlıklar yerleşimcileri geri gönderir; kale boş kalır"
+   },
+   "camera": {
+    "center": [
+     36.18,
+     -115.138
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1865,
+   "to": 1880.9,
+   "seconds": 11,
+   "era": {
+    "en": "The Meadows",
+    "tr": "Çayırlar"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Las Vegas Rancho",
+    "tr": "Las Vegas Çiftliği"
+   },
+   "sub": {
+    "en": "1865: Octavius Gass takes over the old fort and turns it into the Las Vegas Rancho",
+    "tr": "1865: Octavius Gass eski kaleyi devralır ve Las Vegas Çiftliği'ne dönüştürür"
+   },
+   "camera": {
+    "center": [
+     36.179,
+     -115.145
+    ],
+    "dist_km": 3.6
+   }
+  },
+  {
+   "from": 1881,
+   "to": 1901.9,
+   "seconds": 11,
+   "era": {
+    "en": "The Meadows",
+    "tr": "Çayırlar"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Helen Stewart's Ranch",
+    "tr": "Helen Stewart'ın Çiftliği"
+   },
+   "sub": {
+    "en": "1881: Archibald Stewart takes the ranch; after his death in 1884 Helen Stewart runs it",
+    "tr": "1881: Archibald Stewart çiftliği alır; 1884'te ölümünden sonra çiftliği Helen Stewart yönetir"
+   },
+   "population": 22,
+   "camera": {
+    "center": [
+     36.178,
+     -115.155
+    ],
+    "dist_km": 4.5
+   }
+  },
+  {
+   "from": 1902,
+   "to": 1903.9,
+   "seconds": 11,
+   "era": {
+    "en": "The Meadows",
+    "tr": "Çayırlar"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Sold to the Railroad",
+    "tr": "Demiryoluna Satılıyor"
+   },
+   "sub": {
+    "en": "1902: Helen Stewart sells the ranch and its spring water to Senator William Clark's railroad",
+    "tr": "1902: Helen Stewart çiftliği ve pınar suyunu Senatör William Clark'ın demiryoluna satar"
+   },
+   "camera": {
+    "center": [
+     36.176,
+     -115.16
+    ],
+    "dist_km": 6.0
+   }
+  },
+  {
+   "from": 1904,
+   "to": 1905.3,
+   "seconds": 11,
+   "era": {
+    "en": "Railroad Town",
+    "tr": "Demiryolu Kasabası"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "McWilliams Townsite",
+    "tr": "McWilliams Kasabası"
+   },
+   "sub": {
+    "en": "1904: surveyor J. T. McWilliams lays out a town west of the coming railroad tracks",
+    "tr": "1904: haritacı J. T. McWilliams, gelecek demiryolu hattının batısında bir kasaba planlar"
+   },
+   "population": [
+    1500,
+    1780
+   ],
+   "camera": {
+    "center": [
+     36.1745,
+     -115.15
+    ],
+    "dist_km": 2.6
+   },
+   "chapter": {
+    "en": "Railroad Town",
+    "tr": "Demiryolu Kasabası"
+   }
+  },
+  {
+   "from": 1905.37,
+   "to": 1905.65,
+   "seconds": 12,
+   "era": {
+    "en": "Railroad Town",
+    "tr": "Demiryolu Kasabası"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "The Land Auction",
+    "tr": "Arsa Müzayedesi"
+   },
+   "sub": {
+    "en": "15 May 1905: the railroad auctions lots east of the tracks — the birthday of Las Vegas",
+    "tr": "15 Mayıs 1905: demiryolu hattın doğusundaki arsaları satışa çıkarır — Las Vegas'ın doğum günü"
+   },
+   "population": [
+    1800,
+    1870
+   ],
+   "camera": {
+    "center": [
+     36.16981007359479,
+     -115.14363114667437
+    ],
+    "dist_km": 2.0
+   }
+  },
+  {
+   "from": 1905.67,
+   "to": 1905.99,
+   "seconds": 11,
+   "era": {
+    "en": "Railroad Town",
+    "tr": "Demiryolu Kasabası"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Fire in the Old Town",
+    "tr": "Eski Kasabada Yangın"
+   },
+   "sub": {
+    "en": "5 September 1905: fire sweeps through the McWilliams Townsite west of the tracks",
+    "tr": "5 Eylül 1905: hattın batısındaki McWilliams Kasabası'nı yangın kasıp kavurur"
+   },
+   "population": [
+    1870,
+    1950
+   ],
+   "camera": {
+    "center": [
+     36.175,
+     -115.1495
+    ],
+    "dist_km": 2.2
+   }
+  },
+  {
+   "from": 1906,
+   "to": 1908.9,
+   "seconds": 11,
+   "era": {
+    "en": "Railroad Town",
+    "tr": "Demiryolu Kasabası"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Hotel Nevada",
+    "tr": "Hotel Nevada"
+   },
+   "sub": {
+    "en": "1906: the Hotel Nevada opens at Fremont and Main; it still runs today as the Golden Gate",
+    "tr": "1906: Fremont ile Main'in köşesinde Hotel Nevada açılır; bugün hâlâ Golden Gate adıyla çalışır"
+   },
+   "population": [
+    1960,
+    2870
+   ],
+   "camera": {
+    "center": [
+     36.1715,
+     -115.1455
+    ],
+    "dist_km": 1.6
+   }
+  },
+  {
+   "from": 1909,
+   "to": 1910.9,
+   "seconds": 11,
+   "era": {
+    "en": "Railroad Town",
+    "tr": "Demiryolu Kasabası"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Block 16",
+    "tr": "16. Blok"
+   },
+   "sub": {
+    "en": "Liquor may be sold only on Blocks 16 and 17, and Block 16 becomes the saloon district",
+    "tr": "İçki yalnızca 16 ve 17. bloklarda satılabilir; 16. Blok meyhaneler bölgesi olur"
+   },
+   "population": [
+    2910,
+    3440
+   ],
+   "camera": {
+    "center": [
+     36.172,
+     -115.144
+    ],
+    "dist_km": 1.6
+   }
+  },
+  {
+   "from": 1911,
+   "to": 1918.9,
+   "seconds": 11,
+   "era": {
+    "en": "Railroad Town",
+    "tr": "Demiryolu Kasabası"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Las Vegas Becomes a City",
+    "tr": "Las Vegas Şehir Oluyor"
+   },
+   "sub": {
+    "en": "1911: voters choose 168 to 57 to incorporate; Peter Buol becomes the first mayor",
+    "tr": "1911: seçmenler 57'ye karşı 168 oyla şehir olmayı seçer; Peter Buol ilk belediye başkanı olur"
+   },
+   "population": [
+    3450,
+    4660
+   ],
+   "camera": {
+    "center": [
+     36.17,
+     -115.145
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1919,
+   "to": 1930.9,
+   "seconds": 6,
+   "era": {
+    "en": "Railroad Town",
+    "tr": "Demiryolu Kasabası"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "population": [
+    4680,
+    9050
+   ],
+   "camera": {
+    "center": [
+     36.17,
+     -115.148
+    ],
+    "dist_km": 4.0
+   }
+  },
+  {
+   "from": 1931,
+   "to": 1931.9,
+   "seconds": 11,
+   "era": {
+    "en": "Dam and Dice",
+    "tr": "Baraj ve Zar"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Gambling Is Legal",
+    "tr": "Kumar Serbest"
+   },
+   "sub": {
+    "en": "1931: Nevada legalizes gambling; the Northern Club gets the county's first license",
+    "tr": "1931: Nevada kumarı yasallaştırır; ilçenin ilk ruhsatını Northern Club alır"
+   },
+   "population": [
+    9110,
+    9660
+   ],
+   "camera": {
+    "center": [
+     36.1705,
+     -115.144
+    ],
+    "dist_km": 1.8
+   },
+   "chapter": {
+    "en": "Dam and Dice",
+    "tr": "Baraj ve Zar"
+   }
+  },
+  {
+   "from": 1932,
+   "to": 1935.9,
+   "seconds": 11,
+   "era": {
+    "en": "Dam and Dice",
+    "tr": "Baraj ve Zar"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Hoover Dam",
+    "tr": "Hoover Barajı"
+   },
+   "sub": {
+    "en": "1931–1935: thousands come to build the dam 30 miles southeast; it is dedicated in 1935",
+    "tr": "1931–1935: binlerce kişi 50 km güneydoğudaki barajı yapmaya gelir; baraj 1935'te açılır"
+   },
+   "population": [
+    9720,
+    12600
+   ],
+   "camera": {
+    "center": [
+     36.12,
+     -115.1
+    ],
+    "dist_km": 24.0
+   }
+  },
+  {
+   "from": 1936,
+   "to": 1940.9,
+   "seconds": 11,
+   "era": {
+    "en": "Dam and Dice",
+    "tr": "Baraj ve Zar"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Power from the Dam",
+    "tr": "Barajdan Elektrik"
+   },
+   "sub": {
+    "en": "1937: Las Vegas becomes the first customer for power from Hoover Dam",
+    "tr": "1937: Las Vegas, Hoover Barajı'nın elektriğini alan ilk müşteri olur"
+   },
+   "population": [
+    12600,
+    18100
+   ],
+   "camera": {
+    "center": [
+     36.168,
+     -115.145
+    ],
+    "dist_km": 4.5
+   }
+  },
+  {
+   "from": 1941,
+   "to": 1941.9,
+   "seconds": 11,
+   "era": {
+    "en": "Dam and Dice",
+    "tr": "Baraj ve Zar"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "El Rancho Vegas",
+    "tr": "El Rancho Vegas"
+   },
+   "sub": {
+    "en": "3 April 1941: El Rancho Vegas opens on the highway south of town — the first Strip resort",
+    "tr": "3 Nisan 1941: El Rancho Vegas kasabanın güneyindeki yolda açılır — Strip'in ilk oteli"
+   },
+   "population": [
+    18300,
+    20100
+   ],
+   "camera": {
+    "center": [
+     36.15,
+     -115.155
+    ],
+    "dist_km": 3.6
+   },
+   "chapter": {
+    "en": "The Strip Is Born",
+    "tr": "Strip Doğuyor"
+   }
+  },
+  {
+   "from": 1942,
+   "to": 1943.9,
+   "seconds": 11,
+   "era": {
+    "en": "Dam and Dice",
+    "tr": "Baraj ve Zar"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "The Gunnery School",
+    "tr": "Nişancılık Okulu"
+   },
+   "sub": {
+    "en": "1942–1945: the Army's air field north-east of town trains some 55,000 B-17 gunners",
+    "tr": "1942–1945: kasabanın kuzeydoğusundaki ordu hava alanı yaklaşık 55.000 B-17 nişancısı yetiştirir"
+   },
+   "population": [
+    20400,
+    25000
+   ],
+   "camera": {
+    "center": [
+     36.205,
+     -115.07
+    ],
+    "dist_km": 14.0
+   }
+  },
+  {
+   "from": 1944,
+   "to": 1945.9,
+   "seconds": 11,
+   "era": {
+    "en": "Dam and Dice",
+    "tr": "Baraj ve Zar"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Henderson",
+    "tr": "Henderson"
+   },
+   "sub": {
+    "en": "1941: work begins on a huge magnesium plant to the south-east; Henderson grows around it",
+    "tr": "1941: güneydoğuda dev bir magnezyum fabrikasının yapımı başlar; Henderson onun çevresinde büyür"
+   },
+   "population": [
+    25300,
+    31000
+   ],
+   "camera": {
+    "center": [
+     36.07,
+     -115.05
+    ],
+    "dist_km": 16.0
+   }
+  },
+  {
+   "from": 1946,
+   "to": 1946.99,
+   "seconds": 11,
+   "era": {
+    "en": "The Strip",
+    "tr": "Strip"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "The Flamingo",
+    "tr": "Flamingo"
+   },
+   "sub": {
+    "en": "26 December 1946: Bugsy Siegel's Flamingo opens; the Golden Nugget opened downtown in August",
+    "tr": "26 Aralık 1946: Bugsy Siegel'in Flamingo'su açılır; Golden Nugget ağustosta merkezde açılmıştı"
+   },
+   "population": [
+    31400,
+    34900
+   ],
+   "camera": {
+    "center": [
+     36.125,
+     -115.165
+    ],
+    "dist_km": 4.5
+   },
+   "chapter": {
+    "en": "The Strip",
+    "tr": "Strip"
+   }
+  },
+  {
+   "from": 1947,
+   "to": 1949.9,
+   "seconds": 11,
+   "era": {
+    "en": "The Strip",
+    "tr": "Strip"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "McCarran Field",
+    "tr": "McCarran Havaalanı"
+   },
+   "sub": {
+    "en": "December 1948: the airfield south of town is renamed McCarran Field",
+    "tr": "Aralık 1948: kasabanın güneyindeki havaalanının adı McCarran Field olur"
+   },
+   "population": [
+    34900,
+    47800
+   ],
+   "camera": {
+    "center": [
+     36.1,
+     -115.16
+    ],
+    "dist_km": 6.5
+   }
+  },
+  {
+   "from": 1950,
+   "to": 1950.9,
+   "seconds": 11,
+   "era": {
+    "en": "The Strip",
+    "tr": "Strip"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "The Desert Inn",
+    "tr": "Desert Inn"
+   },
+   "sub": {
+    "en": "24 April 1950: the Desert Inn opens; about 48,000 people now live in Clark County",
+    "tr": "24 Nisan 1950: Desert Inn açılır; Clark County'de artık yaklaşık 48.000 kişi yaşar"
+   },
+   "population": [
+    48300,
+    52700
+   ],
+   "camera": {
+    "center": [
+     36.13,
+     -115.164
+    ],
+    "dist_km": 3.4
+   }
+  },
+  {
+   "from": 1951,
+   "to": 1951.9,
+   "seconds": 11,
+   "era": {
+    "en": "The Strip",
+    "tr": "Strip"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "The Atomic Years",
+    "tr": "Atom Yılları"
+   },
+   "sub": {
+    "en": "27 January 1951: the first atomic test at the Nevada Test Site, 65 miles away",
+    "tr": "27 Ocak 1951: 105 km ötedeki Nevada Test Sahası'nda ilk atom denemesi yapılır"
+   },
+   "population": [
+    53200,
+    58000
+   ],
+   "camera": {
+    "center": [
+     36.15,
+     -115.15
+    ],
+    "dist_km": 16.0
+   }
+  },
+  {
+   "from": 1952,
+   "to": 1954.9,
+   "seconds": 11,
+   "era": {
+    "en": "The Strip",
+    "tr": "Strip"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Sahara and Sands",
+    "tr": "Sahara ve Sands"
+   },
+   "sub": {
+    "en": "October and December 1952: the Sahara and the Sands open on the Strip",
+    "tr": "Ekim ve Aralık 1952: Sahara ile Sands Strip üzerinde açılır"
+   },
+   "population": [
+    58600,
+    77600
+   ],
+   "camera": {
+    "center": [
+     36.132,
+     -115.163
+    ],
+    "dist_km": 3.6
+   }
+  },
+  {
+   "from": 1955,
+   "to": 1957.9,
+   "seconds": 11,
+   "era": {
+    "en": "The Strip",
+    "tr": "Strip"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "The Moulin Rouge",
+    "tr": "Moulin Rouge"
+   },
+   "sub": {
+    "en": "24 May 1955: the Moulin Rouge opens on the Westside as an integrated hotel-casino",
+    "tr": "24 Mayıs 1955: Moulin Rouge, Westside'da herkese açık bir otel-kumarhane olarak açılır"
+   },
+   "population": [
+    78300,
+    104000
+   ],
+   "camera": {
+    "center": [
+     36.176,
+     -115.152
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1958,
+   "to": 1958.9,
+   "seconds": 11,
+   "era": {
+    "en": "The Strip",
+    "tr": "Strip"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "The Stardust",
+    "tr": "Stardust"
+   },
+   "sub": {
+    "en": "July 1958: the Stardust opens; the Riviera had opened in April 1955",
+    "tr": "Temmuz 1958: Stardust açılır; Riviera Nisan 1955'te açılmıştı"
+   },
+   "population": [
+    105000,
+    114000
+   ],
+   "camera": {
+    "center": [
+     36.134,
+     -115.163
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1959,
+   "to": 1959.9,
+   "seconds": 11,
+   "era": {
+    "en": "The Strip",
+    "tr": "Strip"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Welcome to Fabulous Las Vegas",
+    "tr": "Muhteşem Las Vegas'a Hoş Geldiniz"
+   },
+   "sub": {
+    "en": "1959: the famous sign goes up, the Convention Center opens, Fifth Street becomes Las Vegas Blvd",
+    "tr": "1959: ünlü tabela dikilir, Kongre Merkezi açılır, Beşinci Sokak Las Vegas Bulvarı olur"
+   },
+   "population": [
+    115000,
+    126000
+   ],
+   "camera": {
+    "center": [
+     36.105,
+     -115.165
+    ],
+    "dist_km": 6.0
+   }
+  },
+  {
+   "from": 1960,
+   "to": 1965.9,
+   "seconds": 11,
+   "era": {
+    "en": "The Strip",
+    "tr": "Strip"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Segregation Ends",
+    "tr": "Ayrımcılık Bitiyor"
+   },
+   "sub": {
+    "en": "March 1960: an agreement made at the Moulin Rouge ends segregation in the casinos",
+    "tr": "Mart 1960: Moulin Rouge'da yapılan bir anlaşma kumarhanelerdeki ırk ayrımını sona erdirir"
+   },
+   "population": [
+    127000,
+    200000
+   ],
+   "camera": {
+    "center": [
+     36.15,
+     -115.155
+    ],
+    "dist_km": 9.0
+   }
+  },
+  {
+   "from": 1966,
+   "to": 1968.9,
+   "seconds": 11,
+   "era": {
+    "en": "Corporate Vegas",
+    "tr": "Şirketler Dönemi"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Caesars Palace",
+    "tr": "Caesars Palace"
+   },
+   "sub": {
+    "en": "5 August 1966: Caesars Palace opens; that November Howard Hughes moves to Las Vegas",
+    "tr": "5 Ağustos 1966: Caesars Palace açılır; o kasımda Howard Hughes Las Vegas'a taşınır"
+   },
+   "population": [
+    201000,
+    251000
+   ],
+   "camera": {
+    "center": [
+     36.118,
+     -115.172
+    ],
+    "dist_km": 3.0
+   },
+   "chapter": {
+    "en": "Corporate Vegas",
+    "tr": "Şirketler Dönemi"
+   }
+  },
+  {
+   "from": 1969,
+   "to": 1972.9,
+   "seconds": 11,
+   "era": {
+    "en": "Corporate Vegas",
+    "tr": "Şirketler Dönemi"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "The International",
+    "tr": "International"
+   },
+   "sub": {
+    "en": "2 July 1969: the International opens with 1,512 rooms; in 1971 the Plaza replaces the depot",
+    "tr": "2 Temmuz 1969: International 1.512 odayla açılır; 1971'de Plaza eski garın yerini alır"
+   },
+   "population": [
+    253000,
+    318000
+   ],
+   "camera": {
+    "center": [
+     36.145,
+     -115.152
+    ],
+    "dist_km": 5.0
+   }
+  },
+  {
+   "from": 1973,
+   "to": 1979.9,
+   "seconds": 11,
+   "era": {
+    "en": "Corporate Vegas",
+    "tr": "Şirketler Dönemi"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "MGM Grand",
+    "tr": "MGM Grand"
+   },
+   "sub": {
+    "en": "4 December 1973: the first MGM Grand opens with 2,100 rooms on 26 floors",
+    "tr": "4 Aralık 1973: ilk MGM Grand 26 katta 2.100 odayla açılır"
+   },
+   "population": [
+    320000,
+    461000
+   ],
+   "camera": {
+    "center": [
+     36.115,
+     -115.169
+    ],
+    "dist_km": 3.4
+   }
+  },
+  {
+   "from": 1980,
+   "to": 1988.9,
+   "seconds": 11,
+   "era": {
+    "en": "Corporate Vegas",
+    "tr": "Şirketler Dönemi"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Half a Million",
+    "tr": "Yarım Milyon"
+   },
+   "sub": {
+    "en": "1980: 463,087 people live in Clark County; in November a fire at the MGM Grand kills 85",
+    "tr": "1980: Clark County'de 463.087 kişi yaşar; kasımda MGM Grand'daki yangında 85 kişi ölür"
+   },
+   "population": [
+    463000,
+    704000
+   ],
+   "camera": {
+    "center": [
+     36.14,
+     -115.15
+    ],
+    "dist_km": 22.0
+   }
+  },
+  {
+   "from": 1989,
+   "to": 1989.99,
+   "seconds": 11,
+   "era": {
+    "en": "Megaresorts",
+    "tr": "Dev Oteller"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "The Mirage",
+    "tr": "Mirage"
+   },
+   "sub": {
+    "en": "22 November 1989: the Mirage opens with 3,044 rooms and a volcano out front",
+    "tr": "22 Kasım 1989: Mirage 3.044 odası ve önündeki yanardağıyla açılır"
+   },
+   "population": [
+    707000,
+    741000
+   ],
+   "camera": {
+    "center": [
+     36.12,
+     -115.172
+    ],
+    "dist_km": 2.8
+   },
+   "chapter": {
+    "en": "Megaresorts",
+    "tr": "Dev Oteller"
+   }
+  },
+  {
+   "from": 1990,
+   "to": 1992.9,
+   "seconds": 11,
+   "era": {
+    "en": "Megaresorts",
+    "tr": "Dev Oteller"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Summerlin",
+    "tr": "Summerlin"
+   },
+   "sub": {
+    "en": "1990: Excalibur opens on the Strip, and the first homes of Summerlin rise in the west",
+    "tr": "1990: Strip'te Excalibur açılır, batıda Summerlin'in ilk evleri yükselir"
+   },
+   "population": [
+    741000,
+    887000
+   ],
+   "camera": {
+    "center": [
+     36.15,
+     -115.24
+    ],
+    "dist_km": 20.0
+   }
+  },
+  {
+   "from": 1993,
+   "to": 1994.9,
+   "seconds": 11,
+   "era": {
+    "en": "Megaresorts",
+    "tr": "Dev Oteller"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Luxor and MGM Grand",
+    "tr": "Luxor ve MGM Grand"
+   },
+   "sub": {
+    "en": "1993: the Luxor pyramid opens in October, the new MGM Grand with 5,000+ rooms in December",
+    "tr": "1993: Luxor piramidi ekimde, 5.000'i aşkın odalı yeni MGM Grand aralıkta açılır"
+   },
+   "population": [
+    893000,
+    1004000
+   ],
+   "camera": {
+    "center": [
+     36.099,
+     -115.173
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": 1995,
+   "to": 1995.99,
+   "seconds": 11,
+   "era": {
+    "en": "Megaresorts",
+    "tr": "Dev Oteller"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Fremont Street Experience",
+    "tr": "Fremont Street Experience"
+   },
+   "sub": {
+    "en": "14 December 1995: a 90-foot canopy of lights opens over four blocks of Fremont Street",
+    "tr": "14 Aralık 1995: Fremont Caddesi'nin dört bloğu üzerinde 27 m yükseklikte ışıklı tavan açılır"
+   },
+   "population": [
+    1010000,
+    1074000
+   ],
+   "camera": {
+    "center": [
+     36.1705,
+     -115.143
+    ],
+    "dist_km": 1.6
+   }
+  },
+  {
+   "from": 1996,
+   "to": 1997.9,
+   "seconds": 11,
+   "era": {
+    "en": "Megaresorts",
+    "tr": "Dev Oteller"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "The Stratosphere",
+    "tr": "Stratosphere"
+   },
+   "sub": {
+    "en": "30 April 1996: the 350 m Stratosphere Tower opens; in November the Sands is imploded",
+    "tr": "30 Nisan 1996: 350 m'lik Stratosphere Kulesi açılır; kasımda Sands yıkılır"
+   },
+   "population": [
+    1074000,
+    1208000
+   ],
+   "camera": {
+    "center": [
+     36.14,
+     -115.16
+    ],
+    "dist_km": 4.5
+   }
+  },
+  {
+   "from": 1998,
+   "to": 1998.99,
+   "seconds": 11,
+   "era": {
+    "en": "Megaresorts",
+    "tr": "Dev Oteller"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Bellagio",
+    "tr": "Bellagio"
+   },
+   "sub": {
+    "en": "15 October 1998: Bellagio opens behind an 8.5-acre lake, at a cost of $1.6 billion",
+    "tr": "15 Ekim 1998: Bellagio 3,4 hektarlık bir gölün ardında açılır; maliyeti 1,6 milyar dolar"
+   },
+   "population": [
+    1216000,
+    1292000
+   ],
+   "camera": {
+    "center": [
+     36.113,
+     -115.173
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1999,
+   "to": 2004.9,
+   "seconds": 11,
+   "era": {
+    "en": "Megaresorts",
+    "tr": "Dev Oteller"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "The Venetian",
+    "tr": "Venetian"
+   },
+   "sub": {
+    "en": "4 May 1999: the Venetian opens on the site of the Sands; 1.38 million live here in 2000",
+    "tr": "4 Mayıs 1999: Venetian, Sands'in yerinde açılır; 2000'de burada 1,38 milyon kişi yaşar"
+   },
+   "population": [
+    1293000,
+    1633000
+   ],
+   "camera": {
+    "center": [
+     36.122,
+     -115.168
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 2005,
+   "to": 2008.9,
+   "seconds": 11,
+   "era": {
+    "en": "Megaresorts",
+    "tr": "Dev Oteller"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Wynn Las Vegas",
+    "tr": "Wynn Las Vegas"
+   },
+   "sub": {
+    "en": "28 April 2005: Wynn opens on the Desert Inn site; the Stardust is imploded in March 2007",
+    "tr": "28 Nisan 2005: Wynn, Desert Inn'in yerinde açılır; Stardust Mart 2007'de yıkılır"
+   },
+   "population": [
+    1638000,
+    1878000
+   ],
+   "camera": {
+    "center": [
+     36.13,
+     -115.165
+    ],
+    "dist_km": 3.2
+   }
+  },
+  {
+   "from": 2009,
+   "to": 2015.9,
+   "seconds": 11,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "CityCenter",
+    "tr": "CityCenter"
+   },
+   "sub": {
+    "en": "December 2009: CityCenter opens at a cost of $8.5 billion; the Smith Center follows in 2012",
+    "tr": "Aralık 2009: CityCenter 8,5 milyar dolara açılır; 2012'de Smith Center onu izler"
+   },
+   "population": [
+    1884000,
+    2131000
+   ],
+   "camera": {
+    "center": [
+     36.108,
+     -115.174
+    ],
+    "dist_km": 2.6
+   },
+   "chapter": {
+    "en": "Las Vegas Today",
+    "tr": "Bugünün Las Vegas'ı"
+   }
+  },
+  {
+   "from": 2016,
+   "to": 2019.9,
+   "seconds": 11,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "A Major-League City",
+    "tr": "Büyük Lig Şehri"
+   },
+   "sub": {
+    "en": "2016: T-Mobile Arena opens; in 2017 the Golden Knights become the first major-league team",
+    "tr": "2016: T-Mobile Arena açılır; 2017'de Golden Knights şehrin ilk büyük lig takımı olur"
+   },
+   "population": [
+    2135000,
+    2263000
+   ],
+   "camera": {
+    "center": [
+     36.103,
+     -115.177
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 2020,
+   "to": 2022.9,
+   "seconds": 11,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Allegiant Stadium",
+    "tr": "Allegiant Stadyumu"
+   },
+   "sub": {
+    "en": "2020: Allegiant Stadium is finished; in 2021 Resorts World opens on the old Stardust site",
+    "tr": "2020: Allegiant Stadyumu tamamlanır; 2021'de Resorts World eski Stardust arsasında açılır"
+   },
+   "population": [
+    2266000,
+    2362000
+   ],
+   "camera": {
+    "center": [
+     36.1,
+     -115.178
+    ],
+    "dist_km": 4.5
+   }
+  },
+  {
+   "from": 2023,
+   "to": 2023.99,
+   "seconds": 11,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "The Sphere",
+    "tr": "Sphere"
+   },
+   "sub": {
+    "en": "29 September 2023: the Sphere opens, 112 m tall and 157 m wide; Fontainebleau opens in December",
+    "tr": "29 Eylül 2023: 112 m yüksek, 157 m geniş Sphere açılır; aralıkta Fontainebleau açılır"
+   },
+   "population": [
+    2365000,
+    2399000
+   ],
+   "camera": {
+    "center": [
+     36.125,
+     -115.16
+    ],
+    "dist_km": 3.4
+   }
+  },
+  {
+   "from": 2024,
+   "to": 2026,
+   "seconds": 16,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "title": {
+    "en": "Las Vegas Today",
+    "tr": "Bugünün Las Vegas'ı"
+   },
+   "sub": {
+    "en": "From a desert spring to about 2.4 million people in Clark County (2024 estimate)",
+    "tr": "Çöldeki bir pınardan Clark County'de yaklaşık 2,4 milyon kişiye (2024 tahmini)"
+   },
+   "population": [
+    2398871,
+    2398871
+   ],
+   "camera": {
+    "center": [
+     36.13,
+     -115.17
+    ],
+    "dist_km": 34.0
+   }
+  }
+ ],
+ "districts": [
+  {
+   "name": "Nuwuvi camp at the springs (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     36.1728,
+     -115.18651
+    ],
+    [
+     36.17361,
+     -115.1869
+    ],
+    [
+     36.17421,
+     -115.18795
+    ],
+    [
+     36.17443,
+     -115.1894
+    ],
+    [
+     36.17421,
+     -115.19085
+    ],
+    [
+     36.17361,
+     -115.1919
+    ],
+    [
+     36.1728,
+     -115.19229
+    ],
+    [
+     36.17199,
+     -115.1919
+    ],
+    [
+     36.17139,
+     -115.19085
+    ],
+    [
+     36.17117,
+     -115.1894
+    ],
+    [
+     36.17139,
+     -115.18795
+    ],
+    [
+     36.17199,
+     -115.1869
+    ]
+   ],
+   "from": 1829,
+   "to": 1830,
+   "density": 0.25,
+   "grain_m": 55,
+   "grow_from": [
+    36.1728,
+    -115.1894
+   ],
+   "fade": [
+    1865,
+    1880,
+    0.0
+   ]
+  },
+  {
+   "name": "Las Vegas Rancho (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     36.18056,
+     -115.13161
+    ],
+    [
+     36.18119,
+     -115.13188
+    ],
+    [
+     36.18166,
+     -115.13261
+    ],
+    [
+     36.18183,
+     -115.13361
+    ],
+    [
+     36.18166,
+     -115.13461
+    ],
+    [
+     36.18119,
+     -115.13534
+    ],
+    [
+     36.18056,
+     -115.13561
+    ],
+    [
+     36.17993,
+     -115.13534
+    ],
+    [
+     36.17946,
+     -115.13461
+    ],
+    [
+     36.17929,
+     -115.13361
+    ],
+    [
+     36.17946,
+     -115.13261
+    ],
+    [
+     36.17993,
+     -115.13188
+    ]
+   ],
+   "from": 1865,
+   "to": 1882,
+   "density": 0.35,
+   "grain_m": 40,
+   "grow_from": [
+    36.18056,
+    -115.13361
+   ]
+  },
+  {
+   "name": "McWilliams Townsite (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     36.1775,
+     -115.14933
+    ],
+    [
+     36.17864,
+     -115.14969
+    ],
+    [
+     36.17955,
+     -115.15071
+    ],
+    [
+     36.18006,
+     -115.15218
+    ],
+    [
+     36.18006,
+     -115.15382
+    ],
+    [
+     36.17955,
+     -115.15529
+    ],
+    [
+     36.17864,
+     -115.15631
+    ],
+    [
+     36.1775,
+     -115.15667
+    ],
+    [
+     36.17636,
+     -115.15631
+    ],
+    [
+     36.17545,
+     -115.15529
+    ],
+    [
+     36.17494,
+     -115.15382
+    ],
+    [
+     36.17494,
+     -115.15218
+    ],
+    [
+     36.17545,
+     -115.15071
+    ],
+    [
+     36.17636,
+     -115.14969
+    ]
+   ],
+   "from": 1904,
+   "to": 1905.3,
+   "density": 0.45,
+   "grain_m": 50,
+   "grow_from": [
+    36.1775,
+    -115.153
+   ]
+  },
+  {
+   "name": "Westside rebuilt (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     36.1775,
+     -115.14833
+    ],
+    [
+     36.17891,
+     -115.14879
+    ],
+    [
+     36.18005,
+     -115.15009
+    ],
+    [
+     36.18067,
+     -115.15196
+    ],
+    [
+     36.18067,
+     -115.15404
+    ],
+    [
+     36.18005,
+     -115.15591
+    ],
+    [
+     36.17891,
+     -115.15721
+    ],
+    [
+     36.1775,
+     -115.15767
+    ],
+    [
+     36.17609,
+     -115.15721
+    ],
+    [
+     36.17495,
+     -115.15591
+    ],
+    [
+     36.17433,
+     -115.15404
+    ],
+    [
+     36.17433,
+     -115.15196
+    ],
+    [
+     36.17495,
+     -115.15009
+    ],
+    [
+     36.17609,
+     -115.14879
+    ]
+   ],
+   "from": 1906,
+   "to": 1945,
+   "density": 0.45,
+   "grain_m": 60,
+   "grow_from": [
+    36.1775,
+    -115.153
+   ]
+  },
+  {
+   "name": "Clark's Las Vegas Townsite",
+   "style": "victorian",
+   "poly": [
+    [
+     36.17394,
+     -115.14506
+    ],
+    [
+     36.17212,
+     -115.13854
+    ],
+    [
+     36.16365,
+     -115.14212
+    ],
+    [
+     36.16547,
+     -115.14864
+    ]
+   ],
+   "from": 1905.45,
+   "to": 1912,
+   "density": 0.7,
+   "grain_m": 50,
+   "grow_from": [
+    36.171106149976985,
+    -115.14484786934153
+   ],
+   "grid_deg": -19
+  },
+  {
+   "name": "Early city (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     36.18773,
+     -115.14959
+    ],
+    [
+     36.1795,
+     -115.12013
+    ],
+    [
+     36.15438,
+     -115.12604
+    ],
+    [
+     36.14676,
+     -115.13985
+    ],
+    [
+     36.15518,
+     -115.15629
+    ],
+    [
+     36.17463,
+     -115.15747
+    ]
+   ],
+   "from": 1912,
+   "to": 1941,
+   "density": 0.45,
+   "grain_m": 70,
+   "grow_from": [
+    36.1688078472356,
+    -115.14346655466566
+   ],
+   "grid_deg": -19,
+   "holes": [
+    [
+     [
+      36.17394,
+      -115.14506
+     ],
+     [
+      36.17212,
+      -115.13854
+     ],
+     [
+      36.16365,
+      -115.14212
+     ],
+     [
+      36.16547,
+      -115.14864
+     ]
+    ],
+    [
+     [
+      36.1775,
+      -115.14833
+     ],
+     [
+      36.17891,
+      -115.14879
+     ],
+     [
+      36.18005,
+      -115.15009
+     ],
+     [
+      36.18067,
+      -115.15196
+     ],
+     [
+      36.18067,
+      -115.15404
+     ],
+     [
+      36.18005,
+      -115.15591
+     ],
+     [
+      36.17891,
+      -115.15721
+     ],
+     [
+      36.1775,
+      -115.15767
+     ],
+     [
+      36.17609,
+      -115.15721
+     ],
+     [
+      36.17495,
+      -115.15591
+     ],
+     [
+      36.17433,
+      -115.15404
+     ],
+     [
+      36.17433,
+      -115.15196
+     ],
+     [
+      36.17495,
+      -115.15009
+     ],
+     [
+      36.17609,
+      -115.14879
+     ]
+    ],
+    [
+     [
+      36.18056,
+      -115.13161
+     ],
+     [
+      36.18119,
+      -115.13188
+     ],
+     [
+      36.18166,
+      -115.13261
+     ],
+     [
+      36.18183,
+      -115.13361
+     ],
+     [
+      36.18166,
+      -115.13461
+     ],
+     [
+      36.18119,
+      -115.13534
+     ],
+     [
+      36.18056,
+      -115.13561
+     ],
+     [
+      36.17993,
+      -115.13534
+     ],
+     [
+      36.17946,
+      -115.13461
+     ],
+     [
+      36.17929,
+      -115.13361
+     ],
+     [
+      36.17946,
+      -115.13261
+     ],
+     [
+      36.17993,
+      -115.13188
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Huntridge (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     36.156,
+     -115.13166
+    ],
+    [
+     36.15763,
+     -115.13238
+    ],
+    [
+     36.15882,
+     -115.13433
+    ],
+    [
+     36.15926,
+     -115.137
+    ],
+    [
+     36.15882,
+     -115.13967
+    ],
+    [
+     36.15763,
+     -115.14162
+    ],
+    [
+     36.156,
+     -115.14234
+    ],
+    [
+     36.15437,
+     -115.14162
+    ],
+    [
+     36.15318,
+     -115.13967
+    ],
+    [
+     36.15274,
+     -115.137
+    ],
+    [
+     36.15318,
+     -115.13433
+    ],
+    [
+     36.15437,
+     -115.13238
+    ]
+   ],
+   "from": 1941.95,
+   "to": 1946,
+   "density": 0.75,
+   "grain_m": 60,
+   "grow_from": [
+    36.156,
+    -115.137
+   ]
+  },
+  {
+   "name": "Henderson (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     36.033,
+     -114.95853
+    ],
+    [
+     36.03854,
+     -114.96039
+    ],
+    [
+     36.04323,
+     -114.96569
+    ],
+    [
+     36.04637,
+     -114.97363
+    ],
+    [
+     36.04747,
+     -114.983
+    ],
+    [
+     36.04637,
+     -114.99237
+    ],
+    [
+     36.04323,
+     -115.00031
+    ],
+    [
+     36.03854,
+     -115.00561
+    ],
+    [
+     36.033,
+     -115.00747
+    ],
+    [
+     36.02746,
+     -115.00561
+    ],
+    [
+     36.02277,
+     -115.00031
+    ],
+    [
+     36.01963,
+     -114.99237
+    ],
+    [
+     36.01853,
+     -114.983
+    ],
+    [
+     36.01963,
+     -114.97363
+    ],
+    [
+     36.02277,
+     -114.96569
+    ],
+    [
+     36.02746,
+     -114.96039
+    ]
+   ],
+   "from": 1941.7,
+   "to": 1962,
+   "density": 0.45,
+   "grain_m": 110,
+   "grow_from": [
+    36.033,
+    -114.983
+   ]
+  },
+  {
+   "name": "North Las Vegas (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     36.22861,
+     -115.11775
+    ],
+    [
+     36.23553,
+     -115.11995
+    ],
+    [
+     36.2414,
+     -115.12622
+    ],
+    [
+     36.24532,
+     -115.1356
+    ],
+    [
+     36.2467,
+     -115.14667
+    ],
+    [
+     36.24532,
+     -115.15774
+    ],
+    [
+     36.2414,
+     -115.16712
+    ],
+    [
+     36.23553,
+     -115.17339
+    ],
+    [
+     36.22861,
+     -115.17559
+    ],
+    [
+     36.22169,
+     -115.17339
+    ],
+    [
+     36.21582,
+     -115.16712
+    ],
+    [
+     36.2119,
+     -115.15774
+    ],
+    [
+     36.21052,
+     -115.14667
+    ],
+    [
+     36.2119,
+     -115.1356
+    ],
+    [
+     36.21582,
+     -115.12622
+    ],
+    [
+     36.22169,
+     -115.11995
+    ]
+   ],
+   "from": 1946,
+   "to": 1975,
+   "density": 0.45,
+   "grain_m": 120,
+   "grow_from": [
+    36.22861,
+    -115.14667
+   ]
+  },
+  {
+   "name": "Strip resorts (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     36.15,
+     -115.159
+    ],
+    [
+     36.15,
+     -115.15
+    ],
+    [
+     36.135,
+     -115.1555
+    ],
+    [
+     36.11,
+     -115.1655
+    ],
+    [
+     36.088,
+     -115.166
+    ],
+    [
+     36.088,
+     -115.181
+    ],
+    [
+     36.11,
+     -115.181
+    ],
+    [
+     36.13,
+     -115.1735
+    ],
+    [
+     36.144,
+     -115.164
+    ]
+   ],
+   "from": 1941.25,
+   "to": 1988,
+   "density": 0.3,
+   "grain_m": 150,
+   "grow_from": [
+    36.14139,
+    -115.16056
+   ]
+  },
+  {
+   "name": "Postwar valley (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     36.215,
+     -115.215
+    ],
+    [
+     36.215,
+     -115.1
+    ],
+    [
+     36.19,
+     -115.065
+    ],
+    [
+     36.12,
+     -115.065
+    ],
+    [
+     36.08,
+     -115.11
+    ],
+    [
+     36.08,
+     -115.2
+    ],
+    [
+     36.14,
+     -115.23
+    ]
+   ],
+   "from": 1946,
+   "to": 1973,
+   "density": 0.6,
+   "grain_m": 120,
+   "grow_from": [
+    36.15768892971572,
+    -115.14816570783252
+   ],
+   "holes": [
+    [
+     [
+      36.096,
+      -115.169
+     ],
+     [
+      36.096,
+      -115.133
+     ],
+     [
+      36.064,
+      -115.133
+     ],
+     [
+      36.064,
+      -115.169
+     ]
+    ],
+    [
+     [
+      36.24917,
+      -114.97164
+     ],
+     [
+      36.25471,
+      -114.9735
+     ],
+     [
+      36.2594,
+      -114.9788
+     ],
+     [
+      36.26254,
+      -114.98674
+     ],
+     [
+      36.26364,
+      -114.99611
+     ],
+     [
+      36.26254,
+      -115.00548
+     ],
+     [
+      36.2594,
+      -115.01342
+     ],
+     [
+      36.25471,
+      -115.01872
+     ],
+     [
+      36.24917,
+      -115.02058
+     ],
+     [
+      36.24363,
+      -115.01872
+     ],
+     [
+      36.23894,
+      -115.01342
+     ],
+     [
+      36.2358,
+      -115.00548
+     ],
+     [
+      36.2347,
+      -114.99611
+     ],
+     [
+      36.2358,
+      -114.98674
+     ],
+     [
+      36.23894,
+      -114.9788
+     ],
+     [
+      36.24363,
+      -114.9735
+     ]
+    ],
+    [
+     [
+      36.1728,
+      -115.18328
+     ],
+     [
+      36.17425,
+      -115.18375
+     ],
+     [
+      36.17549,
+      -115.18507
+     ],
+     [
+      36.17631,
+      -115.18706
+     ],
+     [
+      36.1766,
+      -115.1894
+     ],
+     [
+      36.17631,
+      -115.19174
+     ],
+     [
+      36.17549,
+      -115.19373
+     ],
+     [
+      36.17425,
+      -115.19505
+     ],
+     [
+      36.1728,
+      -115.19552
+     ],
+     [
+      36.17135,
+      -115.19505
+     ],
+     [
+      36.17011,
+      -115.19373
+     ],
+     [
+      36.16929,
+      -115.19174
+     ],
+     [
+      36.169,
+      -115.1894
+     ],
+     [
+      36.16929,
+      -115.18706
+     ],
+     [
+      36.17011,
+      -115.18507
+     ],
+     [
+      36.17135,
+      -115.18375
+     ]
+    ],
+    [
+     [
+      36.17394,
+      -115.14506
+     ],
+     [
+      36.17212,
+      -115.13854
+     ],
+     [
+      36.16365,
+      -115.14212
+     ],
+     [
+      36.16547,
+      -115.14864
+     ]
+    ],
+    [
+     [
+      36.18773,
+      -115.14959
+     ],
+     [
+      36.1795,
+      -115.12013
+     ],
+     [
+      36.15438,
+      -115.12604
+     ],
+     [
+      36.14676,
+      -115.13985
+     ],
+     [
+      36.15518,
+      -115.15629
+     ],
+     [
+      36.17463,
+      -115.15747
+     ]
+    ],
+    [
+     [
+      36.15,
+      -115.159
+     ],
+     [
+      36.15,
+      -115.15
+     ],
+     [
+      36.135,
+      -115.1555
+     ],
+     [
+      36.11,
+      -115.1655
+     ],
+     [
+      36.088,
+      -115.166
+     ],
+     [
+      36.088,
+      -115.181
+     ],
+     [
+      36.11,
+      -115.181
+     ],
+     [
+      36.13,
+      -115.1735
+     ],
+     [
+      36.144,
+      -115.164
+     ]
+    ],
+    [
+     [
+      36.156,
+      -115.13166
+     ],
+     [
+      36.15763,
+      -115.13238
+     ],
+     [
+      36.15882,
+      -115.13433
+     ],
+     [
+      36.15926,
+      -115.137
+     ],
+     [
+      36.15882,
+      -115.13967
+     ],
+     [
+      36.15763,
+      -115.14162
+     ],
+     [
+      36.156,
+      -115.14234
+     ],
+     [
+      36.15437,
+      -115.14162
+     ],
+     [
+      36.15318,
+      -115.13967
+     ],
+     [
+      36.15274,
+      -115.137
+     ],
+     [
+      36.15318,
+      -115.13433
+     ],
+     [
+      36.15437,
+      -115.13238
+     ]
+    ],
+    [
+     [
+      36.1775,
+      -115.14833
+     ],
+     [
+      36.17891,
+      -115.14879
+     ],
+     [
+      36.18005,
+      -115.15009
+     ],
+     [
+      36.18067,
+      -115.15196
+     ],
+     [
+      36.18067,
+      -115.15404
+     ],
+     [
+      36.18005,
+      -115.15591
+     ],
+     [
+      36.17891,
+      -115.15721
+     ],
+     [
+      36.1775,
+      -115.15767
+     ],
+     [
+      36.17609,
+      -115.15721
+     ],
+     [
+      36.17495,
+      -115.15591
+     ],
+     [
+      36.17433,
+      -115.15404
+     ],
+     [
+      36.17433,
+      -115.15196
+     ],
+     [
+      36.17495,
+      -115.15009
+     ],
+     [
+      36.17609,
+      -115.14879
+     ]
+    ],
+    [
+     [
+      36.22861,
+      -115.11775
+     ],
+     [
+      36.23553,
+      -115.11995
+     ],
+     [
+      36.2414,
+      -115.12622
+     ],
+     [
+      36.24532,
+      -115.1356
+     ],
+     [
+      36.2467,
+      -115.14667
+     ],
+     [
+      36.24532,
+      -115.15774
+     ],
+     [
+      36.2414,
+      -115.16712
+     ],
+     [
+      36.23553,
+      -115.17339
+     ],
+     [
+      36.22861,
+      -115.17559
+     ],
+     [
+      36.22169,
+      -115.17339
+     ],
+     [
+      36.21582,
+      -115.16712
+     ],
+     [
+      36.2119,
+      -115.15774
+     ],
+     [
+      36.21052,
+      -115.14667
+     ],
+     [
+      36.2119,
+      -115.1356
+     ],
+     [
+      36.21582,
+      -115.12622
+     ],
+     [
+      36.22169,
+      -115.11995
+     ]
+    ],
+    [
+     [
+      36.10779,
+      -115.1382
+     ],
+     [
+      36.10992,
+      -115.13926
+     ],
+     [
+      36.11123,
+      -115.14204
+     ],
+     [
+      36.11123,
+      -115.14548
+     ],
+     [
+      36.10992,
+      -115.14826
+     ],
+     [
+      36.10779,
+      -115.14932
+     ],
+     [
+      36.10566,
+      -115.14826
+     ],
+     [
+      36.10435,
+      -115.14548
+     ],
+     [
+      36.10435,
+      -115.14204
+     ],
+     [
+      36.10566,
+      -115.13926
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Valley 1973–1992 (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     36.275,
+     -115.275
+    ],
+    [
+     36.275,
+     -115.07
+    ],
+    [
+     36.215,
+     -115.06
+    ],
+    [
+     36.15,
+     -115.05
+    ],
+    [
+     36.08,
+     -115.045
+    ],
+    [
+     36.02,
+     -115.045
+    ],
+    [
+     36.015,
+     -115.13
+    ],
+    [
+     36.05,
+     -115.265
+    ],
+    [
+     36.15,
+     -115.29
+    ]
+   ],
+   "from": 1974,
+   "to": 1992,
+   "density": 0.6,
+   "grain_m": 150,
+   "grow_from": [
+    36.15,
+    -115.18
+   ],
+   "holes": [
+    [
+     [
+      36.096,
+      -115.169
+     ],
+     [
+      36.096,
+      -115.133
+     ],
+     [
+      36.064,
+      -115.133
+     ],
+     [
+      36.064,
+      -115.169
+     ]
+    ],
+    [
+     [
+      36.24917,
+      -114.97164
+     ],
+     [
+      36.25471,
+      -114.9735
+     ],
+     [
+      36.2594,
+      -114.9788
+     ],
+     [
+      36.26254,
+      -114.98674
+     ],
+     [
+      36.26364,
+      -114.99611
+     ],
+     [
+      36.26254,
+      -115.00548
+     ],
+     [
+      36.2594,
+      -115.01342
+     ],
+     [
+      36.25471,
+      -115.01872
+     ],
+     [
+      36.24917,
+      -115.02058
+     ],
+     [
+      36.24363,
+      -115.01872
+     ],
+     [
+      36.23894,
+      -115.01342
+     ],
+     [
+      36.2358,
+      -115.00548
+     ],
+     [
+      36.2347,
+      -114.99611
+     ],
+     [
+      36.2358,
+      -114.98674
+     ],
+     [
+      36.23894,
+      -114.9788
+     ],
+     [
+      36.24363,
+      -114.9735
+     ]
+    ],
+    [
+     [
+      36.1728,
+      -115.18328
+     ],
+     [
+      36.17425,
+      -115.18375
+     ],
+     [
+      36.17549,
+      -115.18507
+     ],
+     [
+      36.17631,
+      -115.18706
+     ],
+     [
+      36.1766,
+      -115.1894
+     ],
+     [
+      36.17631,
+      -115.19174
+     ],
+     [
+      36.17549,
+      -115.19373
+     ],
+     [
+      36.17425,
+      -115.19505
+     ],
+     [
+      36.1728,
+      -115.19552
+     ],
+     [
+      36.17135,
+      -115.19505
+     ],
+     [
+      36.17011,
+      -115.19373
+     ],
+     [
+      36.16929,
+      -115.19174
+     ],
+     [
+      36.169,
+      -115.1894
+     ],
+     [
+      36.16929,
+      -115.18706
+     ],
+     [
+      36.17011,
+      -115.18507
+     ],
+     [
+      36.17135,
+      -115.18375
+     ]
+    ],
+    [
+     [
+      36.215,
+      -115.215
+     ],
+     [
+      36.215,
+      -115.1
+     ],
+     [
+      36.19,
+      -115.065
+     ],
+     [
+      36.12,
+      -115.065
+     ],
+     [
+      36.08,
+      -115.11
+     ],
+     [
+      36.08,
+      -115.2
+     ],
+     [
+      36.14,
+      -115.23
+     ]
+    ],
+    [
+     [
+      36.15,
+      -115.159
+     ],
+     [
+      36.15,
+      -115.15
+     ],
+     [
+      36.135,
+      -115.1555
+     ],
+     [
+      36.11,
+      -115.1655
+     ],
+     [
+      36.088,
+      -115.166
+     ],
+     [
+      36.088,
+      -115.181
+     ],
+     [
+      36.11,
+      -115.181
+     ],
+     [
+      36.13,
+      -115.1735
+     ],
+     [
+      36.144,
+      -115.164
+     ]
+    ],
+    [
+     [
+      36.033,
+      -114.95853
+     ],
+     [
+      36.03854,
+      -114.96039
+     ],
+     [
+      36.04323,
+      -114.96569
+     ],
+     [
+      36.04637,
+      -114.97363
+     ],
+     [
+      36.04747,
+      -114.983
+     ],
+     [
+      36.04637,
+      -114.99237
+     ],
+     [
+      36.04323,
+      -115.00031
+     ],
+     [
+      36.03854,
+      -115.00561
+     ],
+     [
+      36.033,
+      -115.00747
+     ],
+     [
+      36.02746,
+      -115.00561
+     ],
+     [
+      36.02277,
+      -115.00031
+     ],
+     [
+      36.01963,
+      -114.99237
+     ],
+     [
+      36.01853,
+      -114.983
+     ],
+     [
+      36.01963,
+      -114.97363
+     ],
+     [
+      36.02277,
+      -114.96569
+     ],
+     [
+      36.02746,
+      -114.96039
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Summerlin and the outer valley (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     36.34,
+     -115.345
+    ],
+    [
+     36.335,
+     -115.09
+    ],
+    [
+     36.285,
+     -115.04
+    ],
+    [
+     36.215,
+     -115.035
+    ],
+    [
+     36.12,
+     -115.03
+    ],
+    [
+     36.06,
+     -114.955
+    ],
+    [
+     35.985,
+     -114.96
+    ],
+    [
+     35.975,
+     -115.06
+    ],
+    [
+     35.985,
+     -115.22
+    ],
+    [
+     36.04,
+     -115.32
+    ],
+    [
+     36.12,
+     -115.355
+    ],
+    [
+     36.23,
+     -115.365
+    ]
+   ],
+   "from": 1990,
+   "to": 2015,
+   "density": 0.55,
+   "grain_m": 180,
+   "grow_from": [
+    36.183,
+    -115.333
+   ],
+   "holes": [
+    [
+     [
+      36.096,
+      -115.169
+     ],
+     [
+      36.096,
+      -115.133
+     ],
+     [
+      36.064,
+      -115.133
+     ],
+     [
+      36.064,
+      -115.169
+     ]
+    ],
+    [
+     [
+      36.24917,
+      -114.97164
+     ],
+     [
+      36.25471,
+      -114.9735
+     ],
+     [
+      36.2594,
+      -114.9788
+     ],
+     [
+      36.26254,
+      -114.98674
+     ],
+     [
+      36.26364,
+      -114.99611
+     ],
+     [
+      36.26254,
+      -115.00548
+     ],
+     [
+      36.2594,
+      -115.01342
+     ],
+     [
+      36.25471,
+      -115.01872
+     ],
+     [
+      36.24917,
+      -115.02058
+     ],
+     [
+      36.24363,
+      -115.01872
+     ],
+     [
+      36.23894,
+      -115.01342
+     ],
+     [
+      36.2358,
+      -115.00548
+     ],
+     [
+      36.2347,
+      -114.99611
+     ],
+     [
+      36.2358,
+      -114.98674
+     ],
+     [
+      36.23894,
+      -114.9788
+     ],
+     [
+      36.24363,
+      -114.9735
+     ]
+    ],
+    [
+     [
+      36.1728,
+      -115.18328
+     ],
+     [
+      36.17425,
+      -115.18375
+     ],
+     [
+      36.17549,
+      -115.18507
+     ],
+     [
+      36.17631,
+      -115.18706
+     ],
+     [
+      36.1766,
+      -115.1894
+     ],
+     [
+      36.17631,
+      -115.19174
+     ],
+     [
+      36.17549,
+      -115.19373
+     ],
+     [
+      36.17425,
+      -115.19505
+     ],
+     [
+      36.1728,
+      -115.19552
+     ],
+     [
+      36.17135,
+      -115.19505
+     ],
+     [
+      36.17011,
+      -115.19373
+     ],
+     [
+      36.16929,
+      -115.19174
+     ],
+     [
+      36.169,
+      -115.1894
+     ],
+     [
+      36.16929,
+      -115.18706
+     ],
+     [
+      36.17011,
+      -115.18507
+     ],
+     [
+      36.17135,
+      -115.18375
+     ]
+    ],
+    [
+     [
+      36.275,
+      -115.275
+     ],
+     [
+      36.275,
+      -115.07
+     ],
+     [
+      36.215,
+      -115.06
+     ],
+     [
+      36.15,
+      -115.05
+     ],
+     [
+      36.08,
+      -115.045
+     ],
+     [
+      36.02,
+      -115.045
+     ],
+     [
+      36.015,
+      -115.13
+     ],
+     [
+      36.05,
+      -115.265
+     ],
+     [
+      36.15,
+      -115.29
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Megaresort towers (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     36.15,
+     -115.159
+    ],
+    [
+     36.15,
+     -115.15
+    ],
+    [
+     36.135,
+     -115.1555
+    ],
+    [
+     36.11,
+     -115.1655
+    ],
+    [
+     36.088,
+     -115.166
+    ],
+    [
+     36.088,
+     -115.181
+    ],
+    [
+     36.11,
+     -115.181
+    ],
+    [
+     36.13,
+     -115.1735
+    ],
+    [
+     36.144,
+     -115.164
+    ]
+   ],
+   "from": 1989,
+   "to": 2023,
+   "density": 0.35,
+   "grain_m": 160,
+   "grow_from": [
+    36.12111,
+    -115.17528
+   ]
+  },
+  {
+   "name": "Downtown towers (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     36.17394,
+     -115.14506
+    ],
+    [
+     36.17212,
+     -115.13854
+    ],
+    [
+     36.16365,
+     -115.14212
+    ],
+    [
+     36.16547,
+     -115.14864
+    ]
+   ],
+   "from": 1971,
+   "to": 2020,
+   "density": 0.25,
+   "grain_m": 110,
+   "grow_from": [
+    36.17236,
+    -115.14711
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "name": "San Pedro, Los Angeles & Salt Lake Railroad (≈)",
+   "path": [
+    [
+     36.32,
+     -115.085
+    ],
+    [
+     36.24,
+     -115.118
+    ],
+    [
+     36.18865,
+     -115.1392
+    ],
+    [
+     36.17155,
+     -115.14643
+    ],
+    [
+     36.15444,
+     -115.15366
+    ],
+    [
+     36.137,
+     -115.16
+    ],
+    [
+     36.1,
+     -115.185
+    ],
+    [
+     36.05,
+     -115.205
+    ],
+    [
+     35.95,
+     -115.222
+    ]
+   ],
+   "from": 1905.0,
+   "kind": "rail",
+   "width_m": 12
+  },
+  {
+   "name": "Los Angeles Highway / Highway 91 → Las Vegas Boulevard (≈)",
+   "path": [
+    [
+     36.16958,
+     -115.13938
+    ],
+    [
+     36.16,
+     -115.147
+    ],
+    [
+     36.15,
+     -115.153
+    ],
+    [
+     36.1422,
+     -115.158
+    ],
+    [
+     36.135,
+     -115.164
+    ],
+    [
+     36.1286,
+     -115.169
+    ],
+    [
+     36.12,
+     -115.1717
+    ],
+    [
+     36.11,
+     -115.1728
+    ],
+    [
+     36.1,
+     -115.173
+    ],
+    [
+     36.0821,
+     -115.1728
+    ],
+    [
+     36.04,
+     -115.178
+    ],
+    [
+     35.95,
+     -115.18
+    ]
+   ],
+   "from": 1925,
+   "kind": "avenue",
+   "width_m": 28
+  },
+  {
+   "name": "Fremont Street",
+   "path": [
+    [
+     36.17146,
+     -115.14611
+    ],
+    [
+     36.1692,
+     -115.13801
+    ],
+    [
+     36.16494,
+     -115.12275
+    ]
+   ],
+   "from": 1905.4,
+   "kind": "road",
+   "width_m": 18
+  }
+ ],
+ "landmarks": [
+  {
+   "type": "fort",
+   "name": {
+    "en": "Mormon Fort",
+    "tr": "Mormon Kalesi"
+   },
+   "at": [
+    36.18056,
+    -115.13361
+   ],
+   "built": 1855.5,
+   "size_m": [
+    46,
+    46,
+    5
+   ],
+   "rise_s": 5,
+   "scale": 1.6,
+   "colors": {
+    "wall": "#b89a74"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "Railroad depot",
+    "tr": "Demiryolu garı"
+   },
+   "at": [
+    36.17236,
+    -115.14711
+   ],
+   "built": 1906,
+   "size_m": [
+    80,
+    22,
+    10
+   ],
+   "rise_s": 5,
+   "removed": 1970.5,
+   "rot_deg": 71,
+   "colors": {
+    "wall": "#e6d7bb",
+    "roof": "#a5543a"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Hotel Nevada",
+    "tr": "Hotel Nevada"
+   },
+   "at": [
+    36.1714,
+    -115.1459
+   ],
+   "built": 1906.05,
+   "size_m": [
+    30,
+    24,
+    12
+   ],
+   "rise_s": 5,
+   "rot_deg": -19,
+   "scale": 1.3,
+   "colors": {
+    "wall": "#d9c7a3",
+    "roof": "#6e5a44"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Federal courthouse",
+    "tr": "Federal adliye"
+   },
+   "at": [
+    36.172823,
+    -115.141252
+   ],
+   "built": 1933,
+   "size_m": [
+    50,
+    40,
+    14
+   ],
+   "rise_s": 5,
+   "rot_deg": -19,
+   "colors": {
+    "wall": "#e8e0cf"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "El Cortez",
+    "tr": "El Cortez"
+   },
+   "at": [
+    36.169369,
+    -115.138628
+   ],
+   "built": 1941.85,
+   "size_m": [
+    50,
+    40,
+    14
+   ],
+   "rise_s": 5,
+   "rot_deg": -19,
+   "colors": {
+    "wall": "#dccbb0",
+    "roof": "#a5543a"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Golden Nugget",
+    "tr": "Golden Nugget"
+   },
+   "at": [
+    36.170833,
+    -115.144722
+   ],
+   "built": 1946.66,
+   "size_m": [
+    60,
+    40,
+    16
+   ],
+   "rise_s": 5,
+   "rot_deg": -19,
+   "colors": {
+    "wall": "#e9d38a"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "El Rancho Vegas",
+    "tr": "El Rancho Vegas"
+   },
+   "at": [
+    36.14139,
+    -115.16056
+   ],
+   "built": 1941.25,
+   "size_m": [
+    90,
+    60,
+    10
+   ],
+   "rise_s": 5,
+   "removed": 1960.46,
+   "scale": 1.5,
+   "colors": {
+    "wall": "#efe6d2",
+    "roof": "#8a5a3a"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Las Vegas Army Air Field",
+    "tr": "Las Vegas Ordu Hava Alanı"
+   },
+   "at": [
+    36.24917,
+    -114.99611
+   ],
+   "built": 1941.8,
+   "size_m": [
+    900,
+    60,
+    12
+   ],
+   "rise_s": 5,
+   "rot_deg": 30,
+   "colors": {
+    "wall": "#c9c4b8"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Basic Magnesium plant",
+    "tr": "Basic Magnesium fabrikası"
+   },
+   "at": [
+    36.045,
+    -114.995
+   ],
+   "built": 1941.7,
+   "size_m": [
+    700,
+    180,
+    20
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#a9a29a"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Flamingo",
+    "tr": "Flamingo"
+   },
+   "at": [
+    36.1161,
+    -115.1706
+   ],
+   "built": 1946.98,
+   "size_m": [
+    120,
+    50,
+    25
+   ],
+   "rise_s": 5,
+   "scale": 1.4,
+   "colors": {
+    "wall": "#f3b6c4",
+    "roof": "#e8e3dc"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "McCarran Field",
+    "tr": "McCarran Havaalanı"
+   },
+   "at": [
+    36.08,
+    -115.1522
+   ],
+   "built": 1948.9,
+   "size_m": [
+    1400,
+    70,
+    10
+   ],
+   "rise_s": 5,
+   "rot_deg": 0,
+   "colors": {
+    "wall": "#d8d6cf"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Desert Inn",
+    "tr": "Desert Inn"
+   },
+   "at": [
+    36.12861,
+    -115.16639
+   ],
+   "built": 1950.3,
+   "size_m": [
+    110,
+    50,
+    20
+   ],
+   "rise_s": 5,
+   "removed": 2001.8,
+   "scale": 1.4,
+   "colors": {
+    "wall": "#e9dfc9"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Sahara",
+    "tr": "Sahara"
+   },
+   "at": [
+    36.14222,
+    -115.15639
+   ],
+   "built": 1952.77,
+   "size_m": [
+    110,
+    60,
+    24
+   ],
+   "rise_s": 5,
+   "scale": 1.4,
+   "colors": {
+    "wall": "#efe2c4"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Sands",
+    "tr": "Sands"
+   },
+   "at": [
+    36.12139,
+    -115.16889
+   ],
+   "built": 1952.95,
+   "size_m": [
+    100,
+    60,
+    20
+   ],
+   "rise_s": 5,
+   "removed": 1996.9,
+   "scale": 1.4,
+   "colors": {
+    "wall": "#f0ead9"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Riviera",
+    "tr": "Riviera"
+   },
+   "at": [
+    36.135,
+    -115.162
+   ],
+   "built": 1955.3,
+   "size_m": [
+    50,
+    40,
+    40
+   ],
+   "rise_s": 5,
+   "removed": 2016.5,
+   "colors": {
+    "wall": "#e9e4d8"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Moulin Rouge",
+    "tr": "Moulin Rouge"
+   },
+   "at": [
+    36.17833,
+    -115.15361
+   ],
+   "built": 1955.4,
+   "size_m": [
+    70,
+    40,
+    12
+   ],
+   "rise_s": 5,
+   "removed": 2017.8,
+   "colors": {
+    "wall": "#e7c9b5",
+    "roof": "#9c3b3b"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Stardust",
+    "tr": "Stardust"
+   },
+   "at": [
+    36.13361,
+    -115.16583
+   ],
+   "built": 1958.5,
+   "size_m": [
+    140,
+    60,
+    30
+   ],
+   "rise_s": 5,
+   "removed": 2007.2,
+   "scale": 1.3,
+   "colors": {
+    "wall": "#d8dde8"
+   }
+  },
+  {
+   "type": "dome_arena",
+   "name": {
+    "en": "Convention Center",
+    "tr": "Kongre Merkezi"
+   },
+   "at": [
+    36.131516,
+    -115.151507
+   ],
+   "built": 1959.28,
+   "size_m": [
+    160,
+    140,
+    18
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#d9dde0",
+    "roof": "#e6e9eb"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Welcome sign",
+    "tr": "Hoş geldiniz tabelası"
+   },
+   "at": [
+    36.082056,
+    -115.17278
+   ],
+   "built": 1959.4,
+   "size_m": [
+    10,
+    2,
+    8
+   ],
+   "rise_s": 5,
+   "scale": 3.0,
+   "colors": {
+    "wall": "#f2e6a6",
+    "roof": "#d94b4b"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "UNLV",
+    "tr": "UNLV"
+   },
+   "at": [
+    36.10779,
+    -115.14376
+   ],
+   "built": 1957.7,
+   "size_m": [
+    300,
+    200,
+    12
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#d8c7b0"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Caesars Palace",
+    "tr": "Caesars Palace"
+   },
+   "at": [
+    36.11778,
+    -115.175
+   ],
+   "built": 1966.6,
+   "size_m": [
+    90,
+    35,
+    60
+   ],
+   "rise_s": 5,
+   "rot_deg": 60,
+   "colors": {
+    "wall": "#eeeae0"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "International",
+    "tr": "International"
+   },
+   "at": [
+    36.1355,
+    -115.152
+   ],
+   "built": 1969.5,
+   "size_m": [
+    80,
+    60,
+    114
+   ],
+   "rise_s": 5,
+   "rot_deg": 0,
+   "colors": {
+    "wall": "#f0ede6"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Plaza",
+    "tr": "Plaza"
+   },
+   "at": [
+    36.17236,
+    -115.14711
+   ],
+   "built": 1971.5,
+   "size_m": [
+    90,
+    35,
+    90
+   ],
+   "rise_s": 5,
+   "rot_deg": 71,
+   "colors": {
+    "wall": "#e8e2d6"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "MGM Grand (1973)",
+    "tr": "MGM Grand (1973)"
+   },
+   "at": [
+    36.11389,
+    -115.16944
+   ],
+   "built": 1973.92,
+   "size_m": [
+    110,
+    40,
+    85
+   ],
+   "rise_s": 5,
+   "rot_deg": 90,
+   "colors": {
+    "wall": "#e6e2d6"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Mirage",
+    "tr": "Mirage"
+   },
+   "at": [
+    36.12111,
+    -115.17528
+   ],
+   "built": 1989.9,
+   "size_m": [
+    130,
+    40,
+    95
+   ],
+   "rise_s": 5,
+   "rot_deg": 30,
+   "colors": {
+    "wall": "#d9b765"
+   }
+  },
+  {
+   "type": "castle",
+   "name": {
+    "en": "Excalibur",
+    "tr": "Excalibur"
+   },
+   "at": [
+    36.09889,
+    -115.17556
+   ],
+   "built": 1990.46,
+   "size_m": [
+    160,
+    120,
+    80
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#f0ece2",
+    "roof": "#c0392b"
+   }
+  },
+  {
+   "type": "spire_tower",
+   "name": {
+    "en": "Luxor",
+    "tr": "Luxor"
+   },
+   "at": [
+    36.09556,
+    -115.17583
+   ],
+   "built": 1993.79,
+   "size_m": [
+    180,
+    180,
+    109
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#2b2f36"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "MGM Grand",
+    "tr": "MGM Grand"
+   },
+   "at": [
+    36.1022,
+    -115.1695
+   ],
+   "built": 1993.96,
+   "size_m": [
+    150,
+    50,
+    90
+   ],
+   "rise_s": 5,
+   "rot_deg": 45,
+   "colors": {
+    "wall": "#5fa37a"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Stratosphere",
+    "tr": "Stratosphere"
+   },
+   "at": [
+    36.147386,
+    -115.155389
+   ],
+   "built": 1996.33,
+   "size_m": [
+    30,
+    30,
+    350
+   ],
+   "rise_s": 8,
+   "colors": {
+    "wall": "#e9e9e6"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Bellagio",
+    "tr": "Bellagio"
+   },
+   "at": [
+    36.11306,
+    -115.17639
+   ],
+   "built": 1998.79,
+   "size_m": [
+    160,
+    40,
+    155
+   ],
+   "rise_s": 5,
+   "rot_deg": -30,
+   "colors": {
+    "wall": "#efe3cf"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Venetian",
+    "tr": "Venetian"
+   },
+   "at": [
+    36.12139,
+    -115.16889
+   ],
+   "built": 1999.34,
+   "size_m": [
+    140,
+    40,
+    145
+   ],
+   "rise_s": 5,
+   "rot_deg": 60,
+   "colors": {
+    "wall": "#efe2c8"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Wynn",
+    "tr": "Wynn"
+   },
+   "at": [
+    36.1286,
+    -115.1664
+   ],
+   "built": 2005.32,
+   "size_m": [
+    130,
+    40,
+    187
+   ],
+   "rise_s": 5,
+   "rot_deg": -20,
+   "colors": {
+    "wall": "#c9a25e"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Aria (CityCenter)",
+    "tr": "Aria (CityCenter)"
+   },
+   "at": [
+    36.107725,
+    -115.17574
+   ],
+   "built": 2009.92,
+   "size_m": [
+    120,
+    45,
+    183
+   ],
+   "rise_s": 5,
+   "rot_deg": 30,
+   "colors": {
+    "wall": "#9fb3c4"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Smith Center",
+    "tr": "Smith Center"
+   },
+   "at": [
+    36.16861,
+    -115.15222
+   ],
+   "built": 2012.19,
+   "size_m": [
+    90,
+    70,
+    30
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#e9e1cf"
+   }
+  },
+  {
+   "type": "dome_arena",
+   "name": {
+    "en": "T-Mobile Arena",
+    "tr": "T-Mobile Arena"
+   },
+   "at": [
+    36.10278,
+    -115.17833
+   ],
+   "built": 2016.26,
+   "size_m": [
+    180,
+    150,
+    35
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#c9ced4"
+   }
+  },
+  {
+   "type": "stadium",
+   "name": {
+    "en": "Allegiant Stadium",
+    "tr": "Allegiant Stadyumu"
+   },
+   "at": [
+    36.09056,
+    -115.18389
+   ],
+   "built": 2020.58,
+   "size_m": [
+    300,
+    260,
+    60
+   ],
+   "rise_s": 6,
+   "colors": {
+    "wall": "#1f2227"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Resorts World",
+    "tr": "Resorts World"
+   },
+   "at": [
+    36.13361,
+    -115.16583
+   ],
+   "built": 2021.5,
+   "size_m": [
+    130,
+    45,
+    180
+   ],
+   "rise_s": 5,
+   "rot_deg": 60,
+   "colors": {
+    "wall": "#c23b3b"
+   }
+  },
+  {
+   "type": "dome_arena",
+   "name": {
+    "en": "Sphere",
+    "tr": "Sphere"
+   },
+   "at": [
+    36.12056,
+    -115.16139
+   ],
+   "built": 2023.74,
+   "size_m": [
+    157,
+    157,
+    112
+   ],
+   "rise_s": 6,
+   "colors": {
+    "wall": "#3c5a8c",
+    "roof": "#4f79b8"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Fontainebleau",
+    "tr": "Fontainebleau"
+   },
+   "at": [
+    36.1375,
+    -115.15889
+   ],
+   "built": 2023.95,
+   "size_m": [
+    70,
+    45,
+    225
+   ],
+   "rise_s": 5,
+   "rot_deg": -30,
+   "colors": {
+    "wall": "#5d7d95"
+   }
+  }
+ ],
+ "fires": [
+  {
+   "year": 1905.68,
+   "poly": [
+    [
+     36.1775,
+     -115.14877
+    ],
+    [
+     36.17899,
+     -115.14934
+    ],
+    [
+     36.18008,
+     -115.15089
+    ],
+    [
+     36.18048,
+     -115.153
+    ],
+    [
+     36.18008,
+     -115.15511
+    ],
+    [
+     36.17899,
+     -115.15666
+    ],
+    [
+     36.1775,
+     -115.15723
+    ],
+    [
+     36.17601,
+     -115.15666
+    ],
+    [
+     36.17492,
+     -115.15511
+    ],
+    [
+     36.17452,
+     -115.153
+    ],
+    [
+     36.17492,
+     -115.15089
+    ],
+    [
+     36.17601,
+     -115.14934
+    ]
+   ],
+   "duration_s": 6,
+   "plumes": 5
+  }
+ ],
+ "smoke": [
+  {
+   "at": [
+    36.12139,
+    -115.16889
+   ],
+   "from": 1996.9,
+   "to": 1997.1,
+   "scale": 1.2
+  },
+  {
+   "at": [
+    36.13361,
+    -115.16583
+   ],
+   "from": 2007.2,
+   "to": 2007.4,
+   "scale": 1.2
+  },
+  {
+   "at": [
+    36.14139,
+    -115.16056
+   ],
+   "from": 1960.46,
+   "to": 1960.6,
+   "scale": 0.8
+  }
+ ],
+ "open_spaces": [
+  {
+   "name": "Springs Preserve (≈)",
+   "poly": [
+    [
+     36.1728,
+     -115.18328
+    ],
+    [
+     36.17425,
+     -115.18375
+    ],
+    [
+     36.17549,
+     -115.18507
+    ],
+    [
+     36.17631,
+     -115.18706
+    ],
+    [
+     36.1766,
+     -115.1894
+    ],
+    [
+     36.17631,
+     -115.19174
+    ],
+    [
+     36.17549,
+     -115.19373
+    ],
+    [
+     36.17425,
+     -115.19505
+    ],
+    [
+     36.1728,
+     -115.19552
+    ],
+    [
+     36.17135,
+     -115.19505
+    ],
+    [
+     36.17011,
+     -115.19373
+    ],
+    [
+     36.16929,
+     -115.19174
+    ],
+    [
+     36.169,
+     -115.1894
+    ],
+    [
+     36.16929,
+     -115.18706
+    ],
+    [
+     36.17011,
+     -115.18507
+    ],
+    [
+     36.17135,
+     -115.18375
+    ]
+   ]
+  },
+  {
+   "name": "Airport (≈)",
+   "poly": [
+    [
+     36.096,
+     -115.169
+    ],
+    [
+     36.096,
+     -115.133
+    ],
+    [
+     36.064,
+     -115.133
+    ],
+    [
+     36.064,
+     -115.169
+    ]
+   ]
+  },
+  {
+   "name": "Nellis Air Force Base (≈)",
+   "poly": [
+    [
+     36.24917,
+     -114.97164
+    ],
+    [
+     36.25471,
+     -114.9735
+    ],
+    [
+     36.2594,
+     -114.9788
+    ],
+    [
+     36.26254,
+     -114.98674
+    ],
+    [
+     36.26364,
+     -114.99611
+    ],
+    [
+     36.26254,
+     -115.00548
+    ],
+    [
+     36.2594,
+     -115.01342
+    ],
+    [
+     36.25471,
+     -115.01872
+    ],
+    [
+     36.24917,
+     -115.02058
+    ],
+    [
+     36.24363,
+     -115.01872
+    ],
+    [
+     36.23894,
+     -115.01342
+    ],
+    [
+     36.2358,
+     -115.00548
+    ],
+    [
+     36.2347,
+     -114.99611
+    ],
+    [
+     36.2358,
+     -114.98674
+    ],
+    [
+     36.23894,
+     -114.9788
+    ],
+    [
+     36.24363,
+     -114.9735
+    ]
+   ]
+  },
+  {
+   "name": "UNLV campus (≈)",
+   "poly": [
+    [
+     36.10779,
+     -115.1382
+    ],
+    [
+     36.10992,
+     -115.13926
+    ],
+    [
+     36.11123,
+     -115.14204
+    ],
+    [
+     36.11123,
+     -115.14548
+    ],
+    [
+     36.10992,
+     -115.14826
+    ],
+    [
+     36.10779,
+     -115.14932
+    ],
+    [
+     36.10566,
+     -115.14826
+    ],
+    [
+     36.10435,
+     -115.14548
+    ],
+    [
+     36.10435,
+     -115.14204
+    ],
+    [
+     36.10566,
+     -115.13926
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "en": "LAS VEGAS VALLEY",
+    "tr": "LAS VEGAS VADİSİ"
+   },
+   "at": [
+    36.2,
+    -115.25
+   ],
+   "kind": "region",
+   "to": 1854.9
+  },
+  {
+   "text": {
+    "en": "Las Vegas Springs",
+    "tr": "Las Vegas Pınarları"
+   },
+   "at": [
+    36.1728,
+    -115.1894
+   ],
+   "kind": "place",
+   "from": 1829,
+   "to": 1854.9,
+   "now": {
+    "en": "Springs Preserve",
+    "tr": "Springs Preserve"
+   }
+  },
+  {
+   "text": {
+    "en": "Mormon Fort",
+    "tr": "Mormon Kalesi"
+   },
+   "at": [
+    36.18056,
+    -115.13361
+   ],
+   "kind": "place",
+   "from": 1855,
+   "to": 1864.9,
+   "now": {
+    "en": "Old Mormon Fort State Park",
+    "tr": "Old Mormon Fort Eyalet Parkı"
+   },
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Las Vegas Rancho",
+    "tr": "Las Vegas Çiftliği"
+   },
+   "at": [
+    36.18056,
+    -115.13361
+   ],
+   "kind": "place",
+   "from": 1865,
+   "to": 1903.9,
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Las Vegas Springs",
+    "tr": "Las Vegas Pınarları"
+   },
+   "at": [
+    36.1728,
+    -115.1894
+   ],
+   "kind": "place",
+   "from": 1902,
+   "to": 1903.9
+  },
+  {
+   "text": {
+    "en": "McWilliams Townsite",
+    "tr": "McWilliams Kasabası"
+   },
+   "at": [
+    36.1775,
+    -115.153
+   ],
+   "kind": "place",
+   "from": 1904,
+   "to": 1905.99,
+   "now": {
+    "en": "Historic Westside",
+    "tr": "Tarihi Westside"
+   }
+  },
+  {
+   "text": {
+    "en": "Clark's Townsite",
+    "tr": "Clark Kasabası"
+   },
+   "at": [
+    36.16752489521408,
+    -115.14400876464646
+   ],
+   "kind": "place",
+   "from": 1905.37,
+   "to": 1905.65
+  },
+  {
+   "text": {
+    "en": "Railroad depot",
+    "tr": "Demiryolu garı"
+   },
+   "at": [
+    36.17236,
+    -115.14711
+   ],
+   "kind": "place",
+   "from": 1906,
+   "to": 1908.9,
+   "now": {
+    "en": "Plaza Hotel",
+    "tr": "Plaza Oteli"
+   },
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Hotel Nevada",
+    "tr": "Hotel Nevada"
+   },
+   "at": [
+    36.1714,
+    -115.1459
+   ],
+   "kind": "place",
+   "from": 1906,
+   "to": 1908.9,
+   "now": {
+    "en": "Golden Gate",
+    "tr": "Golden Gate"
+   },
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Block 16",
+    "tr": "16. Blok"
+   },
+   "at": [
+    36.17276742542463,
+    -115.14326353004253
+   ],
+   "kind": "place",
+   "from": 1909,
+   "to": 1910.9,
+   "now": {
+    "en": "Binion's parking garage",
+    "tr": "Binion's otoparkı"
+   },
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Fremont Street",
+    "tr": "Fremont Caddesi"
+   },
+   "at": [
+    36.17037152491946,
+    -115.14221754269538
+   ],
+   "kind": "place",
+   "from": 1911,
+   "to": 1918.9,
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Northern Club",
+    "tr": "Northern Club"
+   },
+   "at": [
+    36.171047379972386,
+    -115.14463744320985
+   ],
+   "kind": "place",
+   "from": 1931,
+   "to": 1931.9,
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Los Angeles Highway",
+    "tr": "Los Angeles Yolu"
+   },
+   "at": [
+    36.128,
+    -115.169
+   ],
+   "kind": "place",
+   "from": 1936,
+   "to": 1941.9,
+   "now": {
+    "en": "Las Vegas Blvd — the Strip",
+    "tr": "Las Vegas Bulvarı — Strip"
+   }
+  },
+  {
+   "text": {
+    "en": "El Rancho Vegas",
+    "tr": "El Rancho Vegas"
+   },
+   "at": [
+    36.14139,
+    -115.16056
+   ],
+   "kind": "place",
+   "from": 1941,
+   "to": 1941.9,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Las Vegas Army Air Field",
+    "tr": "Las Vegas Ordu Hava Alanı"
+   },
+   "at": [
+    36.24917,
+    -114.99611
+   ],
+   "kind": "place",
+   "from": 1942,
+   "to": 1943.9,
+   "now": {
+    "en": "Nellis Air Force Base",
+    "tr": "Nellis Hava Üssü"
+   }
+  },
+  {
+   "text": {
+    "en": "Huntridge",
+    "tr": "Huntridge"
+   },
+   "at": [
+    36.156,
+    -115.137
+   ],
+   "kind": "place",
+   "from": 1942,
+   "to": 1943.9
+  },
+  {
+   "text": {
+    "en": "Henderson",
+    "tr": "Henderson"
+   },
+   "at": [
+    36.033,
+    -114.983
+   ],
+   "kind": "place",
+   "from": 1944,
+   "to": 1945.9
+  },
+  {
+   "text": {
+    "en": "Flamingo",
+    "tr": "Flamingo"
+   },
+   "at": [
+    36.1161,
+    -115.1706
+   ],
+   "kind": "place",
+   "from": 1946,
+   "to": 1946.99,
+   "lift_m": 40
+  },
+  {
+   "text": {
+    "en": "Golden Nugget",
+    "tr": "Golden Nugget"
+   },
+   "at": [
+    36.170833,
+    -115.144722
+   ],
+   "kind": "place",
+   "from": 1946,
+   "to": 1946.99,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "McCarran Field",
+    "tr": "McCarran Havaalanı"
+   },
+   "at": [
+    36.08,
+    -115.1522
+   ],
+   "kind": "place",
+   "from": 1947,
+   "to": 1949.9,
+   "now": {
+    "en": "Harry Reid International",
+    "tr": "Harry Reid Havalimanı"
+   }
+  },
+  {
+   "text": {
+    "en": "North Las Vegas",
+    "tr": "North Las Vegas"
+   },
+   "at": [
+    36.22861,
+    -115.14667
+   ],
+   "kind": "place",
+   "from": 1947,
+   "to": 1949.9
+  },
+  {
+   "text": {
+    "en": "Desert Inn",
+    "tr": "Desert Inn"
+   },
+   "at": [
+    36.12861,
+    -115.16639
+   ],
+   "kind": "place",
+   "from": 1950,
+   "to": 1950.9,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Sahara",
+    "tr": "Sahara"
+   },
+   "at": [
+    36.14222,
+    -115.15639
+   ],
+   "kind": "place",
+   "from": 1952,
+   "to": 1954.9,
+   "lift_m": 35
+  },
+  {
+   "text": {
+    "en": "Sands",
+    "tr": "Sands"
+   },
+   "at": [
+    36.12139,
+    -115.16889
+   ],
+   "kind": "place",
+   "from": 1952,
+   "to": 1954.9,
+   "now": {
+    "en": "The Venetian",
+    "tr": "Venetian"
+   },
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Moulin Rouge",
+    "tr": "Moulin Rouge"
+   },
+   "at": [
+    36.17833,
+    -115.15361
+   ],
+   "kind": "place",
+   "from": 1955,
+   "to": 1957.9,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Westside",
+    "tr": "Westside"
+   },
+   "at": [
+    36.181,
+    -115.157
+   ],
+   "kind": "place",
+   "from": 1955,
+   "to": 1957.9
+  },
+  {
+   "text": {
+    "en": "Stardust",
+    "tr": "Stardust"
+   },
+   "at": [
+    36.13361,
+    -115.16583
+   ],
+   "kind": "place",
+   "from": 1958,
+   "to": 1958.9,
+   "now": {
+    "en": "Resorts World",
+    "tr": "Resorts World"
+   },
+   "lift_m": 40
+  },
+  {
+   "text": {
+    "en": "Riviera",
+    "tr": "Riviera"
+   },
+   "at": [
+    36.135,
+    -115.162
+   ],
+   "kind": "place",
+   "from": 1958,
+   "to": 1958.9,
+   "lift_m": 60
+  },
+  {
+   "text": {
+    "en": "Welcome sign",
+    "tr": "Hoş geldiniz tabelası"
+   },
+   "at": [
+    36.082056,
+    -115.17278
+   ],
+   "kind": "place",
+   "from": 1959,
+   "to": 1959.9,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Convention Center",
+    "tr": "Kongre Merkezi"
+   },
+   "at": [
+    36.131516,
+    -115.151507
+   ],
+   "kind": "place",
+   "from": 1959,
+   "to": 1959.9,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Moulin Rouge",
+    "tr": "Moulin Rouge"
+   },
+   "at": [
+    36.17833,
+    -115.15361
+   ],
+   "kind": "place",
+   "from": 1960,
+   "to": 1965.9,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Caesars Palace",
+    "tr": "Caesars Palace"
+   },
+   "at": [
+    36.11778,
+    -115.175
+   ],
+   "kind": "place",
+   "from": 1966,
+   "to": 1968.9,
+   "lift_m": 80
+  },
+  {
+   "text": {
+    "en": "International",
+    "tr": "International"
+   },
+   "at": [
+    36.1355,
+    -115.152
+   ],
+   "kind": "place",
+   "from": 1969,
+   "to": 1972.9,
+   "lift_m": 140
+  },
+  {
+   "text": {
+    "en": "Plaza",
+    "tr": "Plaza"
+   },
+   "at": [
+    36.17236,
+    -115.14711
+   ],
+   "kind": "place",
+   "from": 1971.5,
+   "to": 1972.9,
+   "lift_m": 110
+  },
+  {
+   "text": {
+    "en": "MGM Grand",
+    "tr": "MGM Grand"
+   },
+   "at": [
+    36.11389,
+    -115.16944
+   ],
+   "kind": "place",
+   "from": 1973,
+   "to": 1979.9,
+   "lift_m": 110
+  },
+  {
+   "text": {
+    "en": "Mirage",
+    "tr": "Mirage"
+   },
+   "at": [
+    36.12111,
+    -115.17528
+   ],
+   "kind": "place",
+   "from": 1989,
+   "to": 1989.99,
+   "lift_m": 120
+  },
+  {
+   "text": {
+    "en": "Summerlin",
+    "tr": "Summerlin"
+   },
+   "at": [
+    36.183,
+    -115.333
+   ],
+   "kind": "place",
+   "from": 1990,
+   "to": 1992.9
+  },
+  {
+   "text": {
+    "en": "Excalibur",
+    "tr": "Excalibur"
+   },
+   "at": [
+    36.09889,
+    -115.17556
+   ],
+   "kind": "place",
+   "from": 1990,
+   "to": 1992.9
+  },
+  {
+   "text": {
+    "en": "Luxor",
+    "tr": "Luxor"
+   },
+   "at": [
+    36.09556,
+    -115.17583
+   ],
+   "kind": "place",
+   "from": 1993,
+   "to": 1994.9,
+   "lift_m": 130
+  },
+  {
+   "text": {
+    "en": "MGM Grand",
+    "tr": "MGM Grand"
+   },
+   "at": [
+    36.1022,
+    -115.1695
+   ],
+   "kind": "place",
+   "from": 1993,
+   "to": 1994.9,
+   "lift_m": 110
+  },
+  {
+   "text": {
+    "en": "Fremont Street",
+    "tr": "Fremont Caddesi"
+   },
+   "at": [
+    36.17066537494247,
+    -115.14326967335384
+   ],
+   "kind": "place",
+   "from": 1995,
+   "to": 1995.99,
+   "lift_m": 40
+  },
+  {
+   "text": {
+    "en": "Federal courthouse",
+    "tr": "Federal adliye"
+   },
+   "at": [
+    36.172823,
+    -115.141252
+   ],
+   "kind": "place",
+   "from": 1995,
+   "to": 1995.99,
+   "now": {
+    "en": "The Mob Museum",
+    "tr": "Mafya Müzesi"
+   },
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Stratosphere",
+    "tr": "Stratosphere"
+   },
+   "at": [
+    36.147386,
+    -115.155389
+   ],
+   "kind": "place",
+   "from": 1996,
+   "to": 1997.9,
+   "lift_m": 380
+  },
+  {
+   "text": {
+    "en": "Bellagio",
+    "tr": "Bellagio"
+   },
+   "at": [
+    36.11306,
+    -115.17639
+   ],
+   "kind": "place",
+   "from": 1998,
+   "to": 1998.99,
+   "lift_m": 180
+  },
+  {
+   "text": {
+    "en": "Venetian",
+    "tr": "Venetian"
+   },
+   "at": [
+    36.12139,
+    -115.16889
+   ],
+   "kind": "place",
+   "from": 1999,
+   "to": 2004.9,
+   "lift_m": 170
+  },
+  {
+   "text": {
+    "en": "Wynn",
+    "tr": "Wynn"
+   },
+   "at": [
+    36.1286,
+    -115.1664
+   ],
+   "kind": "place",
+   "from": 2005,
+   "to": 2008.9,
+   "lift_m": 210
+  },
+  {
+   "text": {
+    "en": "CityCenter",
+    "tr": "CityCenter"
+   },
+   "at": [
+    36.107725,
+    -115.17574
+   ],
+   "kind": "place",
+   "from": 2009,
+   "to": 2015.9,
+   "lift_m": 210
+  },
+  {
+   "text": {
+    "en": "T-Mobile Arena",
+    "tr": "T-Mobile Arena"
+   },
+   "at": [
+    36.10278,
+    -115.17833
+   ],
+   "kind": "place",
+   "from": 2016,
+   "to": 2019.9,
+   "lift_m": 50
+  },
+  {
+   "text": {
+    "en": "Allegiant Stadium",
+    "tr": "Allegiant Stadyumu"
+   },
+   "at": [
+    36.09056,
+    -115.18389
+   ],
+   "kind": "place",
+   "from": 2020,
+   "to": 2022.9,
+   "lift_m": 80
+  },
+  {
+   "text": {
+    "en": "Resorts World",
+    "tr": "Resorts World"
+   },
+   "at": [
+    36.13361,
+    -115.16583
+   ],
+   "kind": "place",
+   "from": 2020,
+   "to": 2022.9,
+   "lift_m": 200
+  },
+  {
+   "text": {
+    "en": "Sphere",
+    "tr": "Sphere"
+   },
+   "at": [
+    36.12056,
+    -115.16139
+   ],
+   "kind": "place",
+   "from": 2023,
+   "to": 2023.99,
+   "lift_m": 130
+  },
+  {
+   "text": {
+    "en": "Fontainebleau",
+    "tr": "Fontainebleau"
+   },
+   "at": [
+    36.1375,
+    -115.15889
+   ],
+   "kind": "place",
+   "from": 2023,
+   "to": 2023.99,
+   "lift_m": 250
+  },
+  {
+   "text": {
+    "en": "Downtown",
+    "tr": "Downtown"
+   },
+   "at": [
+    36.1688078472356,
+    -115.14346655466566
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "The Strip",
+    "tr": "Strip"
+   },
+   "at": [
+    36.115,
+    -115.172
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "Historic Westside",
+    "tr": "Tarihi Westside"
+   },
+   "at": [
+    36.1775,
+    -115.153
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "Huntridge",
+    "tr": "Huntridge"
+   },
+   "at": [
+    36.156,
+    -115.137
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "North Las Vegas",
+    "tr": "North Las Vegas"
+   },
+   "at": [
+    36.22861,
+    -115.14667
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "Henderson",
+    "tr": "Henderson"
+   },
+   "at": [
+    36.033,
+    -114.983
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "Summerlin",
+    "tr": "Summerlin"
+   },
+   "at": [
+    36.183,
+    -115.333
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "Paradise",
+    "tr": "Paradise"
+   },
+   "at": [
+    36.08194,
+    -115.12472
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "Spring Valley",
+    "tr": "Spring Valley"
+   },
+   "at": [
+    36.1125,
+    -115.25028
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "Enterprise",
+    "tr": "Enterprise"
+   },
+   "at": [
+    36.03139,
+    -115.19806
+   ],
+   "kind": "place",
+   "from": 2024
+  }
+ ],
+ "youtube": {
+  "title": {
+   "en": "How a Desert Spring Became Las Vegas (3D Timelapse)",
+   "tr": "Çöldeki Bir Pınar Nasıl Las Vegas Oldu? (3D Timelapse)"
+  },
+  "description": {
+   "en": "In 1829 traders on the Old Spanish Trail named the springs and meadows of a desert valley Las Vegas — 'the meadows'. Watch the Mormon fort of 1855 become a ranch, Helen Stewart sell it to the railroad, and the land auction of 15 May 1905 found the town. Then Block 16, legal gambling in 1931, Hoover Dam, El Rancho Vegas and the Flamingo; the atomic years, the Sahara, the Sands and the Moulin Rouge; Caesars Palace, the International and the MGM Grand; the Mirage, the Luxor pyramid, the Fremont Street canopy, the Stratosphere, Bellagio and the Venetian; CityCenter, Allegiant Stadium and the Sphere — up to about 2.4 million people in Clark County today, with the year and the population on screen.",
+   "tr": "1829'da Eski İspanyol Yolu'ndaki tüccarlar bir çöl vadisindeki pınarlara ve çayırlara Las Vegas — 'çayırlar' — adını verdi. 1855 Mormon kalesinin çiftliğe dönüşmesini, Helen Stewart'ın onu demiryoluna satmasını ve 15 Mayıs 1905 arsa müzayedesiyle kasabanın kuruluşunu izleyin. Ardından 16. Blok, 1931'de yasallaşan kumar, Hoover Barajı, El Rancho Vegas ve Flamingo; atom yılları, Sahara, Sands ve Moulin Rouge; Caesars Palace, International ve MGM Grand; Mirage, Luxor piramidi, Fremont Caddesi'nin ışıklı tavanı, Stratosphere, Bellagio ve Venetian; CityCenter, Allegiant Stadyumu ve Sphere — bugün Clark County'de yaşayan yaklaşık 2,4 milyon kişiye kadar; yıl ve nüfus ekranda."
+  },
+  "tags": [
+   "las vegas history",
+   "history of las vegas",
+   "las vegas strip history",
+   "3d timelapse",
+   "city evolution",
+   "how las vegas grew",
+   "las vegas timelapse",
+   "old las vegas",
+   "fremont street",
+   "hoover dam",
+   "sin city",
+   "urban history"
+  ],
+  "hashtags": [
+   "#LasVegas",
+   "#History",
+   "#Timelapse"
+  ],
+  "playlist": {
+   "en": "Cities of North America",
+   "tr": "Kuzey Amerika Şehirleri"
+  },
+  "playlist_desc": {
+   "en": "North American cities rebuilt in 3D, from the first house to the skyline.",
+   "tr": "Kuzey Amerika şehirleri 3D olarak, ilk evden siluete."
+  },
+  "thumb": {
+   "line1": {
+    "en": "Las Vegas",
+    "tr": "Las Vegas"
+   },
+   "line2": {
+    "en": "1829 → TODAY",
+    "tr": "1829 → BUGÜN"
+   },
+   "line3": {
+    "en": "From a desert spring to the Strip",
+    "tr": "Çöldeki bir pınardan Strip'e"
+   },
+   "extra": "&pitch=34&az=90&cam=36.1350,-115.1600,5.5",
+   "style": "v3",
+   "before_year": 1906,
+   "hook": {
+    "en": "From a desert spring",
+    "tr": "Çöldeki bir pınardan"
+   }
+  }
+ },
+ "sources": [
+  {
+   "title": "History of Las Vegas — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Las_Vegas"
+  },
+  {
+   "title": "Timeline of Las Vegas — Wikiwand",
+   "url": "https://wikiwand.com/en/articles/Timeline_of_Las_Vegas"
+  },
+  {
+   "title": "Las Vegas history timeline — City of Las Vegas",
+   "url": "https://www.lasvegasnevada.gov/Residents/History/Timeline"
+  },
+  {
+   "title": "Westside Timeline — City of Las Vegas",
+   "url": "https://www.lasvegasnevada.gov/Government/Initiatives/Hundred-Plan/Westside-Timeline"
+  },
+  {
+   "title": "Historical Population Figures 2022 — City of Las Vegas Planning",
+   "url": "https://files.lasvegasnevada.gov/planning/statistics/Historical-Population-Figures-2022.pdf"
+  },
+  {
+   "title": "Cities Population 1910–2024 — City of Las Vegas Planning",
+   "url": "https://files.lasvegasnevada.gov/planning/statistics/Cities_Population_1910-2024.pdf"
+  },
+  {
+   "title": "Las Vegas timeline — PBS American Experience",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/lasvegas-timeline"
+  },
+  {
+   "title": "Las Vegas maps — PBS American Experience",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/lasvegas-map/"
+  },
+  {
+   "title": "History of Old Las Vegas Mormon Fort State Historic Park — Nevada State Parks",
+   "url": "https://parks.nv.gov/learn/park-histories/old-las-vegas-mormon-fort-history"
+  },
+  {
+   "title": "Old Las Vegas Mormon Fort State Historic Park — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Old_Las_Vegas_Mormon_Fort_State_Historic_Park"
+  },
+  {
+   "title": "History — Springs Preserve",
+   "url": "https://www.springspreserve.org/about/history.html"
+  },
+  {
+   "title": "Las Vegas Springs — Wikiwand",
+   "url": "https://www.wikiwand.com/en/Las_Vegas_Springs"
+  },
+  {
+   "title": "Springs Preserve — Wikiwand",
+   "url": "https://wikiwand.com/EN/Springs_Preserve"
+  },
+  {
+   "title": "Auction poster: Clark's Las Vegas Townsite, 15 May 1905 — UNLV Special Collections",
+   "url": "https://special.library.unlv.edu/node/293169"
+  },
+  {
+   "title": "World War II Era Housing in Las Vegas (Rayle and Ruter, 2015) — Nevada SHPO",
+   "url": "https://shpo.nv.gov/uploads/documents/World_War_II_Era_Housing_in_Las_Vegas,_Rayle_and_Ruter,_2015.pdf"
+  },
+  {
+   "title": "Block 16 — Las Vegas Advisor",
+   "url": "https://www.lasvegasadvisor.com/question/block-16-las-vegas/"
+  },
+  {
+   "title": "Why Fifth Street School is on Las Vegas Boulevard — Las Vegas Sun",
+   "url": "https://m.lasvegassun.com/news/2009/apr/07/why-fifth-street-school-las-vegas-boulevard/"
+  },
+  {
+   "title": "Las Vegas Strip — Wikiwand",
+   "url": "https://wikiwand.com/en/articles/Las_Vegas_Strip"
+  },
+  {
+   "title": "Las Vegas Valley — Wikiwand",
+   "url": "https://wikiwand.com/en/Las_Vegas_Valley"
+  },
+  {
+   "title": "Clark County, Nevada (census table) — Wikipedia mirror",
+   "url": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Clark_County%2C_Nevada"
+  },
+  {
+   "title": "Clark County population — citypopulation.de",
+   "url": "https://www.citypopulation.de/en/usa/admin/nevada/32003__clark"
+  },
+  {
+   "title": "Clark County, Nevada — The Great Survey",
+   "url": "https://thegreatsurvey.blogspot.com/2019/10/clark-county-nevada.html"
+  },
+  {
+   "title": "Las Vegas, Nevada 1973 / 1992 — USGS Circular 1252",
+   "url": "https://pubs.usgs.gov/circ/2004/circ1252/6.html"
+  },
+  {
+   "title": "Nevada and Arizona: Hoover Dam — National Park Service",
+   "url": "https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm"
+  },
+  {
+   "title": "Hoover Dam — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hoover_Dam"
+  },
+  {
+   "title": "Continuing evolution: 75 years of Nellis history — Nellis AFB",
+   "url": "https://www.nellis.af.mil/Nellis-News/Article/664716/continuing-evolution-75-years-of-nellis-history/"
+  },
+  {
+   "title": "Nellis Air Force Base — Wikiwand",
+   "url": "https://wikiwand.com/EN/Nellis_Air_Force_Base"
+  },
+  {
+   "title": "Golden Gate Hotel and Casino — Wikiwand",
+   "url": "https://wikiwand.com/en/Golden_Gate_Hotel_and_Casino"
+  },
+  {
+   "title": "Plaza Hotel & Casino — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Plaza_Hotel_%26_Casino"
+  },
+  {
+   "title": "Las Vegas Union Plaza station — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Las_Vegas_Union_Plaza_station"
+  },
+  {
+   "title": "El Cortez — Wikiwand",
+   "url": "https://wikiwand.com/EN/El_Cortez_(Las_Vegas)"
+  },
+  {
+   "title": "Golden Nugget Las Vegas — Wikiwand",
+   "url": "https://www.wikiwand.com/en/Golden_Nugget_Las_Vegas"
+  },
+  {
+   "title": "El Rancho Vegas — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/El_Rancho_Vegas"
+  },
+  {
+   "title": "Flamingo Las Vegas — Wikiwand",
+   "url": "https://www.wikiwand.com/en/Flamingo_Hotel"
+  },
+  {
+   "title": "Desert Inn — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Desert_Inn"
+  },
+  {
+   "title": "Sahara Las Vegas — Wikiwand",
+   "url": "https://www.wikiwand.com/en/Sahara_Las_Vegas"
+  },
+  {
+   "title": "Sands Hotel and Casino — Wikiwand",
+   "url": "https://wikiwand.com/en/Sands_Hotel_and_Casino"
+  },
+  {
+   "title": "Riviera Hotel and Casino — Wikiwand",
+   "url": "https://wikiwand.com/en/Riviera_Hotel_and_Casino"
+  },
+  {
+   "title": "Stardust Resort and Casino — Wikipedia mirror",
+   "url": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Stardust_Resort_and_Casino"
+  },
+  {
+   "title": "Moulin Rouge Hotel — Wikiwand",
+   "url": "https://wikiwand.com/en/Moulin_Rouge_Hotel"
+  },
+  {
+   "title": "Las Vegas Convention Center — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Las_Vegas_Convention_Center"
+  },
+  {
+   "title": "Welcome to Fabulous Las Vegas sign — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Welcome_to_Fabulous_Las_Vegas_sign"
+  },
+  {
+   "title": "Caesars Palace — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Caesars_Palace"
+  },
+  {
+   "title": "Westgate Las Vegas — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Westgate_Las_Vegas"
+  },
+  {
+   "title": "Bally's Las Vegas (MGM Grand 1973) — Wikiwand",
+   "url": "https://wikiwand.com/en/Bally's_Las_Vegas"
+  },
+  {
+   "title": "The Mirage — Wikiwand",
+   "url": "https://wikiwand.com/en/The_Mirage"
+  },
+  {
+   "title": "Excalibur Hotel and Casino — Wikiwand",
+   "url": "https://wikiwand.com/en/Excalibur_Hotel_and_Casino"
+  },
+  {
+   "title": "Luxor Las Vegas — Wikiwand",
+   "url": "https://wikiwand.com/en/articles/Luxor_Hotel"
+  },
+  {
+   "title": "MGM Grand Las Vegas — Wikiwand",
+   "url": "https://origin-production.wikiwand.com/en/MGM_Grand_Las_Vegas"
+  },
+  {
+   "title": "Fremont Street Experience — Wikiwand",
+   "url": "https://mobileapps.wikiwand.com/en/Fremont_Street_Experience"
+  },
+  {
+   "title": "The Strat — Wikiwand",
+   "url": "https://wikiwand.com/EN/The_Strat"
+  },
+  {
+   "title": "Bellagio (resort) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bellagio_(resort)"
+  },
+  {
+   "title": "The Venetian Las Vegas — Wikiwand",
+   "url": "https://www.wikiwand.com/en/The_Venetian_Las_Vegas"
+  },
+  {
+   "title": "Wynn Las Vegas — Wikiwand",
+   "url": "https://wikiwand.com/en/Wynn_Las_Vegas"
+  },
+  {
+   "title": "CityCenter — Wikiwand",
+   "url": "https://wikiwand.com/en/Project_CityCenter"
+  },
+  {
+   "title": "T-Mobile Arena — Wikiwand",
+   "url": "https://mobileapps.wikiwand.com/en/T-Mobile_Arena"
+  },
+  {
+   "title": "Allegiant Stadium — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Allegiant_Stadium"
+  },
+  {
+   "title": "Sphere (venue) — Wikiwand",
+   "url": "https://wikiwand.com/en/Sphere_(venue)"
+  },
+  {
+   "title": "Fontainebleau Las Vegas — Wikiwand",
+   "url": "https://wikiwand.com/en/articles/Fontainebleau_Las_Vegas"
+  },
+  {
+   "title": "McCarran International Airport — Wikiwand",
+   "url": "https://wikiwand.com/en/McCarran_International_Airport"
+  },
+  {
+   "title": "Smith Center for the Performing Arts — Wikiwand",
+   "url": "https://wikiwand.com/EN/Smith_Center_for_the_Performing_Arts"
+  },
+  {
+   "title": "Mob Museum — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mob_Museum"
+  },
+  {
+   "title": "University of Nevada, Las Vegas — Wikiwand",
+   "url": "https://www.wikiwand.com/en/University_of_Las_Vegas"
+  },
+  {
+   "title": "Henderson, Nevada — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Henderson,_Nevada"
+  },
+  {
+   "title": "North Las Vegas, Nevada — Wikiwand",
+   "url": "https://wikiwand.com/EN/North_Las_Vegas,_Nevada"
+  },
+  {
+   "title": "Summerlin, Nevada — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Summerlin,_Nevada"
+  },
+  {
+   "title": "Paradise, Nevada — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Paradise,_Nevada"
+  },
+  {
+   "title": "Spring Valley, Nevada — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spring_Valley,_Nevada"
+  },
+  {
+   "title": "Enterprise, Nevada — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Enterprise,_Nevada"
+  },
+  {
+   "title": "Huntridge — Historic Las Vegas Project",
+   "url": "https://historiclasvegasproject.com/Huntridge.html"
+  },
+  {
+   "title": "Huntridge Theater — Wikiwand",
+   "url": "https://www.wikiwand.com/en/Huntridge_Theater"
+  }
+ ]
+}
