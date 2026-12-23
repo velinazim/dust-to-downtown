@@ -3,7 +3,7 @@
  "channel": {
   "title": "Dust to Downtown",
   "subscribers": 18,
-  "views": 23349,
+  "views": 23380,
   "videos": 51
  },
  "videos": [
@@ -45,7 +45,7 @@
   },
   {
    "id": "_aB_O3zMqSI",
-   "views": 882
+   "views": 884
   },
   {
    "id": "7kr7kLpne8A",
@@ -193,7 +193,7 @@
   },
   {
    "id": "XXJSjr0WvWU",
-   "views": 957
+   "views": 1011
   },
   {
    "id": "v38ZSW6W6_U",
@@ -201,7 +201,7 @@
   },
   {
    "id": "_SFnpERHghY",
-   "views": 362
+   "views": 366
   },
   {
    "id": "5Vr1gIZ8rNA",
@@ -221,7 +221,7 @@
   },
   {
    "id": "r76mfIKYmus",
-   "views": 0
+   "views": 1
   },
   {
    "id": "GR_7nbNE4W8",
@@ -237,6 +237,14 @@
   },
   {
    "id": "YMBIBI1m7lI",
+   "views": 0
+  },
+  {
+   "id": "nuCopj_VDns",
+   "views": 0
+  },
+  {
+   "id": "tpTASTsKffQ",
    "views": 0
   }
  ]
