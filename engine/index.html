@@ -486,7 +486,10 @@ function buildScene() {
   const R = rng(city.seed ?? 1234);
 
   // ---------------- terrain
-  const cA = new THREE.Color(LOOK3 ? '#6f9a3e' : '#7e8b54'), cB = new THREE.Color(LOOK3 ? '#9aa457' : '#a39d66'), cC = new THREE.Color(LOOK3 ? '#577f34' : '#6e7d48'), cHi = new THREE.Color(LOOK3 ? '#8f9a5e' : '#9c9a72'), cSand = new THREE.Color(LOOK3 ? '#e2d3a4' : '#cdbf93');
+  // city.render.ground = "desert" (Dec 2026, Las Vegas): sandy/rocky palette, "high" shading relative to render.hi_m
+  // ([from, to] metres, default [80, 400]). Without it nothing changes.
+  const DESERT = city.render?.ground === 'desert', HI_M = city.render?.hi_m || [80, 400];
+  const cA = new THREE.Color(DESERT ? '#d3bb8f' : LOOK3 ? '#6f9a3e' : '#7e8b54'), cB = new THREE.Color(DESERT ? '#c8a97a' : LOOK3 ? '#9aa457' : '#a39d66'), cC = new THREE.Color(DESERT ? '#bf9f76' : LOOK3 ? '#577f34' : '#6e7d48'), cHi = new THREE.Color(DESERT ? '#8f7560' : LOOK3 ? '#8f9a5e' : '#9c9a72'), cSand = new THREE.Color(LOOK3 ? '#e2d3a4' : '#cdbf93');
   const cSh = new THREE.Color(LOOK3 ? '#4fc2d6' : '#79c3cf'), cDeep = new THREE.Color(LOOK3 ? '#0f5f93' : '#2a6b80'), tmp = new THREE.Color();
   const terrainMat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 1 });
   function terrainMesh(x0, z0, cell, NX, NZ, skip, yOff) {
@@ -494,7 +497,7 @@ function buildScene() {
     for (let j = 0; j <= NZ; j++) for (let i = 0; i <= NX; i++) {
       const k = j * (NX + 1) + i, x = x0 + i * cell, z = z0 + j * cell; const { h, land, d, e } = heightInfo(x, z);
       posA[k * 3] = x; posA[k * 3 + 1] = h + yOff; posA[k * 3 + 2] = z;
-      if (land) { const nn = fbm(x * 1.3, z * 1.3); tmp.copy(cA).lerp(cB, sstep(0.35, 0.75, nn)).lerp(cC, sstep(0.55, 0.9, fbm(x * 0.4 + 9, z * 0.4))).lerp(cHi, sstep(80, 400, e) * 0.6); if (d < 0.07) tmp.lerp(cSand, 1 - sstep(0.02, 0.07, d)); }
+      if (land) { const nn = fbm(x * 1.3, z * 1.3); tmp.copy(cA).lerp(cB, sstep(0.35, 0.75, nn)).lerp(cC, sstep(0.55, 0.9, fbm(x * 0.4 + 9, z * 0.4))).lerp(cHi, sstep(HI_M[0], HI_M[1], e) * (DESERT ? 0.85 : 0.6)); if (d < 0.07) tmp.lerp(cSand, 1 - sstep(0.02, 0.07, d)); }
       else tmp.copy(cSh).lerp(cDeep, sstep(0, 0.9, d));
       colA[k * 3] = tmp.r; colA[k * 3 + 1] = tmp.g; colA[k * 3 + 2] = tmp.b;
     }
@@ -646,7 +649,7 @@ function buildScene() {
   B.forEach((b, i) => { bBody.setColorAt(i, cc.set(b.wc)); bHip.setColorAt(i, cc.set(b.rc)); bGable.setColorAt(i, cc.set(b.rc)); bFlat.setColorAt(i, cc.set(b.rc)); });
 
   // ---------------- trees
-  const TR = [];
+  const TR = [], TREES = city.render?.trees ?? 1;
   {
     const [cx0, cx1, cz0, cz1] = (() => { let a = 1e9, b = -1e9, c = 1e9, d = -1e9; for (const k of CAMK) { a = Math.min(a, k[1] - k[3] * 1.1); b = Math.max(b, k[1] + k[3] * 1.1); c = Math.min(c, k[2] - k[3] * 1.3); d = Math.max(d, k[2] + k[3] * 0.4); } return [a, b, c, d]; })();
     const tgrid = new Map(); B.forEach(b => { const k = key(b.x, b.z); tgrid.set(k, Math.min(tgrid.get(k) ?? 1e9, b.a)); });
@@ -660,6 +663,7 @@ function buildScene() {
       const rr = Math.max(Math.abs(x - ox), Math.abs(z - oz)); if (rr < r0 || rr >= r1) continue;
       if (LOOK3 && lmBlock(x, z)) continue;
       if (fbm(x * 1.6 / tscale + 20, z * 1.6 / tscale) < 0.52 + R() * 0.1) continue;
+      if (TREES < 1 && R() >= TREES) continue;   // city.render.trees: fraction of trees kept (desert cities); default 1 = unchanged
       if (!inGrid(x, z) || waterBlock(x, z) || (TWF.length && fillT(x, z) >= 0)) continue;
       const hi = heightInfo(x, z); if (!hi.land || hi.d < 0.05) continue;
       let v = 1e9; const cx = Math.floor(x / CELL), cz = Math.floor(z / CELL);
@@ -670,7 +674,7 @@ function buildScene() {
     }
   }
   const tMesh = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 0), mat('#ffffff'), Math.max(1, TR.length));
-  const treeCols = ['#3f5a2c', '#4b6633', '#56703a', '#3a5230'].map(c => new THREE.Color(c));
+  const treeCols = (DESERT ? ['#5f6b3c', '#6b7444', '#56603a', '#737a4a'] : ['#3f5a2c', '#4b6633', '#56703a', '#3a5230']).map(c => new THREE.Color(c));
   TR.forEach((t, i) => tMesh.setColorAt(i, treeCols[i % 4])); tMesh.count = TR.length; tMesh.castShadow = true; scene.add(tMesh);
 
   // ---------------- walls
