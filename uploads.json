@@ -1766,5 +1766,18 @@
   "thumbnail": "ok",
   "playlist": "added",
   "music": "piano-2026-11-09"
+ },
+ {
+  "key": "las-vegas:short:whole",
+  "slug": "las-vegas",
+  "kind": "short",
+  "video_id": "tpTASTsKffQ",
+  "link": "https://youtube.com/shorts/tpTASTsKffQ",
+  "title": "Las Vegas: 197 Years in 50 Seconds #shorts",
+  "publish_at": "2027-01-02T23:30:00Z",
+  "uploaded": "2026-12-23T09:47:18Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "music": "piano-2026-11-09"
  }
 ]
