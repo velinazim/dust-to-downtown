@@ -49,6 +49,8 @@ Years: negative = BC, positive = AD.
   (`from` is ignored; the sheet shows from the very start). The polygon must lie on modern land. Buildings inside it (and
   within ~15 m) are delayed until just after `to`; trees are never placed in fills. See cities/boston/_build.py, which clips
   fill zones to the modern land in geo.json.
+- `render.ground: "desert"` (+ `render.hi_m: [from, to]` metres for the rocky high-ground shading, default [80, 400],
+  and `render.trees: 0..1` = fraction of trees kept): sandy desert palette for cities like Las Vegas. Omit for green land.
 - `view.azimuth_deg`: 0 = camera south of the city looking north. Choose the direction that puts the main
   water (river/sea) across the frame and the old core in the middle.
 - `geo_edits`: historical water/land the modern map lacks or has extra (filled harbours, reclaimed land):

@@ -90,8 +90,8 @@ BLOCK16 = [uv(0.115, 0.15), uv(0.235, 0.15), uv(0.235, 0.285), uv(0.115, 0.285)]
 CITY_1940 = [uv(-0.9, 1.6), uv(1.9, 1.6), uv(2.3, -1.2), uv(1.4, -2.4), uv(-0.3, -2.0), uv(-1.1, 0.0)]
 FIRE_1905 = oval(WESTSIDE, 380, 330, n=12)
 
-TRACKS = [(36.32, -115.085), (36.24, -115.118), uv(-0.05, 2.0), uv(-0.05, 0.0), uv(-0.05, -2.0),
-          (36.137, -115.160), (36.10, -115.185), (36.05, -115.205), (35.95, -115.222)]
+TRACKS = [(36.32, -115.085), (36.24, -115.118), uv(-0.05, 2.0), uv(-0.05, 0.0), uv(-0.05, -0.9),
+          (36.150, -115.1650), (36.138, -115.1760), (36.115, -115.1860), (36.09, -115.1920), (36.05, -115.205), (35.95, -115.222)]
 STRIP_RD = [uv(0.62, 0.0), (36.160, -115.1470), (36.150, -115.1530), (36.1422, -115.1580), (36.1350, -115.1640),
             (36.1286, -115.1690), (36.1200, -115.1717), (36.1100, -115.1728), (36.1000, -115.1730), (36.0821, -115.1728),
             (36.04, -115.178), (35.95, -115.18)]
@@ -203,11 +203,11 @@ S = [
  seg(1942, 1943.9, 11, DAM, LV, T("The Gunnery School", "Nişancılık Okulu"),
      T("1942–1945: the Army's air field north-east of town trains some 55,000 B-17 gunners",
        "1942–1945: kasabanın kuzeydoğusundaki ordu hava alanı yaklaşık 55.000 B-17 nişancısı yetiştirir"),
-     pop=PI(1942, 1943.9), cam=(36.2050, -115.0700, 14.0)),
+     pop=PI(1942, 1943.9), cam=(36.2350, -115.0200, 9.0)),
  seg(1944, 1945.9, 11, DAM, LV, T("Henderson", "Henderson"),
      T("1941: work begins on a huge magnesium plant to the south-east; Henderson grows around it",
        "1941: güneydoğuda dev bir magnezyum fabrikasının yapımı başlar; Henderson onun çevresinde büyür"),
-     pop=PI(1944, 1945.9), cam=(36.0700, -115.0500, 16.0)),
+     pop=PI(1944, 1945.9), cam=(36.0400, -114.9950, 8.0)),
  seg(1946, 1946.99, 11, STRIPE, LV, T("The Flamingo", "Flamingo"),
      T("26 December 1946: Bugsy Siegel's Flamingo opens; the Golden Nugget opened downtown in August",
        "26 Aralık 1946: Bugsy Siegel'in Flamingo'su açılır; Golden Nugget ağustosta merkezde açılmıştı"),
@@ -366,7 +366,7 @@ def lm(t, en, tr, at, built, size, removed=None, **kw):
 
 
 landmarks = [
- lm("fort", "Mormon Fort", "Mormon Kalesi", FORT, 1855.5, [46, 46, 5], scale=1.6, colors={"wall": "#b89a74"}),
+ lm("fort", "Mormon Fort", "Mormon Kalesi", FORT, 1855.5, [46, 46, 6], scale=2.2, colors={"wall": "#b89a74"}),
  lm("station", "Railroad depot", "Demiryolu garı", DEPOT, 1906, [80, 22, 10], removed=1970.5, rot_deg=GRID + 90,
     colors={"wall": "#e6d7bb", "roof": "#a5543a"}),
  lm("box", "Hotel Nevada", "Hotel Nevada", GOLDEN_GATE, 1906.05, [30, 24, 12], rot_deg=GRID, scale=1.3,
@@ -505,9 +505,9 @@ city = {
  "closing_question": T("When did your family's story in Las Vegas begin?", "Ailenizin Las Vegas hikâyesi hangi yıl başladı?"),
  "music": {"style": "eras"},
  "geo": {"bbox": [35.88, -115.50, 36.42, -114.92], "cell_m": 120, "core_bbox": [36.07, -115.21, 36.20, -115.12],
-         "core_cell_m": 30, "lakes_from": 1998},
+         "core_cell_m": 30, "lakes_from": 1998, "rivers_keep": ["Colorado River"]},
  "view": {"azimuth_deg": 90, "pitch_deg": 46, "fov": 34},
- "render": {"vertical_exaggeration": 0.4},
+ "render": {"vertical_exaggeration": 0.4, "ground": "desert", "hi_m": [850, 1500], "trees": 0.07},
  "segments": S,
  "districts": districts,
  "roads": roads, "landmarks": landmarks,
