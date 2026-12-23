@@ -1,6 +1,4 @@
-osm rivers: kept 5, skipped 0 -> 5 outer / 0 inner rings
-  lakes: overpass-api.de -> 502
-  lakes: overpass.kumi.systems -> Expecting value: line 1 column 1 (char 0)
+osm rivers: kept 0, skipped 5 -> 0 outer / 0 inner rings
 osm lakes: 12 lakes >= 0.02 km2, 0 islands in them
 grid 436x499 @ 120 m
 elevation: zoom 11, tiles 5x5
