@@ -1792,5 +1792,18 @@
   "thumbnail": "ok",
   "playlist": "added",
   "music": "piano-2026-11-09"
+ },
+ {
+  "key": "lisbon:short:whole",
+  "slug": "lisbon",
+  "kind": "short",
+  "video_id": "J7XgzOe5rwc",
+  "link": "https://youtube.com/shorts/J7XgzOe5rwc",
+  "title": "Lisbon: 2,825 Years in 50 Seconds #shorts",
+  "publish_at": "2027-01-03T23:30:00Z",
+  "uploaded": "2026-12-26T09:10:14Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "music": "piano-2026-11-09"
  }
 ]
