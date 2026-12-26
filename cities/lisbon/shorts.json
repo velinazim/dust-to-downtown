@@ -1,0 +1,15 @@
+{
+ "shorts": [
+  {
+   "id": "whole",
+   "from_year": -800, "to_year": 2026, "seconds": 50,
+   "hook": {"line1": {"en": "Lisbon", "tr": "Lizbon"}, "line2": {"en": "2,825 years in 50 seconds", "tr": "50 saniyede 2.825 yıl"}},
+   "end": {"line2": {"en": "How a Phoenician Trading Post Became Lisbon", "tr": "Bir Fenike Ticaret Noktası Nasıl Lizbon Oldu?"}},
+   "title": {"en": "Lisbon: 2,825 Years in 50 Seconds #shorts", "tr": "Lizbon: 50 Saniyede 2.825 Yıl #shorts"},
+   "description": {"en": "From Phoenician traders on a hill above the Tagus, Roman Olisipo and Moorish al-Ushbuna to the conquest of 1147, the earthquake of 1 November 1755 and about 576,000 people in the city today — the year and the population stay on screen the whole way.",
+                   "tr": "Tejo'ya bakan tepedeki Fenikeli tüccarlardan, Roma Olisipo'su ve Endülüs'ün el-Üşbûne'sinden 1147 fethine, 1 Kasım 1755 depremine ve bugün kentte yaşayan yaklaşık 576.000 kişiye — yıl ve nüfus baştan sona ekranda."},
+   "tags": ["lisbon history", "history of lisbon", "lisbon earthquake", "3d timelapse", "city evolution", "shorts"],
+   "hashtags": ["#Lisbon", "#History", "#Timelapse", "#Shorts"]
+  }
+ ]
+}

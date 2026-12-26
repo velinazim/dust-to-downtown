@@ -1,0 +1,5063 @@
+{
+ "slug": "lisbon",
+ "seed": 1147,
+ "long_ok": true,
+ "name": {
+  "en": "Lisbon",
+  "tr": "Lizbon"
+ },
+ "intro": {
+  "en": "2,825 Years in 9 Minutes",
+  "tr": "9 Dakikada 2.825 Yıl"
+ },
+ "intro_seconds": 3,
+ "cold_open": {
+  "seconds": 7,
+  "hold": 4.5,
+  "kicker": {
+   "en": "2,825 years · from Olisipo to Lisbon",
+   "tr": "2.825 yıl · Olisipo'dan Lizbon'a"
+  },
+  "camera": {
+   "center": [
+    38.713,
+    -9.145
+   ],
+   "dist_km": 9.0
+  }
+ },
+ "people_notes": true,
+ "closing_question": {
+  "en": "When did your family's story in Lisbon begin?",
+  "tr": "Ailenizin Lizbon hikâyesi hangi yıl başladı?"
+ },
+ "music": {
+  "style": "eras"
+ },
+ "geo": {
+  "bbox": [
+   38.58,
+   -9.38,
+   38.88,
+   -8.94
+  ],
+  "cell_m": 100,
+  "core_bbox": [
+   38.685,
+   -9.225,
+   38.735,
+   -9.11
+  ],
+  "core_cell_m": 30,
+  "rivers_keep": [
+   "Tejo",
+   "Tagus"
+  ],
+  "lakes_from": 1900
+ },
+ "view": {
+  "azimuth_deg": 0,
+  "pitch_deg": 46,
+  "fov": 34
+ },
+ "render": {
+  "vertical_exaggeration": 1.5
+ },
+ "segments": [
+  {
+   "from": -800,
+   "to": -206,
+   "seconds": 12,
+   "era": {
+    "en": "Phoenicians and Rome",
+    "tr": "Fenikeliler ve Roma"
+   },
+   "city_name": {
+    "en": "Olisipo",
+    "tr": "Olisipo"
+   },
+   "title": {
+    "en": "Phoenician Traders",
+    "tr": "Fenikeli Tüccarlar"
+   },
+   "sub": {
+    "en": "8th century BC: Phoenician traders settle on the hill above the Tagus, by today's cathedral",
+    "tr": "MÖ 8. yüzyıl: Fenikeli tüccarlar Tejo'ya bakan tepede yaşar; bugün katedral orada durur"
+   },
+   "camera": {
+    "center": [
+     38.7115,
+     -9.1335
+    ],
+    "dist_km": 3.0
+   },
+   "chapter": {
+    "en": "Phoenicians and Rome",
+    "tr": "Fenikeliler ve Roma"
+   }
+  },
+  {
+   "from": -205,
+   "to": -139,
+   "seconds": 11,
+   "era": {
+    "en": "Phoenicians and Rome",
+    "tr": "Fenikeliler ve Roma"
+   },
+   "city_name": {
+    "en": "Olisipo",
+    "tr": "Olisipo"
+   },
+   "title": {
+    "en": "Rome Arrives",
+    "tr": "Roma Geliyor"
+   },
+   "sub": {
+    "en": "205 BC: Roman armies, at war with Carthage, occupy Olissipo on the Tagus",
+    "tr": "MÖ 205: Kartaca ile savaşan Roma orduları Tejo kıyısındaki Olissipo'yu ele geçirir"
+   },
+   "camera": {
+    "center": [
+     38.7118,
+     -9.134
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": -138,
+   "to": -31,
+   "seconds": 11,
+   "era": {
+    "en": "Phoenicians and Rome",
+    "tr": "Fenikeliler ve Roma"
+   },
+   "city_name": {
+    "en": "Olisipo",
+    "tr": "Olisipo"
+   },
+   "title": {
+    "en": "Brutus Walls the Hill",
+    "tr": "Brutus Tepeyi Surla Çevirir"
+   },
+   "sub": {
+    "en": "138 BC: Decimus Junius Brutus brings Olissipo into the Empire and fortifies it",
+    "tr": "MÖ 138: Decimus Junius Brutus, Olissipo'yu İmparatorluğa katar ve tahkim eder"
+   },
+   "camera": {
+    "center": [
+     38.712,
+     -9.1338
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": -30,
+   "to": 53,
+   "seconds": 11,
+   "era": {
+    "en": "Phoenicians and Rome",
+    "tr": "Fenikeliler ve Roma"
+   },
+   "city_name": {
+    "en": "Olisipo",
+    "tr": "Olisipo"
+   },
+   "title": {
+    "en": "Felicitas Julia Olisipo",
+    "tr": "Felicitas Julia Olisipo"
+   },
+   "sub": {
+    "en": "Under Augustus the Roman town of Felicitas Julia Olisipo builds a theatre on the hillside",
+    "tr": "Augustus döneminde Roma kenti Felicitas Julia Olisipo yamaca bir tiyatro yapar"
+   },
+   "population": 30000,
+   "camera": {
+    "center": [
+     38.7105,
+     -9.1328
+    ],
+    "dist_km": 1.8
+   }
+  },
+  {
+   "from": 54,
+   "to": 409,
+   "seconds": 11,
+   "era": {
+    "en": "Phoenicians and Rome",
+    "tr": "Fenikeliler ve Roma"
+   },
+   "city_name": {
+    "en": "Olisipo",
+    "tr": "Olisipo"
+   },
+   "title": {
+    "en": "A Roman Port",
+    "tr": "Bir Roma Limanı"
+   },
+   "sub": {
+    "en": "The theatre is remodelled under Nero; around 30,000 people live in Roman Olisipo",
+    "tr": "Tiyatro Neron döneminde yenilenir; Roma Olisipo'sunda yaklaşık 30.000 kişi yaşar"
+   },
+   "population": 30000,
+   "camera": {
+    "center": [
+     38.711,
+     -9.1335
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 410,
+   "to": 710,
+   "seconds": 11,
+   "era": {
+    "en": "Late Antiquity",
+    "tr": "Geç Antik Çağ"
+   },
+   "city_name": {
+    "en": "Ulishbona",
+    "tr": "Ulishbona"
+   },
+   "title": {
+    "en": "Sacked and Conquered",
+    "tr": "Yağma ve Fetih"
+   },
+   "sub": {
+    "en": "419: the Visigoth king Wallia sacks the city; Suebi, then Visigoths, rule it for 300 years",
+    "tr": "419: Vizigot kralı Wallia kenti yağmalar; 300 yıl önce Süevler, sonra Vizigotlar yönetir"
+   },
+   "camera": {
+    "center": [
+     38.7118,
+     -9.134
+    ],
+    "dist_km": 3.0
+   },
+   "chapter": {
+    "en": "Goths and Moors",
+    "tr": "Gotlar ve Endülüs"
+   }
+  },
+  {
+   "from": 711,
+   "to": 843,
+   "seconds": 11,
+   "era": {
+    "en": "Moorish",
+    "tr": "Endülüs"
+   },
+   "city_name": {
+    "en": "al-Ushbuna",
+    "tr": "el-Üşbûne"
+   },
+   "title": {
+    "en": "The Moors Arrive",
+    "tr": "Endülüs Dönemi Başlıyor"
+   },
+   "sub": {
+    "en": "Early 700s: Umayyad armies take the city; it becomes al-Ushbuna of al-Andalus",
+    "tr": "700'lerin başı: Emevi orduları kenti alır; kent Endülüs'ün el-Üşbûne'si olur"
+   },
+   "camera": {
+    "center": [
+     38.712,
+     -9.1335
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": 844,
+   "to": 984,
+   "seconds": 11,
+   "era": {
+    "en": "Moorish",
+    "tr": "Endülüs"
+   },
+   "city_name": {
+    "en": "al-Ushbuna",
+    "tr": "el-Üşbûne"
+   },
+   "title": {
+    "en": "Vikings at the Gates",
+    "tr": "Kapıdaki Vikingler"
+   },
+   "sub": {
+    "en": "844: Viking ships besiege the city for 13 days, then sail away",
+    "tr": "844: Viking gemileri kenti 13 gün kuşatır, sonra çekip gider"
+   },
+   "camera": {
+    "center": [
+     38.709,
+     -9.134
+    ],
+    "dist_km": 4.0
+   }
+  },
+  {
+   "from": 985,
+   "to": 1092,
+   "seconds": 11,
+   "era": {
+    "en": "Moorish",
+    "tr": "Endülüs"
+   },
+   "city_name": {
+    "en": "al-Ushbuna",
+    "tr": "el-Üşbûne"
+   },
+   "title": {
+    "en": "The Moorish Wall",
+    "tr": "Endülüs Suru"
+   },
+   "sub": {
+    "en": "985: an inscription records repairs to the city wall around the hilltop citadel",
+    "tr": "985: bir kitabe, tepedeki kalenin çevresindeki sur onarımlarını kaydeder"
+   },
+   "camera": {
+    "center": [
+     38.712,
+     -9.1335
+    ],
+    "dist_km": 2.0
+   }
+  },
+  {
+   "from": 1093,
+   "to": 1146,
+   "seconds": 11,
+   "era": {
+    "en": "Moorish",
+    "tr": "Endülüs"
+   },
+   "city_name": {
+    "en": "al-Ushbuna",
+    "tr": "el-Üşbûne"
+   },
+   "title": {
+    "en": "Taken and Retaken",
+    "tr": "El Değiştiren Kent"
+   },
+   "sub": {
+    "en": "1093: Alfonso VI of León takes the city; the Almoravids win it back the next year",
+    "tr": "1093: Leon kralı VI. Alfonso kenti alır; Murabıtlar ertesi yıl geri kazanır"
+   },
+   "camera": {
+    "center": [
+     38.7118,
+     -9.1345
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1147,
+   "to": 1147.9,
+   "seconds": 12,
+   "era": {
+    "en": "Medieval Kingdom",
+    "tr": "Orta Çağ Krallığı"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The Siege of 1147",
+    "tr": "1147 Kuşatması"
+   },
+   "sub": {
+    "en": "1 July–25 October 1147: Afonso Henriques and northern crusaders besiege and take the city",
+    "tr": "1 Temmuz–25 Ekim 1147: Afonso Henriques ve kuzeyli Haçlılar kenti kuşatıp alır"
+   },
+   "camera": {
+    "center": [
+     38.7125,
+     -9.135
+    ],
+    "dist_km": 2.4
+   },
+   "chapter": {
+    "en": "Capital of Portugal",
+    "tr": "Portekiz'in Başkenti"
+   }
+  },
+  {
+   "from": 1148,
+   "to": 1255,
+   "seconds": 11,
+   "era": {
+    "en": "Medieval Kingdom",
+    "tr": "Orta Çağ Krallığı"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "A Cathedral on the Mosque",
+    "tr": "Caminin Yerinde Katedral"
+   },
+   "sub": {
+    "en": "From 1147 the Sé cathedral rises on the site of the Great Mosque; Muslims move to the Mouraria",
+    "tr": "1147'den itibaren Sé katedrali Ulu Cami'nin yerinde yükselir; Müslümanlar Mouraria'ya taşınır"
+   },
+   "camera": {
+    "center": [
+     38.7115,
+     -9.134
+    ],
+    "dist_km": 1.8
+   }
+  },
+  {
+   "from": 1256,
+   "to": 1289,
+   "seconds": 11,
+   "era": {
+    "en": "Medieval Kingdom",
+    "tr": "Orta Çağ Krallığı"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "Capital of Portugal",
+    "tr": "Portekiz'in Başkenti"
+   },
+   "sub": {
+    "en": "1256: King Afonso III moves the capital of Portugal from Coimbra to Lisbon",
+    "tr": "1256: Kral III. Afonso, Portekiz'in başkentini Coimbra'dan Lizbon'a taşır"
+   },
+   "camera": {
+    "center": [
+     38.7115,
+     -9.135
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1290,
+   "to": 1372,
+   "seconds": 11,
+   "era": {
+    "en": "Medieval Kingdom",
+    "tr": "Orta Çağ Krallığı"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "University and Plague",
+    "tr": "Üniversite ve Veba"
+   },
+   "sub": {
+    "en": "1290: King Denis founds a university here; in 1348 the Black Death kills about half the people",
+    "tr": "1290: Kral Denis burada üniversite kurar; 1348'de Kara Ölüm halkın yarısına yakınını öldürür"
+   },
+   "camera": {
+    "center": [
+     38.711,
+     -9.136
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1373,
+   "to": 1383,
+   "seconds": 11,
+   "era": {
+    "en": "Medieval Kingdom",
+    "tr": "Orta Çağ Krallığı"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The Fernandine Wall",
+    "tr": "Fernando Suru"
+   },
+   "sub": {
+    "en": "1373: after a Castilian attack, King Ferdinand builds a new wall with 77 towers",
+    "tr": "1373: Kastilya saldırısından sonra Kral Fernando 77 kuleli yeni bir sur yaptırır"
+   },
+   "population": [
+    35000,
+    39000
+   ],
+   "camera": {
+    "center": [
+     38.7118,
+     -9.134
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": 1384,
+   "to": 1414,
+   "seconds": 11,
+   "era": {
+    "en": "Medieval Kingdom",
+    "tr": "Orta Çağ Krallığı"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The Siege of 1384",
+    "tr": "1384 Kuşatması"
+   },
+   "sub": {
+    "en": "1384: Castile besieges Lisbon; in 1385 Portugal defeats Castile at Aljubarrota",
+    "tr": "1384: Kastilya Lizbon'u kuşatır; 1385'te Portekiz, Aljubarrota'da Kastilya'yı yener"
+   },
+   "population": [
+    39400,
+    54400
+   ],
+   "camera": {
+    "center": [
+     38.712,
+     -9.134
+    ],
+    "dist_km": 3.2
+   }
+  },
+  {
+   "from": 1415,
+   "to": 1496,
+   "seconds": 11,
+   "era": {
+    "en": "Age of Discovery",
+    "tr": "Keşifler Çağı"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "Ships to Africa",
+    "tr": "Afrika'ya Gemiler"
+   },
+   "sub": {
+    "en": "1415: Portugal captures Ceuta; by about 1460 its ships reach the Gulf of Guinea",
+    "tr": "1415: Portekiz Septe'yi alır; 1460 civarında gemileri Gine Körfezi'ne ulaşır"
+   },
+   "population": [
+    55000,
+    65400
+   ],
+   "camera": {
+    "center": [
+     38.709,
+     -9.14
+    ],
+    "dist_km": 4.0
+   },
+   "chapter": {
+    "en": "Age of Discovery",
+    "tr": "Keşifler Çağı"
+   }
+  },
+  {
+   "from": 1497,
+   "to": 1500,
+   "seconds": 11,
+   "era": {
+    "en": "Age of Discovery",
+    "tr": "Keşifler Çağı"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "Vasco da Gama Sails",
+    "tr": "Vasco da Gama Yola Çıkıyor"
+   },
+   "sub": {
+    "en": "1497: Vasco da Gama's crew prays at the Restelo chapel in Belém, then sails for India",
+    "tr": "1497: Vasco da Gama'nın tayfası Restelo şapelinde dua eder, sonra Hindistan'a yelken açar"
+   },
+   "population": [
+    65500,
+    65900
+   ],
+   "camera": {
+    "center": [
+     38.696,
+     -9.205
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1501,
+   "to": 1504,
+   "seconds": 11,
+   "era": {
+    "en": "Age of Discovery",
+    "tr": "Keşifler Çağı"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "Jerónimos Monastery",
+    "tr": "Jerónimos Manastırı"
+   },
+   "sub": {
+    "en": "6 January 1501: work begins on the Jerónimos Monastery at Belém, ordered by King Manuel I",
+    "tr": "6 Ocak 1501: Kral I. Manuel'in buyruğuyla Belém'de Jerónimos Manastırı'nın yapımı başlar"
+   },
+   "population": [
+    66100,
+    66500
+   ],
+   "camera": {
+    "center": [
+     38.6965,
+     -9.206
+    ],
+    "dist_km": 1.8
+   }
+  },
+  {
+   "from": 1505,
+   "to": 1513,
+   "seconds": 11,
+   "era": {
+    "en": "Age of Discovery",
+    "tr": "Keşifler Çağı"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The Palace on the River",
+    "tr": "Nehir Kıyısındaki Saray"
+   },
+   "sub": {
+    "en": "Early 1500s: Manuel I builds the Ribeira Palace by the river, outside the old walls",
+    "tr": "1500'lerin başı: I. Manuel eski surların dışında, nehir kıyısında Ribeira Sarayı'nı yaptırır"
+   },
+   "population": [
+    66600,
+    67800
+   ],
+   "camera": {
+    "center": [
+     38.709,
+     -9.138
+    ],
+    "dist_km": 2.0
+   }
+  },
+  {
+   "from": 1514,
+   "to": 1527,
+   "seconds": 11,
+   "era": {
+    "en": "Age of Discovery",
+    "tr": "Keşifler Çağı"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "Belém Tower",
+    "tr": "Belém Kulesi"
+   },
+   "sub": {
+    "en": "c. 1514–1519: the 30 m Belém Tower is built on the riverbank at Belém",
+    "tr": "y. 1514–1519: Belém'de nehir kıyısına 30 m'lik Belém Kulesi yapılır"
+   },
+   "population": [
+    67900,
+    69900
+   ],
+   "camera": {
+    "center": [
+     38.6935,
+     -9.212
+    ],
+    "dist_km": 1.8
+   }
+  },
+  {
+   "from": 1528,
+   "to": 1579,
+   "seconds": 11,
+   "era": {
+    "en": "Age of Discovery",
+    "tr": "Keşifler Çağı"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The Bairro Alto",
+    "tr": "Bairro Alto"
+   },
+   "sub": {
+    "en": "16th century: the straight streets of the Bairro Alto spread up the hill outside the walls",
+    "tr": "16. yüzyıl: Bairro Alto'nun düz sokakları surların dışında tepeye doğru yayılır"
+   },
+   "population": [
+    70000,
+    119000
+   ],
+   "camera": {
+    "center": [
+     38.7115,
+     -9.142
+    ],
+    "dist_km": 2.2
+   }
+  },
+  {
+   "from": 1580,
+   "to": 1639,
+   "seconds": 11,
+   "era": {
+    "en": "Early Modern",
+    "tr": "Erken Modern"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "Spanish Kings",
+    "tr": "İspanyol Krallar"
+   },
+   "sub": {
+    "en": "1580: Philip II of Spain claims the throne; Portugal and Spain share kings until 1640",
+    "tr": "1580: İspanya kralı II. Felipe tahtı alır; Portekiz ve İspanya 1640'a dek aynı kralı paylaşır"
+   },
+   "population": [
+    119000,
+    143000
+   ],
+   "camera": {
+    "center": [
+     38.711,
+     -9.139
+    ],
+    "dist_km": 3.4
+   },
+   "chapter": {
+    "en": "Kings and Gold",
+    "tr": "Krallar ve Altın"
+   }
+  },
+  {
+   "from": 1640,
+   "to": 1730,
+   "seconds": 11,
+   "era": {
+    "en": "Early Modern",
+    "tr": "Erken Modern"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The Restoration",
+    "tr": "Bağımsızlığın Yeniden Kazanılması"
+   },
+   "sub": {
+    "en": "1 December 1640: conspirators acclaim the Duke of Braganza as King John IV",
+    "tr": "1 Aralık 1640: suikastçılar Braganza Dükü'nü Kral IV. João ilan eder"
+   },
+   "population": [
+    143000,
+    166000
+   ],
+   "camera": {
+    "center": [
+     38.71,
+     -9.138
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1731,
+   "to": 1755.8,
+   "seconds": 11,
+   "era": {
+    "en": "Early Modern",
+    "tr": "Erken Modern"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The Aqueduct",
+    "tr": "Su Kemeri"
+   },
+   "sub": {
+    "en": "1731–1748: the Águas Livres Aqueduct brings water to the city on arches up to 65 m high",
+    "tr": "1731–1748: Águas Livres Su Kemeri, 65 m'ye varan kemerler üzerinden kente su getirir"
+   },
+   "population": [
+    167000,
+    191000
+   ],
+   "camera": {
+    "center": [
+     38.723,
+     -9.162
+    ],
+    "dist_km": 4.0
+   }
+  },
+  {
+   "from": 1755.83,
+   "to": 1755.99,
+   "seconds": 13,
+   "era": {
+    "en": "Earthquake",
+    "tr": "Deprem"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "1 November 1755",
+    "tr": "1 Kasım 1755"
+   },
+   "sub": {
+    "en": "9:40 am, All Saints' Day: an earthquake, a tsunami and fires destroy most of Lisbon",
+    "tr": "Sabah 9.40, Azizler Günü: deprem, tsunami ve yangınlar Lizbon'un büyük kısmını yok eder"
+   },
+   "population": [
+    191000,
+    191000
+   ],
+   "camera": {
+    "center": [
+     38.7105,
+     -9.1385
+    ],
+    "dist_km": 2.6
+   },
+   "chapter": {
+    "en": "The Great Earthquake",
+    "tr": "Büyük Deprem"
+   }
+  },
+  {
+   "from": 1756,
+   "to": 1774,
+   "seconds": 11,
+   "era": {
+    "en": "Earthquake",
+    "tr": "Deprem"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "Pombal Rebuilds",
+    "tr": "Pombal Yeniden Kuruyor"
+   },
+   "sub": {
+    "en": "Pombal's planners rebuild the Baixa on a grid, with timber frames built to resist earthquakes",
+    "tr": "Pombal'ın ekibi Baixa'yı ızgara planla, depreme dayanıklı ahşap iskeletlerle yeniden kurar"
+   },
+   "population": [
+    191000,
+    182000
+   ],
+   "camera": {
+    "center": [
+     38.7105,
+     -9.1375
+    ],
+    "dist_km": 1.8
+   }
+  },
+  {
+   "from": 1775,
+   "to": 1806,
+   "seconds": 11,
+   "era": {
+    "en": "Earthquake",
+    "tr": "Deprem"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "Praça do Comércio",
+    "tr": "Praça do Comércio"
+   },
+   "sub": {
+    "en": "1775: King José I's statue is unveiled in the new square on the site of the palace",
+    "tr": "1775: Sarayın yerindeki yeni meydanda Kral I. José'nin heykeli açılır"
+   },
+   "population": [
+    181000,
+    176000
+   ],
+   "camera": {
+    "center": [
+     38.7085,
+     -9.137
+    ],
+    "dist_km": 1.6
+   }
+  },
+  {
+   "from": 1807,
+   "to": 1855,
+   "seconds": 11,
+   "era": {
+    "en": "19th Century",
+    "tr": "19. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The French Invasion",
+    "tr": "Fransız İşgali"
+   },
+   "sub": {
+    "en": "December 1807: French troops occupy Lisbon; British forces drive them out in 1808",
+    "tr": "Aralık 1807: Fransız birlikleri Lizbon'u işgal eder; İngiliz kuvvetleri 1808'de onları çıkarır"
+   },
+   "population": [
+    177000,
+    169000
+   ],
+   "camera": {
+    "center": [
+     38.713,
+     -9.145
+    ],
+    "dist_km": 4.5
+   },
+   "chapter": {
+    "en": "Railways and Avenues",
+    "tr": "Demiryolları ve Bulvarlar"
+   }
+  },
+  {
+   "from": 1856,
+   "to": 1872,
+   "seconds": 11,
+   "era": {
+    "en": "19th Century",
+    "tr": "19. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The First Railway",
+    "tr": "İlk Demiryolu"
+   },
+   "sub": {
+    "en": "1856: Portugal's first railway line opens, from Lisbon to Carregado",
+    "tr": "1856: Portekiz'in ilk demiryolu hattı Lizbon'dan Carregado'ya açılır"
+   },
+   "population": [
+    170000,
+    192000
+   ],
+   "camera": {
+    "center": [
+     38.715,
+     -9.135
+    ],
+    "dist_km": 4.5
+   }
+  },
+  {
+   "from": 1873,
+   "to": 1878,
+   "seconds": 11,
+   "era": {
+    "en": "19th Century",
+    "tr": "19. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The Arch of Rua Augusta",
+    "tr": "Rua Augusta Kemeri"
+   },
+   "sub": {
+    "en": "1873: the triumphal arch is finished on Praça do Comércio, 118 years after the earthquake",
+    "tr": "1873: Praça do Comércio'daki zafer takı, depremden 118 yıl sonra tamamlanır"
+   },
+   "population": [
+    193000,
+    202000
+   ],
+   "camera": {
+    "center": [
+     38.709,
+     -9.137
+    ],
+    "dist_km": 1.4
+   }
+  },
+  {
+   "from": 1879,
+   "to": 1890,
+   "seconds": 11,
+   "era": {
+    "en": "19th Century",
+    "tr": "19. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "Avenida da Liberdade",
+    "tr": "Avenida da Liberdade"
+   },
+   "sub": {
+    "en": "1879–1886: the old promenade gives way to the 90 m-wide Avenida da Liberdade",
+    "tr": "1879–1886: eski gezinti yolunun yerine 90 m genişliğindeki Avenida da Liberdade açılır"
+   },
+   "population": [
+    209000,
+    302000
+   ],
+   "camera": {
+    "center": [
+     38.72,
+     -9.144
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1891,
+   "to": 1900,
+   "seconds": 11,
+   "era": {
+    "en": "19th Century",
+    "tr": "19. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "Rossio Station",
+    "tr": "Rossio Garı"
+   },
+   "sub": {
+    "en": "May 1891: Rossio station opens at the end of a railway tunnel more than 2.9 km long",
+    "tr": "Mayıs 1891: Rossio Garı, 2,9 km'yi aşan bir demiryolu tünelinin ucunda açılır"
+   },
+   "population": [
+    306000,
+    351000
+   ],
+   "camera": {
+    "center": [
+     38.715,
+     -9.142
+    ],
+    "dist_km": 1.8
+   }
+  },
+  {
+   "from": 1901,
+   "to": 1909,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The Santa Justa Lift",
+    "tr": "Santa Justa Asansörü"
+   },
+   "sub": {
+    "en": "1902: the 45 m Santa Justa Lift starts carrying people from the Baixa up to Carmo",
+    "tr": "1902: 45 m'lik Santa Justa Asansörü insanları Baixa'dan Carmo'ya taşımaya başlar"
+   },
+   "population": [
+    358000,
+    418000
+   ],
+   "camera": {
+    "center": [
+     38.7125,
+     -9.1395
+    ],
+    "dist_km": 1.4
+   },
+   "chapter": {
+    "en": "Republic and Dictatorship",
+    "tr": "Cumhuriyet ve Diktatörlük"
+   }
+  },
+  {
+   "from": 1910,
+   "to": 1929,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The Republic",
+    "tr": "Cumhuriyet"
+   },
+   "sub": {
+    "en": "5 October 1910: the monarchy falls; new avenues push the city north",
+    "tr": "5 Ekim 1910: monarşi yıkılır; yeni bulvarlar kenti kuzeye doğru büyütür"
+   },
+   "population": [
+    427000,
+    580000
+   ],
+   "camera": {
+    "center": [
+     38.73,
+     -9.148
+    ],
+    "dist_km": 5.5
+   }
+  },
+  {
+   "from": 1930,
+   "to": 1939,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "Planning the North",
+    "tr": "Kuzeyin Planlanması"
+   },
+   "sub": {
+    "en": "1930s: Duarte Pacheco's plans lay out new districts; Monsanto park is created in 1934",
+    "tr": "1930'lar: Duarte Pacheco'nun planları yeni semtler çizer; 1934'te Monsanto parkı kurulur"
+   },
+   "population": [
+    592000,
+    683000
+   ],
+   "camera": {
+    "center": [
+     38.735,
+     -9.165
+    ],
+    "dist_km": 8.0
+   }
+  },
+  {
+   "from": 1940,
+   "to": 1941,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The 1940 Exhibition",
+    "tr": "1940 Sergisi"
+   },
+   "sub": {
+    "en": "23 June–2 December 1940: 3 million people visit the Portuguese World Exhibition at Belém",
+    "tr": "23 Haziran–2 Aralık 1940: Belém'deki Portekiz Dünya Sergisi'ni 3 milyon kişi gezer"
+   },
+   "population": [
+    694000,
+    702000
+   ],
+   "camera": {
+    "center": [
+     38.6965,
+     -9.206
+    ],
+    "dist_km": 2.2
+   }
+  },
+  {
+   "from": 1942,
+   "to": 1958,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "Airport and Stadium",
+    "tr": "Havalimanı ve Stadyum"
+   },
+   "sub": {
+    "en": "15 October 1942: Lisbon Airport opens; the first Estádio da Luz follows in 1954",
+    "tr": "15 Ekim 1942: Lizbon Havalimanı açılır; ilk Estádio da Luz 1954'te onu izler"
+   },
+   "population": [
+    711000,
+    797000
+   ],
+   "camera": {
+    "center": [
+     38.755,
+     -9.155
+    ],
+    "dist_km": 7.0
+   }
+  },
+  {
+   "from": 1959,
+   "to": 1965,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "Metro and Cristo Rei",
+    "tr": "Metro ve Cristo Rei"
+   },
+   "sub": {
+    "en": "1959: the Cristo Rei statue is unveiled in May and the Metro opens on 29 December",
+    "tr": "1959: Cristo Rei heykeli mayısta açılır, Metro 29 Aralık'ta hizmete girer"
+   },
+   "population": [
+    799000,
+    785000
+   ],
+   "camera": {
+    "center": [
+     38.7,
+     -9.16
+    ],
+    "dist_km": 6.5
+   }
+  },
+  {
+   "from": 1966,
+   "to": 1973,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The Bridge",
+    "tr": "Köprü"
+   },
+   "sub": {
+    "en": "6 August 1966: the Salazar Bridge opens across the Tagus with a 1,013 m main span",
+    "tr": "6 Ağustos 1966: Salazar Köprüsü, 1.013 m'lik ana açıklığıyla Tejo üzerinde açılır"
+   },
+   "population": [
+    782000,
+    779000
+   ],
+   "camera": {
+    "center": [
+     38.69,
+     -9.175
+    ],
+    "dist_km": 4.0
+   }
+  },
+  {
+   "from": 1974,
+   "to": 1987,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The Carnation Revolution",
+    "tr": "Karanfil Devrimi"
+   },
+   "sub": {
+    "en": "25 April 1974: the army ends the dictatorship; the bridge is renamed 25 de Abril",
+    "tr": "25 Nisan 1974: ordu diktatörlüğe son verir; köprünün adı 25 de Abril olur"
+   },
+   "population": [
+    783000,
+    718000
+   ],
+   "camera": {
+    "center": [
+     38.714,
+     -9.142
+    ],
+    "dist_km": 2.4
+   },
+   "chapter": {
+    "en": "Democracy",
+    "tr": "Demokrasi"
+   }
+  },
+  {
+   "from": 1988,
+   "to": 1997,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "The Chiado Fire",
+    "tr": "Chiado Yangını"
+   },
+   "sub": {
+    "en": "25 August 1988: fire destroys 11 buildings in the Chiado; Álvaro Siza leads the rebuilding",
+    "tr": "25 Ağustos 1988: yangın Chiado'da 11 binayı yok eder; yeniden yapımı Álvaro Siza yönetir"
+   },
+   "population": [
+    704000,
+    602000
+   ],
+   "camera": {
+    "center": [
+     38.711,
+     -9.141
+    ],
+    "dist_km": 1.4
+   }
+  },
+  {
+   "from": 1998,
+   "to": 2002,
+   "seconds": 11,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "Expo 98",
+    "tr": "Expo 98"
+   },
+   "sub": {
+    "en": "1998: Expo 98 draws over 11 million visitors; the 17.2 km Vasco da Gama Bridge opens",
+    "tr": "1998: Expo 98'i 11 milyondan fazla kişi gezer; 17,2 km'lik Vasco da Gama Köprüsü açılır"
+   },
+   "population": [
+    593000,
+    563000
+   ],
+   "camera": {
+    "center": [
+     38.765,
+     -9.08
+    ],
+    "dist_km": 7.0
+   },
+   "chapter": {
+    "en": "Lisbon Today",
+    "tr": "Bugünün Lizbon'u"
+   }
+  },
+  {
+   "from": 2003,
+   "to": 2015,
+   "seconds": 11,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "New Stadiums",
+    "tr": "Yeni Stadyumlar"
+   },
+   "sub": {
+    "en": "2003: the new Luz and José Alvalade stadiums open, ready for Euro 2004",
+    "tr": "2003: yeni Luz ve José Alvalade stadyumları Euro 2004'e hazır olarak açılır"
+   },
+   "population": [
+    561000,
+    545000
+   ],
+   "camera": {
+    "center": [
+     38.756,
+     -9.172
+    ],
+    "dist_km": 4.0
+   }
+  },
+  {
+   "from": 2016,
+   "to": 2023,
+   "seconds": 11,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "MAAT",
+    "tr": "MAAT"
+   },
+   "sub": {
+    "en": "October 2016: the MAAT museum of art and technology opens on the riverside at Belém",
+    "tr": "Ekim 2016: MAAT sanat ve teknoloji müzesi Belém'de nehir kıyısında açılır"
+   },
+   "population": [
+    546000,
+    566000
+   ],
+   "camera": {
+    "center": [
+     38.697,
+     -9.195
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 2024,
+   "to": 2026,
+   "seconds": 16,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "title": {
+    "en": "Lisbon Today",
+    "tr": "Bugünün Lizbon'u"
+   },
+   "sub": {
+    "en": "About 576,000 people in the city (2024) and some 3 million in the metropolitan area",
+    "tr": "Kentte yaklaşık 576.000 kişi (2024), metropol alanında ise yaklaşık 3 milyon kişi yaşar"
+   },
+   "population": [
+    575739,
+    575739
+   ],
+   "camera": {
+    "center": [
+     38.725,
+     -9.15
+    ],
+    "dist_km": 16.0
+   }
+  }
+ ],
+ "districts": [
+  {
+   "name": "Iron Age settlement (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     38.7128,
+     -9.13097
+    ],
+    [
+     38.71352,
+     -9.13131
+    ],
+    [
+     38.71405,
+     -9.13223
+    ],
+    [
+     38.71425,
+     -9.1335
+    ],
+    [
+     38.71405,
+     -9.13477
+    ],
+    [
+     38.71352,
+     -9.13569
+    ],
+    [
+     38.7128,
+     -9.13603
+    ],
+    [
+     38.71208,
+     -9.13569
+    ],
+    [
+     38.71155,
+     -9.13477
+    ],
+    [
+     38.71135,
+     -9.1335
+    ],
+    [
+     38.71155,
+     -9.13223
+    ],
+    [
+     38.71208,
+     -9.13131
+    ]
+   ],
+   "from": -800,
+   "to": -650,
+   "density": 0.45,
+   "grain_m": 45,
+   "grow_from": [
+    38.7128,
+    -9.1335
+   ]
+  },
+  {
+   "name": "Roman Olisipo (≈)",
+   "style": "roman",
+   "poly": [
+    [
+     38.7146,
+     -9.1348
+    ],
+    [
+     38.7136,
+     -9.1358
+    ],
+    [
+     38.712,
+     -9.1362
+    ],
+    [
+     38.71,
+     -9.1356
+    ],
+    [
+     38.7082,
+     -9.135
+    ],
+    [
+     38.7128,
+     -9.1306
+    ],
+    [
+     38.7108,
+     -9.1302
+    ],
+    [
+     38.709,
+     -9.1305
+    ],
+    [
+     38.7084,
+     -9.1325
+    ]
+   ],
+   "from": -200,
+   "to": 30,
+   "density": 0.6,
+   "grain_m": 50,
+   "grow_from": [
+    38.711,
+    -9.133
+   ],
+   "fade": [
+    410,
+    470,
+    0.35
+   ]
+  },
+  {
+   "name": "Moorish city (≈)",
+   "style": "ottoman",
+   "poly": [
+    [
+     38.7146,
+     -9.1348
+    ],
+    [
+     38.7136,
+     -9.1358
+    ],
+    [
+     38.712,
+     -9.1362
+    ],
+    [
+     38.71,
+     -9.1356
+    ],
+    [
+     38.7082,
+     -9.135
+    ],
+    [
+     38.7128,
+     -9.1306
+    ],
+    [
+     38.7108,
+     -9.1302
+    ],
+    [
+     38.709,
+     -9.1305
+    ],
+    [
+     38.7084,
+     -9.1325
+    ]
+   ],
+   "from": 715,
+   "to": 1000,
+   "density": 0.8,
+   "grain_m": 45,
+   "grow_from": [
+    38.71438,
+    -9.1335
+   ]
+  },
+  {
+   "name": "Moorish suburb east (≈)",
+   "style": "ottoman",
+   "poly": [
+    [
+     38.7128,
+     -9.1306
+    ],
+    [
+     38.714,
+     -9.128
+    ],
+    [
+     38.7125,
+     -9.1262
+    ],
+    [
+     38.71,
+     -9.1268
+    ],
+    [
+     38.709,
+     -9.13
+    ]
+   ],
+   "from": 900,
+   "to": 1140,
+   "density": 0.7,
+   "grain_m": 45,
+   "grow_from": [
+    38.7115,
+    -9.129
+   ]
+  },
+  {
+   "name": "Moorish suburb west (≈)",
+   "style": "ottoman",
+   "poly": [
+    [
+     38.7082,
+     -9.1352
+    ],
+    [
+     38.712,
+     -9.1364
+    ],
+    [
+     38.714,
+     -9.1385
+    ],
+    [
+     38.7115,
+     -9.14
+    ],
+    [
+     38.7075,
+     -9.1385
+    ]
+   ],
+   "from": 950,
+   "to": 1140,
+   "density": 0.6,
+   "grain_m": 45,
+   "grow_from": [
+    38.71,
+    -9.137
+   ]
+  },
+  {
+   "name": "Medieval Lisbon (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     38.7066,
+     -9.1432
+    ],
+    [
+     38.7106,
+     -9.143
+    ],
+    [
+     38.714,
+     -9.1405
+    ],
+    [
+     38.7168,
+     -9.1376
+    ],
+    [
+     38.7165,
+     -9.135
+    ],
+    [
+     38.716,
+     -9.1308
+    ],
+    [
+     38.7161,
+     -9.1282
+    ],
+    [
+     38.7136,
+     -9.1242
+    ],
+    [
+     38.7118,
+     -9.1236
+    ],
+    [
+     38.7098,
+     -9.1285
+    ],
+    [
+     38.7082,
+     -9.134
+    ],
+    [
+     38.7068,
+     -9.1392
+    ]
+   ],
+   "from": 1148,
+   "to": 1380,
+   "density": 0.8,
+   "grain_m": 50,
+   "grow_from": [
+    38.711,
+    -9.135
+   ],
+   "holes": [
+    [
+     [
+      38.7146,
+      -9.1348
+     ],
+     [
+      38.7136,
+      -9.1358
+     ],
+     [
+      38.712,
+      -9.1362
+     ],
+     [
+      38.71,
+      -9.1356
+     ],
+     [
+      38.7082,
+      -9.135
+     ],
+     [
+      38.7128,
+      -9.1306
+     ],
+     [
+      38.7108,
+      -9.1302
+     ],
+     [
+      38.709,
+      -9.1305
+     ],
+     [
+      38.7084,
+      -9.1325
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Belém (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     38.6965,
+     -9.19817
+    ],
+    [
+     38.69768,
+     -9.19902
+    ],
+    [
+     38.69854,
+     -9.20133
+    ],
+    [
+     38.69885,
+     -9.2045
+    ],
+    [
+     38.69854,
+     -9.20767
+    ],
+    [
+     38.69768,
+     -9.20998
+    ],
+    [
+     38.6965,
+     -9.21083
+    ],
+    [
+     38.69532,
+     -9.20998
+    ],
+    [
+     38.69446,
+     -9.20767
+    ],
+    [
+     38.69415,
+     -9.2045
+    ],
+    [
+     38.69446,
+     -9.20133
+    ],
+    [
+     38.69532,
+     -9.19902
+    ]
+   ],
+   "from": 1497,
+   "to": 1700,
+   "density": 0.45,
+   "grain_m": 60,
+   "grow_from": [
+    38.69778,
+    -9.20611
+   ]
+  },
+  {
+   "name": "Bairro Alto (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     38.7098,
+     -9.1438
+    ],
+    [
+     38.7152,
+     -9.1428
+    ],
+    [
+     38.7158,
+     -9.1478
+    ],
+    [
+     38.7102,
+     -9.1492
+    ]
+   ],
+   "from": 1513,
+   "to": 1560,
+   "density": 0.85,
+   "grain_m": 50,
+   "grow_from": [
+    38.711,
+    -9.144
+   ],
+   "grid_deg": 10
+  },
+  {
+   "name": "Lisbon before the earthquake (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     38.7045,
+     -9.176
+    ],
+    [
+     38.713,
+     -9.172
+    ],
+    [
+     38.7195,
+     -9.161
+    ],
+    [
+     38.7225,
+     -9.146
+    ],
+    [
+     38.7225,
+     -9.132
+    ],
+    [
+     38.7195,
+     -9.12
+    ],
+    [
+     38.7165,
+     -9.112
+    ],
+    [
+     38.713,
+     -9.116
+    ],
+    [
+     38.7105,
+     -9.124
+    ],
+    [
+     38.7075,
+     -9.136
+    ],
+    [
+     38.7055,
+     -9.15
+    ],
+    [
+     38.7045,
+     -9.165
+    ]
+   ],
+   "from": 1420,
+   "to": 1750,
+   "density": 0.7,
+   "grain_m": 50,
+   "grow_from": [
+    38.711,
+    -9.14
+   ],
+   "holes": [
+    [
+     [
+      38.7066,
+      -9.1432
+     ],
+     [
+      38.7106,
+      -9.143
+     ],
+     [
+      38.714,
+      -9.1405
+     ],
+     [
+      38.7168,
+      -9.1376
+     ],
+     [
+      38.7165,
+      -9.135
+     ],
+     [
+      38.716,
+      -9.1308
+     ],
+     [
+      38.7161,
+      -9.1282
+     ],
+     [
+      38.7136,
+      -9.1242
+     ],
+     [
+      38.7118,
+      -9.1236
+     ],
+     [
+      38.7098,
+      -9.1285
+     ],
+     [
+      38.7082,
+      -9.134
+     ],
+     [
+      38.7068,
+      -9.1392
+     ]
+    ],
+    [
+     [
+      38.7098,
+      -9.1438
+     ],
+     [
+      38.7152,
+      -9.1428
+     ],
+     [
+      38.7158,
+      -9.1478
+     ],
+     [
+      38.7102,
+      -9.1492
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Pombaline Baixa (≈)",
+   "style": "georgian",
+   "poly": [
+    [
+     38.7072,
+     -9.1394
+    ],
+    [
+     38.7136,
+     -9.1402
+    ],
+    [
+     38.714,
+     -9.1368
+    ],
+    [
+     38.7075,
+     -9.1342
+    ]
+   ],
+   "from": 1756.2,
+   "to": 1806,
+   "density": 0.95,
+   "grain_m": 50,
+   "grow_from": [
+    38.7085,
+    -9.137
+   ],
+   "grid_deg": 20,
+   "holes": [
+    [
+     [
+      38.7075,
+      -9.13551
+     ],
+     [
+      38.70795,
+      -9.13572
+     ],
+     [
+      38.70823,
+      -9.13626
+     ],
+     [
+      38.70823,
+      -9.13694
+     ],
+     [
+      38.70795,
+      -9.13748
+     ],
+     [
+      38.7075,
+      -9.13769
+     ],
+     [
+      38.70705,
+      -9.13748
+     ],
+     [
+      38.70677,
+      -9.13694
+     ],
+     [
+      38.70677,
+      -9.13626
+     ],
+     [
+      38.70705,
+      -9.13572
+     ]
+    ],
+    [
+     [
+      38.71389,
+      -9.13881
+     ],
+     [
+      38.71437,
+      -9.13893
+     ],
+     [
+      38.71466,
+      -9.13924
+     ],
+     [
+      38.71466,
+      -9.13964
+     ],
+     [
+      38.71437,
+      -9.13995
+     ],
+     [
+      38.71389,
+      -9.14007
+     ],
+     [
+      38.71341,
+      -9.13995
+     ],
+     [
+      38.71312,
+      -9.13964
+     ],
+     [
+      38.71312,
+      -9.13924
+     ],
+     [
+      38.71341,
+      -9.13893
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "19th-century city (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     38.702,
+     -9.183
+    ],
+    [
+     38.715,
+     -9.179
+    ],
+    [
+     38.726,
+     -9.166
+    ],
+    [
+     38.73,
+     -9.15
+    ],
+    [
+     38.73,
+     -9.134
+    ],
+    [
+     38.727,
+     -9.12
+    ],
+    [
+     38.723,
+     -9.106
+    ],
+    [
+     38.717,
+     -9.103
+    ],
+    [
+     38.712,
+     -9.112
+    ],
+    [
+     38.706,
+     -9.138
+    ],
+    [
+     38.703,
+     -9.16
+    ]
+   ],
+   "from": 1807,
+   "to": 1910,
+   "density": 0.65,
+   "grain_m": 60,
+   "grow_from": [
+    38.718,
+    -9.145
+   ],
+   "holes": [
+    [
+     [
+      38.7045,
+      -9.176
+     ],
+     [
+      38.713,
+      -9.172
+     ],
+     [
+      38.7195,
+      -9.161
+     ],
+     [
+      38.7225,
+      -9.146
+     ],
+     [
+      38.7225,
+      -9.132
+     ],
+     [
+      38.7195,
+      -9.12
+     ],
+     [
+      38.7165,
+      -9.112
+     ],
+     [
+      38.713,
+      -9.116
+     ],
+     [
+      38.7105,
+      -9.124
+     ],
+     [
+      38.7075,
+      -9.136
+     ],
+     [
+      38.7055,
+      -9.15
+     ],
+     [
+      38.7045,
+      -9.165
+     ]
+    ],
+    [
+     [
+      38.7066,
+      -9.1432
+     ],
+     [
+      38.7106,
+      -9.143
+     ],
+     [
+      38.714,
+      -9.1405
+     ],
+     [
+      38.7168,
+      -9.1376
+     ],
+     [
+      38.7165,
+      -9.135
+     ],
+     [
+      38.716,
+      -9.1308
+     ],
+     [
+      38.7161,
+      -9.1282
+     ],
+     [
+      38.7136,
+      -9.1242
+     ],
+     [
+      38.7118,
+      -9.1236
+     ],
+     [
+      38.7098,
+      -9.1285
+     ],
+     [
+      38.7082,
+      -9.134
+     ],
+     [
+      38.7068,
+      -9.1392
+     ]
+    ],
+    [
+     [
+      38.7098,
+      -9.1438
+     ],
+     [
+      38.7152,
+      -9.1428
+     ],
+     [
+      38.7158,
+      -9.1478
+     ],
+     [
+      38.7102,
+      -9.1492
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Avenidas Novas (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     38.727,
+     -9.157
+    ],
+    [
+     38.757,
+     -9.161
+    ],
+    [
+     38.759,
+     -9.139
+    ],
+    [
+     38.728,
+     -9.137
+    ]
+   ],
+   "from": 1890,
+   "to": 1940,
+   "density": 0.7,
+   "grain_m": 65,
+   "grow_from": [
+    38.7243,
+    -9.1478
+   ],
+   "grid_deg": 5
+  },
+  {
+   "name": "Eastern industry (≈)",
+   "style": "industrial",
+   "poly": [
+    [
+     38.745,
+     -9.101
+    ],
+    [
+     38.785,
+     -9.098
+    ],
+    [
+     38.786,
+     -9.088
+    ],
+    [
+     38.745,
+     -9.093
+    ]
+   ],
+   "from": 1900,
+   "to": 1950,
+   "density": 0.4,
+   "grain_m": 110,
+   "grow_from": [
+    38.765,
+    -9.095
+   ],
+   "fade": [
+    1993,
+    1996,
+    0.0
+   ]
+  },
+  {
+   "name": "Northern districts (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     38.725,
+     -9.205
+    ],
+    [
+     38.77,
+     -9.205
+    ],
+    [
+     38.792,
+     -9.172
+    ],
+    [
+     38.796,
+     -9.115
+    ],
+    [
+     38.778,
+     -9.098
+    ],
+    [
+     38.745,
+     -9.1
+    ],
+    [
+     38.724,
+     -9.112
+    ],
+    [
+     38.718,
+     -9.185
+    ]
+   ],
+   "from": 1930,
+   "to": 1975,
+   "density": 0.6,
+   "grain_m": 85,
+   "grow_from": [
+    38.745,
+    -9.15
+   ],
+   "holes": [
+    [
+     [
+      38.72,
+      -9.205
+     ],
+     [
+      38.745,
+      -9.2
+     ],
+     [
+      38.745,
+      -9.176
+     ],
+     [
+      38.726,
+      -9.172
+     ]
+    ],
+    [
+     [
+      38.792,
+      -9.146
+     ],
+     [
+      38.792,
+      -9.12
+     ],
+     [
+      38.76,
+      -9.12
+     ],
+     [
+      38.76,
+      -9.146
+     ]
+    ],
+    [
+     [
+      38.702,
+      -9.183
+     ],
+     [
+      38.715,
+      -9.179
+     ],
+     [
+      38.726,
+      -9.166
+     ],
+     [
+      38.73,
+      -9.15
+     ],
+     [
+      38.73,
+      -9.134
+     ],
+     [
+      38.727,
+      -9.12
+     ],
+     [
+      38.723,
+      -9.106
+     ],
+     [
+      38.717,
+      -9.103
+     ],
+     [
+      38.712,
+      -9.112
+     ],
+     [
+      38.706,
+      -9.138
+     ],
+     [
+      38.703,
+      -9.16
+     ]
+    ],
+    [
+     [
+      38.727,
+      -9.157
+     ],
+     [
+      38.757,
+      -9.161
+     ],
+     [
+      38.759,
+      -9.139
+     ],
+     [
+      38.728,
+      -9.137
+     ]
+    ],
+    [
+     [
+      38.745,
+      -9.101
+     ],
+     [
+      38.785,
+      -9.098
+     ],
+     [
+      38.786,
+      -9.088
+     ],
+     [
+      38.745,
+      -9.093
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Almada and the south bank (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     38.683,
+     -9.195
+    ],
+    [
+     38.688,
+     -9.15
+    ],
+    [
+     38.67,
+     -9.12
+    ],
+    [
+     38.63,
+     -9.12
+    ],
+    [
+     38.615,
+     -9.175
+    ],
+    [
+     38.64,
+     -9.215
+    ]
+   ],
+   "from": 1950,
+   "to": 2000,
+   "density": 0.55,
+   "grain_m": 90,
+   "grow_from": [
+    38.67861,
+    -9.17134
+   ]
+  },
+  {
+   "name": "Outer metropolitan area (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     38.69,
+     -9.345
+    ],
+    [
+     38.735,
+     -9.345
+    ],
+    [
+     38.78,
+     -9.275
+    ],
+    [
+     38.815,
+     -9.225
+    ],
+    [
+     38.835,
+     -9.155
+    ],
+    [
+     38.835,
+     -9.095
+    ],
+    [
+     38.8,
+     -9.085
+    ],
+    [
+     38.795,
+     -9.115
+    ],
+    [
+     38.77,
+     -9.21
+    ],
+    [
+     38.725,
+     -9.215
+    ],
+    [
+     38.695,
+     -9.23
+    ]
+   ],
+   "from": 1965,
+   "to": 2015,
+   "density": 0.5,
+   "grain_m": 120,
+   "grow_from": [
+    38.765,
+    -9.23
+   ],
+   "holes": [
+    [
+     [
+      38.72,
+      -9.205
+     ],
+     [
+      38.745,
+      -9.2
+     ],
+     [
+      38.745,
+      -9.176
+     ],
+     [
+      38.726,
+      -9.172
+     ]
+    ],
+    [
+     [
+      38.792,
+      -9.146
+     ],
+     [
+      38.792,
+      -9.12
+     ],
+     [
+      38.76,
+      -9.12
+     ],
+     [
+      38.76,
+      -9.146
+     ]
+    ],
+    [
+     [
+      38.725,
+      -9.205
+     ],
+     [
+      38.77,
+      -9.205
+     ],
+     [
+      38.792,
+      -9.172
+     ],
+     [
+      38.796,
+      -9.115
+     ],
+     [
+      38.778,
+      -9.098
+     ],
+     [
+      38.745,
+      -9.1
+     ],
+     [
+      38.724,
+      -9.112
+     ],
+     [
+      38.718,
+      -9.185
+     ]
+    ],
+    [
+     [
+      38.702,
+      -9.183
+     ],
+     [
+      38.715,
+      -9.179
+     ],
+     [
+      38.726,
+      -9.166
+     ],
+     [
+      38.73,
+      -9.15
+     ],
+     [
+      38.73,
+      -9.134
+     ],
+     [
+      38.727,
+      -9.12
+     ],
+     [
+      38.723,
+      -9.106
+     ],
+     [
+      38.717,
+      -9.103
+     ],
+     [
+      38.712,
+      -9.112
+     ],
+     [
+      38.706,
+      -9.138
+     ],
+     [
+      38.703,
+      -9.16
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Parque das Nações (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     38.755,
+     -9.101
+    ],
+    [
+     38.785,
+     -9.096
+    ],
+    [
+     38.785,
+     -9.089
+    ],
+    [
+     38.755,
+     -9.093
+    ]
+   ],
+   "from": 1996,
+   "to": 2010,
+   "density": 0.6,
+   "grain_m": 110,
+   "grow_from": [
+    38.76778,
+    -9.09917
+   ]
+  },
+  {
+   "name": "Avenidas towers (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     38.727,
+     -9.157
+    ],
+    [
+     38.757,
+     -9.161
+    ],
+    [
+     38.759,
+     -9.139
+    ],
+    [
+     38.728,
+     -9.137
+    ]
+   ],
+   "from": 1965,
+   "to": 2020,
+   "density": 0.12,
+   "grain_m": 170,
+   "grow_from": [
+    38.733,
+    -9.148
+   ]
+  }
+ ],
+ "walls": [
+  {
+   "name": "Moorish wall, west (≈)",
+   "path": [
+    [
+     38.7082,
+     -9.135
+    ],
+    [
+     38.71,
+     -9.1356
+    ],
+    [
+     38.712,
+     -9.1362
+    ],
+    [
+     38.7136,
+     -9.1358
+    ],
+    [
+     38.7146,
+     -9.1348
+    ]
+   ],
+   "built": 985,
+   "removed": 1756,
+   "height": "mid",
+   "towers_m": 70
+  },
+  {
+   "name": "Moorish wall, east (≈)",
+   "path": [
+    [
+     38.7144,
+     -9.1318
+    ],
+    [
+     38.7128,
+     -9.1306
+    ],
+    [
+     38.7108,
+     -9.1302
+    ],
+    [
+     38.709,
+     -9.1305
+    ]
+   ],
+   "built": 985,
+   "removed": 1756,
+   "height": "mid",
+   "towers_m": 70
+  },
+  {
+   "name": "Fernandine wall, west (≈)",
+   "path": [
+    [
+     38.7066,
+     -9.1432
+    ],
+    [
+     38.709,
+     -9.1434
+    ],
+    [
+     38.7106,
+     -9.143
+    ],
+    [
+     38.7122,
+     -9.1415
+    ],
+    [
+     38.714,
+     -9.1405
+    ],
+    [
+     38.716,
+     -9.1396
+    ],
+    [
+     38.7168,
+     -9.1376
+    ],
+    [
+     38.7165,
+     -9.1352
+    ],
+    [
+     38.7148,
+     -9.135
+    ]
+   ],
+   "built": 1373,
+   "removed": 1756,
+   "height": "mid",
+   "towers_m": 70
+  },
+  {
+   "name": "Fernandine wall, east (≈)",
+   "path": [
+    [
+     38.7146,
+     -9.1316
+    ],
+    [
+     38.716,
+     -9.1308
+    ],
+    [
+     38.7161,
+     -9.1282
+    ],
+    [
+     38.7151,
+     -9.1257
+    ],
+    [
+     38.7136,
+     -9.1242
+    ],
+    [
+     38.7118,
+     -9.1236
+    ]
+   ],
+   "built": 1373,
+   "removed": 1756,
+   "height": "mid",
+   "towers_m": 70
+  }
+ ],
+ "roads": [
+  {
+   "name": "Avenida da Liberdade",
+   "path": [
+    [
+     38.716,
+     -9.1418
+    ],
+    [
+     38.7243,
+     -9.1478
+    ]
+   ],
+   "from": 1886,
+   "kind": "avenue",
+   "width_m": 90
+  },
+  {
+   "name": "Rossio rail tunnel approach (≈)",
+   "path": [
+    [
+     38.71472,
+     -9.14222
+    ],
+    [
+     38.718,
+     -9.144
+    ]
+   ],
+   "from": 1891.4,
+   "kind": "rail",
+   "width_m": 10
+  }
+ ],
+ "bridges": [
+  {
+   "name": "25 de Abril Bridge (≈ ends)",
+   "path": [
+    [
+     38.701,
+     -9.179
+    ],
+    [
+     38.6775,
+     -9.1745
+    ]
+   ],
+   "built": 1966.6,
+   "style": "modern",
+   "width_m": 30
+  },
+  {
+   "name": "Vasco da Gama Bridge (≈)",
+   "path": [
+    [
+     38.781,
+     -9.0905
+    ],
+    [
+     38.762,
+     -9.043
+    ],
+    [
+     38.733,
+     -8.988
+    ]
+   ],
+   "built": 1998.24,
+   "style": "modern",
+   "width_m": 30
+  }
+ ],
+ "landmarks": [
+  {
+   "type": "amphitheatre",
+   "name": {
+    "en": "Roman theatre",
+    "tr": "Roma tiyatrosu"
+   },
+   "at": [
+    38.71048,
+    -9.13242
+   ],
+   "built": -20,
+   "size_m": [
+    70,
+    50,
+    10
+   ],
+   "rise_s": 5,
+   "removed": 350,
+   "scale": 1.3,
+   "colors": {
+    "wall": "#d9cdb3"
+   }
+  },
+  {
+   "type": "castle",
+   "name": {
+    "en": "São Jorge Castle",
+    "tr": "São Jorge Kalesi"
+   },
+   "at": [
+    38.71438,
+    -9.1335
+   ],
+   "built": 985,
+   "size_m": [
+    160,
+    110,
+    18
+   ],
+   "rise_s": 5,
+   "scale": 1.2,
+   "colors": {
+    "wall": "#cdbf9f"
+   }
+  },
+  {
+   "type": "mosque",
+   "name": {
+    "en": "Great Mosque",
+    "tr": "Ulu Cami"
+   },
+   "at": [
+    38.70972,
+    -9.13306
+   ],
+   "built": 750,
+   "size_m": [
+    60,
+    45,
+    12
+   ],
+   "rise_s": 5,
+   "removed": 1147.8,
+   "colors": {
+    "minarets": 1,
+    "wall": "#e7dcc6"
+   }
+  },
+  {
+   "type": "cathedral",
+   "name": {
+    "en": "Lisbon Cathedral",
+    "tr": "Lizbon Katedrali"
+   },
+   "at": [
+    38.70972,
+    -9.13306
+   ],
+   "built": 1148,
+   "size_m": [
+    90,
+    30,
+    30
+   ],
+   "rise_s": 5,
+   "rot_deg": 0,
+   "colors": {
+    "wall": "#e2d6bc",
+    "roof": "#8a6d55"
+   }
+  },
+  {
+   "type": "church",
+   "name": {
+    "en": "Carmo Convent",
+    "tr": "Carmo Manastırı"
+   },
+   "at": [
+    38.71222,
+    -9.14
+   ],
+   "built": 1389,
+   "size_m": [
+    70,
+    25,
+    25
+   ],
+   "rise_s": 5,
+   "rot_deg": 0,
+   "colors": {
+    "wall": "#e0d3b8"
+   }
+  },
+  {
+   "type": "cathedral",
+   "name": {
+    "en": "Jerónimos Monastery",
+    "tr": "Jerónimos Manastırı"
+   },
+   "at": [
+    38.69778,
+    -9.20611
+   ],
+   "built": 1501.02,
+   "size_m": [
+    300,
+    55,
+    30
+   ],
+   "rise_s": 10,
+   "rot_deg": 0,
+   "colors": {
+    "wall": "#efe4cc",
+    "roof": "#7c6a5a"
+   }
+  },
+  {
+   "type": "palace",
+   "name": {
+    "en": "Ribeira Palace",
+    "tr": "Ribeira Sarayı"
+   },
+   "at": [
+    38.7075,
+    -9.1366
+   ],
+   "built": 1505,
+   "size_m": [
+    160,
+    45,
+    22
+   ],
+   "rise_s": 5,
+   "removed": 1755.84,
+   "rot_deg": 0,
+   "colors": {
+    "wall": "#e8dcc4",
+    "roof": "#9a5a3c"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Belém Tower",
+    "tr": "Belém Kulesi"
+   },
+   "at": [
+    38.69167,
+    -9.21611
+   ],
+   "built": 1514.5,
+   "size_m": [
+    20,
+    20,
+    30
+   ],
+   "rise_s": 5,
+   "scale": 1.6,
+   "colors": {
+    "wall": "#efe6d2"
+   }
+  },
+  {
+   "type": "aqueduct",
+   "name": {
+    "en": "Águas Livres Aqueduct",
+    "tr": "Águas Livres Su Kemeri"
+   },
+   "at": [
+    38.72889,
+    -9.16917
+   ],
+   "built": 1731.5,
+   "size_m": [
+    941,
+    8,
+    65
+   ],
+   "rise_s": 10,
+   "rot_deg": 20
+  },
+  {
+   "type": "domechurch",
+   "name": {
+    "en": "Estrela Basilica",
+    "tr": "Estrela Bazilikası"
+   },
+   "at": [
+    38.71306,
+    -9.16056
+   ],
+   "built": 1789.9,
+   "size_m": [
+    80,
+    50,
+    40
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#f0ebe0",
+    "towers": true
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Rua Augusta Arch",
+    "tr": "Rua Augusta Kemeri"
+   },
+   "at": [
+    38.7084,
+    -9.1368
+   ],
+   "built": 1873,
+   "size_m": [
+    30,
+    12,
+    30
+   ],
+   "rise_s": 5,
+   "rot_deg": -70,
+   "colors": {
+    "wall": "#efe6d0"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "Rossio station",
+    "tr": "Rossio Garı"
+   },
+   "at": [
+    38.71472,
+    -9.14222
+   ],
+   "built": 1891.4,
+   "size_m": [
+    90,
+    35,
+    20
+   ],
+   "rise_s": 5,
+   "rot_deg": -70,
+   "colors": {
+    "wall": "#e6dcc8",
+    "roof": "#6e6a66"
+   }
+  },
+  {
+   "type": "amphitheatre",
+   "name": {
+    "en": "Campo Pequeno",
+    "tr": "Campo Pequeno"
+   },
+   "at": [
+    38.7425,
+    -9.14528
+   ],
+   "built": 1892,
+   "size_m": [
+    90,
+    90,
+    16
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#c96b4f"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Santa Justa Lift",
+    "tr": "Santa Justa Asansörü"
+   },
+   "at": [
+    38.71222,
+    -9.13944
+   ],
+   "built": 1902,
+   "size_m": [
+    10,
+    10,
+    45
+   ],
+   "rise_s": 5,
+   "scale": 1.4,
+   "colors": {
+    "wall": "#5a5550"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Lisbon Airport",
+    "tr": "Lizbon Havalimanı"
+   },
+   "at": [
+    38.77417,
+    -9.13417
+   ],
+   "built": 1942.8,
+   "size_m": [
+    300,
+    90,
+    12
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#d8d6cf"
+   }
+  },
+  {
+   "type": "stadium",
+   "name": {
+    "en": "Estádio da Luz (1954)",
+    "tr": "Estádio da Luz (1954)"
+   },
+   "at": [
+    38.753611,
+    -9.182639
+   ],
+   "built": 1954.9,
+   "size_m": [
+    260,
+    220,
+    30
+   ],
+   "rise_s": 5,
+   "removed": 2003.0,
+   "colors": {
+    "wall": "#c9c4ba"
+   }
+  },
+  {
+   "type": "stadium",
+   "name": {
+    "en": "Estádio José Alvalade (1956)",
+    "tr": "Estádio José Alvalade (1956)"
+   },
+   "at": [
+    38.76111,
+    -9.16083
+   ],
+   "built": 1956.4,
+   "size_m": [
+    250,
+    210,
+    28
+   ],
+   "rise_s": 5,
+   "removed": 2003.0,
+   "colors": {
+    "wall": "#c9c4ba"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Cristo Rei",
+    "tr": "Cristo Rei"
+   },
+   "at": [
+    38.67861,
+    -9.17134
+   ],
+   "built": 1959.37,
+   "size_m": [
+    30,
+    30,
+    110
+   ],
+   "rise_s": 8,
+   "colors": {
+    "wall": "#e4ddd0"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Padrão dos Descobrimentos",
+    "tr": "Keşifler Anıtı"
+   },
+   "at": [
+    38.69361,
+    -9.20572
+   ],
+   "built": 1960.6,
+   "size_m": [
+    46,
+    20,
+    56
+   ],
+   "rise_s": 5,
+   "rot_deg": -80,
+   "colors": {
+    "wall": "#f0ebe0"
+   }
+  },
+  {
+   "type": "domechurch",
+   "name": {
+    "en": "National Pantheon",
+    "tr": "Ulusal Panteon"
+   },
+   "at": [
+    38.715,
+    -9.125
+   ],
+   "built": 1966.5,
+   "size_m": [
+    70,
+    70,
+    50
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#f2eee6"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Gulbenkian",
+    "tr": "Gulbenkian"
+   },
+   "at": [
+    38.73667,
+    -9.15417
+   ],
+   "built": 1969.75,
+   "size_m": [
+    150,
+    80,
+    15
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#b9b2a6"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "Oriente station",
+    "tr": "Oriente Garı"
+   },
+   "at": [
+    38.76778,
+    -9.09917
+   ],
+   "built": 1998.38,
+   "size_m": [
+    220,
+    80,
+    22
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#e9eaea",
+    "roof": "#cfd4d6"
+   }
+  },
+  {
+   "type": "stadium",
+   "name": {
+    "en": "Estádio da Luz",
+    "tr": "Estádio da Luz"
+   },
+   "at": [
+    38.7527,
+    -9.1847
+   ],
+   "built": 2003.8,
+   "size_m": [
+    280,
+    240,
+    45
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#c23b3b"
+   }
+  },
+  {
+   "type": "stadium",
+   "name": {
+    "en": "Estádio José Alvalade",
+    "tr": "Estádio José Alvalade"
+   },
+   "at": [
+    38.76111,
+    -9.16083
+   ],
+   "built": 2003.6,
+   "size_m": [
+    260,
+    220,
+    40
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#3f8f4f"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "MAAT",
+    "tr": "MAAT"
+   },
+   "at": [
+    38.69591,
+    -9.19464
+   ],
+   "built": 2016.76,
+   "size_m": [
+    150,
+    60,
+    12
+   ],
+   "rise_s": 5,
+   "rot_deg": -10,
+   "colors": {
+    "wall": "#e9e6df"
+   }
+  }
+ ],
+ "fires": [
+  {
+   "year": 1755.84,
+   "poly": [
+    [
+     38.7065,
+     -9.144
+    ],
+    [
+     38.713,
+     -9.144
+    ],
+    [
+     38.716,
+     -9.14
+    ],
+    [
+     38.716,
+     -9.137
+    ],
+    [
+     38.712,
+     -9.1345
+    ],
+    [
+     38.7085,
+     -9.1325
+    ],
+    [
+     38.7065,
+     -9.135
+    ]
+   ],
+   "duration_s": 8,
+   "plumes": 7
+  },
+  {
+   "year": 1988.65,
+   "poly": [
+    [
+     38.7108,
+     -9.14099
+    ],
+    [
+     38.71109,
+     -9.14115
+    ],
+    [
+     38.71127,
+     -9.14155
+    ],
+    [
+     38.71127,
+     -9.14205
+    ],
+    [
+     38.71109,
+     -9.14245
+    ],
+    [
+     38.7108,
+     -9.14261
+    ],
+    [
+     38.71051,
+     -9.14245
+    ],
+    [
+     38.71033,
+     -9.14205
+    ],
+    [
+     38.71033,
+     -9.14155
+    ],
+    [
+     38.71051,
+     -9.14115
+    ]
+   ],
+   "duration_s": 5,
+   "plumes": 3
+  }
+ ],
+ "camps": [
+  {
+   "poly": [
+    [
+     38.7178,
+     -9.13251
+    ],
+    [
+     38.71834,
+     -9.13291
+    ],
+    [
+     38.71874,
+     -9.134
+    ],
+    [
+     38.71889,
+     -9.1355
+    ],
+    [
+     38.71874,
+     -9.137
+    ],
+    [
+     38.71834,
+     -9.13809
+    ],
+    [
+     38.7178,
+     -9.13849
+    ],
+    [
+     38.71726,
+     -9.13809
+    ],
+    [
+     38.71686,
+     -9.137
+    ],
+    [
+     38.71671,
+     -9.1355
+    ],
+    [
+     38.71686,
+     -9.134
+    ],
+    [
+     38.71726,
+     -9.13291
+    ]
+   ],
+   "from": 1147.5,
+   "to": 1147.82,
+   "count": 140
+  },
+  {
+   "poly": [
+    [
+     38.711,
+     -9.14112
+    ],
+    [
+     38.71199,
+     -9.1413
+    ],
+    [
+     38.71272,
+     -9.14181
+    ],
+    [
+     38.71299,
+     -9.1425
+    ],
+    [
+     38.71272,
+     -9.14319
+    ],
+    [
+     38.71199,
+     -9.1437
+    ],
+    [
+     38.711,
+     -9.14388
+    ],
+    [
+     38.71001,
+     -9.1437
+    ],
+    [
+     38.70928,
+     -9.14319
+    ],
+    [
+     38.70901,
+     -9.1425
+    ],
+    [
+     38.70928,
+     -9.14181
+    ],
+    [
+     38.71001,
+     -9.1413
+    ]
+   ],
+   "from": 1147.5,
+   "to": 1147.82,
+   "count": 100
+  }
+ ],
+ "smoke": [
+  {
+   "at": [
+    38.71438,
+    -9.1335
+   ],
+   "from": 1147.7,
+   "to": 1147.85,
+   "scale": 0.8
+  },
+  {
+   "at": [
+    38.7105,
+    -9.138
+   ],
+   "from": 1755.84,
+   "to": 1755.99,
+   "scale": 1.4
+  }
+ ],
+ "open_spaces": [
+  {
+   "name": "Praça do Comércio",
+   "poly": [
+    [
+     38.7075,
+     -9.13551
+    ],
+    [
+     38.70795,
+     -9.13572
+    ],
+    [
+     38.70823,
+     -9.13626
+    ],
+    [
+     38.70823,
+     -9.13694
+    ],
+    [
+     38.70795,
+     -9.13748
+    ],
+    [
+     38.7075,
+     -9.13769
+    ],
+    [
+     38.70705,
+     -9.13748
+    ],
+    [
+     38.70677,
+     -9.13694
+    ],
+    [
+     38.70677,
+     -9.13626
+    ],
+    [
+     38.70705,
+     -9.13572
+    ]
+   ]
+  },
+  {
+   "name": "Rossio",
+   "poly": [
+    [
+     38.71389,
+     -9.13881
+    ],
+    [
+     38.71437,
+     -9.13893
+    ],
+    [
+     38.71466,
+     -9.13924
+    ],
+    [
+     38.71466,
+     -9.13964
+    ],
+    [
+     38.71437,
+     -9.13995
+    ],
+    [
+     38.71389,
+     -9.14007
+    ],
+    [
+     38.71341,
+     -9.13995
+    ],
+    [
+     38.71312,
+     -9.13964
+    ],
+    [
+     38.71312,
+     -9.13924
+    ],
+    [
+     38.71341,
+     -9.13893
+    ]
+   ]
+  },
+  {
+   "name": "Monsanto Forest Park (≈)",
+   "poly": [
+    [
+     38.72,
+     -9.205
+    ],
+    [
+     38.745,
+     -9.2
+    ],
+    [
+     38.745,
+     -9.176
+    ],
+    [
+     38.726,
+     -9.172
+    ]
+   ]
+  },
+  {
+   "name": "Lisbon Airport (≈)",
+   "poly": [
+    [
+     38.792,
+     -9.146
+    ],
+    [
+     38.792,
+     -9.12
+    ],
+    [
+     38.76,
+     -9.12
+    ],
+    [
+     38.76,
+     -9.146
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "en": "RIVER TAGUS",
+    "tr": "TEJO NEHRİ"
+   },
+   "at": [
+    38.699,
+    -9.138
+   ],
+   "kind": "water",
+   "from": -800
+  },
+  {
+   "text": {
+    "en": "Phoenician hill",
+    "tr": "Fenike tepesi"
+   },
+   "at": [
+    38.7128,
+    -9.1335
+   ],
+   "kind": "place",
+   "from": -800,
+   "to": -206
+  },
+  {
+   "text": {
+    "en": "Roman theatre",
+    "tr": "Roma tiyatrosu"
+   },
+   "at": [
+    38.71048,
+    -9.13242
+   ],
+   "kind": "place",
+   "from": -30,
+   "to": 409,
+   "now": {
+    "en": "Roman Theatre Museum",
+    "tr": "Roma Tiyatrosu Müzesi"
+   },
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Citadel",
+    "tr": "Kale"
+   },
+   "at": [
+    38.71438,
+    -9.1335
+   ],
+   "kind": "place",
+   "from": 985,
+   "to": 1146,
+   "now": {
+    "en": "São Jorge Castle",
+    "tr": "São Jorge Kalesi"
+   },
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Great Mosque",
+    "tr": "Ulu Cami"
+   },
+   "at": [
+    38.70972,
+    -9.13306
+   ],
+   "kind": "place",
+   "from": 985,
+   "to": 1146,
+   "now": {
+    "en": "Lisbon Cathedral (Sé)",
+    "tr": "Lizbon Katedrali (Sé)"
+   },
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Alfama",
+    "tr": "Alfama"
+   },
+   "at": [
+    38.7113,
+    -9.13
+   ],
+   "kind": "place",
+   "from": 985,
+   "to": 1092
+  },
+  {
+   "text": {
+    "en": "Moorish quarter",
+    "tr": "Müslüman mahallesi"
+   },
+   "at": [
+    38.7162,
+    -9.1362
+   ],
+   "kind": "place",
+   "from": 1148,
+   "to": 1255,
+   "now": {
+    "en": "Mouraria",
+    "tr": "Mouraria"
+   }
+  },
+  {
+   "text": {
+    "en": "Sé cathedral",
+    "tr": "Sé katedrali"
+   },
+   "at": [
+    38.70972,
+    -9.13306
+   ],
+   "kind": "place",
+   "from": 1148,
+   "to": 1255,
+   "lift_m": 35
+  },
+  {
+   "text": {
+    "en": "Fernandine wall",
+    "tr": "Fernando suru"
+   },
+   "at": [
+    38.715,
+    -9.14
+   ],
+   "kind": "place",
+   "from": 1373,
+   "to": 1383
+  },
+  {
+   "text": {
+    "en": "Restelo chapel",
+    "tr": "Restelo şapeli"
+   },
+   "at": [
+    38.69778,
+    -9.20611
+   ],
+   "kind": "place",
+   "from": 1497,
+   "to": 1500,
+   "now": {
+    "en": "Jerónimos Monastery",
+    "tr": "Jerónimos Manastırı"
+   }
+  },
+  {
+   "text": {
+    "en": "Jerónimos Monastery",
+    "tr": "Jerónimos Manastırı"
+   },
+   "at": [
+    38.69778,
+    -9.20611
+   ],
+   "kind": "place",
+   "from": 1501,
+   "to": 1504,
+   "lift_m": 35
+  },
+  {
+   "text": {
+    "en": "Ribeira Palace",
+    "tr": "Ribeira Sarayı"
+   },
+   "at": [
+    38.7075,
+    -9.1366
+   ],
+   "kind": "place",
+   "from": 1505,
+   "to": 1513,
+   "now": {
+    "en": "Praça do Comércio",
+    "tr": "Praça do Comércio"
+   },
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Belém Tower",
+    "tr": "Belém Kulesi"
+   },
+   "at": [
+    38.69167,
+    -9.21611
+   ],
+   "kind": "place",
+   "from": 1514,
+   "to": 1527,
+   "lift_m": 45
+  },
+  {
+   "text": {
+    "en": "Bairro Alto",
+    "tr": "Bairro Alto"
+   },
+   "at": [
+    38.7125,
+    -9.1458
+   ],
+   "kind": "place",
+   "from": 1528,
+   "to": 1579
+  },
+  {
+   "text": {
+    "en": "Ribeira Palace",
+    "tr": "Ribeira Sarayı"
+   },
+   "at": [
+    38.7075,
+    -9.1366
+   ],
+   "kind": "place",
+   "from": 1580,
+   "to": 1639,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Águas Livres Aqueduct",
+    "tr": "Águas Livres Su Kemeri"
+   },
+   "at": [
+    38.72889,
+    -9.16917
+   ],
+   "kind": "place",
+   "from": 1731,
+   "to": 1755.8,
+   "lift_m": 70
+  },
+  {
+   "text": {
+    "en": "Ribeira Palace",
+    "tr": "Ribeira Sarayı"
+   },
+   "at": [
+    38.7075,
+    -9.1366
+   ],
+   "kind": "place",
+   "from": 1755.83,
+   "to": 1755.99,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Carmo Convent",
+    "tr": "Carmo Manastırı"
+   },
+   "at": [
+    38.71222,
+    -9.14
+   ],
+   "kind": "place",
+   "from": 1756,
+   "to": 1774,
+   "now": {
+    "en": "roofless ruins since 1755",
+    "tr": "1755'ten beri çatısız harabe"
+   },
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Baixa",
+    "tr": "Baixa"
+   },
+   "at": [
+    38.711,
+    -9.1378
+   ],
+   "kind": "place",
+   "from": 1756,
+   "to": 1774
+  },
+  {
+   "text": {
+    "en": "Praça do Comércio",
+    "tr": "Praça do Comércio"
+   },
+   "at": [
+    38.7075,
+    -9.1366
+   ],
+   "kind": "place",
+   "from": 1775,
+   "to": 1806
+  },
+  {
+   "text": {
+    "en": "Estrela Basilica",
+    "tr": "Estrela Bazilikası"
+   },
+   "at": [
+    38.71306,
+    -9.16056
+   ],
+   "kind": "place",
+   "from": 1790,
+   "to": 1806,
+   "lift_m": 50
+  },
+  {
+   "text": {
+    "en": "Passeio Público",
+    "tr": "Passeio Público"
+   },
+   "at": [
+    38.7185,
+    -9.1435
+   ],
+   "kind": "place",
+   "from": 1856,
+   "to": 1878,
+   "now": {
+    "en": "Avenida da Liberdade",
+    "tr": "Avenida da Liberdade"
+   }
+  },
+  {
+   "text": {
+    "en": "Rua Augusta Arch",
+    "tr": "Rua Augusta Kemeri"
+   },
+   "at": [
+    38.7084,
+    -9.1368
+   ],
+   "kind": "place",
+   "from": 1873,
+   "to": 1878,
+   "lift_m": 35
+  },
+  {
+   "text": {
+    "en": "Avenida da Liberdade",
+    "tr": "Avenida da Liberdade"
+   },
+   "at": [
+    38.7243,
+    -9.1478
+   ],
+   "kind": "place",
+   "from": 1886,
+   "to": 1890
+  },
+  {
+   "text": {
+    "en": "Rossio station",
+    "tr": "Rossio Garı"
+   },
+   "at": [
+    38.71472,
+    -9.14222
+   ],
+   "kind": "place",
+   "from": 1891,
+   "to": 1900,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Rossio",
+    "tr": "Rossio"
+   },
+   "at": [
+    38.71389,
+    -9.13944
+   ],
+   "kind": "place",
+   "from": 1891,
+   "to": 1900
+  },
+  {
+   "text": {
+    "en": "Campo Pequeno",
+    "tr": "Campo Pequeno"
+   },
+   "at": [
+    38.7425,
+    -9.14528
+   ],
+   "kind": "place",
+   "from": 1892,
+   "to": 1900,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Santa Justa Lift",
+    "tr": "Santa Justa Asansörü"
+   },
+   "at": [
+    38.71222,
+    -9.13944
+   ],
+   "kind": "place",
+   "from": 1902,
+   "to": 1909,
+   "lift_m": 60
+  },
+  {
+   "text": {
+    "en": "Avenidas Novas",
+    "tr": "Avenidas Novas"
+   },
+   "at": [
+    38.74,
+    -9.149
+   ],
+   "kind": "place",
+   "from": 1910,
+   "to": 1929
+  },
+  {
+   "text": {
+    "en": "Monsanto Forest Park",
+    "tr": "Monsanto Orman Parkı"
+   },
+   "at": [
+    38.733,
+    -9.19
+   ],
+   "kind": "place",
+   "from": 1934,
+   "to": 1939
+  },
+  {
+   "text": {
+    "en": "World Exhibition",
+    "tr": "Dünya Sergisi"
+   },
+   "at": [
+    38.69778,
+    -9.20611
+   ],
+   "kind": "place",
+   "from": 1940,
+   "to": 1941,
+   "lift_m": 40
+  },
+  {
+   "text": {
+    "en": "Lisbon Airport",
+    "tr": "Lizbon Havalimanı"
+   },
+   "at": [
+    38.77417,
+    -9.13417
+   ],
+   "kind": "place",
+   "from": 1942,
+   "to": 1958
+  },
+  {
+   "text": {
+    "en": "Estádio da Luz",
+    "tr": "Estádio da Luz"
+   },
+   "at": [
+    38.753611,
+    -9.182639
+   ],
+   "kind": "place",
+   "from": 1955,
+   "to": 1958,
+   "lift_m": 35
+  },
+  {
+   "text": {
+    "en": "Cristo Rei",
+    "tr": "Cristo Rei"
+   },
+   "at": [
+    38.67861,
+    -9.17134
+   ],
+   "kind": "place",
+   "from": 1959,
+   "to": 1965,
+   "lift_m": 120
+  },
+  {
+   "text": {
+    "en": "Padrão dos Descobrimentos",
+    "tr": "Keşifler Anıtı"
+   },
+   "at": [
+    38.69361,
+    -9.20572
+   ],
+   "kind": "place",
+   "from": 1960.6,
+   "to": 1965,
+   "lift_m": 60
+  },
+  {
+   "text": {
+    "en": "Salazar Bridge",
+    "tr": "Salazar Köprüsü"
+   },
+   "at": [
+    38.68917,
+    -9.17694
+   ],
+   "kind": "place",
+   "from": 1966.6,
+   "to": 1973,
+   "now": {
+    "en": "25 de Abril Bridge",
+    "tr": "25 de Abril Köprüsü"
+   },
+   "lift_m": 80
+  },
+  {
+   "text": {
+    "en": "Santa Engrácia",
+    "tr": "Santa Engrácia"
+   },
+   "at": [
+    38.715,
+    -9.125
+   ],
+   "kind": "place",
+   "from": 1966.5,
+   "to": 1973,
+   "now": {
+    "en": "National Pantheon",
+    "tr": "Ulusal Panteon"
+   },
+   "lift_m": 55
+  },
+  {
+   "text": {
+    "en": "Gulbenkian",
+    "tr": "Gulbenkian"
+   },
+   "at": [
+    38.73667,
+    -9.15417
+   ],
+   "kind": "place",
+   "from": 1970,
+   "to": 1973,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Largo do Carmo",
+    "tr": "Largo do Carmo"
+   },
+   "at": [
+    38.71222,
+    -9.14
+   ],
+   "kind": "place",
+   "from": 1974,
+   "to": 1987,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Chiado",
+    "tr": "Chiado"
+   },
+   "at": [
+    38.7108,
+    -9.1418
+   ],
+   "kind": "place",
+   "from": 1988,
+   "to": 1997
+  },
+  {
+   "text": {
+    "en": "Expo 98",
+    "tr": "Expo 98"
+   },
+   "at": [
+    38.768,
+    -9.094
+   ],
+   "kind": "place",
+   "from": 1998,
+   "to": 2002,
+   "now": {
+    "en": "Parque das Nações",
+    "tr": "Parque das Nações"
+   }
+  },
+  {
+   "text": {
+    "en": "Vasco da Gama Bridge",
+    "tr": "Vasco da Gama Köprüsü"
+   },
+   "at": [
+    38.762,
+    -9.043
+   ],
+   "kind": "place",
+   "from": 1998.3,
+   "to": 2002
+  },
+  {
+   "text": {
+    "en": "Estádio da Luz",
+    "tr": "Estádio da Luz"
+   },
+   "at": [
+    38.7527,
+    -9.1847
+   ],
+   "kind": "place",
+   "from": 2003.8,
+   "to": 2015,
+   "lift_m": 55
+  },
+  {
+   "text": {
+    "en": "José Alvalade",
+    "tr": "José Alvalade"
+   },
+   "at": [
+    38.76111,
+    -9.16083
+   ],
+   "kind": "place",
+   "from": 2003.6,
+   "to": 2015,
+   "lift_m": 50
+  },
+  {
+   "text": {
+    "en": "MAAT",
+    "tr": "MAAT"
+   },
+   "at": [
+    38.69591,
+    -9.19464
+   ],
+   "kind": "place",
+   "from": 2016.8,
+   "to": 2023,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Belém Tower",
+    "tr": "Belém Kulesi"
+   },
+   "at": [
+    38.69167,
+    -9.21611
+   ],
+   "kind": "place",
+   "from": 2016,
+   "to": 2023,
+   "lift_m": 45
+  },
+  {
+   "text": {
+    "en": "Baixa",
+    "tr": "Baixa"
+   },
+   "at": [
+    38.711,
+    -9.1378
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "Belém",
+    "tr": "Belém"
+   },
+   "at": [
+    38.6985,
+    -9.203
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "Alcântara",
+    "tr": "Alcântara"
+   },
+   "at": [
+    38.705,
+    -9.177
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "Estrela",
+    "tr": "Estrela"
+   },
+   "at": [
+    38.71306,
+    -9.16056
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "Avenidas Novas",
+    "tr": "Avenidas Novas"
+   },
+   "at": [
+    38.74,
+    -9.149
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "Alvalade",
+    "tr": "Alvalade"
+   },
+   "at": [
+    38.752,
+    -9.145
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "Benfica",
+    "tr": "Benfica"
+   },
+   "at": [
+    38.75,
+    -9.198
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "Parque das Nações",
+    "tr": "Parque das Nações"
+   },
+   "at": [
+    38.768,
+    -9.094
+   ],
+   "kind": "place",
+   "from": 2024
+  },
+  {
+   "text": {
+    "en": "Almada",
+    "tr": "Almada"
+   },
+   "at": [
+    38.678,
+    -9.158
+   ],
+   "kind": "place",
+   "from": 2024
+  }
+ ],
+ "youtube": {
+  "title": {
+   "en": "How a Phoenician Trading Post Became Lisbon (3D Timelapse)",
+   "tr": "Bir Fenike Ticaret Noktası Nasıl Lizbon Oldu? (3D Timelapse)"
+  },
+  "description": {
+   "en": "In the 8th century BC Phoenician traders lived on a hill above the Tagus. Watch it become Roman Olisipo with its theatre, Moorish al-Ushbuna with its citadel and walls, and the Lisbon that Afonso Henriques and the crusaders took in 1147. Then the capital of 1256, the Fernandine wall, Vasco da Gama's voyage, the Jerónimos Monastery and the Belém Tower; the Ribeira Palace, the Bairro Alto and the aqueduct; the earthquake, tsunami and fire of 1 November 1755 and Pombal's new Baixa; the Avenida da Liberdade, Rossio station and the Santa Justa Lift; the 1966 bridge, the Carnation Revolution, the Chiado fire and Expo 98 — up to about 576,000 people in the city and some 3 million in the metropolitan area today, with the year and the population on screen.",
+   "tr": "MÖ 8. yüzyılda Fenikeli tüccarlar Tejo'ya bakan bir tepede yaşıyordu. Tepenin tiyatrosuyla Roma Olisipo'suna, kalesi ve surlarıyla Endülüs'ün el-Üşbûne'sine ve 1147'de Afonso Henriques ile Haçlıların aldığı Lizbon'a dönüşmesini izleyin. Ardından 1256'nın başkenti, Fernando suru, Vasco da Gama'nın yolculuğu, Jerónimos Manastırı ve Belém Kulesi; Ribeira Sarayı, Bairro Alto ve su kemeri; 1 Kasım 1755'in depremi, tsunamisi ve yangını ile Pombal'ın yeni Baixa'sı; Avenida da Liberdade, Rossio Garı ve Santa Justa Asansörü; 1966 köprüsü, Karanfil Devrimi, Chiado yangını ve Expo 98 — bugün kentte yaşayan yaklaşık 576.000, metropol alanında yaklaşık 3 milyon kişiye kadar; yıl ve nüfus ekranda."
+  },
+  "tags": [
+   "lisbon history",
+   "history of lisbon",
+   "lisbon earthquake 1755",
+   "3d timelapse",
+   "city evolution",
+   "how lisbon grew",
+   "lisbon timelapse",
+   "olisipo",
+   "portugal history",
+   "alfama",
+   "baixa pombalina",
+   "urban history"
+  ],
+  "hashtags": [
+   "#Lisbon",
+   "#History",
+   "#Timelapse"
+  ],
+  "playlist": {
+   "en": "Cities of Europe",
+   "tr": "Avrupa Şehirleri"
+  },
+  "thumb": {
+   "line1": {
+    "en": "Lisbon",
+    "tr": "Lizbon"
+   },
+   "line2": {
+    "en": "800 BC → TODAY",
+    "tr": "MÖ 800 → BUGÜN"
+   },
+   "line3": {
+    "en": "From a Phoenician hill to a capital",
+    "tr": "Fenike tepesinden başkente"
+   },
+   "extra": "&pitch=34&cam=38.7120,-9.1380,3.2",
+   "style": "v3",
+   "before_year": 1200,
+   "hook": {
+    "en": "From a Phoenician outpost",
+    "tr": "Bir Fenike karakolundan"
+   }
+  }
+ },
+ "sources": [
+  {
+   "title": "History of Lisbon — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Lisbon"
+  },
+  {
+   "title": "Timeline of Lisbon — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_Lisbon"
+  },
+  {
+   "title": "Lisbon — Wikiwand",
+   "url": "https://www.wikiwand.com/en/articles/Lisbon"
+  },
+  {
+   "title": "Walls of Lisbon — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Walls_of_Lisbon"
+  },
+  {
+   "title": "Teresa Rodrigues, Lisboa. Das longas permanências demográficas (Câmara Municipal de Lisboa, 2008)",
+   "url": "https://geo.cm-lisboa.pt/fileadmin/GEO/Imagens/GEO/Demografia_historica/Jornadas_demografia_2008/Demografia_doc1.pdf"
+  },
+  {
+   "title": "The walls — Castelo de São Jorge",
+   "url": "https://castelodesaojorge.pt/en/castle/national-monument/the-walls/"
+  },
+  {
+   "title": "The Castelo de São Jorge — Castelo de São Jorge",
+   "url": "https://castelodesaojorge.pt/en/castle/national-monument/the-castelo-de-sao-jorge/"
+  },
+  {
+   "title": "São Jorge Castle — Wikiwand",
+   "url": "https://wikiwand.com/en/articles/Sao_Jorge_Castle"
+  },
+  {
+   "title": "Castelo de São Jorge — GeoNames",
+   "url": "https://www.geonames.org/6946686"
+  },
+  {
+   "title": "Did you know there is a Roman theatre in Lisbon? — Visit Lisboa",
+   "url": "https://www.visitlisboa.com/en/articles/did-you-know-there-is-a-roman-theatre-in-lisbon"
+  },
+  {
+   "title": "Museum of Lisbon – Roman Theatre — Visit Lisboa",
+   "url": "https://www.visitlisboa.com/en/places/museum-of-lisbon-roman-theatre"
+  },
+  {
+   "title": "Ruínas do Teatro Romano — Waymarking",
+   "url": "https://www.waymarking.com/waymarks/WMFXYP_Runas_do_Teatro_Romano_Lisboa_Portugal"
+  },
+  {
+   "title": "Siege of Lisbon — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Lisbon"
+  },
+  {
+   "title": "Üşbûne — TDV İslâm Ansiklopedisi",
+   "url": "https://islamansiklopedisi.org.tr/usbune?utm_source=pdf"
+  },
+  {
+   "title": "Lisbon Cathedral — Wikiwand",
+   "url": "https://www.wikiwand.com/en/Lisbon_Cathedral"
+  },
+  {
+   "title": "Jerónimos Monastery — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jer%C3%B3nimos_Monastery"
+  },
+  {
+   "title": "Belém Tower — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bel%C3%A9m_Tower"
+  },
+  {
+   "title": "Praça do Comércio — Wikiwand",
+   "url": "https://wikiwand.com/en/articles/Pra%C3%A7a_do_Com%C3%A9rcio"
+  },
+  {
+   "title": "Rua Augusta Arch — Wikiwand",
+   "url": "https://mobileapps.wikiwand.com/en/Rua_Augusta_Arch"
+  },
+  {
+   "title": "Rossio — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rossio"
+  },
+  {
+   "title": "Águas Livres Aqueduct — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/%C3%81guas_Livres_Aqueduct"
+  },
+  {
+   "title": "1755 Lisbon earthquake — Wikipedia (Wikispeedia copy)",
+   "url": "https://dlab.epfl.ch/wikispeedia/wpcd/wp/1/1755_Lisbon_earthquake.htm"
+  },
+  {
+   "title": "Earthquake takes heavy toll on Lisbon — HISTORY",
+   "url": "https://www.history.com/this-day-in-history/November-1/earthquake-takes-heavy-toll-on-lisbon"
+  },
+  {
+   "title": "Estrela Basilica — Wikiwand",
+   "url": "https://mobileapps.wikiwand.com/en/Estrela_Basilica"
+  },
+  {
+   "title": "Monastery of São Vicente de Fora — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Monastery_of_S%C3%A3o_Vicente_de_Fora"
+  },
+  {
+   "title": "Church of Santa Engrácia — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Church_of_Santa_Engr%C3%A1cia"
+  },
+  {
+   "title": "Carmo Convent — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carmo_Convent"
+  },
+  {
+   "title": "Santa Justa Lift — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Santa_Justa_Lift"
+  },
+  {
+   "title": "Avenida da Liberdade — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Avenida_da_Liberdade"
+  },
+  {
+   "title": "Marquis of Pombal Square — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marquis_of_Pombal_Square"
+  },
+  {
+   "title": "Campo Pequeno Bullring — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Campo_Pequeno_Bullring"
+  },
+  {
+   "title": "Rossio railway station — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rossio_railway_station"
+  },
+  {
+   "title": "Santa Apolónia railway station — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Santa_Apol%C3%B3nia_railway_station"
+  },
+  {
+   "title": "25 de Abril Bridge — Wikiwand",
+   "url": "https://www.wikiwand.com/en/articles/25_April_Bridge"
+  },
+  {
+   "title": "Christ the King (Almada) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Christ_the_King_(Almada)"
+  },
+  {
+   "title": "Padrão dos Descobrimentos — Wikiwand",
+   "url": "https://www.wikiwand.com/en/Padr%C3%A3o_dos_Descobrimentos"
+  },
+  {
+   "title": "Portuguese World Exhibition — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Portuguese_World_Exhibition"
+  },
+  {
+   "title": "Lisbon Airport — Wikiwand",
+   "url": "https://wikiwand.com/en/articles/Lisbon_Airport"
+  },
+  {
+   "title": "Lisbon Metro — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lisbon_Metro"
+  },
+  {
+   "title": "Vasco da Gama Bridge — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama_Bridge"
+  },
+  {
+   "title": "Expo 98 Lisbon — lisbonlisboaportugal.com",
+   "url": "https://lisbonlisboaportugal.com/Lisbon-information/Expo-98-lisbon.html"
+  },
+  {
+   "title": "Parque das Nações — Wikiwand",
+   "url": "https://wikiwand.com/en/articles/Parque_das_Na%C3%A7%C3%B5es"
+  },
+  {
+   "title": "Gare do Oriente — Wikiwand",
+   "url": "https://wikiwand.com/en/articles/Gare_do_Oriente"
+  },
+  {
+   "title": "Vasco da Gama Tower — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama_Tower"
+  },
+  {
+   "title": "Estádio da Luz (1954) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_da_Luz_(1954)"
+  },
+  {
+   "title": "Estádio da Luz — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_da_Luz"
+  },
+  {
+   "title": "Estádio José Alvalade — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Jos%C3%A9_Alvalade"
+  },
+  {
+   "title": "Calouste Gulbenkian Museum — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Calouste_Gulbenkian_Museum"
+  },
+  {
+   "title": "MAAT — Wikiwand",
+   "url": "https://www.wikiwand.com/en/Museum_of_Art,_Architecture_and_Technology"
+  },
+  {
+   "title": "Monsanto Forest Park — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Monsanto_Forest_Park"
+  },
+  {
+   "title": "Avenidas Novas — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Avenidas_Novas"
+  },
+  {
+   "title": "Bairro Alto — Wikiwand",
+   "url": "https://mobileapps.wikiwand.com/en/Bairro_Alto"
+  },
+  {
+   "title": "Alfama — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alfama"
+  },
+  {
+   "title": "Mouraria — Visit Lisboa",
+   "url": "https://www.visitlisboa.com/pt-pt/locais/mouraria"
+  },
+  {
+   "title": "Chiado — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chiado"
+  },
+  {
+   "title": "April 25, 1974 — Museu do Aljube",
+   "url": "https://museudoaljube.pt/en/2023/04/25/april-25-1974"
+  },
+  {
+   "title": "Lisboa (municipality) — City Population",
+   "url": "https://citypopulation.de/en/portugal/admin/lisboa/1711106__lisboa/"
+  },
+  {
+   "title": "Portugal: urban areas — City Population",
+   "url": "https://www.citypopulation.de/en/portugal/cities/ua"
+  }
+ ]
+}
