@@ -1779,5 +1779,18 @@
   "thumbnail": "none",
   "playlist": "added",
   "music": "piano-2026-11-09"
+ },
+ {
+  "key": "lisbon:long",
+  "slug": "lisbon",
+  "kind": "long",
+  "video_id": "TUtKh-SI1ms",
+  "link": "https://youtu.be/TUtKh-SI1ms",
+  "title": "How a Phoenician Trading Post Became Lisbon (3D Timelapse)",
+  "publish_at": "2027-01-01T23:30:00Z",
+  "uploaded": "2026-12-26T08:53:58Z",
+  "thumbnail": "ok",
+  "playlist": "added",
+  "music": "piano-2026-11-09"
  }
 ]
