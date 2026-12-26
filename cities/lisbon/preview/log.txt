@@ -1,0 +1,17 @@
+stats {'buildings': 16163, 'trees': 6925, 'pieces': 222, 'tents': 240, 'landmarks': 25, 'duration': 522}
+  scene t=30.71 4.5s
+  scene t=61.41 2.0s
+  scene t=92.12 2.2s
+  scene t=122.82 2.1s
+  scene t=153.53 2.2s
+  scene t=184.24 2.2s
+  scene t=214.94 2.2s
+  scene t=245.65 2.3s
+  scene t=276.35 2.2s
+  scene t=307.06 2.0s
+  scene t=337.76 2.1s
+  scene t=368.47 2.2s
+  scene t=399.18 2.3s
+  scene t=429.88 2.4s
+  scene t=460.59 2.1s
+  scene t=491.29 2.0s
