@@ -62,16 +62,16 @@ MOURARIA = (38.7162, -9.1362)
 BAIRRO_ALTO = (38.7125, -9.1458)
 
 # ------------------------------------------------------------------ walls (≈ traced through sourced points)
-MOORISH_W = [(38.7082, -9.1350), (38.7100, -9.1356), (38.7120, -9.1362), (38.7136, -9.1358), (38.7146, -9.1348)]
-MOORISH_E = [(38.7144, -9.1318), (38.7128, -9.1306), (38.7108, -9.1302), (38.7090, -9.1305)]
-FERN_W = [(38.7066, -9.1432), (38.7090, -9.1434), (38.7106, -9.1430), (38.7122, -9.1415), (38.7140, -9.1405),
+MOORISH_W = [(38.7066, -9.1348), (38.7082, -9.1350), (38.7100, -9.1356), (38.7120, -9.1362), (38.7136, -9.1358), (38.7146, -9.1348)]
+MOORISH_E = [(38.7144, -9.1318), (38.7128, -9.1306), (38.7108, -9.1302), (38.7090, -9.1305), (38.7068, -9.1306)]
+FERN_W = [(38.7057, -9.1432), (38.7066, -9.1432), (38.7090, -9.1434), (38.7106, -9.1430), (38.7122, -9.1415), (38.7140, -9.1405),
           (38.7160, -9.1396), (38.7168, -9.1376), (38.7165, -9.1352), (38.7148, -9.1350)]
 FERN_E = [(38.7146, -9.1316), (38.7160, -9.1308), (38.7161, -9.1282), (38.7151, -9.1257), (38.7136, -9.1242),
-          (38.7118, -9.1236)]
-MOORISH_CITY = MOORISH_W[::-1] + MOORISH_E[1:] + [(38.7084, -9.1325)]
+          (38.7118, -9.1236), (38.7099, -9.1234)]
+MOORISH_CITY = MOORISH_W[::-1] + MOORISH_E[1:] + [(38.7066, -9.1325)]
 FERN_CITY = [(38.7066, -9.1432), (38.7106, -9.1430), (38.7140, -9.1405), (38.7168, -9.1376), (38.7165, -9.1350),
-             (38.7160, -9.1308), (38.7161, -9.1282), (38.7136, -9.1242), (38.7118, -9.1236), (38.7098, -9.1285),
-             (38.7082, -9.1340), (38.7068, -9.1392)]
+             (38.7160, -9.1308), (38.7161, -9.1282), (38.7136, -9.1242), (38.7118, -9.1236), (38.7099, -9.1234), (38.7085, -9.1285),
+             (38.7066, -9.1340), (38.7058, -9.1392)]
 
 
 # ------------------------------------------------------------------ timeline
@@ -177,23 +177,23 @@ S = [
  seg(1415, 1496, 11, DISC, LIS, T("Ships to Africa", "Afrika'ya Gemiler"),
      T("1415: Portugal captures Ceuta; by about 1460 its ships reach the Gulf of Guinea",
        "1415: Portekiz Septe'yi alır; 1460 civarında gemileri Gine Körfezi'ne ulaşır"),
-     pop=PI(1415, 1496), cam=(38.7090, -9.1400, 4.0), chapter=T("Age of Discovery", "Keşifler Çağı")),
+     pop=PI(1415, 1496), cam=(38.7060, -9.1650, 6.5), chapter=T("Age of Discovery", "Keşifler Çağı")),
  seg(1497, 1500, 11, DISC, LIS, T("Vasco da Gama Sails", "Vasco da Gama Yola Çıkıyor"),
      T("1497: Vasco da Gama's crew prays at the Restelo chapel in Belém, then sails for India",
        "1497: Vasco da Gama'nın tayfası Restelo şapelinde dua eder, sonra Hindistan'a yelken açar"),
-     pop=PI(1497, 1500), cam=(38.6960, -9.2050, 2.6)),
- seg(1501, 1504, 11, DISC, LIS, T("Jerónimos Monastery", "Jerónimos Manastırı"),
+     pop=PI(1497, 1500), cam=(38.6960, -9.2060, 2.6)),
+ seg(1501, 1513, 11, DISC, LIS, T("Jerónimos Monastery", "Jerónimos Manastırı"),
      T("6 January 1501: work begins on the Jerónimos Monastery at Belém, ordered by King Manuel I",
        "6 Ocak 1501: Kral I. Manuel'in buyruğuyla Belém'de Jerónimos Manastırı'nın yapımı başlar"),
-     pop=PI(1501, 1504), cam=(38.6965, -9.2060, 1.8)),
- seg(1505, 1513, 11, DISC, LIS, T("The Palace on the River", "Nehir Kıyısındaki Saray"),
-     T("Early 1500s: Manuel I builds the Ribeira Palace by the river, outside the old walls",
-       "1500'lerin başı: I. Manuel eski surların dışında, nehir kıyısında Ribeira Sarayı'nı yaptırır"),
-     pop=PI(1505, 1513), cam=(38.7090, -9.1380, 2.0)),
- seg(1514, 1527, 11, DISC, LIS, T("Belém Tower", "Belém Kulesi"),
+     pop=PI(1501, 1513), cam=(38.6965, -9.2065, 2.0)),
+ seg(1514, 1519.9, 11, DISC, LIS, T("Belém Tower", "Belém Kulesi"),
      T("c. 1514–1519: the 30 m Belém Tower is built on the riverbank at Belém",
        "y. 1514–1519: Belém'de nehir kıyısına 30 m'lik Belém Kulesi yapılır"),
-     pop=PI(1514, 1527), cam=(38.6935, -9.2120, 1.8)),
+     pop=PI(1514, 1519.9), cam=(38.6935, -9.2125, 2.0)),
+ seg(1520, 1527, 11, DISC, LIS, T("The Palace on the River", "Nehir Kıyısındaki Saray"),
+     T("Early 1500s: Manuel I builds the Ribeira Palace by the river, outside the old walls",
+       "1500'lerin başı: I. Manuel eski surların dışında, nehir kıyısında Ribeira Sarayı'nı yaptırır"),
+     pop=PI(1520, 1527), cam=(38.7090, -9.1380, 2.2)),
  seg(1528, 1579, 11, DISC, LIS, T("The Bairro Alto", "Bairro Alto"),
      T("16th century: the straight streets of the Bairro Alto spread up the hill outside the walls",
        "16. yüzyıl: Bairro Alto'nun düz sokakları surların dışında tepeye doğru yayılır"),
@@ -209,7 +209,7 @@ S = [
  seg(1731, 1755.8, 11, EARLY, LIS, T("The Aqueduct", "Su Kemeri"),
      T("1731–1748: the Águas Livres Aqueduct brings water to the city on arches up to 65 m high",
        "1731–1748: Águas Livres Su Kemeri, 65 m'ye varan kemerler üzerinden kente su getirir"),
-     pop=PI(1731, 1755.8), cam=(38.7230, -9.1620, 4.0)),
+     pop=PI(1731, 1755.8), cam=(38.7270, -9.1660, 2.6)),
  seg(1755.83, 1755.99, 13, QUAKE, LIS, T("1 November 1755", "1 Kasım 1755"),
      T("9:40 am, All Saints' Day: an earthquake, a tsunami and fires destroy most of Lisbon",
        "Sabah 9.40, Azizler Günü: deprem, tsunami ve yangınlar Lizbon'un büyük kısmını yok eder"),
@@ -345,8 +345,11 @@ districts = [
  D("Bairro Alto (≈)", "stone", BAIRRO, 1513, 1560, 0.85, 50, (38.7110, -9.1440), grid_deg=10),
  D("Lisbon before the earthquake (≈)", "stone", CITY_1755, 1420, 1750, 0.7, 50, (38.7110, -9.1400),
    holes=[L(FERN_CITY), L(BAIRRO)]),
- D("Pombaline Baixa (≈)", "georgian", BAIXA_P, 1756.2, 1806, 0.95, 50, (38.7085, -9.1370), grid_deg=20,
+ D("Pombaline Baixa (≈)", "georgian", BAIXA_P, 1756.2, 1790, 0.95, 50, (38.7085, -9.1370), grid_deg=20,
    holes=[L(PRACA_POLY), L(ROSSIO_POLY)]),
+ D("Rebuilt after 1755 (≈)", "georgian", FIRE_1755, 1757, 1790, 0.85, 50, CARMO,
+   holes=[L(BAIXA_P), L(PRACA_POLY), L(ROSSIO_POLY)]),
+ D("Chiado rebuilt (≈)", "georgian", oval(CHIADO, 70, 55, n=10), 1990, 1999, 0.9, 40, CHIADO),
  D("19th-century city (≈)", "victorian", C19_POLY, 1807, 1910, 0.65, 60, (38.7180, -9.1450),
    holes=[L(CITY_1755), L(FERN_CITY), L(BAIRRO)]),
  D("Avenidas Novas (≈)", "victorian", AVENIDAS, 1890, 1940, 0.7, 65, AV_N, grid_deg=5),
@@ -438,9 +441,9 @@ labels = [
  lab("Sé cathedral", "Sé katedrali", SE, 1148, 1255, lift=35),
  lab("Fernandine wall", "Fernando suru", (38.7150, -9.1400), 1373, 1383),
  lab("Restelo chapel", "Restelo şapeli", JERONIMOS, 1497, 1500, now=("Jerónimos Monastery", "Jerónimos Manastırı")),
- lab("Jerónimos Monastery", "Jerónimos Manastırı", JERONIMOS, 1501, 1504, lift=35),
- lab("Ribeira Palace", "Ribeira Sarayı", PRACA, 1505, 1513, now=("Praça do Comércio", "Praça do Comércio"), lift=25),
- lab("Belém Tower", "Belém Kulesi", BELEM_T, 1514, 1527, lift=45),
+ lab("Jerónimos Monastery", "Jerónimos Manastırı", JERONIMOS, 1501, 1513, lift=35),
+ lab("Ribeira Palace", "Ribeira Sarayı", PRACA, 1520, 1527, now=("Praça do Comércio", "Praça do Comércio"), lift=25),
+ lab("Belém Tower", "Belém Kulesi", BELEM_T, 1514, 1519.9, lift=45),
  lab("Bairro Alto", "Bairro Alto", BAIRRO_ALTO, 1528, 1579),
  lab("Ribeira Palace", "Ribeira Sarayı", PRACA, 1580, 1639, lift=25),
  lab("Águas Livres Aqueduct", "Águas Livres Su Kemeri", AQUEDUCT, 1731, 1755.8, lift=70),
