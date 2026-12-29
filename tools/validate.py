@@ -84,6 +84,13 @@ def main(slug):
     yt = c.get('youtube', {})
     bil(yt.get('title'), 'youtube.title', 100); bil(yt.get('description'), 'youtube.description')
     if len(c.get('sources', [])) < 6: Wn('fewer than 6 sources listed')
+    sp = os.path.join(ROOT, 'cities', slug, 'shorts.json')
+    for sh in (json.load(open(sp)).get('shorts', []) if os.path.exists(sp) else []):   # RUNBOOK K (29 Dec 2026)
+        if sh.get('id') != 'whole': continue
+        l1 = sh.get('hook', {}).get('line1') or {}
+        bil(l1, 'shorts whole hook.line1', 22)
+        if l1.get('en', '').strip().lower() == (c.get('name') or {}).get('en', '').strip().lower():
+            Wn('shorts whole hook.line1 is only the city name; write a curiosity line (RUNBOOK K)')
     lo, hi = c.get('target_s', [480, 660] if c.get('cold_open') else [780, 1080])   # new format (12 Nov 2026) vs old
     if not (lo <= total <= hi) and not c.get('test'): Wn(f'duration {total}s; target is {lo}–{hi} s')
     if total > 899 and not c.get('long_ok'): Wn('over 15:00 — needs a phone-verified channel (longUploadsStatus=allowed)')

@@ -45,6 +45,7 @@ The owner cares most about **accuracy and quality**. A slower, correct episode b
    plain English and natural Turkish (not word-for-word). Fill `youtube` and `sources`.
 3b. **Shorts.** **Since 17 Dec 2026 (section J): ONE Short per city, the `whole` one only** — the event/era Shorts
    averaged ~200 views against ~1,100 for `whole`. The rest of this step is the old 3-Short rule, kept for reference.
+   **Its on-screen hook follows section K (29 Dec 2026), not the London example.**
    Write `cities/<slug>/shorts.json` (format and example: `cities/london/shorts.json`, docs at the top of
    `tools/shorts.py`): **3 Shorts**, strongest first — (1) `whole`: the whole timeline in 50 s, (2) and (3) the two
    most dramatic stretches of this city's history (a fire, a siege, a boom), 45–50 s each, every one ≤ 59 s with hold.
@@ -192,3 +193,16 @@ Changes for every NEW episode (and applied to all live long videos on 17 Dec):
 - **Shorts**: only the `whole` Short (step 3b).
 - Old live videos: the "Rethumb long videos" action (`rethumb.yml`, inputs slugs + apply) re-renders and sets v3
   thumbnails; titles were changed with a retitle request (section C).
+
+## K. Shorts hook: curiosity, not a label (29 Dec 2026, owner: "ilk cümle merak uyandırmıyor", approved)
+The `whole` Short opened with "<City> / N years in 50 seconds": a label, nothing to wonder about. For every NEW
+episode, in `shorts.json` of the `whole` Short:
+- `hook.line1` (≤ 22 characters per language) = the strangest true fact about where the city started or what it stands
+  on, without explaining it: "This used to be sea" (Boston), "This city was a lake" (Mexico City).
+- `hook.line2` = city + time promise: "Boston · 400 years in 50 s".
+- The fact must be in research.md and must be VISIBLE in the first seconds of the Short; otherwise pick another.
+- Write 5 different lines, take the one that makes a viewer ask "wait, how?". Don't reuse the same shape
+  ("This used to be…") as either of the last 2 cities. Natural Turkish, not word for word.
+- Format, title, description and length stay as they are (`whole` ~1,100 views vs ~200 for event Shorts), so the
+  hook text is the only thing that changes and its effect can be compared.
+- Shorts already uploaded (up to Lisbon) keep their old text.
