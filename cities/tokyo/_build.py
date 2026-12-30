@@ -508,7 +508,7 @@ bridges = [
  {"name": "Senju Ōhashi (≈ ends)", "path": L([(SENJU_B[0] + 0.0016, SENJU_B[1]), (SENJU_B[0] - 0.0016, SENJU_B[1])]), "built": 1594, "style": "wood", "width_m": 12},
  {"name": "Ryōgoku Bridge (≈ ends)", "path": L([(RYOGOKU_B[0], RYOGOKU_B[1] - 0.0024), (RYOGOKU_B[0], RYOGOKU_B[1] + 0.0024)]), "built": 1659.5, "style": "wood", "width_m": 12},
  {"name": "Azuma Bridge (≈ ends)", "path": L([(AZUMA_B[0], AZUMA_B[1] - 0.0016), (AZUMA_B[0], AZUMA_B[1] + 0.0016)]), "built": 1774, "style": "wood", "width_m": 12},
- {"name": "Rainbow Bridge (≈ ends)", "path": L([(35.6430, 139.7560), RAINBOW, (35.6325, 139.7700)]), "built": 1993.65, "style": "modern", "width_m": 30},
+ {"name": "Rainbow Bridge (≈ ends)", "path": L([(35.6404, 139.7595), (35.6351, 139.7665)]), "built": 1993.65, "style": "modern", "width_m": 30},
 ]
 
 roads = [
@@ -610,7 +610,7 @@ city = {
  "people_notes": True,
  "closing_question": T("When did your family's story in Tokyo begin?", "Ailenizin Tokyo hikâyesi hangi yıl başladı?"),
  "music": {"style": "eras"},
- "geo": {"bbox": [35.45, 139.40, 35.95, 140.10], "cell_m": 120, "core_bbox": [35.57, 139.68, 35.75, 139.86],
+ "geo": {"manual": True, "bbox": [35.45, 139.40, 35.95, 140.10], "cell_m": 120, "core_bbox": [35.57, 139.68, 35.75, 139.86],
          "core_cell_m": 30, "rivers_keep": ["Sumida", "隅田川", "Arakawa", "荒川", "Ara River", "Edogawa", "江戸川", "Edo River",
                                             "Tama River", "多摩川", "Nakagawa", "中川"], "lakes_from": 1900},
  "view": {"azimuth_deg": 0, "pitch_deg": 46, "fov": 34},
