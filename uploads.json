@@ -1805,5 +1805,18 @@
   "thumbnail": "none",
   "playlist": "added",
   "music": "piano-2026-11-09"
+ },
+ {
+  "key": "tokyo:long",
+  "slug": "tokyo",
+  "kind": "long",
+  "video_id": "-tK9_AjELmQ",
+  "link": "https://youtu.be/-tK9_AjELmQ",
+  "title": "How a Fishing Village Became Tokyo (3D Timelapse)",
+  "publish_at": "2027-01-05T23:30:00Z",
+  "uploaded": "2026-12-30T10:43:05Z",
+  "thumbnail": "ok",
+  "playlist": "added",
+  "music": "piano-2026-11-09"
  }
 ]
