@@ -1,0 +1,9 @@
+osm rivers: kept 12, skipped 900 -> 12 outer / 4 inner rings
+osm lakes: 21 lakes >= 0.02 km2, 2 islands in them
+grid 529x462 @ 120 m
+elevation: zoom 11, tiles 5x5
+grid 544x665 @ 30 m
+elevation: zoom 13, tiles 5x6
+core layer 544 x 665
+wrote geo.json 529 x 462
+maps written to cities/tokyo/preview

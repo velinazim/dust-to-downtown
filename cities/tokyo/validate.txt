@@ -1,0 +1,2 @@
+duration 500.0s (8.3 min), segments 43, ≈50974 buildings
+OK
