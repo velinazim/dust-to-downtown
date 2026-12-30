@@ -1818,5 +1818,18 @@
   "thumbnail": "ok",
   "playlist": "added",
   "music": "piano-2026-11-09"
+ },
+ {
+  "key": "tokyo:short:whole",
+  "slug": "tokyo",
+  "kind": "short",
+  "video_id": "IXa4NEbIc2I",
+  "link": "https://youtube.com/shorts/IXa4NEbIc2I",
+  "title": "Tokyo: 846 Years in 50 Seconds #shorts",
+  "publish_at": "2027-01-06T23:30:00Z",
+  "uploaded": "2026-12-30T11:19:55Z",
+  "thumbnail": "none",
+  "playlist": "added",
+  "music": "piano-2026-11-09"
  }
 ]
