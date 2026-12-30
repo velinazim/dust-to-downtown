@@ -488,7 +488,7 @@ landmarks = [
  lm("temple", "Meiji Shrine", "Meiji Tapınağı", MEIJI, 1958.8, [70, 50, 18], colors={"wall": "#c9b48e", "roof": "#4d5a4a"}),
  lm("box", "Haneda Airport", "Haneda Havalimanı", HANEDA, 1931, [800, 300, 12], colors={"wall": "#d8d6cf"}),
  lm("box", "Tsukiji fish market", "Tsukiji balık hali", TSUKIJI_M, 1935, [350, 250, 12], removed=2018.8, rot_deg=30, colors={"wall": "#cfccc4"}),
- lm("tower", "Tokyo Tower", "Tokyo Kulesi", TOWER, 1958.95, [80, 80, 333], scale=1.0, rise_s=8, colors={"wall": "#e2582b"}),
+ lm("spire_tower", "Tokyo Tower", "Tokyo Kulesi", TOWER, 1958.95, [90, 90, 333], scale=1.0, rise_s=8, colors={"wall": "#e2582b"}),
  lm("dome_arena", "Nippon Budokan", "Nippon Budokan", BUDOKAN, 1964.75, [110, 110, 30], colors={"wall": "#d8d2c3", "roof": "#6b7568"}),
  lm("dome_arena", "Yoyogi National Gymnasium", "Yoyogi Ulusal Spor Salonu", YOYOGI_G, 1964.75, [200, 120, 40], colors={"wall": "#d8d6cf"}),
  lm("skyscraper", "Sunshine 60", "Sunshine 60", SUNSHINE, 1978.3, [70, 50, 240], colors={"wall": "#b9bcbf"}),
