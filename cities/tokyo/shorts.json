@@ -1,0 +1,15 @@
+{
+ "shorts": [
+  {
+   "id": "whole",
+   "from_year": 1180, "to_year": 2026, "seconds": 50,
+   "hook": {"line1": {"en": "It grew into the sea", "tr": "Denize doğru büyüdü"}, "line2": {"en": "Tokyo · 846 years in 50 s", "tr": "Tokyo · 50 saniyede 846 yıl"}},
+   "end": {"line2": {"en": "How a Fishing Village Became Tokyo", "tr": "Bir Balıkçı Köyü Nasıl Tokyo Oldu?"}},
+   "title": {"en": "Tokyo: 846 Years in 50 Seconds #shorts", "tr": "Tokyo: 50 Saniyede 846 Yıl #shorts"},
+   "description": {"en": "From Ōta Dōkan's castle above a cove of Edo Bay in 1457, the shogun's capital and the Great Fire of 1657 to the earthquake of 1923, the firebombing of 1945 and about 14.2 million people in Tokyo today — the year and the population stay on screen the whole way.",
+                   "tr": "1457'de Edo Körfezi'ndeki bir koya bakan Ōta Dōkan kalesinden, şogunun başkentine ve 1657 Büyük Yangını'na, oradan 1923 depremine, 1945 yangın bombardımanına ve bugün Tokyo'da yaşayan yaklaşık 14,2 milyon kişiye — yıl ve nüfus baştan sona ekranda."},
+   "tags": ["tokyo history", "history of tokyo", "edo", "3d timelapse", "city evolution", "shorts"],
+   "hashtags": ["#Tokyo", "#History", "#Timelapse", "#Shorts"]
+  }
+ ]
+}

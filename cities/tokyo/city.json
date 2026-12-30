@@ -1,0 +1,8164 @@
+{
+ "slug": "tokyo",
+ "seed": 1457,
+ "long_ok": true,
+ "name": {
+  "en": "Tokyo",
+  "tr": "Tokyo"
+ },
+ "intro": {
+  "en": "846 Years in 8 Minutes",
+  "tr": "8 Dakikada 846 Yıl"
+ },
+ "intro_seconds": 3,
+ "cold_open": {
+  "seconds": 7,
+  "hold": 4.5,
+  "kicker": {
+   "en": "846 years · from Edo to Tokyo",
+   "tr": "846 yıl · Edo'dan Tokyo'ya"
+  },
+  "camera": {
+   "center": [
+    35.68,
+    139.755
+   ],
+   "dist_km": 14.0
+  }
+ },
+ "people_notes": true,
+ "closing_question": {
+  "en": "When did your family's story in Tokyo begin?",
+  "tr": "Ailenizin Tokyo hikâyesi hangi yıl başladı?"
+ },
+ "music": {
+  "style": "eras"
+ },
+ "geo": {
+  "bbox": [
+   35.45,
+   139.4,
+   35.95,
+   140.1
+  ],
+  "cell_m": 120,
+  "core_bbox": [
+   35.57,
+   139.68,
+   35.75,
+   139.86
+  ],
+  "core_cell_m": 30,
+  "rivers_keep": [
+   "Sumida",
+   "隅田川",
+   "Arakawa",
+   "荒川",
+   "Ara River",
+   "Edogawa",
+   "江戸川",
+   "Edo River",
+   "Tama River",
+   "多摩川",
+   "Nakagawa",
+   "中川"
+  ],
+  "lakes_from": 1900
+ },
+ "view": {
+  "azimuth_deg": 0,
+  "pitch_deg": 46,
+  "fov": 34
+ },
+ "render": {
+  "vertical_exaggeration": 1.5
+ },
+ "segments": [
+  {
+   "from": 1180,
+   "to": 1456,
+   "seconds": 12,
+   "era": {
+    "en": "Medieval Japan",
+    "tr": "Orta Çağ Japonyası"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "The Edo Clan",
+    "tr": "Edo Klanı"
+   },
+   "sub": {
+    "en": "1180: Edo Shigenaga, whose family took its name from this place, holds the shore of the bay",
+    "tr": "1180: Ailesi adını bu yerden alan Edo Shigenaga körfez kıyısındaki toprakları elinde tutar"
+   },
+   "camera": {
+    "center": [
+     35.685,
+     139.76
+    ],
+    "dist_km": 4.5
+   },
+   "chapter": {
+    "en": "Before the Shoguns",
+    "tr": "Şogunlardan Önce"
+   }
+  },
+  {
+   "from": 1457,
+   "to": 1523,
+   "seconds": 12,
+   "era": {
+    "en": "Medieval Japan",
+    "tr": "Orta Çağ Japonyası"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "Ōta Dōkan's Castle",
+    "tr": "Ōta Dōkan'ın Kalesi"
+   },
+   "sub": {
+    "en": "1457: Ōta Dōkan builds Edo Castle on a bluff above a cove of Edo Bay",
+    "tr": "1457: Ōta Dōkan, Edo Körfezi'ndeki bir koya bakan yamaçta Edo Kalesi'ni kurar"
+   },
+   "camera": {
+    "center": [
+     35.684,
+     139.756
+    ],
+    "dist_km": 3.2
+   }
+  },
+  {
+   "from": 1524,
+   "to": 1589,
+   "seconds": 11,
+   "era": {
+    "en": "Medieval Japan",
+    "tr": "Orta Çağ Japonyası"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "The Hōjō Take Edo",
+    "tr": "Hōjō'lar Edo'yu Alıyor"
+   },
+   "sub": {
+    "en": "1524: the Later Hōjō clan wins the castle; Hideyoshi defeats the Hōjō in 1590",
+    "tr": "1524: Sonraki Hōjō klanı kaleyi ele geçirir; Hideyoshi 1590'da Hōjō'ları yener"
+   },
+   "camera": {
+    "center": [
+     35.684,
+     139.758
+    ],
+    "dist_km": 3.6
+   }
+  },
+  {
+   "from": 1590,
+   "to": 1602,
+   "seconds": 12,
+   "era": {
+    "en": "Edo Period",
+    "tr": "Edo Dönemi"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "Tokugawa Ieyasu Arrives",
+    "tr": "Tokugawa Ieyasu Geliyor"
+   },
+   "sub": {
+    "en": "1590: Ieyasu makes Edo his base; it is not yet a town in any real sense",
+    "tr": "1590: Ieyasu Edo'yu merkezi yapar; burası henüz gerçek anlamda bir kasaba bile değildir"
+   },
+   "population": 60000,
+   "camera": {
+    "center": [
+     35.682,
+     139.762
+    ],
+    "dist_km": 4.0
+   },
+   "chapter": {
+    "en": "The Shogun's City",
+    "tr": "Şogunun Şehri"
+   }
+  },
+  {
+   "from": 1603,
+   "to": 1603.95,
+   "seconds": 12,
+   "era": {
+    "en": "Edo Period",
+    "tr": "Edo Dönemi"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "The Shogun's Capital",
+    "tr": "Şogunun Başkenti"
+   },
+   "sub": {
+    "en": "1603: Ieyasu becomes shogun; the cove in front of the castle is filled with earth",
+    "tr": "1603: Ieyasu şogun olur; kalenin önündeki koy toprakla doldurulur"
+   },
+   "population": [
+    81400,
+    89700
+   ],
+   "camera": {
+    "center": [
+     35.68,
+     139.76
+    ],
+    "dist_km": 3.4
+   }
+  },
+  {
+   "from": 1604,
+   "to": 1611,
+   "seconds": 11,
+   "era": {
+    "en": "Edo Period",
+    "tr": "Edo Dönemi"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "Nihonbashi",
+    "tr": "Nihonbashi"
+   },
+   "sub": {
+    "en": "1604: the Nihonbashi bridge becomes the starting point of Japan's five great roads",
+    "tr": "1604: Nihonbashi köprüsü Japonya'nın beş büyük yolunun başlangıç noktası olur"
+   },
+   "population": [
+    90200,
+    158000
+   ],
+   "camera": {
+    "center": [
+     35.683,
+     139.77
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1612,
+   "to": 1616,
+   "seconds": 11,
+   "era": {
+    "en": "Edo Period",
+    "tr": "Edo Dönemi"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "The Silver Mint",
+    "tr": "Gümüş Darphanesi"
+   },
+   "sub": {
+    "en": "1612: the shogunate's silver-coin mint opens here; the district is still called Ginza",
+    "tr": "1612: Şogunluğun gümüş sikke darphanesi burada açılır; semtin adı bugün hâlâ Ginza"
+   },
+   "population": [
+    162000,
+    180000
+   ],
+   "camera": {
+    "center": [
+     35.674,
+     139.765
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1617,
+   "to": 1623,
+   "seconds": 11,
+   "era": {
+    "en": "Edo Period",
+    "tr": "Edo Dönemi"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "Yoshiwara",
+    "tr": "Yoshiwara"
+   },
+   "sub": {
+    "en": "1617: the licensed Yoshiwara quarter is laid out near Nihonbashi",
+    "tr": "1617: Ruhsatlı Yoshiwara mahallesi Nihonbashi yakınında kurulur"
+   },
+   "population": [
+    184000,
+    215000
+   ],
+   "camera": {
+    "center": [
+     35.685,
+     139.776
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": 1624,
+   "to": 1634,
+   "seconds": 11,
+   "era": {
+    "en": "Edo Period",
+    "tr": "Edo Dönemi"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "Kan'ei-ji Temple",
+    "tr": "Kan'ei-ji Tapınağı"
+   },
+   "sub": {
+    "en": "1624: under the monk Tenkai, work begins on the great Kan'ei-ji temple on Ueno hill",
+    "tr": "1624: Keşiş Tenkai'nin yönetiminde Ueno tepesinde büyük Kan'ei-ji tapınağının yapımı başlar"
+   },
+   "population": [
+    221000,
+    285000
+   ],
+   "camera": {
+    "center": [
+     35.705,
+     139.77
+    ],
+    "dist_km": 4.0
+   }
+  },
+  {
+   "from": 1635,
+   "to": 1652,
+   "seconds": 11,
+   "era": {
+    "en": "Edo Period",
+    "tr": "Edo Dönemi"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "The Lords Move In",
+    "tr": "Beyler Edo'ya Taşınıyor"
+   },
+   "sub": {
+    "en": "1635: Japan's feudal lords must now live in Edo every other year; their estates ring the castle",
+    "tr": "1635: Derebeyleri artık iki yılda bir Edo'da yaşamak zorunda; konakları kaleyi sarar"
+   },
+   "population": [
+    293000,
+    440000
+   ],
+   "camera": {
+    "center": [
+     35.685,
+     139.755
+    ],
+    "dist_km": 5.5
+   }
+  },
+  {
+   "from": 1653,
+   "to": 1657.1,
+   "seconds": 11,
+   "era": {
+    "en": "Edo Period",
+    "tr": "Edo Dönemi"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "Water From the Tama",
+    "tr": "Tama'dan Gelen Su"
+   },
+   "sub": {
+    "en": "1653: a 43 km waterway is planned to carry the Tama River to Edo",
+    "tr": "1653: Tama Nehri'ni Edo'ya taşıyacak 43 km'lik bir su yolu planlanır"
+   },
+   "population": [
+    446000,
+    468000
+   ],
+   "camera": {
+    "center": [
+     35.69,
+     139.74
+    ],
+    "dist_km": 6.5
+   }
+  },
+  {
+   "from": 1657.15,
+   "to": 1657.3,
+   "seconds": 13,
+   "era": {
+    "en": "Edo Period",
+    "tr": "Edo Dönemi"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "The Great Fire of Meireki",
+    "tr": "Büyük Meireki Yangını"
+   },
+   "sub": {
+    "en": "March 1657: fire burns 60–70% of Edo and the castle keep; over 100,000 people die",
+    "tr": "Mart 1657: yangın Edo'nun %60–70'ini ve kalenin ana kulesini yakar; 100.000'den fazla kişi ölür"
+   },
+   "population": 430000,
+   "camera": {
+    "center": [
+     35.688,
+     139.765
+    ],
+    "dist_km": 5.0
+   },
+   "chapter": {
+    "en": "Fire and a Million People",
+    "tr": "Yangın ve Bir Milyon İnsan"
+   }
+  },
+  {
+   "from": 1657.4,
+   "to": 1660,
+   "seconds": 11,
+   "era": {
+    "en": "Edo Period",
+    "tr": "Edo Dönemi"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "Rebuilding Edo",
+    "tr": "Edo Yeniden Kuruluyor"
+   },
+   "sub": {
+    "en": "Wider streets and firebreaks follow; in 1659 work begins on Ryōgoku Bridge over the Sumida",
+    "tr": "Sokaklar genişler, yangın boşlukları açılır; 1659'da Sumida'da Ryōgoku Köprüsü'ne başlanır"
+   },
+   "population": [
+    470000,
+    484000
+   ],
+   "camera": {
+    "center": [
+     35.693,
+     139.782
+    ],
+    "dist_km": 3.4
+   }
+  },
+  {
+   "from": 1661,
+   "to": 1720,
+   "seconds": 11,
+   "era": {
+    "en": "Edo Period",
+    "tr": "Edo Dönemi"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "Temples on New Land",
+    "tr": "Yeni Topraklarda Tapınaklar"
+   },
+   "sub": {
+    "en": "Hongan-ji, burned in 1657, rises again on filled marsh at Tsukiji: 'built land'",
+    "tr": "1657'de yanan Hongan-ji, Tsukiji'de doldurulmuş bataklıkta yeniden yükselir: 'yapılmış toprak'"
+   },
+   "population": [
+    490000,
+    988000
+   ],
+   "camera": {
+    "center": [
+     35.675,
+     139.77
+    ],
+    "dist_km": 4.0
+   }
+  },
+  {
+   "from": 1721,
+   "to": 1749,
+   "seconds": 11,
+   "era": {
+    "en": "Edo Period",
+    "tr": "Edo Dönemi"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "A Million People",
+    "tr": "Bir Milyon İnsan"
+   },
+   "sub": {
+    "en": "By 1721 an estimated one million people live in Edo, more than in London",
+    "tr": "1721'de Edo'da tahminen bir milyon kişi yaşar; Londra'dan daha fazla"
+   },
+   "population": [
+    1000000,
+    1212000
+   ],
+   "camera": {
+    "center": [
+     35.69,
+     139.76
+    ],
+    "dist_km": 8.0
+   }
+  },
+  {
+   "from": 1750,
+   "to": 1852,
+   "seconds": 11,
+   "era": {
+    "en": "Edo Period",
+    "tr": "Edo Dönemi"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "Edo at Its Peak",
+    "tr": "Zirvedeki Edo"
+   },
+   "sub": {
+    "en": "1774: Azuma Bridge opens at Asakusa; estimates for Edo reach 1.2 million people",
+    "tr": "1774: Asakusa'da Azuma Köprüsü açılır; Edo için tahminler 1,2 milyon kişiye ulaşır"
+   },
+   "population": [
+    1220000,
+    1150000
+   ],
+   "camera": {
+    "center": [
+     35.695,
+     139.77
+    ],
+    "dist_km": 8.5
+   }
+  },
+  {
+   "from": 1853,
+   "to": 1867.9,
+   "seconds": 12,
+   "era": {
+    "en": "Edo Period",
+    "tr": "Edo Dönemi"
+   },
+   "city_name": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "title": {
+    "en": "The Black Ships",
+    "tr": "Kara Gemiler"
+   },
+   "sub": {
+    "en": "1853: Perry's American ships arrive; Edo builds gun-battery islands in the bay",
+    "tr": "1853: Perry'nin Amerikan gemileri gelir; Edo körfeze top bataryası adacıkları yapar"
+   },
+   "population": [
+    1150000,
+    905000
+   ],
+   "camera": {
+    "center": [
+     35.65,
+     139.765
+    ],
+    "dist_km": 6.5
+   },
+   "chapter": {
+    "en": "From Edo to Tokyo",
+    "tr": "Edo'dan Tokyo'ya"
+   }
+  },
+  {
+   "from": 1868,
+   "to": 1868.99,
+   "seconds": 12,
+   "era": {
+    "en": "Meiji and Taishō",
+    "tr": "Meiji ve Taişo"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Edo Becomes Tokyo",
+    "tr": "Edo, Tokyo Oluyor"
+   },
+   "sub": {
+    "en": "3 September 1868: Edo is renamed Tokyo, 'Eastern Capital'; the Emperor moves into the castle",
+    "tr": "3 Eylül 1868: Edo'nun adı Tokyo, yani 'Doğu Başkenti' olur; İmparator kaleye taşınır"
+   },
+   "population": [
+    881000,
+    676000
+   ],
+   "camera": {
+    "center": [
+     35.69,
+     139.76
+    ],
+    "dist_km": 5.0
+   }
+  },
+  {
+   "from": 1869,
+   "to": 1871.9,
+   "seconds": 11,
+   "era": {
+    "en": "Meiji and Taishō",
+    "tr": "Meiji ve Taişo"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Capital of Japan",
+    "tr": "Japonya'nın Başkenti"
+   },
+   "sub": {
+    "en": "1869: Yasukuni Shrine is founded and Tsukiji becomes a settlement for foreigners",
+    "tr": "1869: Yasukuni Tapınağı kurulur, Tsukiji yabancıların yerleşim bölgesi olur"
+   },
+   "population": [
+    674000,
+    620000
+   ],
+   "camera": {
+    "center": [
+     35.685,
+     139.755
+    ],
+    "dist_km": 4.5
+   }
+  },
+  {
+   "from": 1872,
+   "to": 1875,
+   "seconds": 12,
+   "era": {
+    "en": "Meiji and Taishō",
+    "tr": "Meiji ve Taişo"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Trains and Bricks",
+    "tr": "Trenler ve Tuğlalar"
+   },
+   "sub": {
+    "en": "1872: Japan's first railway opens to Yokohama; after a fire, Ginza is rebuilt in brick",
+    "tr": "1872: İlk demiryolu Yokohama'ya açılır; yangından sonra Ginza tuğlayla yeniden yapılır"
+   },
+   "population": [
+    618000,
+    646000
+   ],
+   "camera": {
+    "center": [
+     35.67,
+     139.762
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1876,
+   "to": 1888,
+   "seconds": 11,
+   "era": {
+    "en": "Meiji and Taishō",
+    "tr": "Meiji ve Taişo"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Ueno Park",
+    "tr": "Ueno Parkı"
+   },
+   "sub": {
+    "en": "1876: Ueno Park opens on the grounds of Kan'ei-ji, which burned in the fighting of 1868",
+    "tr": "1876: Ueno Parkı, 1868'deki çatışmada yanan Kan'ei-ji'nin arazisinde açılır"
+   },
+   "population": [
+    670000,
+    1041000
+   ],
+   "camera": {
+    "center": [
+     35.713,
+     139.774
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1889,
+   "to": 1902,
+   "seconds": 11,
+   "era": {
+    "en": "Meiji and Taishō",
+    "tr": "Meiji ve Taişo"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Tokyo City",
+    "tr": "Tokyo Şehri"
+   },
+   "sub": {
+    "en": "1 May 1889: Tokyo City is created with 15 wards; Asakusa's 12-storey tower opens in 1890",
+    "tr": "1 Mayıs 1889: 15 ilçeli Tokyo Şehri kurulur; Asakusa'nın 12 katlı kulesi 1890'da açılır"
+   },
+   "population": [
+    1080000,
+    1702000
+   ],
+   "camera": {
+    "center": [
+     35.7,
+     139.77
+    ],
+    "dist_km": 7.0
+   },
+   "chapter": {
+    "en": "Imperial Capital",
+    "tr": "İmparatorluk Başkenti"
+   }
+  },
+  {
+   "from": 1903,
+   "to": 1913,
+   "seconds": 11,
+   "era": {
+    "en": "Meiji and Taishō",
+    "tr": "Meiji ve Taişo"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Hibiya Park",
+    "tr": "Hibiya Parkı"
+   },
+   "sub": {
+    "en": "1 June 1903: Hibiya Park, Japan's first Western-style park, opens where the cove once was",
+    "tr": "1 Haziran 1903: Japonya'nın ilk Batı tarzı parkı Hibiya, bir zamanlar koyun olduğu yerde açılır"
+   },
+   "population": [
+    1774000,
+    2181000
+   ],
+   "camera": {
+    "center": [
+     35.676,
+     139.759
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1914,
+   "to": 1919,
+   "seconds": 11,
+   "era": {
+    "en": "Meiji and Taishō",
+    "tr": "Meiji ve Taişo"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Tokyo Station",
+    "tr": "Tokyo İstasyonu"
+   },
+   "sub": {
+    "en": "20 December 1914: Tokyo Station opens, designed by the architect Tatsuno Kingo",
+    "tr": "20 Aralık 1914: Mimar Tatsuno Kingo'nun tasarladığı Tokyo İstasyonu açılır"
+   },
+   "population": [
+    2180000,
+    2174000
+   ],
+   "camera": {
+    "center": [
+     35.681,
+     139.764
+    ],
+    "dist_km": 2.2
+   }
+  },
+  {
+   "from": 1920,
+   "to": 1923.6,
+   "seconds": 11,
+   "era": {
+    "en": "Meiji and Taishō",
+    "tr": "Meiji ve Taişo"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Meiji Shrine",
+    "tr": "Meiji Tapınağı"
+   },
+   "sub": {
+    "en": "November 1920: Meiji Shrine is dedicated in a new forest of 100,000 donated trees",
+    "tr": "Kasım 1920: Meiji Tapınağı, bağışlanan 100.000 ağaçlık yeni bir ormanda açılır"
+   },
+   "population": [
+    2173000,
+    2136000
+   ],
+   "camera": {
+    "center": [
+     35.68,
+     139.71
+    ],
+    "dist_km": 4.0
+   }
+  },
+  {
+   "from": 1923.66,
+   "to": 1923.75,
+   "seconds": 13,
+   "era": {
+    "en": "Earthquake and War",
+    "tr": "Deprem ve Savaş"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "The Great Kantō Earthquake",
+    "tr": "Büyük Kantō Depremi"
+   },
+   "sub": {
+    "en": "11:58, 1 September 1923: an M7.9 quake and firestorms kill 105,000–142,000 people",
+    "tr": "1 Eylül 1923, 11.58: 7,9'luk deprem ve yangın fırtınaları 105.000–142.000 kişiyi öldürür"
+   },
+   "population": 2135000,
+   "camera": {
+    "center": [
+     35.695,
+     139.78
+    ],
+    "dist_km": 6.0
+   },
+   "chapter": {
+    "en": "Earthquake and War",
+    "tr": "Deprem ve Savaş"
+   }
+  },
+  {
+   "from": 1923.8,
+   "to": 1931,
+   "seconds": 11,
+   "era": {
+    "en": "Earthquake and War",
+    "tr": "Deprem ve Savaş"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Rebuilding the Capital",
+    "tr": "Başkent Yeniden Kuruluyor"
+   },
+   "sub": {
+    "en": "Gotō Shinpei's plan adds roads and parks; Tokyo's first subway opens in 1927",
+    "tr": "Gotō Shinpei'nin planı yeni yollar ve parklar ekler; Tokyo'nun ilk metrosu 1927'de açılır"
+   },
+   "population": [
+    2134000,
+    3186000
+   ],
+   "camera": {
+    "center": [
+     35.7,
+     139.785
+    ],
+    "dist_km": 4.5
+   }
+  },
+  {
+   "from": 1932,
+   "to": 1942,
+   "seconds": 11,
+   "era": {
+    "en": "Earthquake and War",
+    "tr": "Deprem ve Savaş"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Greater Tokyo",
+    "tr": "Büyük Tokyo"
+   },
+   "sub": {
+    "en": "1932: Tokyo City absorbs its suburbs, growing to 35 wards and about 4.9 million people",
+    "tr": "1932: Tokyo Şehri banliyölerini katarak 35 ilçeye ve yaklaşık 4,9 milyon kişiye ulaşır"
+   },
+   "population": [
+    4900000,
+    7021000
+   ],
+   "camera": {
+    "center": [
+     35.69,
+     139.73
+    ],
+    "dist_km": 16.0
+   }
+  },
+  {
+   "from": 1943,
+   "to": 1945.18,
+   "seconds": 11,
+   "era": {
+    "en": "Earthquake and War",
+    "tr": "Deprem ve Savaş"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Tokyo Metropolis",
+    "tr": "Tokyo Metropolü"
+   },
+   "sub": {
+    "en": "1 July 1943: the city and the prefecture merge into today's Tokyo Metropolis",
+    "tr": "1 Temmuz 1943: şehir ve vilayet birleşerek bugünkü Tokyo Metropolü'nü oluşturur"
+   },
+   "population": [
+    7145000,
+    7271000
+   ],
+   "camera": {
+    "center": [
+     35.69,
+     139.74
+    ],
+    "dist_km": 13.0
+   }
+  },
+  {
+   "from": 1945.19,
+   "to": 1945.21,
+   "seconds": 13,
+   "era": {
+    "en": "Earthquake and War",
+    "tr": "Deprem ve Savaş"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "The Firebombing",
+    "tr": "Yangın Bombardımanı"
+   },
+   "sub": {
+    "en": "9–10 March 1945: 279 B-29 bombers burn much of eastern Tokyo; 90,000–100,000 die",
+    "tr": "9–10 Mart 1945: 279 B-29 uçağı doğu Tokyo'nun büyük kısmını yakar; 90–100 bin kişi ölür"
+   },
+   "population": 7271000,
+   "camera": {
+    "center": [
+     35.695,
+     139.795
+    ],
+    "dist_km": 7.0
+   }
+  },
+  {
+   "from": 1945.3,
+   "to": 1949,
+   "seconds": 11,
+   "era": {
+    "en": "Postwar Boom",
+    "tr": "Savaş Sonrası Patlama"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "After the War",
+    "tr": "Savaştan Sonra"
+   },
+   "sub": {
+    "en": "By October 1945 Tokyo's population has fallen to about 3.5 million",
+    "tr": "Ekim 1945'e gelindiğinde Tokyo'nun nüfusu yaklaşık 3,5 milyona düşmüştür"
+   },
+   "population": [
+    3488000,
+    5467000
+   ],
+   "camera": {
+    "center": [
+     35.695,
+     139.77
+    ],
+    "dist_km": 9.0
+   },
+   "chapter": {
+    "en": "Rebuilding and Boom",
+    "tr": "Yeniden Doğuş ve Patlama"
+   }
+  },
+  {
+   "from": 1950,
+   "to": 1957,
+   "seconds": 11,
+   "era": {
+    "en": "Postwar Boom",
+    "tr": "Savaş Sonrası Patlama"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "The City Returns",
+    "tr": "Şehir Geri Dönüyor"
+   },
+   "sub": {
+    "en": "Tokyo is back to 6.3 million people in 1950 and passes 8 million by 1955",
+    "tr": "Tokyo 1950'de yeniden 6,3 milyon kişiye ulaşır, 1955'te 8 milyonu geçer"
+   },
+   "population": [
+    6277000,
+    8537000
+   ],
+   "camera": {
+    "center": [
+     35.69,
+     139.75
+    ],
+    "dist_km": 14.0
+   }
+  },
+  {
+   "from": 1958,
+   "to": 1963,
+   "seconds": 11,
+   "era": {
+    "en": "Postwar Boom",
+    "tr": "Savaş Sonrası Patlama"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Tokyo Tower",
+    "tr": "Tokyo Kulesi"
+   },
+   "sub": {
+    "en": "1958: the 333 m Tokyo Tower rises in Shiba Park; Meiji Shrine is rebuilt the same year",
+    "tr": "1958: 333 m'lik Tokyo Kulesi Shiba Parkı'nda yükselir; Meiji Tapınağı aynı yıl yeniden yapılır"
+   },
+   "population": [
+    8799000,
+    10232000
+   ],
+   "camera": {
+    "center": [
+     35.662,
+     139.748
+    ],
+    "dist_km": 3.6
+   }
+  },
+  {
+   "from": 1964,
+   "to": 1964.99,
+   "seconds": 12,
+   "era": {
+    "en": "Postwar Boom",
+    "tr": "Savaş Sonrası Patlama"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "The 1964 Olympics",
+    "tr": "1964 Olimpiyatları"
+   },
+   "sub": {
+    "en": "10 October 1964: Asia's first Olympics open; the Shinkansen and the monorail start that year",
+    "tr": "10 Ekim 1964: Asya'nın ilk Olimpiyatları açılır; Shinkansen ve monoray da aynı yıl başlar"
+   },
+   "population": [
+    10546000,
+    10866000
+   ],
+   "camera": {
+    "center": [
+     35.672,
+     139.715
+    ],
+    "dist_km": 4.5
+   }
+  },
+  {
+   "from": 1965,
+   "to": 1977,
+   "seconds": 11,
+   "era": {
+    "en": "Postwar Boom",
+    "tr": "Savaş Sonrası Patlama"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Ten Million",
+    "tr": "On Milyon"
+   },
+   "sub": {
+    "en": "1965: Tokyo passes 10.8 million people, three times as many as in 1945",
+    "tr": "1965: Tokyo 10,8 milyon kişiyi aşar; 1945'tekinin üç katı"
+   },
+   "population": [
+    10869000,
+    11222000
+   ],
+   "camera": {
+    "center": [
+     35.69,
+     139.71
+    ],
+    "dist_km": 7.0
+   }
+  },
+  {
+   "from": 1978,
+   "to": 1990,
+   "seconds": 11,
+   "era": {
+    "en": "Postwar Boom",
+    "tr": "Savaş Sonrası Patlama"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Building Into the Bay",
+    "tr": "Körfeze Doğru"
+   },
+   "sub": {
+    "en": "1978: Sunshine 60 rises in Ikebukuro; in 1979 landfill No. 13, today's Odaiba, is finished",
+    "tr": "1978: Sunshine 60 Ikebukuro'da yükselir; 1979'da bugünkü Odaiba olan 13 No.lu dolgu tamamlanır"
+   },
+   "population": [
+    11252000,
+    11618000
+   ],
+   "camera": {
+    "center": [
+     35.67,
+     139.76
+    ],
+    "dist_km": 14.0
+   }
+  },
+  {
+   "from": 1991,
+   "to": 1992,
+   "seconds": 11,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "A New City Hall",
+    "tr": "Yeni Belediye Binası"
+   },
+   "sub": {
+    "en": "1991: the 243 m Tokyo Metropolitan Government Building opens in Shinjuku",
+    "tr": "1991: 243 m'lik Tokyo Büyükşehir Yönetimi Binası Shinjuku'da açılır"
+   },
+   "population": [
+    11649000,
+    11680000
+   ],
+   "camera": {
+    "center": [
+     35.69,
+     139.695
+    ],
+    "dist_km": 3.0
+   },
+   "chapter": {
+    "en": "Tokyo Today",
+    "tr": "Bugünün Tokyo'su"
+   }
+  },
+  {
+   "from": 1993,
+   "to": 2002,
+   "seconds": 11,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Rainbow Bridge",
+    "tr": "Gökkuşağı Köprüsü"
+   },
+   "sub": {
+    "en": "1993: Rainbow Bridge links central Tokyo with the new waterfront of Odaiba",
+    "tr": "1993: Gökkuşağı Köprüsü Tokyo'nun merkezini Odaiba'nın yeni kıyısına bağlar"
+   },
+   "population": [
+    11711000,
+    12267000
+   ],
+   "camera": {
+    "center": [
+     35.635,
+     139.768
+    ],
+    "dist_km": 3.6
+   }
+  },
+  {
+   "from": 2003,
+   "to": 2011,
+   "seconds": 11,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Roppongi Hills",
+    "tr": "Roppongi Hills"
+   },
+   "sub": {
+    "en": "2003: the Mori Tower of Roppongi Hills is completed in Minato",
+    "tr": "2003: Roppongi Hills'in Mori Kulesi Minato'da tamamlanır"
+   },
+   "population": [
+    12369000,
+    13230000
+   ],
+   "camera": {
+    "center": [
+     35.662,
+     139.733
+    ],
+    "dist_km": 3.4
+   }
+  },
+  {
+   "from": 2012,
+   "to": 2017,
+   "seconds": 12,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Tokyo Skytree",
+    "tr": "Tokyo Skytree"
+   },
+   "sub": {
+    "en": "22 May 2012: the 634 m Tokyo Skytree opens in Sumida",
+    "tr": "22 Mayıs 2012: 634 m'lik Tokyo Skytree Sumida'da açılır"
+   },
+   "population": [
+    13301000,
+    13726000
+   ],
+   "camera": {
+    "center": [
+     35.708,
+     139.805
+    ],
+    "dist_km": 4.5
+   }
+  },
+  {
+   "from": 2018,
+   "to": 2022,
+   "seconds": 11,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Tsukiji Moves",
+    "tr": "Tsukiji Taşınıyor"
+   },
+   "sub": {
+    "en": "October 2018: the Tsukiji fish market, opened in 1935, moves to Toyosu",
+    "tr": "Ekim 2018: 1935'te açılan Tsukiji balık hali Toyosu'ya taşınır"
+   },
+   "population": [
+    13832000,
+    14127000
+   ],
+   "camera": {
+    "center": [
+     35.656,
+     139.776
+    ],
+    "dist_km": 3.6
+   }
+  },
+  {
+   "from": 2023,
+   "to": 2024,
+   "seconds": 11,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Azabudai Hills",
+    "tr": "Azabudai Hills"
+   },
+   "sub": {
+    "en": "2023: the towers of Azabudai Hills are completed, near Tokyo Tower",
+    "tr": "2023: Azabudai Hills kuleleri Tokyo Kulesi'nin yakınında tamamlanır"
+   },
+   "population": [
+    14166000,
+    14206000
+   ],
+   "camera": {
+    "center": [
+     35.662,
+     139.74
+    ],
+    "dist_km": 3.2
+   }
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "seconds": 16,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "title": {
+    "en": "Tokyo Today",
+    "tr": "Bugünün Tokyo'su"
+   },
+   "sub": {
+    "en": "About 14.2 million people in Tokyo (2025) and over 37 million in the metropolitan area",
+    "tr": "Tokyo'da yaklaşık 14,2 milyon kişi (2025), metropol alanında ise 37 milyondan fazla kişi yaşar"
+   },
+   "population": [
+    14246219,
+    14246219
+   ],
+   "camera": {
+    "center": [
+     35.685,
+     139.745
+    ],
+    "dist_km": 24.0
+   }
+  }
+ ],
+ "districts": [
+  {
+   "name": "Edo village (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     35.687,
+     139.76288
+    ],
+    [
+     35.6879,
+     139.76249
+    ],
+    [
+     35.68857,
+     139.76144
+    ],
+    [
+     35.68881,
+     139.76
+    ],
+    [
+     35.68857,
+     139.75856
+    ],
+    [
+     35.6879,
+     139.75751
+    ],
+    [
+     35.687,
+     139.75712
+    ],
+    [
+     35.6861,
+     139.75751
+    ],
+    [
+     35.68543,
+     139.75856
+    ],
+    [
+     35.68519,
+     139.76
+    ],
+    [
+     35.68543,
+     139.76144
+    ],
+    [
+     35.6861,
+     139.76249
+    ]
+   ],
+   "from": 1180,
+   "to": 1300,
+   "density": 0.35,
+   "grain_m": 60,
+   "grow_from": [
+    35.687,
+    139.76
+   ]
+  },
+  {
+   "name": "Dōkan's castle town (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     35.688,
+     139.76764
+    ],
+    [
+     35.68926,
+     139.76718
+    ],
+    [
+     35.69026,
+     139.7659
+    ],
+    [
+     35.69082,
+     139.76403
+    ],
+    [
+     35.69082,
+     139.76197
+    ],
+    [
+     35.69026,
+     139.7601
+    ],
+    [
+     35.68926,
+     139.75882
+    ],
+    [
+     35.688,
+     139.75836
+    ],
+    [
+     35.68674,
+     139.75882
+    ],
+    [
+     35.68574,
+     139.7601
+    ],
+    [
+     35.68518,
+     139.76197
+    ],
+    [
+     35.68518,
+     139.76403
+    ],
+    [
+     35.68574,
+     139.7659
+    ],
+    [
+     35.68674,
+     139.76718
+    ]
+   ],
+   "from": 1457,
+   "to": 1500,
+   "density": 0.5,
+   "grain_m": 55,
+   "grow_from": [
+    35.688,
+    139.763
+   ]
+  },
+  {
+   "name": "Asakusa temple town (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     35.71472,
+     139.80173
+    ],
+    [
+     35.71653,
+     139.80106
+    ],
+    [
+     35.71785,
+     139.79924
+    ],
+    [
+     35.71834,
+     139.79675
+    ],
+    [
+     35.71785,
+     139.79426
+    ],
+    [
+     35.71653,
+     139.79244
+    ],
+    [
+     35.71472,
+     139.79177
+    ],
+    [
+     35.71291,
+     139.79244
+    ],
+    [
+     35.71159,
+     139.79426
+    ],
+    [
+     35.7111,
+     139.79675
+    ],
+    [
+     35.71159,
+     139.79924
+    ],
+    [
+     35.71291,
+     139.80106
+    ]
+   ],
+   "from": 1300,
+   "to": 1600,
+   "density": 0.45,
+   "grain_m": 60,
+   "grow_from": [
+    35.71472,
+    139.79675
+   ]
+  },
+  {
+   "name": "Townsmen's Edo (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     35.664,
+     139.76
+    ],
+    [
+     35.673,
+     139.765
+    ],
+    [
+     35.687,
+     139.766
+    ],
+    [
+     35.696,
+     139.764
+    ],
+    [
+     35.7,
+     139.772
+    ],
+    [
+     35.696,
+     139.783
+    ],
+    [
+     35.688,
+     139.786
+    ],
+    [
+     35.68,
+     139.782
+    ],
+    [
+     35.67,
+     139.774
+    ],
+    [
+     35.663,
+     139.766
+    ]
+   ],
+   "from": 1592,
+   "to": 1630,
+   "density": 0.85,
+   "grain_m": 50,
+   "grow_from": [
+    35.68399,
+    139.77448
+   ],
+   "holes": [
+    [
+     [
+      35.68391,
+      139.7619
+     ],
+     [
+      35.68653,
+      139.76057
+     ],
+     [
+      35.68854,
+      139.75794
+     ],
+     [
+      35.68962,
+      139.75443
+     ],
+     [
+      35.68963,
+      139.75056
+     ],
+     [
+      35.68854,
+      139.74693
+     ],
+     [
+      35.68654,
+      139.74408
+     ],
+     [
+      35.68392,
+      139.74246
+     ],
+     [
+      35.68109,
+      139.7423
+     ],
+     [
+      35.67847,
+      139.74363
+     ],
+     [
+      35.67646,
+      139.74626
+     ],
+     [
+      35.67538,
+      139.74977
+     ],
+     [
+      35.67537,
+      139.75364
+     ],
+     [
+      35.67646,
+      139.75727
+     ],
+     [
+      35.67846,
+      139.76012
+     ],
+     [
+      35.68108,
+      139.76174
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Daimyō estates (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     35.65,
+     139.73
+    ],
+    [
+     35.66,
+     139.715
+    ],
+    [
+     35.685,
+     139.715
+    ],
+    [
+     35.705,
+     139.725
+    ],
+    [
+     35.72,
+     139.745
+    ],
+    [
+     35.723,
+     139.765
+    ],
+    [
+     35.71,
+     139.78
+    ],
+    [
+     35.695,
+     139.766
+    ],
+    [
+     35.68,
+     139.762
+    ],
+    [
+     35.664,
+     139.758
+    ],
+    [
+     35.652,
+     139.75
+    ]
+   ],
+   "from": 1603,
+   "to": 1650,
+   "density": 0.55,
+   "grain_m": 75,
+   "grow_from": [
+    35.6825,
+    139.7521
+   ],
+   "holes": [
+    [
+     [
+      35.68391,
+      139.7619
+     ],
+     [
+      35.68653,
+      139.76057
+     ],
+     [
+      35.68854,
+      139.75794
+     ],
+     [
+      35.68962,
+      139.75443
+     ],
+     [
+      35.68963,
+      139.75056
+     ],
+     [
+      35.68854,
+      139.74693
+     ],
+     [
+      35.68654,
+      139.74408
+     ],
+     [
+      35.68392,
+      139.74246
+     ],
+     [
+      35.68109,
+      139.7423
+     ],
+     [
+      35.67847,
+      139.74363
+     ],
+     [
+      35.67646,
+      139.74626
+     ],
+     [
+      35.67538,
+      139.74977
+     ],
+     [
+      35.67537,
+      139.75364
+     ],
+     [
+      35.67646,
+      139.75727
+     ],
+     [
+      35.67846,
+      139.76012
+     ],
+     [
+      35.68108,
+      139.76174
+     ]
+    ],
+    [
+     [
+      35.664,
+      139.76
+     ],
+     [
+      35.673,
+      139.765
+     ],
+     [
+      35.687,
+      139.766
+     ],
+     [
+      35.696,
+      139.764
+     ],
+     [
+      35.7,
+      139.772
+     ],
+     [
+      35.696,
+      139.783
+     ],
+     [
+      35.688,
+      139.786
+     ],
+     [
+      35.68,
+      139.782
+     ],
+     [
+      35.67,
+      139.774
+     ],
+     [
+      35.663,
+      139.766
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Shinagawa post town (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     35.62192,
+     139.74476
+    ],
+    [
+     35.62198,
+     139.74315
+    ],
+    [
+     35.62098,
+     139.74123
+    ],
+    [
+     35.61918,
+     139.73951
+    ],
+    [
+     35.61706,
+     139.73846
+    ],
+    [
+     35.6152,
+     139.73836
+    ],
+    [
+     35.61408,
+     139.73924
+    ],
+    [
+     35.61402,
+     139.74085
+    ],
+    [
+     35.61502,
+     139.74277
+    ],
+    [
+     35.61682,
+     139.74449
+    ],
+    [
+     35.61894,
+     139.74554
+    ],
+    [
+     35.6208,
+     139.74564
+    ]
+   ],
+   "from": 1601,
+   "to": 1650,
+   "density": 0.5,
+   "grain_m": 55,
+   "grow_from": [
+    35.618,
+    139.742
+   ]
+  },
+  {
+   "name": "Asakusa (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     35.703,
+     139.788
+    ],
+    [
+     35.725,
+     139.788
+    ],
+    [
+     35.728,
+     139.8
+    ],
+    [
+     35.706,
+     139.8
+    ]
+   ],
+   "from": 1610,
+   "to": 1680,
+   "density": 0.7,
+   "grain_m": 55,
+   "grow_from": [
+    35.71472,
+    139.79675
+   ]
+  },
+  {
+   "name": "Edo rebuilt after 1657 (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     35.664,
+     139.76
+    ],
+    [
+     35.695,
+     139.745
+    ],
+    [
+     35.71,
+     139.765
+    ],
+    [
+     35.7,
+     139.785
+    ],
+    [
+     35.685,
+     139.786
+    ],
+    [
+     35.668,
+     139.772
+    ]
+   ],
+   "from": 1657.4,
+   "to": 1662,
+   "density": 0.85,
+   "grain_m": 50,
+   "grow_from": [
+    35.68399,
+    139.77448
+   ],
+   "holes": [
+    [
+     [
+      35.68391,
+      139.7619
+     ],
+     [
+      35.68653,
+      139.76057
+     ],
+     [
+      35.68854,
+      139.75794
+     ],
+     [
+      35.68962,
+      139.75443
+     ],
+     [
+      35.68963,
+      139.75056
+     ],
+     [
+      35.68854,
+      139.74693
+     ],
+     [
+      35.68654,
+      139.74408
+     ],
+     [
+      35.68392,
+      139.74246
+     ],
+     [
+      35.68109,
+      139.7423
+     ],
+     [
+      35.67847,
+      139.74363
+     ],
+     [
+      35.67646,
+      139.74626
+     ],
+     [
+      35.67538,
+      139.74977
+     ],
+     [
+      35.67537,
+      139.75364
+     ],
+     [
+      35.67646,
+      139.75727
+     ],
+     [
+      35.67846,
+      139.76012
+     ],
+     [
+      35.68108,
+      139.76174
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Honjo (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     35.715,
+     139.8
+    ],
+    [
+     35.715,
+     139.82
+    ],
+    [
+     35.688,
+     139.82
+    ],
+    [
+     35.688,
+     139.793
+    ],
+    [
+     35.703,
+     139.799
+    ]
+   ],
+   "from": 1660,
+   "to": 1700,
+   "density": 0.7,
+   "grain_m": 55,
+   "grow_from": [
+    35.69431,
+    139.78872
+   ]
+  },
+  {
+   "name": "Fukagawa (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     35.688,
+     139.793
+    ],
+    [
+     35.688,
+     139.82
+    ],
+    [
+     35.668,
+     139.82
+    ],
+    [
+     35.668,
+     139.796
+    ]
+   ],
+   "from": 1665,
+   "to": 1720,
+   "density": 0.65,
+   "grain_m": 55,
+   "grow_from": [
+    35.68,
+    139.798
+   ]
+  },
+  {
+   "name": "Greater Edo (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     35.635,
+     139.725
+    ],
+    [
+     35.655,
+     139.705
+    ],
+    [
+     35.695,
+     139.695
+    ],
+    [
+     35.725,
+     139.715
+    ],
+    [
+     35.74,
+     139.75
+    ],
+    [
+     35.742,
+     139.79
+    ],
+    [
+     35.73,
+     139.815
+    ],
+    [
+     35.695,
+     139.825
+    ],
+    [
+     35.668,
+     139.82
+    ],
+    [
+     35.66,
+     139.78
+    ],
+    [
+     35.645,
+     139.75
+    ]
+   ],
+   "from": 1680,
+   "to": 1760,
+   "density": 0.5,
+   "grain_m": 60,
+   "grow_from": [
+    35.69,
+    139.76
+   ],
+   "holes": [
+    [
+     [
+      35.68391,
+      139.7619
+     ],
+     [
+      35.68653,
+      139.76057
+     ],
+     [
+      35.68854,
+      139.75794
+     ],
+     [
+      35.68962,
+      139.75443
+     ],
+     [
+      35.68963,
+      139.75056
+     ],
+     [
+      35.68854,
+      139.74693
+     ],
+     [
+      35.68654,
+      139.74408
+     ],
+     [
+      35.68392,
+      139.74246
+     ],
+     [
+      35.68109,
+      139.7423
+     ],
+     [
+      35.67847,
+      139.74363
+     ],
+     [
+      35.67646,
+      139.74626
+     ],
+     [
+      35.67538,
+      139.74977
+     ],
+     [
+      35.67537,
+      139.75364
+     ],
+     [
+      35.67646,
+      139.75727
+     ],
+     [
+      35.67846,
+      139.76012
+     ],
+     [
+      35.68108,
+      139.76174
+     ]
+    ],
+    [
+     [
+      35.65,
+      139.73
+     ],
+     [
+      35.66,
+      139.715
+     ],
+     [
+      35.685,
+      139.715
+     ],
+     [
+      35.705,
+      139.725
+     ],
+     [
+      35.72,
+      139.745
+     ],
+     [
+      35.723,
+      139.765
+     ],
+     [
+      35.71,
+      139.78
+     ],
+     [
+      35.695,
+      139.766
+     ],
+     [
+      35.68,
+      139.762
+     ],
+     [
+      35.664,
+      139.758
+     ],
+     [
+      35.652,
+      139.75
+     ]
+    ],
+    [
+     [
+      35.664,
+      139.76
+     ],
+     [
+      35.673,
+      139.765
+     ],
+     [
+      35.687,
+      139.766
+     ],
+     [
+      35.696,
+      139.764
+     ],
+     [
+      35.7,
+      139.772
+     ],
+     [
+      35.696,
+      139.783
+     ],
+     [
+      35.688,
+      139.786
+     ],
+     [
+      35.68,
+      139.782
+     ],
+     [
+      35.67,
+      139.774
+     ],
+     [
+      35.663,
+      139.766
+     ]
+    ],
+    [
+     [
+      35.703,
+      139.788
+     ],
+     [
+      35.725,
+      139.788
+     ],
+     [
+      35.728,
+      139.8
+     ],
+     [
+      35.706,
+      139.8
+     ]
+    ],
+    [
+     [
+      35.715,
+      139.8
+     ],
+     [
+      35.715,
+      139.82
+     ],
+     [
+      35.688,
+      139.82
+     ],
+     [
+      35.688,
+      139.793
+     ],
+     [
+      35.703,
+      139.799
+     ]
+    ],
+    [
+     [
+      35.688,
+      139.793
+     ],
+     [
+      35.688,
+      139.82
+     ],
+     [
+      35.668,
+      139.82
+     ],
+     [
+      35.668,
+      139.796
+     ]
+    ],
+    [
+     [
+      35.68352,
+      139.75918
+     ],
+     [
+      35.68583,
+      139.75813
+     ],
+     [
+      35.68763,
+      139.75616
+     ],
+     [
+      35.68865,
+      139.75357
+     ],
+     [
+      35.68873,
+      139.75076
+     ],
+     [
+      35.68787,
+      139.74815
+     ],
+     [
+      35.68619,
+      139.74614
+     ],
+     [
+      35.68394,
+      139.74505
+     ],
+     [
+      35.68148,
+      139.74502
+     ],
+     [
+      35.67917,
+      139.74607
+     ],
+     [
+      35.67737,
+      139.74804
+     ],
+     [
+      35.67635,
+      139.75063
+     ],
+     [
+      35.67627,
+      139.75344
+     ],
+     [
+      35.67713,
+      139.75605
+     ],
+     [
+      35.67881,
+      139.75806
+     ],
+     [
+      35.68106,
+      139.75915
+     ]
+    ],
+    [
+     [
+      35.67369,
+      139.7586
+     ],
+     [
+      35.67465,
+      139.75812
+     ],
+     [
+      35.67524,
+      139.75685
+     ],
+     [
+      35.67524,
+      139.75527
+     ],
+     [
+      35.67465,
+      139.754
+     ],
+     [
+      35.67369,
+      139.75352
+     ],
+     [
+      35.67273,
+      139.754
+     ],
+     [
+      35.67214,
+      139.75527
+     ],
+     [
+      35.67214,
+      139.75685
+     ],
+     [
+      35.67273,
+      139.75812
+     ]
+    ],
+    [
+     [
+      35.71222,
+      139.77609
+     ],
+     [
+      35.71403,
+      139.77542
+     ],
+     [
+      35.71535,
+      139.7736
+     ],
+     [
+      35.71584,
+      139.77111
+     ],
+     [
+      35.71535,
+      139.76862
+     ],
+     [
+      35.71403,
+      139.7668
+     ],
+     [
+      35.71222,
+      139.76613
+     ],
+     [
+      35.71041,
+      139.7668
+     ],
+     [
+      35.70909,
+      139.76862
+     ],
+     [
+      35.7086,
+      139.77111
+     ],
+     [
+      35.70909,
+      139.7736
+     ],
+     [
+      35.71041,
+      139.77542
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Ginza brick town (≈)",
+   "style": "georgian",
+   "poly": [
+    [
+     35.666,
+     139.761
+    ],
+    [
+     35.675,
+     139.768
+    ],
+    [
+     35.673,
+     139.771
+    ],
+    [
+     35.664,
+     139.7645
+    ]
+   ],
+   "from": 1872.5,
+   "to": 1877,
+   "density": 0.9,
+   "grain_m": 45,
+   "grow_from": [
+    35.6717,
+    139.765
+   ],
+   "grid_deg": -40
+  },
+  {
+   "name": "Meiji Tokyo (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     35.635,
+     139.725
+    ],
+    [
+     35.655,
+     139.705
+    ],
+    [
+     35.695,
+     139.695
+    ],
+    [
+     35.725,
+     139.715
+    ],
+    [
+     35.74,
+     139.75
+    ],
+    [
+     35.742,
+     139.79
+    ],
+    [
+     35.73,
+     139.815
+    ],
+    [
+     35.695,
+     139.825
+    ],
+    [
+     35.668,
+     139.82
+    ],
+    [
+     35.66,
+     139.78
+    ],
+    [
+     35.645,
+     139.75
+    ]
+   ],
+   "from": 1880,
+   "to": 1915,
+   "density": 0.45,
+   "grain_m": 70,
+   "grow_from": [
+    35.68083,
+    139.76694
+   ],
+   "holes": [
+    [
+     [
+      35.68391,
+      139.7619
+     ],
+     [
+      35.68653,
+      139.76057
+     ],
+     [
+      35.68854,
+      139.75794
+     ],
+     [
+      35.68962,
+      139.75443
+     ],
+     [
+      35.68963,
+      139.75056
+     ],
+     [
+      35.68854,
+      139.74693
+     ],
+     [
+      35.68654,
+      139.74408
+     ],
+     [
+      35.68392,
+      139.74246
+     ],
+     [
+      35.68109,
+      139.7423
+     ],
+     [
+      35.67847,
+      139.74363
+     ],
+     [
+      35.67646,
+      139.74626
+     ],
+     [
+      35.67538,
+      139.74977
+     ],
+     [
+      35.67537,
+      139.75364
+     ],
+     [
+      35.67646,
+      139.75727
+     ],
+     [
+      35.67846,
+      139.76012
+     ],
+     [
+      35.68108,
+      139.76174
+     ]
+    ],
+    [
+     [
+      35.666,
+      139.761
+     ],
+     [
+      35.675,
+      139.768
+     ],
+     [
+      35.673,
+      139.771
+     ],
+     [
+      35.664,
+      139.7645
+     ]
+    ],
+    [
+     [
+      35.68352,
+      139.75918
+     ],
+     [
+      35.68583,
+      139.75813
+     ],
+     [
+      35.68763,
+      139.75616
+     ],
+     [
+      35.68865,
+      139.75357
+     ],
+     [
+      35.68873,
+      139.75076
+     ],
+     [
+      35.68787,
+      139.74815
+     ],
+     [
+      35.68619,
+      139.74614
+     ],
+     [
+      35.68394,
+      139.74505
+     ],
+     [
+      35.68148,
+      139.74502
+     ],
+     [
+      35.67917,
+      139.74607
+     ],
+     [
+      35.67737,
+      139.74804
+     ],
+     [
+      35.67635,
+      139.75063
+     ],
+     [
+      35.67627,
+      139.75344
+     ],
+     [
+      35.67713,
+      139.75605
+     ],
+     [
+      35.67881,
+      139.75806
+     ],
+     [
+      35.68106,
+      139.75915
+     ]
+    ],
+    [
+     [
+      35.67369,
+      139.7586
+     ],
+     [
+      35.67465,
+      139.75812
+     ],
+     [
+      35.67524,
+      139.75685
+     ],
+     [
+      35.67524,
+      139.75527
+     ],
+     [
+      35.67465,
+      139.754
+     ],
+     [
+      35.67369,
+      139.75352
+     ],
+     [
+      35.67273,
+      139.754
+     ],
+     [
+      35.67214,
+      139.75527
+     ],
+     [
+      35.67214,
+      139.75685
+     ],
+     [
+      35.67273,
+      139.75812
+     ]
+    ],
+    [
+     [
+      35.71222,
+      139.77609
+     ],
+     [
+      35.71403,
+      139.77542
+     ],
+     [
+      35.71535,
+      139.7736
+     ],
+     [
+      35.71584,
+      139.77111
+     ],
+     [
+      35.71535,
+      139.76862
+     ],
+     [
+      35.71403,
+      139.7668
+     ],
+     [
+      35.71222,
+      139.76613
+     ],
+     [
+      35.71041,
+      139.7668
+     ],
+     [
+      35.70909,
+      139.76862
+     ],
+     [
+      35.7086,
+      139.77111
+     ],
+     [
+      35.70909,
+      139.7736
+     ],
+     [
+      35.71041,
+      139.77542
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Tokyo City outskirts (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     35.625,
+     139.72
+    ],
+    [
+     35.65,
+     139.695
+    ],
+    [
+     35.7,
+     139.69
+    ],
+    [
+     35.74,
+     139.71
+    ],
+    [
+     35.755,
+     139.76
+    ],
+    [
+     35.75,
+     139.81
+    ],
+    [
+     35.72,
+     139.84
+    ],
+    [
+     35.675,
+     139.84
+    ],
+    [
+     35.66,
+     139.79
+    ],
+    [
+     35.64,
+     139.755
+    ]
+   ],
+   "from": 1895,
+   "to": 1922,
+   "density": 0.5,
+   "grain_m": 80,
+   "grow_from": [
+    35.695,
+    139.74
+   ],
+   "holes": [
+    [
+     [
+      35.635,
+      139.725
+     ],
+     [
+      35.655,
+      139.705
+     ],
+     [
+      35.695,
+      139.695
+     ],
+     [
+      35.725,
+      139.715
+     ],
+     [
+      35.74,
+      139.75
+     ],
+     [
+      35.742,
+      139.79
+     ],
+     [
+      35.73,
+      139.815
+     ],
+     [
+      35.695,
+      139.825
+     ],
+     [
+      35.668,
+      139.82
+     ],
+     [
+      35.66,
+      139.78
+     ],
+     [
+      35.645,
+      139.75
+     ]
+    ],
+    [
+     [
+      35.68352,
+      139.75918
+     ],
+     [
+      35.68583,
+      139.75813
+     ],
+     [
+      35.68763,
+      139.75616
+     ],
+     [
+      35.68865,
+      139.75357
+     ],
+     [
+      35.68873,
+      139.75076
+     ],
+     [
+      35.68787,
+      139.74815
+     ],
+     [
+      35.68619,
+      139.74614
+     ],
+     [
+      35.68394,
+      139.74505
+     ],
+     [
+      35.68148,
+      139.74502
+     ],
+     [
+      35.67917,
+      139.74607
+     ],
+     [
+      35.67737,
+      139.74804
+     ],
+     [
+      35.67635,
+      139.75063
+     ],
+     [
+      35.67627,
+      139.75344
+     ],
+     [
+      35.67713,
+      139.75605
+     ],
+     [
+      35.67881,
+      139.75806
+     ],
+     [
+      35.68106,
+      139.75915
+     ]
+    ],
+    [
+     [
+      35.67369,
+      139.7586
+     ],
+     [
+      35.67465,
+      139.75812
+     ],
+     [
+      35.67524,
+      139.75685
+     ],
+     [
+      35.67524,
+      139.75527
+     ],
+     [
+      35.67465,
+      139.754
+     ],
+     [
+      35.67369,
+      139.75352
+     ],
+     [
+      35.67273,
+      139.754
+     ],
+     [
+      35.67214,
+      139.75527
+     ],
+     [
+      35.67214,
+      139.75685
+     ],
+     [
+      35.67273,
+      139.75812
+     ]
+    ],
+    [
+     [
+      35.71222,
+      139.77609
+     ],
+     [
+      35.71403,
+      139.77542
+     ],
+     [
+      35.71535,
+      139.7736
+     ],
+     [
+      35.71584,
+      139.77111
+     ],
+     [
+      35.71535,
+      139.76862
+     ],
+     [
+      35.71403,
+      139.7668
+     ],
+     [
+      35.71222,
+      139.76613
+     ],
+     [
+      35.71041,
+      139.7668
+     ],
+     [
+      35.70909,
+      139.76862
+     ],
+     [
+      35.7086,
+      139.77111
+     ],
+     [
+      35.70909,
+      139.7736
+     ],
+     [
+      35.71041,
+      139.77542
+     ]
+    ],
+    [
+     [
+      35.685,
+      139.71664
+     ],
+     [
+      35.68658,
+      139.71575
+     ],
+     [
+      35.68774,
+      139.71332
+     ],
+     [
+      35.68817,
+      139.71
+     ],
+     [
+      35.68774,
+      139.70668
+     ],
+     [
+      35.68658,
+      139.70425
+     ],
+     [
+      35.685,
+      139.70336
+     ],
+     [
+      35.68342,
+      139.70425
+     ],
+     [
+      35.68226,
+      139.70668
+     ],
+     [
+      35.68183,
+      139.71
+     ],
+     [
+      35.68226,
+      139.71332
+     ],
+     [
+      35.68342,
+      139.71575
+     ]
+    ],
+    [
+     [
+      35.6764,
+      139.70538
+     ],
+     [
+      35.67934,
+      139.70457
+     ],
+     [
+      35.68149,
+      139.70234
+     ],
+     [
+      35.68228,
+      139.6993
+     ],
+     [
+      35.68149,
+      139.69626
+     ],
+     [
+      35.67934,
+      139.69403
+     ],
+     [
+      35.6764,
+      139.69322
+     ],
+     [
+      35.67346,
+      139.69403
+     ],
+     [
+      35.67131,
+      139.69626
+     ],
+     [
+      35.67052,
+      139.6993
+     ],
+     [
+      35.67131,
+      139.70234
+     ],
+     [
+      35.67346,
+      139.70457
+     ]
+    ],
+    [
+     [
+      35.67,
+      139.69998
+     ],
+     [
+      35.67159,
+      139.69903
+     ],
+     [
+      35.67258,
+      139.69654
+     ],
+     [
+      35.67258,
+      139.69346
+     ],
+     [
+      35.67159,
+      139.69097
+     ],
+     [
+      35.67,
+      139.69002
+     ],
+     [
+      35.66841,
+      139.69097
+     ],
+     [
+      35.66742,
+      139.69346
+     ],
+     [
+      35.66742,
+      139.69654
+     ],
+     [
+      35.66841,
+      139.69903
+     ]
+    ],
+    [
+     [
+      35.54338,
+      139.80218
+     ],
+     [
+      35.54946,
+      139.80369
+     ],
+     [
+      35.55631,
+      139.80073
+     ],
+     [
+      35.56257,
+      139.79388
+     ],
+     [
+      35.567,
+      139.78451
+     ],
+     [
+      35.56872,
+      139.77446
+     ],
+     [
+      35.56739,
+      139.76573
+     ],
+     [
+      35.56328,
+      139.76004
+     ],
+     [
+      35.5572,
+      139.75853
+     ],
+     [
+      35.55035,
+      139.76149
+     ],
+     [
+      35.54409,
+      139.76834
+     ],
+     [
+      35.53966,
+      139.77771
+     ],
+     [
+      35.53794,
+      139.78776
+     ],
+     [
+      35.53927,
+      139.79649
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Eastern factories (≈)",
+   "style": "industrial",
+   "poly": [
+    [
+     35.73,
+     139.8
+    ],
+    [
+     35.735,
+     139.845
+    ],
+    [
+     35.68,
+     139.85
+    ],
+    [
+     35.675,
+     139.81
+    ],
+    [
+     35.7,
+     139.8
+    ]
+   ],
+   "from": 1895,
+   "to": 1922,
+   "density": 0.45,
+   "grain_m": 100,
+   "grow_from": [
+    35.705,
+    139.82
+   ],
+   "holes": [
+    [
+     [
+      35.715,
+      139.8
+     ],
+     [
+      35.715,
+      139.82
+     ],
+     [
+      35.688,
+      139.82
+     ],
+     [
+      35.688,
+      139.793
+     ],
+     [
+      35.703,
+      139.799
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Rebuilt after 1923 (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     35.665,
+     139.762
+    ],
+    [
+     35.695,
+     139.758
+    ],
+    [
+     35.72,
+     139.78
+    ],
+    [
+     35.723,
+     139.81
+    ],
+    [
+     35.695,
+     139.825
+    ],
+    [
+     35.67,
+     139.815
+    ],
+    [
+     35.664,
+     139.78
+    ]
+   ],
+   "from": 1924,
+   "to": 1931,
+   "density": 0.7,
+   "grain_m": 65,
+   "grow_from": [
+    35.695,
+    139.79
+   ],
+   "holes": [
+    [
+     [
+      35.68391,
+      139.7619
+     ],
+     [
+      35.68653,
+      139.76057
+     ],
+     [
+      35.68854,
+      139.75794
+     ],
+     [
+      35.68962,
+      139.75443
+     ],
+     [
+      35.68963,
+      139.75056
+     ],
+     [
+      35.68854,
+      139.74693
+     ],
+     [
+      35.68654,
+      139.74408
+     ],
+     [
+      35.68392,
+      139.74246
+     ],
+     [
+      35.68109,
+      139.7423
+     ],
+     [
+      35.67847,
+      139.74363
+     ],
+     [
+      35.67646,
+      139.74626
+     ],
+     [
+      35.67538,
+      139.74977
+     ],
+     [
+      35.67537,
+      139.75364
+     ],
+     [
+      35.67646,
+      139.75727
+     ],
+     [
+      35.67846,
+      139.76012
+     ],
+     [
+      35.68108,
+      139.76174
+     ]
+    ],
+    [
+     [
+      35.68352,
+      139.75918
+     ],
+     [
+      35.68583,
+      139.75813
+     ],
+     [
+      35.68763,
+      139.75616
+     ],
+     [
+      35.68865,
+      139.75357
+     ],
+     [
+      35.68873,
+      139.75076
+     ],
+     [
+      35.68787,
+      139.74815
+     ],
+     [
+      35.68619,
+      139.74614
+     ],
+     [
+      35.68394,
+      139.74505
+     ],
+     [
+      35.68148,
+      139.74502
+     ],
+     [
+      35.67917,
+      139.74607
+     ],
+     [
+      35.67737,
+      139.74804
+     ],
+     [
+      35.67635,
+      139.75063
+     ],
+     [
+      35.67627,
+      139.75344
+     ],
+     [
+      35.67713,
+      139.75605
+     ],
+     [
+      35.67881,
+      139.75806
+     ],
+     [
+      35.68106,
+      139.75915
+     ]
+    ],
+    [
+     [
+      35.67369,
+      139.7586
+     ],
+     [
+      35.67465,
+      139.75812
+     ],
+     [
+      35.67524,
+      139.75685
+     ],
+     [
+      35.67524,
+      139.75527
+     ],
+     [
+      35.67465,
+      139.754
+     ],
+     [
+      35.67369,
+      139.75352
+     ],
+     [
+      35.67273,
+      139.754
+     ],
+     [
+      35.67214,
+      139.75527
+     ],
+     [
+      35.67214,
+      139.75685
+     ],
+     [
+      35.67273,
+      139.75812
+     ]
+    ],
+    [
+     [
+      35.71222,
+      139.77609
+     ],
+     [
+      35.71403,
+      139.77542
+     ],
+     [
+      35.71535,
+      139.7736
+     ],
+     [
+      35.71584,
+      139.77111
+     ],
+     [
+      35.71535,
+      139.76862
+     ],
+     [
+      35.71403,
+      139.7668
+     ],
+     [
+      35.71222,
+      139.76613
+     ],
+     [
+      35.71041,
+      139.7668
+     ],
+     [
+      35.70909,
+      139.76862
+     ],
+     [
+      35.7086,
+      139.77111
+     ],
+     [
+      35.70909,
+      139.7736
+     ],
+     [
+      35.71041,
+      139.77542
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Greater Tokyo, 35 wards (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     35.56,
+     139.67
+    ],
+    [
+     35.63,
+     139.61
+    ],
+    [
+     35.72,
+     139.61
+    ],
+    [
+     35.79,
+     139.67
+    ],
+    [
+     35.8,
+     139.76
+    ],
+    [
+     35.78,
+     139.87
+    ],
+    [
+     35.71,
+     139.9
+    ],
+    [
+     35.64,
+     139.87
+    ],
+    [
+     35.58,
+     139.75
+    ]
+   ],
+   "from": 1932,
+   "to": 1942,
+   "density": 0.45,
+   "grain_m": 110,
+   "grow_from": [
+    35.69,
+    139.73
+   ],
+   "holes": [
+    [
+     [
+      35.625,
+      139.72
+     ],
+     [
+      35.65,
+      139.695
+     ],
+     [
+      35.7,
+      139.69
+     ],
+     [
+      35.74,
+      139.71
+     ],
+     [
+      35.755,
+      139.76
+     ],
+     [
+      35.75,
+      139.81
+     ],
+     [
+      35.72,
+      139.84
+     ],
+     [
+      35.675,
+      139.84
+     ],
+     [
+      35.66,
+      139.79
+     ],
+     [
+      35.64,
+      139.755
+     ]
+    ],
+    [
+     [
+      35.68352,
+      139.75918
+     ],
+     [
+      35.68583,
+      139.75813
+     ],
+     [
+      35.68763,
+      139.75616
+     ],
+     [
+      35.68865,
+      139.75357
+     ],
+     [
+      35.68873,
+      139.75076
+     ],
+     [
+      35.68787,
+      139.74815
+     ],
+     [
+      35.68619,
+      139.74614
+     ],
+     [
+      35.68394,
+      139.74505
+     ],
+     [
+      35.68148,
+      139.74502
+     ],
+     [
+      35.67917,
+      139.74607
+     ],
+     [
+      35.67737,
+      139.74804
+     ],
+     [
+      35.67635,
+      139.75063
+     ],
+     [
+      35.67627,
+      139.75344
+     ],
+     [
+      35.67713,
+      139.75605
+     ],
+     [
+      35.67881,
+      139.75806
+     ],
+     [
+      35.68106,
+      139.75915
+     ]
+    ],
+    [
+     [
+      35.67369,
+      139.7586
+     ],
+     [
+      35.67465,
+      139.75812
+     ],
+     [
+      35.67524,
+      139.75685
+     ],
+     [
+      35.67524,
+      139.75527
+     ],
+     [
+      35.67465,
+      139.754
+     ],
+     [
+      35.67369,
+      139.75352
+     ],
+     [
+      35.67273,
+      139.754
+     ],
+     [
+      35.67214,
+      139.75527
+     ],
+     [
+      35.67214,
+      139.75685
+     ],
+     [
+      35.67273,
+      139.75812
+     ]
+    ],
+    [
+     [
+      35.71222,
+      139.77609
+     ],
+     [
+      35.71403,
+      139.77542
+     ],
+     [
+      35.71535,
+      139.7736
+     ],
+     [
+      35.71584,
+      139.77111
+     ],
+     [
+      35.71535,
+      139.76862
+     ],
+     [
+      35.71403,
+      139.7668
+     ],
+     [
+      35.71222,
+      139.76613
+     ],
+     [
+      35.71041,
+      139.7668
+     ],
+     [
+      35.70909,
+      139.76862
+     ],
+     [
+      35.7086,
+      139.77111
+     ],
+     [
+      35.70909,
+      139.7736
+     ],
+     [
+      35.71041,
+      139.77542
+     ]
+    ],
+    [
+     [
+      35.685,
+      139.71664
+     ],
+     [
+      35.68658,
+      139.71575
+     ],
+     [
+      35.68774,
+      139.71332
+     ],
+     [
+      35.68817,
+      139.71
+     ],
+     [
+      35.68774,
+      139.70668
+     ],
+     [
+      35.68658,
+      139.70425
+     ],
+     [
+      35.685,
+      139.70336
+     ],
+     [
+      35.68342,
+      139.70425
+     ],
+     [
+      35.68226,
+      139.70668
+     ],
+     [
+      35.68183,
+      139.71
+     ],
+     [
+      35.68226,
+      139.71332
+     ],
+     [
+      35.68342,
+      139.71575
+     ]
+    ],
+    [
+     [
+      35.6764,
+      139.70538
+     ],
+     [
+      35.67934,
+      139.70457
+     ],
+     [
+      35.68149,
+      139.70234
+     ],
+     [
+      35.68228,
+      139.6993
+     ],
+     [
+      35.68149,
+      139.69626
+     ],
+     [
+      35.67934,
+      139.69403
+     ],
+     [
+      35.6764,
+      139.69322
+     ],
+     [
+      35.67346,
+      139.69403
+     ],
+     [
+      35.67131,
+      139.69626
+     ],
+     [
+      35.67052,
+      139.6993
+     ],
+     [
+      35.67131,
+      139.70234
+     ],
+     [
+      35.67346,
+      139.70457
+     ]
+    ],
+    [
+     [
+      35.67,
+      139.69998
+     ],
+     [
+      35.67159,
+      139.69903
+     ],
+     [
+      35.67258,
+      139.69654
+     ],
+     [
+      35.67258,
+      139.69346
+     ],
+     [
+      35.67159,
+      139.69097
+     ],
+     [
+      35.67,
+      139.69002
+     ],
+     [
+      35.66841,
+      139.69097
+     ],
+     [
+      35.66742,
+      139.69346
+     ],
+     [
+      35.66742,
+      139.69654
+     ],
+     [
+      35.66841,
+      139.69903
+     ]
+    ],
+    [
+     [
+      35.54338,
+      139.80218
+     ],
+     [
+      35.54946,
+      139.80369
+     ],
+     [
+      35.55631,
+      139.80073
+     ],
+     [
+      35.56257,
+      139.79388
+     ],
+     [
+      35.567,
+      139.78451
+     ],
+     [
+      35.56872,
+      139.77446
+     ],
+     [
+      35.56739,
+      139.76573
+     ],
+     [
+      35.56328,
+      139.76004
+     ],
+     [
+      35.5572,
+      139.75853
+     ],
+     [
+      35.55035,
+      139.76149
+     ],
+     [
+      35.54409,
+      139.76834
+     ],
+     [
+      35.53966,
+      139.77771
+     ],
+     [
+      35.53794,
+      139.78776
+     ],
+     [
+      35.53927,
+      139.79649
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Rebuilt after 1945 (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     35.665,
+     139.775
+    ],
+    [
+     35.7,
+     139.772
+    ],
+    [
+     35.73,
+     139.79
+    ],
+    [
+     35.735,
+     139.825
+    ],
+    [
+     35.705,
+     139.845
+    ],
+    [
+     35.668,
+     139.835
+    ]
+   ],
+   "from": 1946,
+   "to": 1956,
+   "density": 0.65,
+   "grain_m": 75,
+   "grow_from": [
+    35.7,
+    139.8
+   ]
+  },
+  {
+   "name": "Postwar city (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     35.625,
+     139.72
+    ],
+    [
+     35.65,
+     139.695
+    ],
+    [
+     35.7,
+     139.69
+    ],
+    [
+     35.74,
+     139.71
+    ],
+    [
+     35.755,
+     139.76
+    ],
+    [
+     35.75,
+     139.81
+    ],
+    [
+     35.72,
+     139.84
+    ],
+    [
+     35.675,
+     139.84
+    ],
+    [
+     35.66,
+     139.79
+    ],
+    [
+     35.64,
+     139.755
+    ]
+   ],
+   "from": 1955,
+   "to": 1975,
+   "density": 0.35,
+   "grain_m": 130,
+   "grow_from": [
+    35.69,
+    139.75
+   ],
+   "holes": [
+    [
+     [
+      35.68391,
+      139.7619
+     ],
+     [
+      35.68653,
+      139.76057
+     ],
+     [
+      35.68854,
+      139.75794
+     ],
+     [
+      35.68962,
+      139.75443
+     ],
+     [
+      35.68963,
+      139.75056
+     ],
+     [
+      35.68854,
+      139.74693
+     ],
+     [
+      35.68654,
+      139.74408
+     ],
+     [
+      35.68392,
+      139.74246
+     ],
+     [
+      35.68109,
+      139.7423
+     ],
+     [
+      35.67847,
+      139.74363
+     ],
+     [
+      35.67646,
+      139.74626
+     ],
+     [
+      35.67538,
+      139.74977
+     ],
+     [
+      35.67537,
+      139.75364
+     ],
+     [
+      35.67646,
+      139.75727
+     ],
+     [
+      35.67846,
+      139.76012
+     ],
+     [
+      35.68108,
+      139.76174
+     ]
+    ],
+    [
+     [
+      35.68352,
+      139.75918
+     ],
+     [
+      35.68583,
+      139.75813
+     ],
+     [
+      35.68763,
+      139.75616
+     ],
+     [
+      35.68865,
+      139.75357
+     ],
+     [
+      35.68873,
+      139.75076
+     ],
+     [
+      35.68787,
+      139.74815
+     ],
+     [
+      35.68619,
+      139.74614
+     ],
+     [
+      35.68394,
+      139.74505
+     ],
+     [
+      35.68148,
+      139.74502
+     ],
+     [
+      35.67917,
+      139.74607
+     ],
+     [
+      35.67737,
+      139.74804
+     ],
+     [
+      35.67635,
+      139.75063
+     ],
+     [
+      35.67627,
+      139.75344
+     ],
+     [
+      35.67713,
+      139.75605
+     ],
+     [
+      35.67881,
+      139.75806
+     ],
+     [
+      35.68106,
+      139.75915
+     ]
+    ],
+    [
+     [
+      35.67369,
+      139.7586
+     ],
+     [
+      35.67465,
+      139.75812
+     ],
+     [
+      35.67524,
+      139.75685
+     ],
+     [
+      35.67524,
+      139.75527
+     ],
+     [
+      35.67465,
+      139.754
+     ],
+     [
+      35.67369,
+      139.75352
+     ],
+     [
+      35.67273,
+      139.754
+     ],
+     [
+      35.67214,
+      139.75527
+     ],
+     [
+      35.67214,
+      139.75685
+     ],
+     [
+      35.67273,
+      139.75812
+     ]
+    ],
+    [
+     [
+      35.71222,
+      139.77609
+     ],
+     [
+      35.71403,
+      139.77542
+     ],
+     [
+      35.71535,
+      139.7736
+     ],
+     [
+      35.71584,
+      139.77111
+     ],
+     [
+      35.71535,
+      139.76862
+     ],
+     [
+      35.71403,
+      139.7668
+     ],
+     [
+      35.71222,
+      139.76613
+     ],
+     [
+      35.71041,
+      139.7668
+     ],
+     [
+      35.70909,
+      139.76862
+     ],
+     [
+      35.7086,
+      139.77111
+     ],
+     [
+      35.70909,
+      139.7736
+     ],
+     [
+      35.71041,
+      139.77542
+     ]
+    ],
+    [
+     [
+      35.685,
+      139.71664
+     ],
+     [
+      35.68658,
+      139.71575
+     ],
+     [
+      35.68774,
+      139.71332
+     ],
+     [
+      35.68817,
+      139.71
+     ],
+     [
+      35.68774,
+      139.70668
+     ],
+     [
+      35.68658,
+      139.70425
+     ],
+     [
+      35.685,
+      139.70336
+     ],
+     [
+      35.68342,
+      139.70425
+     ],
+     [
+      35.68226,
+      139.70668
+     ],
+     [
+      35.68183,
+      139.71
+     ],
+     [
+      35.68226,
+      139.71332
+     ],
+     [
+      35.68342,
+      139.71575
+     ]
+    ],
+    [
+     [
+      35.6764,
+      139.70538
+     ],
+     [
+      35.67934,
+      139.70457
+     ],
+     [
+      35.68149,
+      139.70234
+     ],
+     [
+      35.68228,
+      139.6993
+     ],
+     [
+      35.68149,
+      139.69626
+     ],
+     [
+      35.67934,
+      139.69403
+     ],
+     [
+      35.6764,
+      139.69322
+     ],
+     [
+      35.67346,
+      139.69403
+     ],
+     [
+      35.67131,
+      139.69626
+     ],
+     [
+      35.67052,
+      139.6993
+     ],
+     [
+      35.67131,
+      139.70234
+     ],
+     [
+      35.67346,
+      139.70457
+     ]
+    ],
+    [
+     [
+      35.67,
+      139.69998
+     ],
+     [
+      35.67159,
+      139.69903
+     ],
+     [
+      35.67258,
+      139.69654
+     ],
+     [
+      35.67258,
+      139.69346
+     ],
+     [
+      35.67159,
+      139.69097
+     ],
+     [
+      35.67,
+      139.69002
+     ],
+     [
+      35.66841,
+      139.69097
+     ],
+     [
+      35.66742,
+      139.69346
+     ],
+     [
+      35.66742,
+      139.69654
+     ],
+     [
+      35.66841,
+      139.69903
+     ]
+    ],
+    [
+     [
+      35.54338,
+      139.80218
+     ],
+     [
+      35.54946,
+      139.80369
+     ],
+     [
+      35.55631,
+      139.80073
+     ],
+     [
+      35.56257,
+      139.79388
+     ],
+     [
+      35.567,
+      139.78451
+     ],
+     [
+      35.56872,
+      139.77446
+     ],
+     [
+      35.56739,
+      139.76573
+     ],
+     [
+      35.56328,
+      139.76004
+     ],
+     [
+      35.5572,
+      139.75853
+     ],
+     [
+      35.55035,
+      139.76149
+     ],
+     [
+      35.54409,
+      139.76834
+     ],
+     [
+      35.53966,
+      139.77771
+     ],
+     [
+      35.53794,
+      139.78776
+     ],
+     [
+      35.53927,
+      139.79649
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Suburbs of the metropolis (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     35.47,
+     139.45
+    ],
+    [
+     35.62,
+     139.4
+    ],
+    [
+     35.83,
+     139.46
+    ],
+    [
+     35.89,
+     139.65
+    ],
+    [
+     35.89,
+     139.95
+    ],
+    [
+     35.77,
+     140.02
+    ],
+    [
+     35.65,
+     140.03
+    ],
+    [
+     35.6,
+     139.93
+    ],
+    [
+     35.63,
+     139.88
+    ],
+    [
+     35.55,
+     139.77
+    ],
+    [
+     35.48,
+     139.66
+    ]
+   ],
+   "from": 1955,
+   "to": 2000,
+   "density": 0.4,
+   "grain_m": 230,
+   "grow_from": [
+    35.69,
+    139.74
+   ],
+   "holes": [
+    [
+     [
+      35.56,
+      139.67
+     ],
+     [
+      35.63,
+      139.61
+     ],
+     [
+      35.72,
+      139.61
+     ],
+     [
+      35.79,
+      139.67
+     ],
+     [
+      35.8,
+      139.76
+     ],
+     [
+      35.78,
+      139.87
+     ],
+     [
+      35.71,
+      139.9
+     ],
+     [
+      35.64,
+      139.87
+     ],
+     [
+      35.58,
+      139.75
+     ]
+    ],
+    [
+     [
+      35.68352,
+      139.75918
+     ],
+     [
+      35.68583,
+      139.75813
+     ],
+     [
+      35.68763,
+      139.75616
+     ],
+     [
+      35.68865,
+      139.75357
+     ],
+     [
+      35.68873,
+      139.75076
+     ],
+     [
+      35.68787,
+      139.74815
+     ],
+     [
+      35.68619,
+      139.74614
+     ],
+     [
+      35.68394,
+      139.74505
+     ],
+     [
+      35.68148,
+      139.74502
+     ],
+     [
+      35.67917,
+      139.74607
+     ],
+     [
+      35.67737,
+      139.74804
+     ],
+     [
+      35.67635,
+      139.75063
+     ],
+     [
+      35.67627,
+      139.75344
+     ],
+     [
+      35.67713,
+      139.75605
+     ],
+     [
+      35.67881,
+      139.75806
+     ],
+     [
+      35.68106,
+      139.75915
+     ]
+    ],
+    [
+     [
+      35.67369,
+      139.7586
+     ],
+     [
+      35.67465,
+      139.75812
+     ],
+     [
+      35.67524,
+      139.75685
+     ],
+     [
+      35.67524,
+      139.75527
+     ],
+     [
+      35.67465,
+      139.754
+     ],
+     [
+      35.67369,
+      139.75352
+     ],
+     [
+      35.67273,
+      139.754
+     ],
+     [
+      35.67214,
+      139.75527
+     ],
+     [
+      35.67214,
+      139.75685
+     ],
+     [
+      35.67273,
+      139.75812
+     ]
+    ],
+    [
+     [
+      35.71222,
+      139.77609
+     ],
+     [
+      35.71403,
+      139.77542
+     ],
+     [
+      35.71535,
+      139.7736
+     ],
+     [
+      35.71584,
+      139.77111
+     ],
+     [
+      35.71535,
+      139.76862
+     ],
+     [
+      35.71403,
+      139.7668
+     ],
+     [
+      35.71222,
+      139.76613
+     ],
+     [
+      35.71041,
+      139.7668
+     ],
+     [
+      35.70909,
+      139.76862
+     ],
+     [
+      35.7086,
+      139.77111
+     ],
+     [
+      35.70909,
+      139.7736
+     ],
+     [
+      35.71041,
+      139.77542
+     ]
+    ],
+    [
+     [
+      35.685,
+      139.71664
+     ],
+     [
+      35.68658,
+      139.71575
+     ],
+     [
+      35.68774,
+      139.71332
+     ],
+     [
+      35.68817,
+      139.71
+     ],
+     [
+      35.68774,
+      139.70668
+     ],
+     [
+      35.68658,
+      139.70425
+     ],
+     [
+      35.685,
+      139.70336
+     ],
+     [
+      35.68342,
+      139.70425
+     ],
+     [
+      35.68226,
+      139.70668
+     ],
+     [
+      35.68183,
+      139.71
+     ],
+     [
+      35.68226,
+      139.71332
+     ],
+     [
+      35.68342,
+      139.71575
+     ]
+    ],
+    [
+     [
+      35.6764,
+      139.70538
+     ],
+     [
+      35.67934,
+      139.70457
+     ],
+     [
+      35.68149,
+      139.70234
+     ],
+     [
+      35.68228,
+      139.6993
+     ],
+     [
+      35.68149,
+      139.69626
+     ],
+     [
+      35.67934,
+      139.69403
+     ],
+     [
+      35.6764,
+      139.69322
+     ],
+     [
+      35.67346,
+      139.69403
+     ],
+     [
+      35.67131,
+      139.69626
+     ],
+     [
+      35.67052,
+      139.6993
+     ],
+     [
+      35.67131,
+      139.70234
+     ],
+     [
+      35.67346,
+      139.70457
+     ]
+    ],
+    [
+     [
+      35.67,
+      139.69998
+     ],
+     [
+      35.67159,
+      139.69903
+     ],
+     [
+      35.67258,
+      139.69654
+     ],
+     [
+      35.67258,
+      139.69346
+     ],
+     [
+      35.67159,
+      139.69097
+     ],
+     [
+      35.67,
+      139.69002
+     ],
+     [
+      35.66841,
+      139.69097
+     ],
+     [
+      35.66742,
+      139.69346
+     ],
+     [
+      35.66742,
+      139.69654
+     ],
+     [
+      35.66841,
+      139.69903
+     ]
+    ],
+    [
+     [
+      35.54338,
+      139.80218
+     ],
+     [
+      35.54946,
+      139.80369
+     ],
+     [
+      35.55631,
+      139.80073
+     ],
+     [
+      35.56257,
+      139.79388
+     ],
+     [
+      35.567,
+      139.78451
+     ],
+     [
+      35.56872,
+      139.77446
+     ],
+     [
+      35.56739,
+      139.76573
+     ],
+     [
+      35.56328,
+      139.76004
+     ],
+     [
+      35.5572,
+      139.75853
+     ],
+     [
+      35.55035,
+      139.76149
+     ],
+     [
+      35.54409,
+      139.76834
+     ],
+     [
+      35.53966,
+      139.77771
+     ],
+     [
+      35.53794,
+      139.78776
+     ],
+     [
+      35.53927,
+      139.79649
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Shinjuku skyscrapers (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     35.686,
+     139.688
+    ],
+    [
+     35.695,
+     139.688
+    ],
+    [
+     35.695,
+     139.699
+    ],
+    [
+     35.686,
+     139.699
+    ]
+   ],
+   "from": 1971,
+   "to": 1995,
+   "density": 0.6,
+   "grain_m": 140,
+   "grow_from": [
+    35.68972,
+    139.69222
+   ]
+  },
+  {
+   "name": "Waterfront towers (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     35.66,
+     139.778
+    ],
+    [
+     35.66,
+     139.798
+    ],
+    [
+     35.638,
+     139.798
+    ],
+    [
+     35.638,
+     139.778
+    ]
+   ],
+   "from": 1995,
+   "to": 2018,
+   "density": 0.25,
+   "grain_m": 160,
+   "grow_from": [
+    35.64333,
+    139.78167
+   ]
+  },
+  {
+   "name": "Odaiba (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     35.632,
+     139.77
+    ],
+    [
+     35.632,
+     139.79
+    ],
+    [
+     35.62,
+     139.79
+    ],
+    [
+     35.62,
+     139.77
+    ]
+   ],
+   "from": 1990,
+   "to": 2000,
+   "density": 0.4,
+   "grain_m": 130,
+   "grow_from": [
+    35.62679,
+    139.77415
+   ]
+  },
+  {
+   "name": "Shiodome (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     35.66,
+     139.757
+    ],
+    [
+     35.668,
+     139.757
+    ],
+    [
+     35.668,
+     139.765
+    ],
+    [
+     35.66,
+     139.764
+    ]
+   ],
+   "from": 2002,
+   "to": 2006,
+   "density": 0.6,
+   "grain_m": 130,
+   "grow_from": [
+    35.66583,
+    139.76139
+   ]
+  },
+  {
+   "name": "Marunouchi towers (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     35.674,
+     139.76
+    ],
+    [
+     35.688,
+     139.762
+    ],
+    [
+     35.688,
+     139.77
+    ],
+    [
+     35.674,
+     139.768
+    ]
+   ],
+   "from": 1995,
+   "to": 2020,
+   "density": 0.45,
+   "grain_m": 140,
+   "grow_from": [
+    35.68083,
+    139.76694
+   ],
+   "holes": [
+    [
+     [
+      35.68083,
+      139.76893
+     ],
+     [
+      35.68121,
+      139.76835
+     ],
+     [
+      35.68137,
+      139.76694
+     ],
+     [
+      35.68121,
+      139.76553
+     ],
+     [
+      35.68083,
+      139.76495
+     ],
+     [
+      35.68045,
+      139.76553
+     ],
+     [
+      35.68029,
+      139.76694
+     ],
+     [
+      35.68045,
+      139.76835
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Sub-centre towers 1 (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     35.73028,
+     139.71692
+    ],
+    [
+     35.73241,
+     139.71586
+    ],
+    [
+     35.73372,
+     139.7131
+    ],
+    [
+     35.73372,
+     139.70968
+    ],
+    [
+     35.73241,
+     139.70692
+    ],
+    [
+     35.73028,
+     139.70586
+    ],
+    [
+     35.72815,
+     139.70692
+    ],
+    [
+     35.72684,
+     139.70968
+    ],
+    [
+     35.72684,
+     139.7131
+    ],
+    [
+     35.72815,
+     139.71586
+    ]
+   ],
+   "from": 1978,
+   "to": 2010,
+   "density": 0.3,
+   "grain_m": 160,
+   "grow_from": [
+    35.73028,
+    139.7169195171847
+   ]
+  },
+  {
+   "name": "Sub-centre towers 2 (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     35.6595,
+     139.7072
+    ],
+    [
+     35.66189,
+     139.70593
+    ],
+    [
+     35.66337,
+     139.70261
+    ],
+    [
+     35.66337,
+     139.69851
+    ],
+    [
+     35.66189,
+     139.69519
+    ],
+    [
+     35.6595,
+     139.69392
+    ],
+    [
+     35.65711,
+     139.69519
+    ],
+    [
+     35.65563,
+     139.69851
+    ],
+    [
+     35.65563,
+     139.70261
+    ],
+    [
+     35.65711,
+     139.70593
+    ]
+   ],
+   "from": 1982,
+   "to": 2010,
+   "density": 0.3,
+   "grain_m": 160,
+   "grow_from": [
+    35.6595,
+    139.70719542062164
+   ]
+  },
+  {
+   "name": "Sub-centre towers 3 (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     35.66044,
+     139.73712
+    ],
+    [
+     35.6631,
+     139.73564
+    ],
+    [
+     35.66474,
+     139.73177
+    ],
+    [
+     35.66474,
+     139.72699
+    ],
+    [
+     35.6631,
+     139.72312
+    ],
+    [
+     35.66044,
+     139.72164
+    ],
+    [
+     35.65778,
+     139.72312
+    ],
+    [
+     35.65614,
+     139.72699
+    ],
+    [
+     35.65614,
+     139.73177
+    ],
+    [
+     35.65778,
+     139.73564
+    ]
+   ],
+   "from": 1986,
+   "to": 2010,
+   "density": 0.3,
+   "grain_m": 160,
+   "grow_from": [
+    35.66044,
+    139.7371213240586
+   ]
+  },
+  {
+   "name": "Sub-centre towers 4 (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     35.62861,
+     139.7447
+    ],
+    [
+     35.63074,
+     139.74364
+    ],
+    [
+     35.63205,
+     139.74088
+    ],
+    [
+     35.63205,
+     139.73746
+    ],
+    [
+     35.63074,
+     139.7347
+    ],
+    [
+     35.62861,
+     139.73364
+    ],
+    [
+     35.62648,
+     139.7347
+    ],
+    [
+     35.62517,
+     139.73746
+    ],
+    [
+     35.62517,
+     139.74088
+    ],
+    [
+     35.62648,
+     139.74364
+    ]
+   ],
+   "from": 1990,
+   "to": 2010,
+   "density": 0.3,
+   "grain_m": 160,
+   "grow_from": [
+    35.62861,
+    139.7446995171847
+   ]
+  }
+ ],
+ "walls": [],
+ "roads": [
+  {
+   "name": "Tōkaidō (≈)",
+   "path": [
+    [
+     35.68399,
+     139.77448
+    ],
+    [
+     35.672,
+     139.766
+    ],
+    [
+     35.66,
+     139.757
+    ],
+    [
+     35.645,
+     139.748
+    ],
+    [
+     35.62192,
+     139.74476
+    ]
+   ],
+   "from": 1604,
+   "kind": "road",
+   "width_m": 14
+  },
+  {
+   "name": "Shimbashi–Yokohama railway (≈)",
+   "path": [
+    [
+     35.66583,
+     139.76139
+    ],
+    [
+     35.645,
+     139.747
+    ],
+    [
+     35.62,
+     139.738
+    ],
+    [
+     35.58,
+     139.73
+    ]
+   ],
+   "from": 1872.78,
+   "kind": "rail",
+   "width_m": 12
+  }
+ ],
+ "bridges": [
+  {
+   "name": "Senju Ōhashi (≈ ends)",
+   "path": [
+    [
+     35.74097,
+     139.79755
+    ],
+    [
+     35.73777,
+     139.79755
+    ]
+   ],
+   "built": 1594,
+   "style": "wood",
+   "width_m": 12
+  },
+  {
+   "name": "Ryōgoku Bridge (≈ ends)",
+   "path": [
+    [
+     35.69431,
+     139.78632
+    ],
+    [
+     35.69431,
+     139.79112
+    ]
+   ],
+   "built": 1659.5,
+   "style": "wood",
+   "width_m": 12
+  },
+  {
+   "name": "Azuma Bridge (≈ ends)",
+   "path": [
+    [
+     35.71011,
+     139.79733
+    ],
+    [
+     35.71011,
+     139.80053
+    ]
+   ],
+   "built": 1774,
+   "style": "wood",
+   "width_m": 12
+  },
+  {
+   "name": "Rainbow Bridge (≈ ends)",
+   "path": [
+    [
+     35.643,
+     139.756
+    ],
+    [
+     35.63651,
+     139.76315
+    ],
+    [
+     35.6325,
+     139.77
+    ]
+   ],
+   "built": 1993.65,
+   "style": "modern",
+   "width_m": 30
+  }
+ ],
+ "landmarks": [
+  {
+   "type": "temple",
+   "name": {
+    "en": "Sensō-ji",
+    "tr": "Sensō-ji"
+   },
+   "at": [
+    35.71472,
+    139.79675
+   ],
+   "built": 1100,
+   "size_m": [
+    60,
+    40,
+    20
+   ],
+   "rise_s": 5,
+   "removed": 1945.195,
+   "colors": {
+    "wall": "#c0392b",
+    "roof": "#3e3a37"
+   }
+  },
+  {
+   "type": "temple",
+   "name": {
+    "en": "Sensō-ji",
+    "tr": "Sensō-ji"
+   },
+   "at": [
+    35.71472,
+    139.79675
+   ],
+   "built": 1958,
+   "size_m": [
+    60,
+    40,
+    22
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#c0392b",
+    "roof": "#3e3a37"
+   }
+  },
+  {
+   "type": "castle",
+   "name": {
+    "en": "Ōta Dōkan's castle",
+    "tr": "Ōta Dōkan'ın kalesi"
+   },
+   "at": [
+    35.6825,
+    139.7521
+   ],
+   "built": 1457,
+   "size_m": [
+    180,
+    140,
+    10
+   ],
+   "rise_s": 5,
+   "removed": 1600,
+   "colors": {
+    "wall": "#b9ad94"
+   }
+  },
+  {
+   "type": "castle",
+   "name": {
+    "en": "Edo Castle",
+    "tr": "Edo Kalesi"
+   },
+   "at": [
+    35.6825,
+    139.7521
+   ],
+   "built": 1604,
+   "size_m": [
+    900,
+    700,
+    14
+   ],
+   "rise_s": 10,
+   "colors": {
+    "wall": "#d9d4c8"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Castle keep",
+    "tr": "Kalenin ana kulesi"
+   },
+   "at": [
+    35.6878,
+    139.7544
+   ],
+   "built": 1607,
+   "size_m": [
+    40,
+    34,
+    58
+   ],
+   "rise_s": 5,
+   "removed": 1657.2,
+   "scale": 1.4,
+   "colors": {
+    "wall": "#f1efe8",
+    "roof": "#3e3a37"
+   }
+  },
+  {
+   "type": "temple",
+   "name": {
+    "en": "Kan'ei-ji",
+    "tr": "Kan'ei-ji"
+   },
+   "at": [
+    35.71222,
+    139.77111
+   ],
+   "built": 1625,
+   "size_m": [
+    90,
+    60,
+    22
+   ],
+   "rise_s": 5,
+   "removed": 1868.45,
+   "colors": {
+    "wall": "#b33b2b",
+    "roof": "#3e3a37"
+   }
+  },
+  {
+   "type": "temple",
+   "name": {
+    "en": "Ueno Tōshō-gū",
+    "tr": "Ueno Tōshō-gū"
+   },
+   "at": [
+    35.7154,
+    139.7706
+   ],
+   "built": 1627,
+   "size_m": [
+    40,
+    30,
+    14
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#d4a640",
+    "roof": "#3e3a37"
+   }
+  },
+  {
+   "type": "temple",
+   "name": {
+    "en": "Tsukiji Hongan-ji",
+    "tr": "Tsukiji Hongan-ji"
+   },
+   "at": [
+    35.66647,
+    139.77231
+   ],
+   "built": 1662,
+   "size_m": [
+    70,
+    50,
+    20
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#cbb99a",
+    "roof": "#3e3a37"
+   }
+  },
+  {
+   "type": "fort",
+   "name": {
+    "en": "Daiba battery No. 3",
+    "tr": "3 No.lu Daiba bataryası"
+   },
+   "at": [
+    35.63349,
+    139.77188
+   ],
+   "built": 1853.95,
+   "size_m": [
+    160,
+    160,
+    6
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#8f8a7c"
+   }
+  },
+  {
+   "type": "temple",
+   "name": {
+    "en": "Yasukuni Shrine",
+    "tr": "Yasukuni Tapınağı"
+   },
+   "at": [
+    35.69396,
+    139.74269
+   ],
+   "built": 1869.5,
+   "size_m": [
+    50,
+    30,
+    16
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#d8d2c3",
+    "roof": "#3e3a37"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "Shimbashi Station",
+    "tr": "Shimbashi İstasyonu"
+   },
+   "at": [
+    35.66583,
+    139.76139
+   ],
+   "built": 1872.78,
+   "size_m": [
+    90,
+    30,
+    14
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#d8d2c3",
+    "roof": "#5d6165"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "Ueno Station",
+    "tr": "Ueno İstasyonu"
+   },
+   "at": [
+    35.71341,
+    139.77654
+   ],
+   "built": 1883.5,
+   "size_m": [
+    120,
+    40,
+    14
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#cfc5b4",
+    "roof": "#5d6165"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Ryōunkaku",
+    "tr": "Ryōunkaku"
+   },
+   "at": [
+    35.71557,
+    139.79338
+   ],
+   "built": 1890.8,
+   "size_m": [
+    16,
+    16,
+    52
+   ],
+   "rise_s": 5,
+   "removed": 1923.665,
+   "scale": 1.3,
+   "colors": {
+    "wall": "#a4513c"
+   }
+  },
+  {
+   "type": "station",
+   "name": {
+    "en": "Tokyo Station",
+    "tr": "Tokyo İstasyonu"
+   },
+   "at": [
+    35.68083,
+    139.76694
+   ],
+   "built": 1914.97,
+   "size_m": [
+    335,
+    30,
+    22
+   ],
+   "rise_s": 5,
+   "rot_deg": -70,
+   "scale": 1.0,
+   "colors": {
+    "wall": "#a8553f",
+    "roof": "#4a4f55"
+   }
+  },
+  {
+   "type": "temple",
+   "name": {
+    "en": "Meiji Shrine",
+    "tr": "Meiji Tapınağı"
+   },
+   "at": [
+    35.6764,
+    139.6993
+   ],
+   "built": 1920.84,
+   "size_m": [
+    70,
+    50,
+    18
+   ],
+   "rise_s": 5,
+   "removed": 1945.4,
+   "colors": {
+    "wall": "#c9b48e",
+    "roof": "#4d5a4a"
+   }
+  },
+  {
+   "type": "temple",
+   "name": {
+    "en": "Meiji Shrine",
+    "tr": "Meiji Tapınağı"
+   },
+   "at": [
+    35.6764,
+    139.6993
+   ],
+   "built": 1958.8,
+   "size_m": [
+    70,
+    50,
+    18
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#c9b48e",
+    "roof": "#4d5a4a"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Haneda Airport",
+    "tr": "Haneda Havalimanı"
+   },
+   "at": [
+    35.55333,
+    139.78111
+   ],
+   "built": 1931,
+   "size_m": [
+    800,
+    300,
+    12
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#d8d6cf"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Tsukiji fish market",
+    "tr": "Tsukiji balık hali"
+   },
+   "at": [
+    35.66536,
+    139.77053
+   ],
+   "built": 1935,
+   "size_m": [
+    350,
+    250,
+    12
+   ],
+   "rise_s": 5,
+   "removed": 2018.8,
+   "rot_deg": 30,
+   "colors": {
+    "wall": "#cfccc4"
+   }
+  },
+  {
+   "type": "tower",
+   "name": {
+    "en": "Tokyo Tower",
+    "tr": "Tokyo Kulesi"
+   },
+   "at": [
+    35.65861,
+    139.74556
+   ],
+   "built": 1958.95,
+   "size_m": [
+    80,
+    80,
+    333
+   ],
+   "rise_s": 8,
+   "scale": 1.0,
+   "colors": {
+    "wall": "#e2582b"
+   }
+  },
+  {
+   "type": "dome_arena",
+   "name": {
+    "en": "Nippon Budokan",
+    "tr": "Nippon Budokan"
+   },
+   "at": [
+    35.6933,
+    139.75
+   ],
+   "built": 1964.75,
+   "size_m": [
+    110,
+    110,
+    30
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#d8d2c3",
+    "roof": "#6b7568"
+   }
+  },
+  {
+   "type": "dome_arena",
+   "name": {
+    "en": "Yoyogi National Gymnasium",
+    "tr": "Yoyogi Ulusal Spor Salonu"
+   },
+   "at": [
+    35.6675,
+    139.7003
+   ],
+   "built": 1964.75,
+   "size_m": [
+    200,
+    120,
+    40
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#d8d6cf"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Sunshine 60",
+    "tr": "Sunshine 60"
+   },
+   "at": [
+    35.72958,
+    139.71778
+   ],
+   "built": 1978.3,
+   "size_m": [
+    70,
+    50,
+    240
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#b9bcbf"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Metropolitan Government Building",
+    "tr": "Büyükşehir Yönetimi Binası"
+   },
+   "at": [
+    35.68972,
+    139.69222
+   ],
+   "built": 1991.2,
+   "size_m": [
+    110,
+    60,
+    243
+   ],
+   "rise_s": 8,
+   "colors": {
+    "wall": "#9da3a8"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Fuji TV building",
+    "tr": "Fuji TV binası"
+   },
+   "at": [
+    35.62679,
+    139.77415
+   ],
+   "built": 1996.5,
+   "size_m": [
+    120,
+    80,
+    123
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#c9ccd0"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Tokyo International Forum",
+    "tr": "Tokyo Uluslararası Forumu"
+   },
+   "at": [
+    35.67694,
+    139.76417
+   ],
+   "built": 1996.9,
+   "size_m": [
+    200,
+    60,
+    60
+   ],
+   "rise_s": 5,
+   "rot_deg": -70,
+   "colors": {
+    "wall": "#b7c3cc"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Mori Tower",
+    "tr": "Mori Kulesi"
+   },
+   "at": [
+    35.66044,
+    139.72938
+   ],
+   "built": 2003.3,
+   "size_m": [
+    70,
+    70,
+    238
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#7e8b94"
+   }
+  },
+  {
+   "type": "spire_tower",
+   "name": {
+    "en": "Tokyo Skytree",
+    "tr": "Tokyo Skytree"
+   },
+   "at": [
+    35.7101,
+    139.8107
+   ],
+   "built": 2012.39,
+   "size_m": [
+    60,
+    60,
+    634
+   ],
+   "rise_s": 10,
+   "scale": 1.0,
+   "colors": {
+    "wall": "#e8eef2"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Toyosu Market",
+    "tr": "Toyosu Hali"
+   },
+   "at": [
+    35.64333,
+    139.78167
+   ],
+   "built": 2018.78,
+   "size_m": [
+    400,
+    250,
+    20
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#d8d6cf"
+   }
+  },
+  {
+   "type": "stadium",
+   "name": {
+    "en": "Japan National Stadium",
+    "tr": "Japonya Ulusal Stadyumu"
+   },
+   "at": [
+    35.67806,
+    139.71472
+   ],
+   "built": 2019.9,
+   "size_m": [
+    300,
+    260,
+    47
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#a07a5a"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Azabudai Hills Mori JP Tower",
+    "tr": "Azabudai Hills Mori JP Kulesi"
+   },
+   "at": [
+    35.66056,
+    139.74028
+   ],
+   "built": 2023.5,
+   "size_m": [
+    70,
+    70,
+    325
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#c7ccd0"
+   }
+  }
+ ],
+ "timed_water": [],
+ "fires": [
+  {
+   "year": 1657.17,
+   "poly": [
+    [
+     35.664,
+     139.76
+    ],
+    [
+     35.695,
+     139.745
+    ],
+    [
+     35.71,
+     139.765
+    ],
+    [
+     35.7,
+     139.785
+    ],
+    [
+     35.685,
+     139.786
+    ],
+    [
+     35.668,
+     139.772
+    ]
+   ],
+   "duration_s": 8,
+   "plumes": 7
+  },
+  {
+   "year": 1923.67,
+   "poly": [
+    [
+     35.665,
+     139.762
+    ],
+    [
+     35.695,
+     139.758
+    ],
+    [
+     35.72,
+     139.78
+    ],
+    [
+     35.723,
+     139.81
+    ],
+    [
+     35.695,
+     139.825
+    ],
+    [
+     35.67,
+     139.815
+    ],
+    [
+     35.664,
+     139.78
+    ]
+   ],
+   "duration_s": 8,
+   "plumes": 8
+  },
+  {
+   "year": 1945.195,
+   "poly": [
+    [
+     35.665,
+     139.775
+    ],
+    [
+     35.7,
+     139.772
+    ],
+    [
+     35.73,
+     139.79
+    ],
+    [
+     35.735,
+     139.825
+    ],
+    [
+     35.705,
+     139.845
+    ],
+    [
+     35.668,
+     139.835
+    ]
+   ],
+   "duration_s": 8,
+   "plumes": 8
+  }
+ ],
+ "smoke": [
+  {
+   "at": [
+    35.71222,
+    139.77111
+   ],
+   "from": 1868.4,
+   "to": 1868.6,
+   "scale": 0.8
+  },
+  {
+   "at": [
+    35.69953,
+    139.79669
+   ],
+   "from": 1923.67,
+   "to": 1923.75,
+   "scale": 1.2
+  }
+ ],
+ "open_spaces": [
+  {
+   "name": "Imperial Palace grounds (≈)",
+   "poly": [
+    [
+     35.68352,
+     139.75918
+    ],
+    [
+     35.68583,
+     139.75813
+    ],
+    [
+     35.68763,
+     139.75616
+    ],
+    [
+     35.68865,
+     139.75357
+    ],
+    [
+     35.68873,
+     139.75076
+    ],
+    [
+     35.68787,
+     139.74815
+    ],
+    [
+     35.68619,
+     139.74614
+    ],
+    [
+     35.68394,
+     139.74505
+    ],
+    [
+     35.68148,
+     139.74502
+    ],
+    [
+     35.67917,
+     139.74607
+    ],
+    [
+     35.67737,
+     139.74804
+    ],
+    [
+     35.67635,
+     139.75063
+    ],
+    [
+     35.67627,
+     139.75344
+    ],
+    [
+     35.67713,
+     139.75605
+    ],
+    [
+     35.67881,
+     139.75806
+    ],
+    [
+     35.68106,
+     139.75915
+    ]
+   ]
+  },
+  {
+   "name": "Hibiya Park",
+   "poly": [
+    [
+     35.67369,
+     139.7586
+    ],
+    [
+     35.67465,
+     139.75812
+    ],
+    [
+     35.67524,
+     139.75685
+    ],
+    [
+     35.67524,
+     139.75527
+    ],
+    [
+     35.67465,
+     139.754
+    ],
+    [
+     35.67369,
+     139.75352
+    ],
+    [
+     35.67273,
+     139.754
+    ],
+    [
+     35.67214,
+     139.75527
+    ],
+    [
+     35.67214,
+     139.75685
+    ],
+    [
+     35.67273,
+     139.75812
+    ]
+   ]
+  },
+  {
+   "name": "Ueno Park",
+   "poly": [
+    [
+     35.71222,
+     139.77609
+    ],
+    [
+     35.71403,
+     139.77542
+    ],
+    [
+     35.71535,
+     139.7736
+    ],
+    [
+     35.71584,
+     139.77111
+    ],
+    [
+     35.71535,
+     139.76862
+    ],
+    [
+     35.71403,
+     139.7668
+    ],
+    [
+     35.71222,
+     139.76613
+    ],
+    [
+     35.71041,
+     139.7668
+    ],
+    [
+     35.70909,
+     139.76862
+    ],
+    [
+     35.7086,
+     139.77111
+    ],
+    [
+     35.70909,
+     139.7736
+    ],
+    [
+     35.71041,
+     139.77542
+    ]
+   ]
+  },
+  {
+   "name": "Shinjuku Gyoen",
+   "poly": [
+    [
+     35.685,
+     139.71664
+    ],
+    [
+     35.68658,
+     139.71575
+    ],
+    [
+     35.68774,
+     139.71332
+    ],
+    [
+     35.68817,
+     139.71
+    ],
+    [
+     35.68774,
+     139.70668
+    ],
+    [
+     35.68658,
+     139.70425
+    ],
+    [
+     35.685,
+     139.70336
+    ],
+    [
+     35.68342,
+     139.70425
+    ],
+    [
+     35.68226,
+     139.70668
+    ],
+    [
+     35.68183,
+     139.71
+    ],
+    [
+     35.68226,
+     139.71332
+    ],
+    [
+     35.68342,
+     139.71575
+    ]
+   ]
+  },
+  {
+   "name": "Meiji Shrine forest (≈)",
+   "poly": [
+    [
+     35.6764,
+     139.70538
+    ],
+    [
+     35.67934,
+     139.70457
+    ],
+    [
+     35.68149,
+     139.70234
+    ],
+    [
+     35.68228,
+     139.6993
+    ],
+    [
+     35.68149,
+     139.69626
+    ],
+    [
+     35.67934,
+     139.69403
+    ],
+    [
+     35.6764,
+     139.69322
+    ],
+    [
+     35.67346,
+     139.69403
+    ],
+    [
+     35.67131,
+     139.69626
+    ],
+    [
+     35.67052,
+     139.6993
+    ],
+    [
+     35.67131,
+     139.70234
+    ],
+    [
+     35.67346,
+     139.70457
+    ]
+   ]
+  },
+  {
+   "name": "Yoyogi Park (≈)",
+   "poly": [
+    [
+     35.67,
+     139.69998
+    ],
+    [
+     35.67159,
+     139.69903
+    ],
+    [
+     35.67258,
+     139.69654
+    ],
+    [
+     35.67258,
+     139.69346
+    ],
+    [
+     35.67159,
+     139.69097
+    ],
+    [
+     35.67,
+     139.69002
+    ],
+    [
+     35.66841,
+     139.69097
+    ],
+    [
+     35.66742,
+     139.69346
+    ],
+    [
+     35.66742,
+     139.69654
+    ],
+    [
+     35.66841,
+     139.69903
+    ]
+   ]
+  },
+  {
+   "name": "Haneda Airport (≈)",
+   "poly": [
+    [
+     35.54338,
+     139.80218
+    ],
+    [
+     35.54946,
+     139.80369
+    ],
+    [
+     35.55631,
+     139.80073
+    ],
+    [
+     35.56257,
+     139.79388
+    ],
+    [
+     35.567,
+     139.78451
+    ],
+    [
+     35.56872,
+     139.77446
+    ],
+    [
+     35.56739,
+     139.76573
+    ],
+    [
+     35.56328,
+     139.76004
+    ],
+    [
+     35.5572,
+     139.75853
+    ],
+    [
+     35.55035,
+     139.76149
+    ],
+    [
+     35.54409,
+     139.76834
+    ],
+    [
+     35.53966,
+     139.77771
+    ],
+    [
+     35.53794,
+     139.78776
+    ],
+    [
+     35.53927,
+     139.79649
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "en": "EDO BAY",
+    "tr": "EDO KÖRFEZİ"
+   },
+   "at": [
+    35.64,
+    139.79
+   ],
+   "kind": "water",
+   "from": 1180,
+   "to": 1867
+  },
+  {
+   "text": {
+    "en": "TOKYO BAY",
+    "tr": "TOKYO KÖRFEZİ"
+   },
+   "at": [
+    35.61,
+    139.81
+   ],
+   "kind": "water",
+   "from": 1868
+  },
+  {
+   "text": {
+    "en": "SUMIDA RIVER",
+    "tr": "SUMIDA NEHRİ"
+   },
+   "at": [
+    35.702,
+    139.794
+   ],
+   "kind": "water",
+   "from": 1180
+  },
+  {
+   "text": {
+    "en": "Edo",
+    "tr": "Edo"
+   },
+   "at": [
+    35.687,
+    139.76
+   ],
+   "kind": "place",
+   "from": 1180,
+   "to": 1456
+  },
+  {
+   "text": {
+    "en": "Edo Castle",
+    "tr": "Edo Kalesi"
+   },
+   "at": [
+    35.6825,
+    139.7521
+   ],
+   "kind": "place",
+   "from": 1457,
+   "to": 1523,
+   "now": {
+    "en": "Imperial Palace",
+    "tr": "İmparatorluk Sarayı"
+   },
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Sensō-ji",
+    "tr": "Sensō-ji"
+   },
+   "at": [
+    35.71472,
+    139.79675
+   ],
+   "kind": "place",
+   "from": 1524,
+   "to": 1589,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Hibiya cove",
+    "tr": "Hibiya koyu"
+   },
+   "at": [
+    35.676,
+    139.756
+   ],
+   "kind": "place",
+   "from": 1590,
+   "to": 1603.4,
+   "now": {
+    "en": "Hibiya Park",
+    "tr": "Hibiya Parkı"
+   }
+  },
+  {
+   "text": {
+    "en": "Edo Castle",
+    "tr": "Edo Kalesi"
+   },
+   "at": [
+    35.6825,
+    139.7521
+   ],
+   "kind": "place",
+   "from": 1603.5,
+   "to": 1611,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Nihonbashi",
+    "tr": "Nihonbashi"
+   },
+   "at": [
+    35.68399,
+    139.77448
+   ],
+   "kind": "place",
+   "from": 1604,
+   "to": 1611
+  },
+  {
+   "text": {
+    "en": "Silver mint",
+    "tr": "Gümüş darphanesi"
+   },
+   "at": [
+    35.6717,
+    139.765
+   ],
+   "kind": "place",
+   "from": 1612,
+   "to": 1616,
+   "now": {
+    "en": "Ginza",
+    "tr": "Ginza"
+   }
+  },
+  {
+   "text": {
+    "en": "Yoshiwara",
+    "tr": "Yoshiwara"
+   },
+   "at": [
+    35.68631,
+    139.78228
+   ],
+   "kind": "place",
+   "from": 1617,
+   "to": 1623,
+   "now": {
+    "en": "near Nihonbashi",
+    "tr": "Nihonbashi yakını"
+   }
+  },
+  {
+   "text": {
+    "en": "Kan'ei-ji",
+    "tr": "Kan'ei-ji"
+   },
+   "at": [
+    35.71222,
+    139.77111
+   ],
+   "kind": "place",
+   "from": 1624,
+   "to": 1634,
+   "now": {
+    "en": "Ueno Park",
+    "tr": "Ueno Parkı"
+   },
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Inside the outer moat",
+    "tr": "Dış hendeğin içi"
+   },
+   "at": [
+    35.678,
+    139.765
+   ],
+   "kind": "place",
+   "from": 1635,
+   "to": 1652,
+   "now": {
+    "en": "Marunouchi, Tokyo Station",
+    "tr": "Marunouchi, Tokyo İstasyonu"
+   }
+  },
+  {
+   "text": {
+    "en": "Naitō-Shinjuku",
+    "tr": "Naitō-Shinjuku"
+   },
+   "at": [
+    35.685,
+    139.71
+   ],
+   "kind": "place",
+   "from": 1653,
+   "to": 1657.1
+  },
+  {
+   "text": {
+    "en": "Castle keep",
+    "tr": "Ana kule"
+   },
+   "at": [
+    35.6878,
+    139.7544
+   ],
+   "kind": "place",
+   "from": 1657.15,
+   "to": 1657.3,
+   "lift_m": 60
+  },
+  {
+   "text": {
+    "en": "Ryōgoku Bridge",
+    "tr": "Ryōgoku Köprüsü"
+   },
+   "at": [
+    35.69431,
+    139.78872
+   ],
+   "kind": "place",
+   "from": 1659.5,
+   "to": 1660
+  },
+  {
+   "text": {
+    "en": "Tsukiji",
+    "tr": "Tsukiji"
+   },
+   "at": [
+    35.66647,
+    139.77231
+   ],
+   "kind": "place",
+   "from": 1661,
+   "to": 1720,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Shin-Yoshiwara",
+    "tr": "Shin-Yoshiwara"
+   },
+   "at": [
+    35.72399,
+    139.79569
+   ],
+   "kind": "place",
+   "from": 1661,
+   "to": 1720
+  },
+  {
+   "text": {
+    "en": "Naitō estate",
+    "tr": "Naitō konağı"
+   },
+   "at": [
+    35.685,
+    139.71
+   ],
+   "kind": "place",
+   "from": 1721,
+   "to": 1749,
+   "now": {
+    "en": "Shinjuku Gyoen",
+    "tr": "Shinjuku Gyoen"
+   }
+  },
+  {
+   "text": {
+    "en": "Azuma Bridge",
+    "tr": "Azuma Köprüsü"
+   },
+   "at": [
+    35.71011,
+    139.79893
+   ],
+   "kind": "place",
+   "from": 1774,
+   "to": 1852
+  },
+  {
+   "text": {
+    "en": "Asakusa",
+    "tr": "Asakusa"
+   },
+   "at": [
+    35.71472,
+    139.79675
+   ],
+   "kind": "place",
+   "from": 1750,
+   "to": 1852
+  },
+  {
+   "text": {
+    "en": "Battery No. 3",
+    "tr": "3 No.lu batarya"
+   },
+   "at": [
+    35.63349,
+    139.77188
+   ],
+   "kind": "place",
+   "from": 1853.95,
+   "to": 1867.9,
+   "now": {
+    "en": "Daiba Park, Odaiba",
+    "tr": "Daiba Parkı, Odaiba"
+   },
+   "lift_m": 15
+  },
+  {
+   "text": {
+    "en": "Shinagawa",
+    "tr": "Shinagawa"
+   },
+   "at": [
+    35.61706014932575,
+    139.73846110900178
+   ],
+   "kind": "place",
+   "from": 1853,
+   "to": 1867.9
+  },
+  {
+   "text": {
+    "en": "Imperial residence",
+    "tr": "İmparatorluk ikametgâhı"
+   },
+   "at": [
+    35.6825,
+    139.7521
+   ],
+   "kind": "place",
+   "from": 1868,
+   "to": 1871.9,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Yasukuni Shrine",
+    "tr": "Yasukuni Tapınağı"
+   },
+   "at": [
+    35.69396,
+    139.74269
+   ],
+   "kind": "place",
+   "from": 1869.5,
+   "to": 1871.9,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Shimbashi Station",
+    "tr": "Shimbashi İstasyonu"
+   },
+   "at": [
+    35.66583,
+    139.76139
+   ],
+   "kind": "place",
+   "from": 1872.78,
+   "to": 1875,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Ginza",
+    "tr": "Ginza"
+   },
+   "at": [
+    35.6717,
+    139.765
+   ],
+   "kind": "place",
+   "from": 1872.5,
+   "to": 1875
+  },
+  {
+   "text": {
+    "en": "Ueno Park",
+    "tr": "Ueno Parkı"
+   },
+   "at": [
+    35.71222,
+    139.77111
+   ],
+   "kind": "place",
+   "from": 1876,
+   "to": 1888
+  },
+  {
+   "text": {
+    "en": "Ueno Station",
+    "tr": "Ueno İstasyonu"
+   },
+   "at": [
+    35.71341,
+    139.77654
+   ],
+   "kind": "place",
+   "from": 1883.5,
+   "to": 1888,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "Ryōunkaku",
+    "tr": "Ryōunkaku"
+   },
+   "at": [
+    35.71557,
+    139.79338
+   ],
+   "kind": "place",
+   "from": 1890.8,
+   "to": 1902,
+   "lift_m": 70
+  },
+  {
+   "text": {
+    "en": "Tokyo City Hall",
+    "tr": "Tokyo Belediye Binası"
+   },
+   "at": [
+    35.67694,
+    139.76417
+   ],
+   "kind": "place",
+   "from": 1894,
+   "to": 1902,
+   "now": {
+    "en": "Tokyo International Forum",
+    "tr": "Tokyo Uluslararası Forumu"
+   }
+  },
+  {
+   "text": {
+    "en": "Hibiya Park",
+    "tr": "Hibiya Parkı"
+   },
+   "at": [
+    35.67369,
+    139.75606
+   ],
+   "kind": "place",
+   "from": 1903,
+   "to": 1913
+  },
+  {
+   "text": {
+    "en": "Tokyo Station",
+    "tr": "Tokyo İstasyonu"
+   },
+   "at": [
+    35.68083,
+    139.76694
+   ],
+   "kind": "place",
+   "from": 1914.97,
+   "to": 1919,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Meiji Shrine",
+    "tr": "Meiji Tapınağı"
+   },
+   "at": [
+    35.6764,
+    139.6993
+   ],
+   "kind": "place",
+   "from": 1920.84,
+   "to": 1923.6,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Army Clothing Depot",
+    "tr": "Ordu Giyim Deposu"
+   },
+   "at": [
+    35.69953,
+    139.79669
+   ],
+   "kind": "place",
+   "from": 1923.66,
+   "to": 1923.75,
+   "now": {
+    "en": "Yokoamichō Park",
+    "tr": "Yokoamichō Parkı"
+   }
+  },
+  {
+   "text": {
+    "en": "Asakusa",
+    "tr": "Asakusa"
+   },
+   "at": [
+    35.71472,
+    139.79675
+   ],
+   "kind": "place",
+   "from": 1923.8,
+   "to": 1931
+  },
+  {
+   "text": {
+    "en": "Shinjuku",
+    "tr": "Shinjuku"
+   },
+   "at": [
+    35.69056,
+    139.69944
+   ],
+   "kind": "place",
+   "from": 1932,
+   "to": 1942
+  },
+  {
+   "text": {
+    "en": "Shibuya",
+    "tr": "Shibuya"
+   },
+   "at": [
+    35.6595,
+    139.70056
+   ],
+   "kind": "place",
+   "from": 1932,
+   "to": 1942
+  },
+  {
+   "text": {
+    "en": "Ikebukuro",
+    "tr": "Ikebukuro"
+   },
+   "at": [
+    35.73028,
+    139.71139
+   ],
+   "kind": "place",
+   "from": 1932,
+   "to": 1942
+  },
+  {
+   "text": {
+    "en": "Sensō-ji",
+    "tr": "Sensō-ji"
+   },
+   "at": [
+    35.71472,
+    139.79675
+   ],
+   "kind": "place",
+   "from": 1945.19,
+   "to": 1945.21,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Tsukiji fish market",
+    "tr": "Tsukiji balık hali"
+   },
+   "at": [
+    35.66536,
+    139.77053
+   ],
+   "kind": "place",
+   "from": 1945.3,
+   "to": 1957,
+   "now": {
+    "en": "moved to Toyosu, 2018",
+    "tr": "2018'de Toyosu'ya taşındı"
+   }
+  },
+  {
+   "text": {
+    "en": "Shinjuku Gyoen",
+    "tr": "Shinjuku Gyoen"
+   },
+   "at": [
+    35.685,
+    139.71
+   ],
+   "kind": "place",
+   "from": 1950,
+   "to": 1957
+  },
+  {
+   "text": {
+    "en": "Tokyo Tower",
+    "tr": "Tokyo Kulesi"
+   },
+   "at": [
+    35.65861,
+    139.74556
+   ],
+   "kind": "place",
+   "from": 1958.95,
+   "to": 1963,
+   "lift_m": 340
+  },
+  {
+   "text": {
+    "en": "Nippon Budokan",
+    "tr": "Nippon Budokan"
+   },
+   "at": [
+    35.6933,
+    139.75
+   ],
+   "kind": "place",
+   "from": 1964.75,
+   "to": 1964.99,
+   "lift_m": 35
+  },
+  {
+   "text": {
+    "en": "Yoyogi National Gymnasium",
+    "tr": "Yoyogi Ulusal Spor Salonu"
+   },
+   "at": [
+    35.6675,
+    139.7003
+   ],
+   "kind": "place",
+   "from": 1964.75,
+   "to": 1964.99,
+   "lift_m": 45
+  },
+  {
+   "text": {
+    "en": "Shinjuku",
+    "tr": "Shinjuku"
+   },
+   "at": [
+    35.69056,
+    139.69944
+   ],
+   "kind": "place",
+   "from": 1965,
+   "to": 1977
+  },
+  {
+   "text": {
+    "en": "Sunshine 60",
+    "tr": "Sunshine 60"
+   },
+   "at": [
+    35.72958,
+    139.71778
+   ],
+   "kind": "place",
+   "from": 1978.3,
+   "to": 1990,
+   "lift_m": 250
+  },
+  {
+   "text": {
+    "en": "Landfill No. 13",
+    "tr": "13 No.lu dolgu"
+   },
+   "at": [
+    35.625,
+    139.78
+   ],
+   "kind": "place",
+   "from": 1979,
+   "to": 1990,
+   "now": {
+    "en": "Odaiba",
+    "tr": "Odaiba"
+   }
+  },
+  {
+   "text": {
+    "en": "Metropolitan Government",
+    "tr": "Büyükşehir Yönetimi"
+   },
+   "at": [
+    35.68972,
+    139.69222
+   ],
+   "kind": "place",
+   "from": 1991.2,
+   "to": 1992,
+   "lift_m": 250
+  },
+  {
+   "text": {
+    "en": "Rainbow Bridge",
+    "tr": "Gökkuşağı Köprüsü"
+   },
+   "at": [
+    35.63651,
+    139.76315
+   ],
+   "kind": "place",
+   "from": 1993.65,
+   "to": 2002,
+   "lift_m": 60
+  },
+  {
+   "text": {
+    "en": "Odaiba",
+    "tr": "Odaiba"
+   },
+   "at": [
+    35.627,
+    139.779
+   ],
+   "kind": "place",
+   "from": 1993,
+   "to": 2002
+  },
+  {
+   "text": {
+    "en": "Roppongi Hills",
+    "tr": "Roppongi Hills"
+   },
+   "at": [
+    35.66044,
+    139.72938
+   ],
+   "kind": "place",
+   "from": 2003.3,
+   "to": 2011,
+   "lift_m": 245
+  },
+  {
+   "text": {
+    "en": "Tokyo Skytree",
+    "tr": "Tokyo Skytree"
+   },
+   "at": [
+    35.7101,
+    139.8107
+   ],
+   "kind": "place",
+   "from": 2012.39,
+   "to": 2017,
+   "lift_m": 640
+  },
+  {
+   "text": {
+    "en": "Toyosu Market",
+    "tr": "Toyosu Hali"
+   },
+   "at": [
+    35.64333,
+    139.78167
+   ],
+   "kind": "place",
+   "from": 2018.78,
+   "to": 2022,
+   "lift_m": 30
+  },
+  {
+   "text": {
+    "en": "Tsukiji",
+    "tr": "Tsukiji"
+   },
+   "at": [
+    35.66536,
+    139.77053
+   ],
+   "kind": "place",
+   "from": 2018.78,
+   "to": 2022
+  },
+  {
+   "text": {
+    "en": "Azabudai Hills",
+    "tr": "Azabudai Hills"
+   },
+   "at": [
+    35.66056,
+    139.74028
+   ],
+   "kind": "place",
+   "from": 2023.5,
+   "to": 2024,
+   "lift_m": 330
+  },
+  {
+   "text": {
+    "en": "Tokyo Tower",
+    "tr": "Tokyo Kulesi"
+   },
+   "at": [
+    35.65861,
+    139.74556
+   ],
+   "kind": "place",
+   "from": 2023,
+   "to": 2024,
+   "lift_m": 340
+  },
+  {
+   "text": {
+    "en": "Shinjuku",
+    "tr": "Shinjuku"
+   },
+   "at": [
+    35.69056,
+    139.69944
+   ],
+   "kind": "place",
+   "from": 2025
+  },
+  {
+   "text": {
+    "en": "Shibuya",
+    "tr": "Shibuya"
+   },
+   "at": [
+    35.6595,
+    139.70056
+   ],
+   "kind": "place",
+   "from": 2025
+  },
+  {
+   "text": {
+    "en": "Ikebukuro",
+    "tr": "Ikebukuro"
+   },
+   "at": [
+    35.73028,
+    139.71139
+   ],
+   "kind": "place",
+   "from": 2025
+  },
+  {
+   "text": {
+    "en": "Asakusa",
+    "tr": "Asakusa"
+   },
+   "at": [
+    35.71472,
+    139.79675
+   ],
+   "kind": "place",
+   "from": 2025
+  },
+  {
+   "text": {
+    "en": "Ueno",
+    "tr": "Ueno"
+   },
+   "at": [
+    35.71341,
+    139.77654
+   ],
+   "kind": "place",
+   "from": 2025
+  },
+  {
+   "text": {
+    "en": "Ginza",
+    "tr": "Ginza"
+   },
+   "at": [
+    35.6717,
+    139.765
+   ],
+   "kind": "place",
+   "from": 2025
+  },
+  {
+   "text": {
+    "en": "Marunouchi",
+    "tr": "Marunouchi"
+   },
+   "at": [
+    35.68083,
+    139.76694
+   ],
+   "kind": "place",
+   "from": 2025
+  },
+  {
+   "text": {
+    "en": "Roppongi",
+    "tr": "Roppongi"
+   },
+   "at": [
+    35.66044,
+    139.72938
+   ],
+   "kind": "place",
+   "from": 2025
+  },
+  {
+   "text": {
+    "en": "Odaiba",
+    "tr": "Odaiba"
+   },
+   "at": [
+    35.627,
+    139.779
+   ],
+   "kind": "place",
+   "from": 2025
+  },
+  {
+   "text": {
+    "en": "Shinagawa",
+    "tr": "Shinagawa"
+   },
+   "at": [
+    35.62861,
+    139.73917
+   ],
+   "kind": "place",
+   "from": 2025
+  },
+  {
+   "text": {
+    "en": "Akihabara",
+    "tr": "Akihabara"
+   },
+   "at": [
+    35.6982,
+    139.774
+   ],
+   "kind": "place",
+   "from": 2025
+  }
+ ],
+ "youtube": {
+  "title": {
+   "en": "How a Fishing Village Became Tokyo (3D Timelapse)",
+   "tr": "Bir Balıkçı Köyü Nasıl Tokyo Oldu? (3D Timelapse)"
+  },
+  "description": {
+   "en": "Edo was a fishing village on a marshy bay when Ōta Dōkan built a castle there in 1457. Watch Tokugawa Ieyasu arrive in 1590, fill the cove in front of the castle and turn Edo into the shogun's capital: Nihonbashi, the silver mint of Ginza, Kan'ei-ji in Ueno and the lords' estates around the castle. Then the Great Fire of Meireki in 1657, Ryōgoku Bridge and a city of a million people; Perry's black ships and the gun batteries of Odaiba; Edo renamed Tokyo in 1868, the first railway, Ginza's brick town, Tokyo Station and Meiji Shrine; the Great Kantō Earthquake of 1923 and the firebombing of March 1945; Tokyo Tower, the 1964 Olympics, Shinjuku's skyscrapers, the landfill of Odaiba, Rainbow Bridge and the Tokyo Skytree — up to about 14.2 million people in Tokyo and over 37 million in the metropolitan area today, with the year and the population on screen.",
+   "tr": "Ōta Dōkan 1457'de buraya bir kale yaptırdığında Edo, bataklık bir körfezin kıyısında bir balıkçı köyüydü. Tokugawa Ieyasu'nun 1590'da gelişini, kalenin önündeki koyu doldurmasını ve Edo'yu şogunun başkentine çevirmesini izleyin: Nihonbashi, Ginza'nın gümüş darphanesi, Ueno'daki Kan'ei-ji ve kaleyi saran derebeyi konakları. Ardından 1657 Büyük Meireki Yangını, Ryōgoku Köprüsü ve bir milyon kişilik şehir; Perry'nin kara gemileri ve Odaiba'nın top bataryaları; 1868'de Tokyo adını alan Edo, ilk demiryolu, Ginza'nın tuğla mahallesi, Tokyo İstasyonu ve Meiji Tapınağı; 1923 Büyük Kantō Depremi ve Mart 1945 yangın bombardımanı; Tokyo Kulesi, 1964 Olimpiyatları, Shinjuku'nun gökdelenleri, Odaiba dolgusu, Gökkuşağı Köprüsü ve Tokyo Skytree — bugün Tokyo'da yaşayan yaklaşık 14,2 milyon, metropol alanında 37 milyonu aşan kişiye kadar; yıl ve nüfus ekranda."
+  },
+  "tags": [
+   "tokyo history",
+   "history of tokyo",
+   "edo",
+   "edo period",
+   "3d timelapse",
+   "city evolution",
+   "how tokyo grew",
+   "tokyo timelapse",
+   "edo castle",
+   "japan history",
+   "tokyo bay landfill",
+   "urban history"
+  ],
+  "hashtags": [
+   "#Tokyo",
+   "#History",
+   "#Timelapse"
+  ],
+  "playlist": {
+   "en": "Cities of Asia",
+   "tr": "Asya Şehirleri"
+  },
+  "thumb": {
+   "line1": {
+    "en": "Tokyo",
+    "tr": "Tokyo"
+   },
+   "line2": {
+    "en": "1180 → TODAY",
+    "tr": "1180 → BUGÜN"
+   },
+   "line3": {
+    "en": "From a fishing village to a megacity",
+    "tr": "Balıkçı köyünden megakente"
+   },
+   "extra": "&pitch=34&cam=35.6800,139.7600,6.0",
+   "style": "v3",
+   "before_year": 1640,
+   "hook": {
+    "en": "From a fishing village",
+    "tr": "Bir balıkçı köyünden"
+   }
+  }
+ },
+ "sources": [
+  {
+   "title": "Edo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Edo"
+  },
+  {
+   "title": "Great Fire of Meireki (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Meireki"
+  },
+  {
+   "title": "1923 Great Kantō earthquake (Wikiwand)",
+   "url": "https://wikiwand.com/en/1923_Great_Kanto_earthquake"
+  },
+  {
+   "title": "Bombing of Tokyo, 10 March 1945 (Wikiwand)",
+   "url": "https://www.wikiwand.com/en/Operation_Meetinghouse"
+  },
+  {
+   "title": "Tokyo City (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tokyo_City"
+  },
+  {
+   "title": "Fall of Edo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Edo"
+  },
+  {
+   "title": "Demographics of Tokyo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Demographics_of_Tokyo"
+  },
+  {
+   "title": "Largest cities in Japan by population by decade (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Largest_cities_in_Japan_by_population_by_decade"
+  },
+  {
+   "title": "Demographic history of Japan before the Meiji Restoration (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Demographic_history_of_Japan_before_the_Meiji_Restoration"
+  },
+  {
+   "title": "Tokyo Metropolitan Government, Tokyo's urban development: origins of Tokyo",
+   "url": "https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/en_0_00.pdf"
+  },
+  {
+   "title": "Tokyo Metropolitan Government, Edo's castle town 1590s–1860s",
+   "url": "https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/en_0_01.pdf"
+  },
+  {
+   "title": "Tokyo Metropolitan Government, Edo's waterworks",
+   "url": "https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/en_0_02.pdf"
+  },
+  {
+   "title": "Tokyo Metropolitan Government, the Great Fire of Meireki",
+   "url": "https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/en_0_03.pdf"
+  },
+  {
+   "title": "Tokyo Metropolitan Government, Edo's land use and population",
+   "url": "https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/en_0_04.pdf"
+  },
+  {
+   "title": "Tokyo Metropolitan Government, chronology of urban development",
+   "url": "https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/en_nenpyou.pdf"
+  },
+  {
+   "title": "Tokyo Metropolitan Government, Port of Tokyo and the waterfront",
+   "url": "https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/en_1_09.pdf"
+  },
+  {
+   "title": "Bureau of Port and Harbor, Tokyo: land reclamation",
+   "url": "https://www.kouwan.metro.tokyo.lg.jp/15.pdf"
+  },
+  {
+   "title": "Tokyo Metropolitan Library: The Great Edo Metropolis",
+   "url": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/english/machi/page3-1.html"
+  },
+  {
+   "title": "National Diet Library: Ueno Park",
+   "url": "https://ndl.go.jp/scenery/e/column/tokyo/ueno-park.html"
+  },
+  {
+   "title": "Tokyo Ireikyokai: Yokoamicho Park",
+   "url": "https://www.tokyoireikyoukai.or.jp/multilingual/en.html"
+  },
+  {
+   "title": "Meiji Jingu: Establishment",
+   "url": "https://www.meijijingu.or.jp/en/about/establishment/"
+  },
+  {
+   "title": "Olympics.com: Tokyo 1964, a golden legacy",
+   "url": "https://olympics.com/en/news/tokyo-1964-playback-first-asian-olympics-legacy-infrastructure-technology"
+  },
+  {
+   "title": "citypopulation.de: Tokyo",
+   "url": "https://citypopulation.de/en/japan/cities/tokyo/"
+  },
+  {
+   "title": "A History of Tokyo (Everything Everywhere)",
+   "url": "https://everything-everywhere.com/a-history-of-tokyo/"
+  },
+  {
+   "title": "Odaiba (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Odaiba"
+  },
+  {
+   "title": "Sensō-ji (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sens%C5%8D-ji"
+  },
+  {
+   "title": "Edo Castle (Wikiwand)",
+   "url": "https://wikiwand.com/EN/Edo_Castle"
+  },
+  {
+   "title": "Ryōgoku Bridge (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ry%C5%8Dgoku_Bridge"
+  },
+  {
+   "title": "Tsukiji (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tsukiji"
+  },
+  {
+   "title": "Hibiya (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hibiya"
+  },
+  {
+   "title": "Ginza (Wikiwand)",
+   "url": "https://wikiwand.com/en/Ginza"
+  },
+  {
+   "title": "Yoshiwara (Wikiwand)",
+   "url": "https://www.wikiwand.com/en/articles/Yoshiwara"
+  },
+  {
+   "title": "Shinjuku Gyo-en (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shinjuku_Gyo-en"
+  },
+  {
+   "title": "Tokyo Station (Wikiwand)",
+   "url": "https://wikiwand.com/en/articles/Tokyo_Station"
+  },
+  {
+   "title": "Meiji Shrine (Wikiwand)",
+   "url": "https://www.wikiwand.com/en/Meiji_Shrine"
+  },
+  {
+   "title": "Tokyo Skytree (Wikiwand)",
+   "url": "https://wikiwand.com/en/Tokyo_Skytree"
+  },
+  {
+   "title": "Tokyo Tower (CTBUH Skyscraper Center)",
+   "url": "https://www.skyscrapercenter.com/building/id/9405"
+  },
+  {
+   "title": "Tokyo Metropolitan Government Building (Wikiwand)",
+   "url": "https://wikiwand.com/en/Tokyo_Metropolitan_Government_Building"
+  },
+  {
+   "title": "Imperial Palace (Wikiwand)",
+   "url": "https://wikiwand.com/en/articles/K%C5%8Dkyo"
+  },
+  {
+   "title": "Ueno Park (Wikiwand)",
+   "url": "https://www.wikiwand.com/en/Ueno_Park"
+  },
+  {
+   "title": "Ueno Tōshō-gū (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ueno_T%C5%8Dsh%C5%8D-g%C5%AB"
+  },
+  {
+   "title": "Tsukiji Hongan-ji (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tsukiji_Hongan-ji"
+  },
+  {
+   "title": "Shiodome Freight Terminal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shiodome_Freight_Terminal"
+  },
+  {
+   "title": "Hibiya Park (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hibiya_Park"
+  },
+  {
+   "title": "Ryōunkaku (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ry%C5%8Dunkaku"
+  },
+  {
+   "title": "Yasukuni Shrine (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yasukuni_Shrine"
+  },
+  {
+   "title": "Yokoamichō Park (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yokoamich%C5%8D_Park"
+  },
+  {
+   "title": "Nippon Budokan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nippon_Budokan"
+  },
+  {
+   "title": "Yoyogi National Gymnasium (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yoyogi_National_Gymnasium"
+  },
+  {
+   "title": "Japan National Stadium (Olympedia)",
+   "url": "https://www.olympedia.org/venues/2106"
+  },
+  {
+   "title": "Rainbow Bridge (Structurae)",
+   "url": "https://structurae.net/en/structures/rainbow-bridge-1993"
+  },
+  {
+   "title": "Fuji Broadcasting Center (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fuji_Broadcasting_Center"
+  },
+  {
+   "title": "Haneda Airport (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Haneda_Airport"
+  },
+  {
+   "title": "Sunshine 60 (Wikiwand)",
+   "url": "https://wikiwand.com/en/Sunshine_60"
+  },
+  {
+   "title": "Toyosu Market (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Toyosu_Market"
+  },
+  {
+   "title": "Roppongi Hills Mori Tower (GeoNames)",
+   "url": "https://www.geonames.org/8030323"
+  },
+  {
+   "title": "Azabudai Hills (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Azabudai_Hills"
+  },
+  {
+   "title": "Tokyo International Forum (Wikiwand)",
+   "url": "https://mobileapps.wikiwand.com/en/Tokyo_International_Forum"
+  },
+  {
+   "title": "Shinjuku Station (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shinjuku_Station"
+  },
+  {
+   "title": "Ikebukuro Station (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ikebukuro_Station"
+  },
+  {
+   "title": "Shinagawa Station (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shinagawa_Station"
+  },
+  {
+   "title": "Ningyōchō Station (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ningy%C5%8Dch%C5%8D_Station"
+  },
+  {
+   "title": "Nihonbashi (aroundus)",
+   "url": "https://aroundus.com/p/11806232-nihonbashi"
+  },
+  {
+   "title": "Senju Ōhashi (aroundus)",
+   "url": "https://aroundus.com/p/164459316-senju-ohashi"
+  },
+  {
+   "title": "Azuma Bridge (aroundus)",
+   "url": "https://aroundus.com/p/11719108-azuma-bridge"
+  },
+  {
+   "title": "Daiba Park (aroundus)",
+   "url": "https://aroundus.com/p/11722743-daiba-park"
+  },
+  {
+   "title": "Tokyo Station (aroundus)",
+   "url": "https://aroundus.com/p/8289069-tokyo-station"
+  },
+  {
+   "title": "Tsukiji fish market (aroundus)",
+   "url": "https://aroundus.com/p/8288702-tsukiji-fish-market"
+  },
+  {
+   "title": "Yoshiwara (aroundus)",
+   "url": "https://aroundus.com/p/8291924-yoshiwara"
+  },
+  {
+   "title": "Wakō building (Structurae)",
+   "url": "https://structurae.net/structures/wako-department-store"
+  },
+  {
+   "title": "Akihabara Station (Structurae)",
+   "url": "https://structurae.net/en/structures/akihabara-station"
+  },
+  {
+   "title": "Ueno Station (Mapcarta)",
+   "url": "https://mapcarta.com/16044496"
+  }
+ ]
+}
