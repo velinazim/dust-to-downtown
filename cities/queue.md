@@ -26,7 +26,7 @@ Order (12 Nov 2026, owner approved): by demand measured on YouTube — the most-
 - [x] helsinki — Helsinki (1550 founding → 1812 capital → today; viewer request 18 Dec 2026)
 - [x] las-vegas — Las Vegas (1905 → today)
 - [x] lisbon — Lisbon (Olisipo → 1755 earthquake → today)
-- [ ] tokyo — Tokyo (Edo → today)
+- [x] tokyo — Tokyo (Edo → today)
 - [ ] barcelona — Barcelona (Barcino → Eixample → today)
 - [ ] sydney — Sydney (1788 → today)
 - [ ] chicago — Chicago (1833 → Great Fire 1871 → today)
