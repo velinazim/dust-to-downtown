@@ -41,7 +41,7 @@ The owner cares most about **accuracy and quality**. A slower, correct episode b
    - coordinates [lat, lon] for every landmark (Wikipedia/OSM coordinates), wall gates/corners, bridge ends;
    - the extent of the built-up area per era (from historical maps descriptions) → district polygons.
 3. Write `cities/<slug>/city.json` following `CITY_SPEC.md` (**new format since 12 Nov 2026**, see section G: 8–10 min,
-   cold open, thumb v2, people notes, era music). Write the subtitles yourself in
+   cold open, thumb v2, people notes, era music). **Curiosity rules: section L (31 Dec 2026).** Write the subtitles yourself in
    plain English and natural Turkish (not word-for-word). Fill `youtube` and `sources`.
 3b. **Shorts.** **Since 17 Dec 2026 (section J): ONE Short per city, the `whole` one only** — the event/era Shorts
    averaged ~200 views against ~1,100 for `whole`. The rest of this step is the old 3-Short rule, kept for reference.
@@ -206,3 +206,18 @@ episode, in `shorts.json` of the `whole` Short:
 - Format, title, description and length stay as they are (`whole` ~1,100 views vs ~200 for event Shorts), so the
   hook text is the only thing that changes and its effect can be compared.
 - Shorts already uploaded (up to Lisbon) keep their old text.
+
+## L. Curiosity through the whole long video (31 Dec 2026, owner: "merak uyandıran videolar yapmaya başlamamız lazım")
+Long videos held only 15–23 % average view (section J). Two causes in the text: the cold open was a label ("846 years ·
+from Edo to Tokyo") and segment titles gave the result away before it happened. For every NEW episode (from Barcelona on):
+- **`cold_open.kicker`** (≤ 60 characters per language) = one strange true fact about the city that raises a question and
+  does not answer it. Not "<N> years · from X to Y". Write 5 in research.md under "Curiosity plan", pick the one that
+  makes a viewer ask "wait, how?". It must be answered later in the video.
+- **Teasers:** every 60–90 s one segment ends its `sub` with what is coming, without naming it: "Within 60 years, most
+  of this will be gone." The answer follows in the next 1–3 segments. About 5–7 per episode, never the same wording twice.
+- **Titles before an event hide the outcome** ("A Dry Winter", then "The Fire"); a plain label is fine for quiet segments.
+- **The strongest question stays open until the last third**, so there is a reason to keep watching.
+- In research.md list each teaser → the segment that answers it. A teaser without an answer is not allowed; every one
+  must be backed by a source like any other fact. Disasters and wars: neutral wording, no drama about victims.
+- Everything else (title format, thumbnail v3, length, Shorts rules J/K) stays the same, so the effect can be compared:
+  average % viewed of the first 3 episodes in this format against the 15–23 % before.

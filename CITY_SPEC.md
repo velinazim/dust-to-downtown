@@ -58,6 +58,8 @@ Years: negative = BC, positive = AD.
 
 ## cold_open (optional) — the finished city first
 
+(Since 31 Dec 2026 the `kicker` is a curiosity line, not a label: RUNBOOK section L. The example below shows the format only.)
+
 ```json
 "cold_open": {"seconds": 7, "hold": 4.5, "kicker": {"en": "2,700 years · from Byzantion to megacity", "tr": "…"},
               "camera": {"center": [41.02, 28.975], "dist_km": 14}}
