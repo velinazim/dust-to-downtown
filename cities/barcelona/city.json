@@ -1,0 +1,6165 @@
+{
+ "slug": "barcelona",
+ "seed": 1714,
+ "long_ok": true,
+ "name": {
+  "en": "Barcelona",
+  "tr": "Barselona"
+ },
+ "intro": {
+  "en": "2,275 Years in 8 Minutes",
+  "tr": "8 Dakikada 2.275 Yıl"
+ },
+ "intro_seconds": 3,
+ "cold_open": {
+  "seconds": 7,
+  "hold": 4.5,
+  "kicker": {
+   "en": "One church here has been under construction for 144 years",
+   "tr": "Buradaki bir kilisenin inşaatı 144 yıldır sürüyor"
+  },
+  "camera": {
+   "center": [
+    41.395,
+    2.172
+   ],
+   "dist_km": 11.0
+  }
+ },
+ "people_notes": true,
+ "closing_question": {
+  "en": "When did your family's story in Barcelona begin?",
+  "tr": "Ailenizin Barselona hikâyesi hangi yıl başladı?"
+ },
+ "music": {
+  "style": "eras"
+ },
+ "geo": {
+  "bbox": [
+   41.25,
+   1.95,
+   41.55,
+   2.35
+  ],
+  "cell_m": 100,
+  "core_bbox": [
+   41.355,
+   2.125,
+   41.42,
+   2.215
+  ],
+  "core_cell_m": 30,
+  "rivers_keep": [
+   "Llobregat",
+   "Besòs"
+  ],
+  "lakes_from": 1900
+ },
+ "view": {
+  "azimuth_deg": 0,
+  "pitch_deg": 46,
+  "fov": 34
+ },
+ "render": {
+  "vertical_exaggeration": 1.5
+ },
+ "segments": [
+  {
+   "from": -250,
+   "to": -16,
+   "seconds": 11,
+   "era": {
+    "en": "Iberian",
+    "tr": "İber"
+   },
+   "city_name": {
+    "en": "Barkeno",
+    "tr": "Barkeno"
+   },
+   "title": {
+    "en": "Iberians on a Hill",
+    "tr": "Tepedeki İberler"
+   },
+   "sub": {
+    "en": "3rd–2nd century BC: Iberian Laietani live at Barkeno, on the low Tàber hill near the sea",
+    "tr": "MÖ 3.–2. yüzyıl: İber Laietanlar denize yakın alçak Tàber tepesindeki Barkeno'da yaşar"
+   },
+   "camera": {
+    "center": [
+     41.3828,
+     2.1772
+    ],
+    "dist_km": 2.2
+   },
+   "chapter": {
+    "en": "Iberians and Rome",
+    "tr": "İberler ve Roma"
+   }
+  },
+  {
+   "from": -15,
+   "to": 49,
+   "seconds": 12,
+   "era": {
+    "en": "Roman",
+    "tr": "Roma"
+   },
+   "city_name": {
+    "en": "Barcino",
+    "tr": "Barcino"
+   },
+   "title": {
+    "en": "A Tiny Roman Colony",
+    "tr": "Minik Bir Roma Kolonisi"
+   },
+   "sub": {
+    "en": "About 15–10 BC: Augustus founds Barcino on the hilltop where Plaça Sant Jaume is today",
+    "tr": "MÖ 15–10 civarı: Augustus, bugünkü Plaça Sant Jaume'nin olduğu tepede Barcino'yu kurar"
+   },
+   "camera": {
+    "center": [
+     41.383,
+     2.177
+    ],
+    "dist_km": 1.6
+   }
+  },
+  {
+   "from": 50,
+   "to": 249,
+   "seconds": 11,
+   "era": {
+    "en": "Roman",
+    "tr": "Roma"
+   },
+   "city_name": {
+    "en": "Barcino",
+    "tr": "Barcino"
+   },
+   "title": {
+    "en": "The Temple of Augustus",
+    "tr": "Augustus Tapınağı"
+   },
+   "sub": {
+    "en": "A temple to Augustus crowns the hill; some 3,500–5,000 people live here in the 2nd century",
+    "tr": "Tepede Augustus'a bir tapınak yükselir; 2. yüzyılda burada 3.500–5.000 kadar kişi yaşar"
+   },
+   "population": 4250,
+   "camera": {
+    "center": [
+     41.3832,
+     2.1772
+    ],
+    "dist_km": 1.3
+   }
+  },
+  {
+   "from": 250,
+   "to": 409,
+   "seconds": 11,
+   "era": {
+    "en": "Late Antiquity",
+    "tr": "Geç Antik Çağ"
+   },
+   "city_name": {
+    "en": "Barcino",
+    "tr": "Barcino"
+   },
+   "title": {
+    "en": "About 80 Towers",
+    "tr": "80 Kadar Kule"
+   },
+   "sub": {
+    "en": "After raids from the north, the wall is rebuilt thicker, with about 80 towers some 18 m high",
+    "tr": "Kuzeyden gelen akınlardan sonra sur kalınlaştırılır; 18 m'lik yaklaşık 80 kule eklenir"
+   },
+   "camera": {
+    "center": [
+     41.383,
+     2.177
+    ],
+    "dist_km": 1.5
+   }
+  },
+  {
+   "from": 410,
+   "to": 716,
+   "seconds": 11,
+   "era": {
+    "en": "Late Antiquity",
+    "tr": "Geç Antik Çağ"
+   },
+   "city_name": {
+    "en": "Barcino",
+    "tr": "Barcino"
+   },
+   "title": {
+    "en": "A Gothic Court",
+    "tr": "Bir Got Sarayı"
+   },
+   "sub": {
+    "en": "415: the Visigoth king Ataulf, who made Barcino his seat, is murdered in the city",
+    "tr": "415: Barcino'yu merkez yapan Vizigot kralı Ataulf kentte öldürülür"
+   },
+   "camera": {
+    "center": [
+     41.383,
+     2.1775
+    ],
+    "dist_km": 1.9
+   },
+   "chapter": {
+    "en": "Goths, Moors and Counts",
+    "tr": "Gotlar, Endülüs ve Kontlar"
+   }
+  },
+  {
+   "from": 717,
+   "to": 800,
+   "seconds": 10,
+   "era": {
+    "en": "Al-Andalus",
+    "tr": "Endülüs"
+   },
+   "city_name": {
+    "en": "Barcino",
+    "tr": "Barcino"
+   },
+   "title": {
+    "en": "Al-Andalus",
+    "tr": "Endülüs"
+   },
+   "sub": {
+    "en": "About 717: after Tarragona falls, the city surrenders peacefully to Muslim armies",
+    "tr": "717 civarı: Tarragona düştükten sonra kent Müslüman ordularına savaşmadan teslim olur"
+   },
+   "camera": {
+    "center": [
+     41.3832,
+     2.177
+    ],
+    "dist_km": 2.2
+   }
+  },
+  {
+   "from": 801,
+   "to": 984,
+   "seconds": 11,
+   "era": {
+    "en": "County of Barcelona",
+    "tr": "Barselona Kontluğu"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "The Franks Arrive",
+    "tr": "Franklar Geliyor"
+   },
+   "sub": {
+    "en": "801: the Franks take the city after a siege of months. An army from the south will be back.",
+    "tr": "801: Franklar kenti aylar süren kuşatmayla alır. Güneyden bir ordu geri dönecek."
+   },
+   "camera": {
+    "center": [
+     41.3835,
+     2.1765
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 985,
+   "to": 985.9,
+   "seconds": 11,
+   "era": {
+    "en": "County of Barcelona",
+    "tr": "Barselona Kontluğu"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "Summer 985",
+    "tr": "985 Yazı"
+   },
+   "sub": {
+    "en": "1–6 July 985: Almanzor's army from Córdoba takes the city; many are killed or enslaved",
+    "tr": "1–6 Temmuz 985: Kurtubalı Mansur'un ordusu kenti alır; çok kişi öldürülür ya da köle edilir"
+   },
+   "camera": {
+    "center": [
+     41.383,
+     2.177
+    ],
+    "dist_km": 2.0
+   }
+  },
+  {
+   "from": 986,
+   "to": 1284,
+   "seconds": 8,
+   "era": {
+    "en": "County of Barcelona",
+    "tr": "Barselona Kontluğu"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "camera": {
+    "center": [
+     41.384,
+     2.177
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1285,
+   "to": 1297,
+   "seconds": 11,
+   "era": {
+    "en": "Medieval",
+    "tr": "Orta Çağ"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "A New Wall",
+    "tr": "Yeni Bir Sur"
+   },
+   "sub": {
+    "en": "1285: King Peter orders a new wall; it runs down the Rambla, then a dry stream bed",
+    "tr": "1285: Kral Pere yeni bir sur yaptırır; sur, o zaman kuru bir dere olan Rambla boyunca iner"
+   },
+   "population": 30000,
+   "camera": {
+    "center": [
+     41.383,
+     2.1775
+    ],
+    "dist_km": 2.6
+   },
+   "chapter": {
+    "en": "Medieval Barcelona",
+    "tr": "Orta Çağ Barselonası"
+   }
+  },
+  {
+   "from": 1298,
+   "to": 1328,
+   "seconds": 11,
+   "era": {
+    "en": "Medieval",
+    "tr": "Orta Çağ"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "The Cathedral",
+    "tr": "Katedral"
+   },
+   "sub": {
+    "en": "1 May 1298: work begins on the Gothic cathedral; its cloister is finished only in 1448",
+    "tr": "1 Mayıs 1298: Gotik katedralin yapımı başlar; avlusu ancak 1448'de tamamlanır"
+   },
+   "population": 30000,
+   "camera": {
+    "center": [
+     41.3838,
+     2.1766
+    ],
+    "dist_km": 1.4
+   }
+  },
+  {
+   "from": 1329,
+   "to": 1347,
+   "seconds": 11,
+   "era": {
+    "en": "Medieval",
+    "tr": "Orta Çağ"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "Santa Maria del Mar",
+    "tr": "Santa Maria del Mar"
+   },
+   "sub": {
+    "en": "1329: La Ribera starts Santa Maria del Mar. Soon a disaster will stunt the city for 200 years.",
+    "tr": "1329: La Ribera, Santa Maria del Mar'a başlar. Yakında bir felaket kenti 200 yıl küçük tutacak."
+   },
+   "population": 30000,
+   "camera": {
+    "center": [
+     41.3836,
+     2.181
+    ],
+    "dist_km": 1.4
+   }
+  },
+  {
+   "from": 1348,
+   "to": 1367,
+   "seconds": 11,
+   "era": {
+    "en": "Medieval",
+    "tr": "Orta Çağ"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "1348",
+    "tr": "1348"
+   },
+   "sub": {
+    "en": "1348: the Black Death reaches Barcelona; for two centuries the city will not regain its size",
+    "tr": "1348: Kara Ölüm Barselona'ya ulaşır; kent iki yüzyıl boyunca eski büyüklüğüne dönemez"
+   },
+   "population": 30000,
+   "camera": {
+    "center": [
+     41.383,
+     2.178
+    ],
+    "dist_km": 2.2
+   }
+  },
+  {
+   "from": 1368,
+   "to": 1439,
+   "seconds": 11,
+   "era": {
+    "en": "Medieval",
+    "tr": "Orta Çağ"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "The Raval Wall",
+    "tr": "Raval Suru"
+   },
+   "sub": {
+    "en": "1368–1389: a new wall takes in the Raval's fields, and royal shipyards rise at the Drassanes",
+    "tr": "1368–1389: yeni sur Raval'ın tarlalarını içine alır; Drassanes'te kraliyet tersaneleri yükselir"
+   },
+   "population": 30000,
+   "camera": {
+    "center": [
+     41.38,
+     2.172
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1440,
+   "to": 1473,
+   "seconds": 10,
+   "era": {
+    "en": "Medieval",
+    "tr": "Orta Çağ"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "A Stream Becomes a Street",
+    "tr": "Dere Sokak Oluyor"
+   },
+   "sub": {
+    "en": "1440: the Rambla's stream is sent outside the walls, and its dry bed slowly becomes a street",
+    "tr": "1440: Rambla deresi surların dışına çevrilir; kuru yatağı yavaş yavaş bir sokağa dönüşür"
+   },
+   "population": [
+    30000,
+    30500
+   ],
+   "camera": {
+    "center": [
+     41.3815,
+     2.173
+    ],
+    "dist_km": 1.6
+   }
+  },
+  {
+   "from": 1474,
+   "to": 1639,
+   "seconds": 10,
+   "era": {
+    "en": "Early Modern",
+    "tr": "Erken Modern"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "An Artificial Harbour",
+    "tr": "Yapay Bir Liman"
+   },
+   "sub": {
+    "en": "1474: work begins on the Santa Creu mole, the start of Barcelona's man-made harbour",
+    "tr": "1474: Santa Creu mendireğinin yapımı başlar; Barselona'nın yapay limanı böyle doğar"
+   },
+   "population": [
+    30500,
+    34500
+   ],
+   "camera": {
+    "center": [
+     41.379,
+     2.18
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1640,
+   "to": 1651,
+   "seconds": 11,
+   "era": {
+    "en": "Early Modern",
+    "tr": "Erken Modern"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "The Reapers' War",
+    "tr": "Orakçılar Savaşı"
+   },
+   "sub": {
+    "en": "1640: on Corpus Christi the reapers rise, and Catalonia revolts against the king for 11 years",
+    "tr": "1640: Kutsal Beden bayramında orakçılar ayaklanır; Katalonya 11 yıl krala karşı başkaldırır"
+   },
+   "population": [
+    34500,
+    34800
+   ],
+   "camera": {
+    "center": [
+     41.383,
+     2.176
+    ],
+    "dist_km": 3.0
+   },
+   "chapter": {
+    "en": "Revolts and Sieges",
+    "tr": "İsyanlar ve Kuşatmalar"
+   }
+  },
+  {
+   "from": 1652,
+   "to": 1700,
+   "seconds": 10,
+   "era": {
+    "en": "Early Modern",
+    "tr": "Erken Modern"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "A Dike to an Islet",
+    "tr": "Adacığa Bir Set"
+   },
+   "sub": {
+    "en": "Harbour works join the islet of Maians to the shore; the sea behind it slowly turns to land",
+    "tr": "Liman çalışmaları Maians adacığını kıyıya bağlar; arkasındaki deniz yavaş yavaş karaya dönüşür"
+   },
+   "population": [
+    34800,
+    36000
+   ],
+   "camera": {
+    "center": [
+     41.38,
+     2.184
+    ],
+    "dist_km": 2.6
+   }
+  },
+  {
+   "from": 1701,
+   "to": 1713.5,
+   "seconds": 10,
+   "era": {
+    "en": "Early Modern",
+    "tr": "Erken Modern"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "A War for the Crown",
+    "tr": "Taç İçin Bir Savaş"
+   },
+   "sub": {
+    "en": "1701: the War of the Spanish Succession begins. It will end at these walls.",
+    "tr": "1701: İspanya Veraset Savaşı başlar. Bu surların önünde sona erecek."
+   },
+   "population": [
+    36100,
+    36400
+   ],
+   "camera": {
+    "center": [
+     41.384,
+     2.176
+    ],
+    "dist_km": 3.2
+   }
+  },
+  {
+   "from": 1713.5,
+   "to": 1714.69,
+   "seconds": 13,
+   "era": {
+    "en": "Early Modern",
+    "tr": "Erken Modern"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "The Long Siege",
+    "tr": "Uzun Kuşatma"
+   },
+   "sub": {
+    "en": "July 1713: Bourbon troops besiege Barcelona; it holds out for 14 months under bombardment",
+    "tr": "Temmuz 1713: Bourbon birlikleri Barselona'yı kuşatır; kent bombardıman altında 14 ay direnir"
+   },
+   "population": [
+    36400,
+    36400
+   ],
+   "camera": {
+    "center": [
+     41.385,
+     2.176
+    ],
+    "dist_km": 3.2
+   },
+   "chapter": {
+    "en": "1714",
+    "tr": "1714"
+   }
+  },
+  {
+   "from": 1714.7,
+   "to": 1753,
+   "seconds": 12,
+   "era": {
+    "en": "Early Modern",
+    "tr": "Erken Modern"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "11 September 1714",
+    "tr": "11 Eylül 1714"
+   },
+   "sub": {
+    "en": "11 September 1714: the city falls; half of La Ribera is torn down to build a citadel",
+    "tr": "11 Eylül 1714: kent düşer; bir iç kale yapmak için La Ribera'nın yarısı yıkılır"
+   },
+   "population": [
+    36400,
+    49000
+   ],
+   "camera": {
+    "center": [
+     41.3865,
+     2.185
+    ],
+    "dist_km": 2.0
+   }
+  },
+  {
+   "from": 1754,
+   "to": 1786,
+   "seconds": 11,
+   "era": {
+    "en": "Early Modern",
+    "tr": "Erken Modern"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "Barceloneta",
+    "tr": "Barceloneta"
+   },
+   "sub": {
+    "en": "1754: the first houses of Barceloneta rise on land that was sea until the 1600s",
+    "tr": "1754: Barceloneta'nın ilk evleri 1600'lere kadar deniz olan topraklarda yükselir"
+   },
+   "population": [
+    49400,
+    64100
+   ],
+   "camera": {
+    "center": [
+     41.3805,
+     2.188
+    ],
+    "dist_km": 1.8
+   }
+  },
+  {
+   "from": 1787,
+   "to": 1830,
+   "seconds": 7,
+   "era": {
+    "en": "Early Modern",
+    "tr": "Erken Modern"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "population": [
+    64700,
+    107000
+   ],
+   "camera": {
+    "center": [
+     41.383,
+     2.176
+    ],
+    "dist_km": 3.2
+   }
+  },
+  {
+   "from": 1831,
+   "to": 1841,
+   "seconds": 10,
+   "era": {
+    "en": "Industrial Age",
+    "tr": "Sanayi Çağı"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "Steam and Cotton",
+    "tr": "Buhar ve Pamuk"
+   },
+   "sub": {
+    "en": "1831: the Bonaplata factory brings steam power to Barcelona's textile mills",
+    "tr": "1831: Bonaplata fabrikası Barselona'nın dokuma atölyelerine buhar gücünü getirir"
+   },
+   "population": [
+    109000,
+    133000
+   ],
+   "camera": {
+    "center": [
+     41.381,
+     2.17
+    ],
+    "dist_km": 2.8
+   }
+  },
+  {
+   "from": 1842,
+   "to": 1853,
+   "seconds": 11,
+   "era": {
+    "en": "Industrial Age",
+    "tr": "Sanayi Çağı"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "Guns on Montjuïc",
+    "tr": "Montjuïc'teki Toplar"
+   },
+   "sub": {
+    "en": "Dec 1842: Espartero shells the city from Montjuïc. Within 12 years the walls start to fall.",
+    "tr": "Aralık 1842: Espartero kenti Montjuïc'ten bombalatır. 12 yıl içinde surlar yıkılmaya başlar."
+   },
+   "population": [
+    136000,
+    170000
+   ],
+   "camera": {
+    "center": [
+     41.376,
+     2.17
+    ],
+    "dist_km": 3.6
+   }
+  },
+  {
+   "from": 1854,
+   "to": 1858,
+   "seconds": 11,
+   "era": {
+    "en": "Industrial Age",
+    "tr": "Sanayi Çağı"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "The Walls Come Down",
+    "tr": "Surlar Yıkılıyor"
+   },
+   "sub": {
+    "en": "Summer 1854: demolition of the city walls begins; Barcelona can finally spread onto the plain",
+    "tr": "1854 yazı: kent surlarının yıkımı başlar; Barselona nihayet ovaya yayılabilir"
+   },
+   "population": [
+    173000,
+    186000
+   ],
+   "camera": {
+    "center": [
+     41.385,
+     2.172
+    ],
+    "dist_km": 3.4
+   },
+   "chapter": {
+    "en": "Walls Down, Grid Out",
+    "tr": "Surlar Yıkılıyor, Izgara Yayılıyor"
+   }
+  },
+  {
+   "from": 1859,
+   "to": 1868,
+   "seconds": 12,
+   "era": {
+    "en": "Industrial Age",
+    "tr": "Sanayi Çağı"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "Cerdà's Grid",
+    "tr": "Cerdà'nın Izgarası"
+   },
+   "sub": {
+    "en": "1859: Ildefons Cerdà's plan is approved: a grid of blocks with cut corners across the plain",
+    "tr": "1859: Ildefons Cerdà'nın planı onaylanır: ovaya köşeleri kesik adalardan bir ızgara"
+   },
+   "population": [
+    189000,
+    212000
+   ],
+   "camera": {
+    "center": [
+     41.39,
+     2.165
+    ],
+    "dist_km": 4.2
+   }
+  },
+  {
+   "from": 1869,
+   "to": 1881,
+   "seconds": 11,
+   "era": {
+    "en": "Industrial Age",
+    "tr": "Sanayi Çağı"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "The Citadel Goes",
+    "tr": "İç Kale Gidiyor"
+   },
+   "sub": {
+    "en": "1869: the citadel is handed to the city and pulled down; in 1872 work on a park begins",
+    "tr": "1869: iç kale kente devredilip yıkılır; 1872'de yerinde bir parkın yapımı başlar"
+   },
+   "population": [
+    215000,
+    252000
+   ],
+   "camera": {
+    "center": [
+     41.3875,
+     2.185
+    ],
+    "dist_km": 2.2
+   }
+  },
+  {
+   "from": 1882,
+   "to": 1887,
+   "seconds": 11,
+   "era": {
+    "en": "Industrial Age",
+    "tr": "Sanayi Çağı"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "A Church Begins",
+    "tr": "Bir Kilise Başlıyor"
+   },
+   "sub": {
+    "en": "19 March 1882: the first stone of the Sagrada Família is laid in the new grid",
+    "tr": "19 Mart 1882: yeni ızgaranın içinde Sagrada Família'nın ilk taşı konur"
+   },
+   "population": [
+    255000,
+    272000
+   ],
+   "camera": {
+    "center": [
+     41.402,
+     2.174
+    ],
+    "dist_km": 1.8
+   }
+  },
+  {
+   "from": 1888,
+   "to": 1896,
+   "seconds": 12,
+   "era": {
+    "en": "Industrial Age",
+    "tr": "Sanayi Çağı"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "The 1888 Exposition",
+    "tr": "1888 Sergisi"
+   },
+   "sub": {
+    "en": "1888: a World Exposition fills the old citadel site. Soon the city will swallow its neighbours.",
+    "tr": "1888: Dünya Sergisi eski iç kale alanını doldurur. Yakında kent komşularını yutacak."
+   },
+   "population": [
+    282000,
+    370000
+   ],
+   "camera": {
+    "center": [
+     41.3865,
+     2.183
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1897,
+   "to": 1904,
+   "seconds": 12,
+   "era": {
+    "en": "Industrial Age",
+    "tr": "Sanayi Çağı"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "Six Towns Join",
+    "tr": "Altı Kasaba Katılıyor"
+   },
+   "sub": {
+    "en": "1897: Gràcia, Sants, Les Corts, Sant Gervasi, Sant Martí and Sant Andreu become Barcelona",
+    "tr": "1897: Gràcia, Sants, Les Corts, Sant Gervasi, Sant Martí ve Sant Andreu Barselona'ya katılır"
+   },
+   "population": [
+    383000,
+    565000
+   ],
+   "camera": {
+    "center": [
+     41.4,
+     2.165
+    ],
+    "dist_km": 8.0
+   },
+   "chapter": {
+    "en": "Greater Barcelona",
+    "tr": "Büyük Barselona"
+   }
+  },
+  {
+   "from": 1905,
+   "to": 1908,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "Gaudí's City",
+    "tr": "Gaudí'nin Kenti"
+   },
+   "sub": {
+    "en": "1900–1914: Gaudí builds Park Güell and Casa Milà; the Palau de la Música opens in 1908",
+    "tr": "1900–1914: Gaudí, Park Güell'i ve Casa Milà'yı yapar; Palau de la Música 1908'de açılır"
+   },
+   "population": [
+    573000,
+    598000
+   ],
+   "camera": {
+    "center": [
+     41.402,
+     2.162
+    ],
+    "dist_km": 3.4
+   }
+  },
+  {
+   "from": 1909,
+   "to": 1923,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "Tragic Week",
+    "tr": "Trajik Hafta"
+   },
+   "sub": {
+    "en": "July 1909: a general strike turns into the Tragic Week revolt, put down by the army",
+    "tr": "Temmuz 1909: genel grev Trajik Hafta isyanına dönüşür; ordu isyanı bastırır"
+   },
+   "population": [
+    607000,
+    788000
+   ],
+   "camera": {
+    "center": [
+     41.385,
+     2.172
+    ],
+    "dist_km": 3.6
+   }
+  },
+  {
+   "from": 1924,
+   "to": 1928,
+   "seconds": 10,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "A Million People",
+    "tr": "Bir Milyon İnsan"
+   },
+   "sub": {
+    "en": "1924: the first Metro line opens; a wave of newcomers pushes the city towards a million",
+    "tr": "1924: ilk metro hattı açılır; yeni gelenlerin dalgası kenti bir milyona doğru iter"
+   },
+   "population": [
+    816000,
+    938000
+   ],
+   "camera": {
+    "center": [
+     41.395,
+     2.165
+    ],
+    "dist_km": 7.0
+   }
+  },
+  {
+   "from": 1929,
+   "to": 1935,
+   "seconds": 12,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "The 1929 Exposition",
+    "tr": "1929 Sergisi"
+   },
+   "sub": {
+    "en": "1929: an International Exposition transforms Montjuïc, crowned by the Palau Nacional",
+    "tr": "1929: Uluslararası Sergi Montjuïc'i dönüştürür; tepesinde Palau Nacional yükselir"
+   },
+   "population": [
+    971000,
+    1062000
+   ],
+   "camera": {
+    "center": [
+     41.368,
+     2.155
+    ],
+    "dist_km": 2.4
+   }
+  },
+  {
+   "from": 1936,
+   "to": 1938.9,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "War",
+    "tr": "Savaş"
+   },
+   "sub": {
+    "en": "1936: the Civil War begins; in March 1938 bombers strike the city for three days",
+    "tr": "1936: İç Savaş başlar; Mart 1938'de uçaklar kenti üç gün boyunca bombalar"
+   },
+   "population": [
+    1073000,
+    1108000
+   ],
+   "camera": {
+    "center": [
+     41.385,
+     2.17
+    ],
+    "dist_km": 4.0
+   },
+   "chapter": {
+    "en": "War and Dictatorship",
+    "tr": "Savaş ve Diktatörlük"
+   }
+  },
+  {
+   "from": 1939,
+   "to": 1956,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "Under Franco",
+    "tr": "Franco Döneminde"
+   },
+   "sub": {
+    "en": "26 January 1939: Nationalist troops take Barcelona; a dictatorship of nearly 40 years follows",
+    "tr": "26 Ocak 1939: Milliyetçi birlikler Barselona'yı alır; 40 yıla yakın bir diktatörlük başlar"
+   },
+   "population": [
+    1109000,
+    1335000
+   ],
+   "camera": {
+    "center": [
+     41.39,
+     2.165
+    ],
+    "dist_km": 6.0
+   }
+  },
+  {
+   "from": 1957,
+   "to": 1969,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "Camp Nou",
+    "tr": "Camp Nou"
+   },
+   "sub": {
+    "en": "24 September 1957: FC Barcelona's Camp Nou opens with room for 106,146 people",
+    "tr": "24 Eylül 1957: FC Barcelona'nın Camp Nou stadı 106.146 kişilik kapasiteyle açılır"
+   },
+   "population": [
+    1349000,
+    1538000
+   ],
+   "camera": {
+    "center": [
+     41.385,
+     2.135
+    ],
+    "dist_km": 3.2
+   }
+  },
+  {
+   "from": 1970,
+   "to": 1978,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "A City of Newcomers",
+    "tr": "Yeni Gelenlerin Kenti"
+   },
+   "sub": {
+    "en": "From the 1950s, migrants come for factories like SEAT; by 1981 the city has 1.75 million people",
+    "tr": "1950'lerden itibaren SEAT gibi fabrikalara göçmenler gelir; 1981'de kentte 1,75 milyon kişi var"
+   },
+   "population": [
+    1555000,
+    1696000
+   ],
+   "camera": {
+    "center": [
+     41.4,
+     2.155
+    ],
+    "dist_km": 12.0
+   }
+  },
+  {
+   "from": 1979,
+   "to": 1985,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "Democracy Returns",
+    "tr": "Demokrasi Dönüyor"
+   },
+   "sub": {
+    "en": "April 1979: the first elected mayor in 40 years. Soon the whole world will be watching.",
+    "tr": "Nisan 1979: 40 yıl sonra ilk seçilmiş belediye başkanı. Yakında bütün dünya buraya bakacak."
+   },
+   "population": [
+    1715000,
+    1708000
+   ],
+   "camera": {
+    "center": [
+     41.383,
+     2.177
+    ],
+    "dist_km": 3.0
+   }
+  },
+  {
+   "from": 1986,
+   "to": 1991,
+   "seconds": 11,
+   "era": {
+    "en": "20th Century",
+    "tr": "20. Yüzyıl"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "The Olympic Bid",
+    "tr": "Olimpiyat Adaylığı"
+   },
+   "sub": {
+    "en": "1986: Barcelona wins the 1992 Olympics; seafront factories and rail tracks are cleared away",
+    "tr": "1986: Barselona 1992 Olimpiyatları'nı alır; sahildeki fabrikalar ve raylar kaldırılır"
+   },
+   "population": [
+    1697000,
+    1644000
+   ],
+   "camera": {
+    "center": [
+     41.39,
+     2.195
+    ],
+    "dist_km": 3.0
+   },
+   "chapter": {
+    "en": "The Olympic City",
+    "tr": "Olimpiyat Kenti"
+   }
+  },
+  {
+   "from": 1992,
+   "to": 2003,
+   "seconds": 12,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "Barcelona '92",
+    "tr": "Barselona '92"
+   },
+   "sub": {
+    "en": "1992: the Olympic Games; new beaches, an Olympic Village and two 154 m towers line the sea",
+    "tr": "1992: Olimpiyat Oyunları; kıyıda yeni plajlar, bir Olimpiyat Köyü ve 154 m'lik iki kule"
+   },
+   "population": [
+    1629000,
+    1525000
+   ],
+   "camera": {
+    "center": [
+     41.385,
+     2.185
+    ],
+    "dist_km": 3.6
+   }
+  },
+  {
+   "from": 2004,
+   "to": 2015,
+   "seconds": 11,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "The Forum",
+    "tr": "Forum"
+   },
+   "sub": {
+    "en": "2004: the Forum of Cultures reclaims the Besòs coast; the 144 m Torre Glòries opens in 2005",
+    "tr": "2004: Kültürler Forumu Besòs kıyısını kazanır; 144 m'lik Torre Glòries 2005'te açılır"
+   },
+   "population": [
+    1535000,
+    1618000
+   ],
+   "camera": {
+    "center": [
+     41.406,
+     2.205
+    ],
+    "dist_km": 4.2
+   }
+  },
+  {
+   "from": 2016,
+   "to": 2025.1,
+   "seconds": 12,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "Barcelona Today",
+    "tr": "Bugünün Barselonası"
+   },
+   "sub": {
+    "en": "About 1.73 million people live in the city and around 5 million in the metropolitan region",
+    "tr": "Kentte yaklaşık 1,73 milyon, metropol bölgesinde ise 5 milyon civarında kişi yaşar"
+   },
+   "population": [
+    1619000,
+    1710000
+   ],
+   "camera": {
+    "center": [
+     41.395,
+     2.165
+    ],
+    "dist_km": 16.0
+   },
+   "chapter": {
+    "en": "Barcelona Today",
+    "tr": "Bugünün Barselonası"
+   }
+  },
+  {
+   "from": 2025.1,
+   "to": 2026,
+   "seconds": 16,
+   "era": {
+    "en": "Today",
+    "tr": "Bugün"
+   },
+   "city_name": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "title": {
+    "en": "One Last Tower",
+    "tr": "Son Bir Kule"
+   },
+   "sub": {
+    "en": "20 Feb 2026: the Sagrada Família's central tower reaches 172.5 m. It is still not finished.",
+    "tr": "20 Şubat 2026: Sagrada Família'nın orta kulesi 172,5 m'ye ulaşır. Kilise hâlâ bitmedi."
+   },
+   "population": [
+    1710000,
+    1729963
+   ],
+   "camera": {
+    "center": [
+     41.403,
+     2.1745
+    ],
+    "dist_km": 2.6
+   }
+  }
+ ],
+ "districts": [
+  {
+   "name": "Iberian Barkeno (≈)",
+   "style": "celtic",
+   "poly": [
+    [
+     41.3828,
+     2.17924
+    ],
+    [
+     41.38339,
+     2.17896
+    ],
+    [
+     41.38382,
+     2.17822
+    ],
+    [
+     41.38398,
+     2.1772
+    ],
+    [
+     41.38382,
+     2.17618
+    ],
+    [
+     41.38339,
+     2.17544
+    ],
+    [
+     41.3828,
+     2.17516
+    ],
+    [
+     41.38221,
+     2.17544
+    ],
+    [
+     41.38178,
+     2.17618
+    ],
+    [
+     41.38162,
+     2.1772
+    ],
+    [
+     41.38178,
+     2.17822
+    ],
+    [
+     41.38221,
+     2.17896
+    ]
+   ],
+   "from": -250,
+   "to": -150,
+   "density": 0.45,
+   "grain_m": 45,
+   "grow_from": [
+    41.3825,
+    2.17694
+   ]
+  },
+  {
+   "name": "Roman Barcino (≈)",
+   "style": "roman",
+   "poly": [
+    [
+     41.38431,
+     2.17531
+    ],
+    [
+     41.38492,
+     2.177
+    ],
+    [
+     41.38441,
+     2.17831
+    ],
+    [
+     41.38319,
+     2.17896
+    ],
+    [
+     41.3816,
+     2.17868
+    ],
+    [
+     41.38132,
+     2.17756
+    ],
+    [
+     41.38188,
+     2.17531
+    ],
+    [
+     41.38301,
+     2.17466
+    ]
+   ],
+   "from": -14,
+   "to": 40,
+   "density": 0.85,
+   "grain_m": 40,
+   "grow_from": [
+    41.3825,
+    2.17694
+   ],
+   "grid_deg": 45,
+   "fade": [
+    410,
+    500,
+    0.6
+   ]
+  },
+  {
+   "name": "Counts' city (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     41.38431,
+     2.17531
+    ],
+    [
+     41.38492,
+     2.177
+    ],
+    [
+     41.38441,
+     2.17831
+    ],
+    [
+     41.38319,
+     2.17896
+    ],
+    [
+     41.3816,
+     2.17868
+    ],
+    [
+     41.38132,
+     2.17756
+    ],
+    [
+     41.38188,
+     2.17531
+    ],
+    [
+     41.38301,
+     2.17466
+    ]
+   ],
+   "from": 820,
+   "to": 980,
+   "density": 0.85,
+   "grain_m": 38,
+   "grow_from": [
+    41.38389,
+    2.17639
+   ]
+  },
+  {
+   "name": "Rebuilt after 985 (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     41.38431,
+     2.17531
+    ],
+    [
+     41.38492,
+     2.177
+    ],
+    [
+     41.38441,
+     2.17831
+    ],
+    [
+     41.38319,
+     2.17896
+    ],
+    [
+     41.3816,
+     2.17868
+    ],
+    [
+     41.38132,
+     2.17756
+    ],
+    [
+     41.38188,
+     2.17531
+    ],
+    [
+     41.38301,
+     2.17466
+    ]
+   ],
+   "from": 986.5,
+   "to": 1030,
+   "density": 0.9,
+   "grain_m": 36,
+   "grow_from": [
+    41.38389,
+    2.17639
+   ]
+  },
+  {
+   "name": "Medieval suburbs (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     41.3762,
+     2.1772
+    ],
+    [
+     41.3805,
+     2.1736
+    ],
+    [
+     41.3862,
+     2.1705
+    ],
+    [
+     41.3875,
+     2.1722
+    ],
+    [
+     41.3892,
+     2.1738
+    ],
+    [
+     41.3905,
+     2.1775
+    ],
+    [
+     41.3905,
+     2.18
+    ],
+    [
+     41.3893,
+     2.1823
+    ],
+    [
+     41.3872,
+     2.1845
+    ],
+    [
+     41.3845,
+     2.1862
+    ],
+    [
+     41.3825,
+     2.1845
+    ],
+    [
+     41.379,
+     2.181
+    ]
+   ],
+   "from": 1000,
+   "to": 1290,
+   "density": 0.8,
+   "grain_m": 42,
+   "grow_from": [
+    41.38361,
+    2.18194
+   ],
+   "holes": [
+    [
+     [
+      41.38431,
+      2.17531
+     ],
+     [
+      41.38492,
+      2.177
+     ],
+     [
+      41.38441,
+      2.17831
+     ],
+     [
+      41.38319,
+      2.17896
+     ],
+     [
+      41.3816,
+      2.17868
+     ],
+     [
+      41.38132,
+      2.17756
+     ],
+     [
+      41.38188,
+      2.17531
+     ],
+     [
+      41.38301,
+      2.17466
+     ]
+    ],
+    [
+     [
+      41.3893,
+      2.1823
+     ],
+     [
+      41.3872,
+      2.1845
+     ],
+     [
+      41.3845,
+      2.1862
+     ],
+     [
+      41.3838,
+      2.1845
+     ],
+     [
+      41.3862,
+      2.182
+     ],
+     [
+      41.3882,
+      2.1808
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "La Ribera, east (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     41.3893,
+     2.1823
+    ],
+    [
+     41.3872,
+     2.1845
+    ],
+    [
+     41.3845,
+     2.1862
+    ],
+    [
+     41.3838,
+     2.1845
+    ],
+    [
+     41.3862,
+     2.182
+    ],
+    [
+     41.3882,
+     2.1808
+    ]
+   ],
+   "from": 1050,
+   "to": 1250,
+   "density": 0.85,
+   "grain_m": 40,
+   "grow_from": [
+    41.38361,
+    2.18194
+   ],
+   "fade": [
+    1714.72,
+    1716,
+    0.0
+   ]
+  },
+  {
+   "name": "Raval fields and convents (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     41.3862,
+     2.1705
+    ],
+    [
+     41.3805,
+     2.1736
+    ],
+    [
+     41.3762,
+     2.1772
+    ],
+    [
+     41.3748,
+     2.1733
+    ],
+    [
+     41.3768,
+     2.166
+    ],
+    [
+     41.379,
+     2.162
+    ],
+    [
+     41.3812,
+     2.1628
+    ],
+    [
+     41.386,
+     2.1642
+    ]
+   ],
+   "from": 1370,
+   "to": 1500,
+   "density": 0.3,
+   "grain_m": 55,
+   "grow_from": [
+    41.3795,
+    2.168
+   ]
+  },
+  {
+   "name": "Raval built up (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     41.3862,
+     2.1705
+    ],
+    [
+     41.3805,
+     2.1736
+    ],
+    [
+     41.3762,
+     2.1772
+    ],
+    [
+     41.3748,
+     2.1733
+    ],
+    [
+     41.3768,
+     2.166
+    ],
+    [
+     41.379,
+     2.162
+    ],
+    [
+     41.3812,
+     2.1628
+    ],
+    [
+     41.386,
+     2.1642
+    ]
+   ],
+   "from": 1730,
+   "to": 1850,
+   "density": 0.8,
+   "grain_m": 45,
+   "grow_from": [
+    41.3816,
+    2.173
+   ]
+  },
+  {
+   "name": "Barceloneta (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     41.383,
+     2.1848
+    ],
+    [
+     41.3745,
+     2.1865
+    ],
+    [
+     41.373,
+     2.1895
+    ],
+    [
+     41.379,
+     2.193
+    ],
+    [
+     41.3845,
+     2.195
+    ],
+    [
+     41.385,
+     2.19
+    ]
+   ],
+   "from": 1754,
+   "to": 1800,
+   "density": 0.85,
+   "grain_m": 42,
+   "grow_from": [
+    41.38089,
+    2.18939
+   ],
+   "grid_deg": 45
+  },
+  {
+   "name": "Village of Sants (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     41.3755,
+     2.13711
+    ],
+    [
+     41.37619,
+     2.13688
+    ],
+    [
+     41.37678,
+     2.1362
+    ],
+    [
+     41.37717,
+     2.13519
+    ],
+    [
+     41.37731,
+     2.134
+    ],
+    [
+     41.37717,
+     2.13281
+    ],
+    [
+     41.37678,
+     2.1318
+    ],
+    [
+     41.37619,
+     2.13112
+    ],
+    [
+     41.3755,
+     2.13089
+    ],
+    [
+     41.37481,
+     2.13112
+    ],
+    [
+     41.37422,
+     2.1318
+    ],
+    [
+     41.37383,
+     2.13281
+    ],
+    [
+     41.37369,
+     2.134
+    ],
+    [
+     41.37383,
+     2.13519
+    ],
+    [
+     41.37422,
+     2.1362
+    ],
+    [
+     41.37481,
+     2.13688
+    ]
+   ],
+   "from": 1000,
+   "to": 1100,
+   "density": 0.35,
+   "grain_m": 55,
+   "grow_from": [
+    41.3755,
+    2.134
+   ]
+  },
+  {
+   "name": "Village of Les Corts (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     41.3855,
+     2.13463
+    ],
+    [
+     41.38612,
+     2.13443
+    ],
+    [
+     41.38665,
+     2.13386
+    ],
+    [
+     41.387,
+     2.13301
+    ],
+    [
+     41.38713,
+     2.132
+    ],
+    [
+     41.387,
+     2.13099
+    ],
+    [
+     41.38665,
+     2.13014
+    ],
+    [
+     41.38612,
+     2.12957
+    ],
+    [
+     41.3855,
+     2.12937
+    ],
+    [
+     41.38488,
+     2.12957
+    ],
+    [
+     41.38435,
+     2.13014
+    ],
+    [
+     41.384,
+     2.13099
+    ],
+    [
+     41.38387,
+     2.132
+    ],
+    [
+     41.384,
+     2.13301
+    ],
+    [
+     41.38435,
+     2.13386
+    ],
+    [
+     41.38488,
+     2.13443
+    ]
+   ],
+   "from": 1000,
+   "to": 1100,
+   "density": 0.3,
+   "grain_m": 55,
+   "grow_from": [
+    41.3855,
+    2.132
+   ]
+  },
+  {
+   "name": "Village of Sarrià (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     41.39943,
+     2.12498
+    ],
+    [
+     41.40019,
+     2.12475
+    ],
+    [
+     41.40084,
+     2.12407
+    ],
+    [
+     41.40127,
+     2.12306
+    ],
+    [
+     41.40142,
+     2.12187
+    ],
+    [
+     41.40127,
+     2.12068
+    ],
+    [
+     41.40084,
+     2.11967
+    ],
+    [
+     41.40019,
+     2.11899
+    ],
+    [
+     41.39943,
+     2.11876
+    ],
+    [
+     41.39867,
+     2.11899
+    ],
+    [
+     41.39802,
+     2.11967
+    ],
+    [
+     41.39759,
+     2.12068
+    ],
+    [
+     41.39744,
+     2.12187
+    ],
+    [
+     41.39759,
+     2.12306
+    ],
+    [
+     41.39802,
+     2.12407
+    ],
+    [
+     41.39867,
+     2.12475
+    ]
+   ],
+   "from": 1000,
+   "to": 1100,
+   "density": 0.35,
+   "grain_m": 55,
+   "grow_from": [
+    41.39943,
+    2.12187
+   ]
+  },
+  {
+   "name": "Village of Sant Gervasi (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     41.403,
+     2.14263
+    ],
+    [
+     41.40362,
+     2.14243
+    ],
+    [
+     41.40415,
+     2.14186
+    ],
+    [
+     41.4045,
+     2.14101
+    ],
+    [
+     41.40463,
+     2.14
+    ],
+    [
+     41.4045,
+     2.13899
+    ],
+    [
+     41.40415,
+     2.13814
+    ],
+    [
+     41.40362,
+     2.13757
+    ],
+    [
+     41.403,
+     2.13737
+    ],
+    [
+     41.40238,
+     2.13757
+    ],
+    [
+     41.40185,
+     2.13814
+    ],
+    [
+     41.4015,
+     2.13899
+    ],
+    [
+     41.40137,
+     2.14
+    ],
+    [
+     41.4015,
+     2.14101
+    ],
+    [
+     41.40185,
+     2.14186
+    ],
+    [
+     41.40238,
+     2.14243
+    ]
+   ],
+   "from": 1000,
+   "to": 1100,
+   "density": 0.3,
+   "grain_m": 55,
+   "grow_from": [
+    41.403,
+    2.14
+   ]
+  },
+  {
+   "name": "Village of Horta (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     41.4295,
+     2.16297
+    ],
+    [
+     41.43019,
+     2.16275
+    ],
+    [
+     41.43078,
+     2.16213
+    ],
+    [
+     41.43117,
+     2.1612
+    ],
+    [
+     41.43131,
+     2.1601
+    ],
+    [
+     41.43117,
+     2.159
+    ],
+    [
+     41.43078,
+     2.15807
+    ],
+    [
+     41.43019,
+     2.15745
+    ],
+    [
+     41.4295,
+     2.15723
+    ],
+    [
+     41.42881,
+     2.15745
+    ],
+    [
+     41.42822,
+     2.15807
+    ],
+    [
+     41.42783,
+     2.159
+    ],
+    [
+     41.42769,
+     2.1601
+    ],
+    [
+     41.42783,
+     2.1612
+    ],
+    [
+     41.42822,
+     2.16213
+    ],
+    [
+     41.42881,
+     2.16275
+    ]
+   ],
+   "from": 965,
+   "to": 1050,
+   "density": 0.35,
+   "grain_m": 55,
+   "grow_from": [
+    41.4295,
+    2.1601
+   ]
+  },
+  {
+   "name": "Village of Sant Andreu (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     41.435,
+     2.19359
+    ],
+    [
+     41.43583,
+     2.19332
+    ],
+    [
+     41.43653,
+     2.19254
+    ],
+    [
+     41.43701,
+     2.19137
+    ],
+    [
+     41.43717,
+     2.19
+    ],
+    [
+     41.43701,
+     2.18863
+    ],
+    [
+     41.43653,
+     2.18746
+    ],
+    [
+     41.43583,
+     2.18668
+    ],
+    [
+     41.435,
+     2.18641
+    ],
+    [
+     41.43417,
+     2.18668
+    ],
+    [
+     41.43347,
+     2.18746
+    ],
+    [
+     41.43299,
+     2.18863
+    ],
+    [
+     41.43283,
+     2.19
+    ],
+    [
+     41.43299,
+     2.19137
+    ],
+    [
+     41.43347,
+     2.19254
+    ],
+    [
+     41.43417,
+     2.19332
+    ]
+   ],
+   "from": 1000,
+   "to": 1100,
+   "density": 0.4,
+   "grain_m": 55,
+   "grow_from": [
+    41.435,
+    2.19
+   ]
+  },
+  {
+   "name": "Sant Martí de Provençals (≈)",
+   "style": "medieval",
+   "poly": [
+    [
+     41.413,
+     2.20163
+    ],
+    [
+     41.41362,
+     2.20143
+    ],
+    [
+     41.41415,
+     2.20086
+    ],
+    [
+     41.4145,
+     2.20001
+    ],
+    [
+     41.41463,
+     2.199
+    ],
+    [
+     41.4145,
+     2.19799
+    ],
+    [
+     41.41415,
+     2.19714
+    ],
+    [
+     41.41362,
+     2.19657
+    ],
+    [
+     41.413,
+     2.19637
+    ],
+    [
+     41.41238,
+     2.19657
+    ],
+    [
+     41.41185,
+     2.19714
+    ],
+    [
+     41.4115,
+     2.19799
+    ],
+    [
+     41.41137,
+     2.199
+    ],
+    [
+     41.4115,
+     2.20001
+    ],
+    [
+     41.41185,
+     2.20086
+    ],
+    [
+     41.41238,
+     2.20143
+    ]
+   ],
+   "from": 1000,
+   "to": 1100,
+   "density": 0.3,
+   "grain_m": 55,
+   "grow_from": [
+    41.413,
+    2.199
+   ]
+  },
+  {
+   "name": "Village of Gràcia (≈)",
+   "style": "stone",
+   "poly": [
+    [
+     41.404,
+     2.15878
+    ],
+    [
+     41.40497,
+     2.15848
+    ],
+    [
+     41.40579,
+     2.15762
+    ],
+    [
+     41.40634,
+     2.15634
+    ],
+    [
+     41.40653,
+     2.15483
+    ],
+    [
+     41.40634,
+     2.15332
+    ],
+    [
+     41.40579,
+     2.15204
+    ],
+    [
+     41.40497,
+     2.15118
+    ],
+    [
+     41.404,
+     2.15088
+    ],
+    [
+     41.40303,
+     2.15118
+    ],
+    [
+     41.40221,
+     2.15204
+    ],
+    [
+     41.40166,
+     2.15332
+    ],
+    [
+     41.40147,
+     2.15483
+    ],
+    [
+     41.40166,
+     2.15634
+    ],
+    [
+     41.40221,
+     2.15762
+    ],
+    [
+     41.40303,
+     2.15848
+    ]
+   ],
+   "from": 1700,
+   "to": 1850,
+   "density": 0.55,
+   "grain_m": 50,
+   "grow_from": [
+    41.404,
+    2.15483
+   ]
+  },
+  {
+   "name": "Towns of the plain (≈)",
+   "style": "industrial",
+   "poly": [
+    [
+     41.37844,
+     2.14074
+    ],
+    [
+     41.37956,
+     2.1392
+    ],
+    [
+     41.38007,
+     2.13686
+    ],
+    [
+     41.37988,
+     2.13409
+    ],
+    [
+     41.37902,
+     2.13131
+    ],
+    [
+     41.37763,
+     2.12893
+    ],
+    [
+     41.37591,
+     2.12733
+    ],
+    [
+     41.37413,
+     2.12674
+    ],
+    [
+     41.37256,
+     2.12726
+    ],
+    [
+     41.37144,
+     2.1288
+    ],
+    [
+     41.37093,
+     2.13114
+    ],
+    [
+     41.37112,
+     2.13391
+    ],
+    [
+     41.37198,
+     2.13669
+    ],
+    [
+     41.37337,
+     2.13907
+    ],
+    [
+     41.37509,
+     2.14067
+    ],
+    [
+     41.37687,
+     2.14126
+    ]
+   ],
+   "from": 1840,
+   "to": 1890,
+   "density": 0.5,
+   "grain_m": 70,
+   "grow_from": [
+    41.3755,
+    2.134
+   ]
+  },
+  {
+   "name": "Poblenou mills (≈)",
+   "style": "industrial",
+   "poly": [
+    [
+     41.395,
+     2.189
+    ],
+    [
+     41.408,
+     2.19
+    ],
+    [
+     41.412,
+     2.207
+    ],
+    [
+     41.398,
+     2.203
+    ]
+   ],
+   "from": 1850,
+   "to": 1900,
+   "density": 0.55,
+   "grain_m": 80,
+   "grow_from": [
+    41.4,
+    2.2
+   ]
+  },
+  {
+   "name": "Seafront factories (≈)",
+   "style": "industrial",
+   "poly": [
+    [
+     41.387,
+     2.193
+    ],
+    [
+     41.393,
+     2.19
+    ],
+    [
+     41.398,
+     2.203
+    ],
+    [
+     41.392,
+     2.206
+    ]
+   ],
+   "from": 1850,
+   "to": 1885,
+   "density": 0.55,
+   "grain_m": 75,
+   "grow_from": [
+    41.392,
+    2.198
+   ],
+   "fade": [
+    1987,
+    1989,
+    0.0
+   ]
+  },
+  {
+   "name": "Eixample (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     41.375,
+     2.149
+    ],
+    [
+     41.383,
+     2.143
+    ],
+    [
+     41.396,
+     2.15
+    ],
+    [
+     41.3995,
+     2.16
+    ],
+    [
+     41.4,
+     2.166
+    ],
+    [
+     41.406,
+     2.174
+    ],
+    [
+     41.4075,
+     2.183
+    ],
+    [
+     41.403,
+     2.189
+    ],
+    [
+     41.3935,
+     2.1835
+    ],
+    [
+     41.3905,
+     2.18
+    ],
+    [
+     41.3905,
+     2.1775
+    ],
+    [
+     41.3892,
+     2.1738
+    ],
+    [
+     41.3875,
+     2.1722
+    ],
+    [
+     41.3862,
+     2.1705
+    ],
+    [
+     41.386,
+     2.1642
+    ],
+    [
+     41.3812,
+     2.1628
+    ],
+    [
+     41.379,
+     2.162
+    ]
+   ],
+   "from": 1860,
+   "to": 1930,
+   "density": 0.95,
+   "grain_m": 42,
+   "grow_from": [
+    41.388,
+    2.165
+   ],
+   "grid_deg": 45,
+   "holes": [
+    [
+     [
+      41.39009,
+      2.19071
+     ],
+     [
+      41.39073,
+      2.18946
+     ],
+     [
+      41.39085,
+      2.18782
+     ],
+     [
+      41.3904,
+      2.18611
+     ],
+     [
+      41.3895,
+      2.18468
+     ],
+     [
+      41.38831,
+      2.18381
+     ],
+     [
+      41.38707,
+      2.18367
+     ],
+     [
+      41.38603,
+      2.18429
+     ],
+     [
+      41.38539,
+      2.18554
+     ],
+     [
+      41.38527,
+      2.18718
+     ],
+     [
+      41.38572,
+      2.18889
+     ],
+     [
+      41.38662,
+      2.19032
+     ],
+     [
+      41.38781,
+      2.19119
+     ],
+     [
+      41.38905,
+      2.19133
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Born, rebuilt (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     41.3893,
+     2.1823
+    ],
+    [
+     41.3872,
+     2.1845
+    ],
+    [
+     41.3845,
+     2.1862
+    ],
+    [
+     41.3838,
+     2.1845
+    ],
+    [
+     41.3862,
+     2.182
+    ],
+    [
+     41.3882,
+     2.1808
+    ]
+   ],
+   "from": 1870,
+   "to": 1885,
+   "density": 0.8,
+   "grain_m": 45,
+   "grow_from": [
+    41.385,
+    2.181
+   ]
+  },
+  {
+   "name": "Annexed towns grow (≈)",
+   "style": "victorian",
+   "poly": [
+    [
+     41.368,
+     2.128
+    ],
+    [
+     41.38,
+     2.11
+    ],
+    [
+     41.395,
+     2.108
+    ],
+    [
+     41.408,
+     2.125
+    ],
+    [
+     41.42,
+     2.14
+    ],
+    [
+     41.435,
+     2.155
+    ],
+    [
+     41.448,
+     2.175
+    ],
+    [
+     41.452,
+     2.195
+    ],
+    [
+     41.43,
+     2.205
+    ],
+    [
+     41.415,
+     2.215
+    ],
+    [
+     41.405,
+     2.21
+    ],
+    [
+     41.395,
+     2.2
+    ],
+    [
+     41.388,
+     2.19
+    ],
+    [
+     41.375,
+     2.162
+    ],
+    [
+     41.368,
+     2.145
+    ]
+   ],
+   "from": 1897,
+   "to": 1960,
+   "density": 0.65,
+   "grain_m": 45,
+   "grow_from": [
+    41.404,
+    2.15483
+   ],
+   "holes": [
+    [
+     [
+      41.375,
+      2.149
+     ],
+     [
+      41.383,
+      2.143
+     ],
+     [
+      41.396,
+      2.15
+     ],
+     [
+      41.3995,
+      2.16
+     ],
+     [
+      41.4,
+      2.166
+     ],
+     [
+      41.406,
+      2.174
+     ],
+     [
+      41.4075,
+      2.183
+     ],
+     [
+      41.403,
+      2.189
+     ],
+     [
+      41.3935,
+      2.1835
+     ],
+     [
+      41.3905,
+      2.18
+     ],
+     [
+      41.3905,
+      2.1775
+     ],
+     [
+      41.3892,
+      2.1738
+     ],
+     [
+      41.3875,
+      2.1722
+     ],
+     [
+      41.3862,
+      2.1705
+     ],
+     [
+      41.386,
+      2.1642
+     ],
+     [
+      41.3812,
+      2.1628
+     ],
+     [
+      41.379,
+      2.162
+     ]
+    ],
+    [
+     [
+      41.3762,
+      2.1772
+     ],
+     [
+      41.3805,
+      2.1736
+     ],
+     [
+      41.3862,
+      2.1705
+     ],
+     [
+      41.3875,
+      2.1722
+     ],
+     [
+      41.3892,
+      2.1738
+     ],
+     [
+      41.3905,
+      2.1775
+     ],
+     [
+      41.3905,
+      2.18
+     ],
+     [
+      41.3893,
+      2.1823
+     ],
+     [
+      41.3872,
+      2.1845
+     ],
+     [
+      41.3845,
+      2.1862
+     ],
+     [
+      41.3825,
+      2.1845
+     ],
+     [
+      41.379,
+      2.181
+     ]
+    ],
+    [
+     [
+      41.3862,
+      2.1705
+     ],
+     [
+      41.3805,
+      2.1736
+     ],
+     [
+      41.3762,
+      2.1772
+     ],
+     [
+      41.3748,
+      2.1733
+     ],
+     [
+      41.3768,
+      2.166
+     ],
+     [
+      41.379,
+      2.162
+     ],
+     [
+      41.3812,
+      2.1628
+     ],
+     [
+      41.386,
+      2.1642
+     ]
+    ],
+    [
+     [
+      41.39009,
+      2.19071
+     ],
+     [
+      41.39073,
+      2.18946
+     ],
+     [
+      41.39085,
+      2.18782
+     ],
+     [
+      41.3904,
+      2.18611
+     ],
+     [
+      41.3895,
+      2.18468
+     ],
+     [
+      41.38831,
+      2.18381
+     ],
+     [
+      41.38707,
+      2.18367
+     ],
+     [
+      41.38603,
+      2.18429
+     ],
+     [
+      41.38539,
+      2.18554
+     ],
+     [
+      41.38527,
+      2.18718
+     ],
+     [
+      41.38572,
+      2.18889
+     ],
+     [
+      41.38662,
+      2.19032
+     ],
+     [
+      41.38781,
+      2.19119
+     ],
+     [
+      41.38905,
+      2.19133
+     ]
+    ],
+    [
+     [
+      41.36,
+      2.15
+     ],
+     [
+      41.37,
+      2.147
+     ],
+     [
+      41.373,
+      2.16
+     ],
+     [
+      41.37,
+      2.17
+     ],
+     [
+      41.364,
+      2.172
+     ],
+     [
+      41.358,
+      2.165
+     ]
+    ],
+    [
+     [
+      41.41361,
+      2.15613
+     ],
+     [
+      41.41442,
+      2.15568
+     ],
+     [
+      41.41502,
+      2.15446
+     ],
+     [
+      41.41524,
+      2.15278
+     ],
+     [
+      41.41502,
+      2.1511
+     ],
+     [
+      41.41442,
+      2.14988
+     ],
+     [
+      41.41361,
+      2.14943
+     ],
+     [
+      41.4128,
+      2.14988
+     ],
+     [
+      41.4122,
+      2.1511
+     ],
+     [
+      41.41198,
+      2.15278
+     ],
+     [
+      41.4122,
+      2.15446
+     ],
+     [
+      41.4128,
+      2.15568
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Postwar estates (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     41.368,
+     2.128
+    ],
+    [
+     41.38,
+     2.11
+    ],
+    [
+     41.395,
+     2.108
+    ],
+    [
+     41.408,
+     2.125
+    ],
+    [
+     41.42,
+     2.14
+    ],
+    [
+     41.435,
+     2.155
+    ],
+    [
+     41.448,
+     2.175
+    ],
+    [
+     41.452,
+     2.195
+    ],
+    [
+     41.43,
+     2.205
+    ],
+    [
+     41.415,
+     2.215
+    ],
+    [
+     41.405,
+     2.21
+    ],
+    [
+     41.395,
+     2.2
+    ],
+    [
+     41.388,
+     2.19
+    ],
+    [
+     41.375,
+     2.162
+    ],
+    [
+     41.368,
+     2.145
+    ]
+   ],
+   "from": 1950,
+   "to": 1980,
+   "density": 0.5,
+   "grain_m": 65,
+   "grow_from": [
+    41.435,
+    2.175
+   ],
+   "holes": [
+    [
+     [
+      41.375,
+      2.149
+     ],
+     [
+      41.383,
+      2.143
+     ],
+     [
+      41.396,
+      2.15
+     ],
+     [
+      41.3995,
+      2.16
+     ],
+     [
+      41.4,
+      2.166
+     ],
+     [
+      41.406,
+      2.174
+     ],
+     [
+      41.4075,
+      2.183
+     ],
+     [
+      41.403,
+      2.189
+     ],
+     [
+      41.3935,
+      2.1835
+     ],
+     [
+      41.3905,
+      2.18
+     ],
+     [
+      41.3905,
+      2.1775
+     ],
+     [
+      41.3892,
+      2.1738
+     ],
+     [
+      41.3875,
+      2.1722
+     ],
+     [
+      41.3862,
+      2.1705
+     ],
+     [
+      41.386,
+      2.1642
+     ],
+     [
+      41.3812,
+      2.1628
+     ],
+     [
+      41.379,
+      2.162
+     ]
+    ],
+    [
+     [
+      41.3762,
+      2.1772
+     ],
+     [
+      41.3805,
+      2.1736
+     ],
+     [
+      41.3862,
+      2.1705
+     ],
+     [
+      41.3875,
+      2.1722
+     ],
+     [
+      41.3892,
+      2.1738
+     ],
+     [
+      41.3905,
+      2.1775
+     ],
+     [
+      41.3905,
+      2.18
+     ],
+     [
+      41.3893,
+      2.1823
+     ],
+     [
+      41.3872,
+      2.1845
+     ],
+     [
+      41.3845,
+      2.1862
+     ],
+     [
+      41.3825,
+      2.1845
+     ],
+     [
+      41.379,
+      2.181
+     ]
+    ],
+    [
+     [
+      41.3862,
+      2.1705
+     ],
+     [
+      41.3805,
+      2.1736
+     ],
+     [
+      41.3762,
+      2.1772
+     ],
+     [
+      41.3748,
+      2.1733
+     ],
+     [
+      41.3768,
+      2.166
+     ],
+     [
+      41.379,
+      2.162
+     ],
+     [
+      41.3812,
+      2.1628
+     ],
+     [
+      41.386,
+      2.1642
+     ]
+    ],
+    [
+     [
+      41.404,
+      2.16561
+     ],
+     [
+      41.40642,
+      2.16479
+     ],
+     [
+      41.40848,
+      2.16245
+     ],
+     [
+      41.40985,
+      2.15895
+     ],
+     [
+      41.41033,
+      2.15483
+     ],
+     [
+      41.40985,
+      2.15071
+     ],
+     [
+      41.40848,
+      2.14721
+     ],
+     [
+      41.40642,
+      2.14487
+     ],
+     [
+      41.404,
+      2.14405
+     ],
+     [
+      41.40158,
+      2.14487
+     ],
+     [
+      41.39952,
+      2.14721
+     ],
+     [
+      41.39815,
+      2.15071
+     ],
+     [
+      41.39767,
+      2.15483
+     ],
+     [
+      41.39815,
+      2.15895
+     ],
+     [
+      41.39952,
+      2.16245
+     ],
+     [
+      41.40158,
+      2.16479
+     ]
+    ],
+    [
+     [
+      41.39009,
+      2.19071
+     ],
+     [
+      41.39073,
+      2.18946
+     ],
+     [
+      41.39085,
+      2.18782
+     ],
+     [
+      41.3904,
+      2.18611
+     ],
+     [
+      41.3895,
+      2.18468
+     ],
+     [
+      41.38831,
+      2.18381
+     ],
+     [
+      41.38707,
+      2.18367
+     ],
+     [
+      41.38603,
+      2.18429
+     ],
+     [
+      41.38539,
+      2.18554
+     ],
+     [
+      41.38527,
+      2.18718
+     ],
+     [
+      41.38572,
+      2.18889
+     ],
+     [
+      41.38662,
+      2.19032
+     ],
+     [
+      41.38781,
+      2.19119
+     ],
+     [
+      41.38905,
+      2.19133
+     ]
+    ],
+    [
+     [
+      41.36,
+      2.15
+     ],
+     [
+      41.37,
+      2.147
+     ],
+     [
+      41.373,
+      2.16
+     ],
+     [
+      41.37,
+      2.17
+     ],
+     [
+      41.364,
+      2.172
+     ],
+     [
+      41.358,
+      2.165
+     ]
+    ],
+    [
+     [
+      41.41361,
+      2.15613
+     ],
+     [
+      41.41442,
+      2.15568
+     ],
+     [
+      41.41502,
+      2.15446
+     ],
+     [
+      41.41524,
+      2.15278
+     ],
+     [
+      41.41502,
+      2.1511
+     ],
+     [
+      41.41442,
+      2.14988
+     ],
+     [
+      41.41361,
+      2.14943
+     ],
+     [
+      41.4128,
+      2.14988
+     ],
+     [
+      41.4122,
+      2.1511
+     ],
+     [
+      41.41198,
+      2.15278
+     ],
+     [
+      41.4122,
+      2.15446
+     ],
+     [
+      41.4128,
+      2.15568
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "L'Hospitalet and Cornellà (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     41.345,
+     2.06
+    ],
+    [
+     41.375,
+     2.065
+    ],
+    [
+     41.385,
+     2.09
+    ],
+    [
+     41.378,
+     2.12
+    ],
+    [
+     41.365,
+     2.13
+    ],
+    [
+     41.352,
+     2.125
+    ],
+    [
+     41.342,
+     2.09
+    ]
+   ],
+   "from": 1950,
+   "to": 1990,
+   "density": 0.6,
+   "grain_m": 80,
+   "grow_from": [
+    41.36,
+    2.11
+   ]
+  },
+  {
+   "name": "Badalona and Santa Coloma (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     41.43,
+     2.195
+    ],
+    [
+     41.455,
+     2.185
+    ],
+    [
+     41.47,
+     2.21
+    ],
+    [
+     41.46,
+     2.255
+    ],
+    [
+     41.44,
+     2.245
+    ],
+    [
+     41.42,
+     2.22
+    ]
+   ],
+   "from": 1950,
+   "to": 1990,
+   "density": 0.6,
+   "grain_m": 80,
+   "grow_from": [
+    41.44,
+    2.21
+   ]
+  },
+  {
+   "name": "Llobregat delta (≈)",
+   "style": "suburb",
+   "poly": [
+    [
+     41.31,
+     2.03
+    ],
+    [
+     41.345,
+     2.02
+    ],
+    [
+     41.36,
+     2.06
+    ],
+    [
+     41.342,
+     2.09
+    ],
+    [
+     41.32,
+     2.08
+    ]
+   ],
+   "from": 1965,
+   "to": 2010,
+   "density": 0.45,
+   "grain_m": 120,
+   "grow_from": [
+    41.34,
+    2.07
+   ]
+  },
+  {
+   "name": "Zona Franca industry (≈)",
+   "style": "industrial",
+   "poly": [
+    [
+     41.34,
+     2.13
+    ],
+    [
+     41.355,
+     2.125
+    ],
+    [
+     41.362,
+     2.145
+    ],
+    [
+     41.35,
+     2.155
+    ]
+   ],
+   "from": 1955,
+   "to": 1985,
+   "density": 0.45,
+   "grain_m": 130,
+   "grow_from": [
+    41.35,
+    2.14
+   ]
+  },
+  {
+   "name": "Vila Olímpica (≈)",
+   "style": "modern",
+   "poly": [
+    [
+     41.387,
+     2.193
+    ],
+    [
+     41.393,
+     2.19
+    ],
+    [
+     41.398,
+     2.203
+    ],
+    [
+     41.392,
+     2.206
+    ]
+   ],
+   "from": 1989,
+   "to": 1992,
+   "density": 0.7,
+   "grain_m": 80,
+   "grow_from": [
+    41.39,
+    2.199
+   ],
+   "grid_deg": 45
+  },
+  {
+   "name": "22@ towers (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     41.395,
+     2.189
+    ],
+    [
+     41.408,
+     2.19
+    ],
+    [
+     41.412,
+     2.207
+    ],
+    [
+     41.398,
+     2.203
+    ]
+   ],
+   "from": 2000,
+   "to": 2020,
+   "density": 0.2,
+   "grain_m": 130,
+   "grow_from": [
+    41.403,
+    2.195
+   ]
+  },
+  {
+   "name": "Diagonal Mar (≈)",
+   "style": "highrise",
+   "poly": [
+    [
+     41.405,
+     2.21
+    ],
+    [
+     41.413,
+     2.208
+    ],
+    [
+     41.416,
+     2.219
+    ],
+    [
+     41.408,
+     2.222
+    ]
+   ],
+   "from": 2000,
+   "to": 2012,
+   "density": 0.35,
+   "grain_m": 130,
+   "grow_from": [
+    41.41,
+    2.215
+   ]
+  }
+ ],
+ "walls": [
+  {
+   "name": "Roman wall (≈)",
+   "path": [
+    [
+     41.38431,
+     2.17531
+    ],
+    [
+     41.38492,
+     2.177
+    ],
+    [
+     41.38441,
+     2.17831
+    ],
+    [
+     41.38319,
+     2.17896
+    ],
+    [
+     41.3816,
+     2.17868
+    ],
+    [
+     41.38132,
+     2.17756
+    ],
+    [
+     41.38188,
+     2.17531
+    ],
+    [
+     41.38301,
+     2.17466
+    ],
+    [
+     41.38431,
+     2.17531
+    ]
+   ],
+   "built": -10,
+   "removed": 300,
+   "height": "low",
+   "towers_m": 120
+  },
+  {
+   "name": "Late Roman wall (≈)",
+   "path": [
+    [
+     41.38431,
+     2.17531
+    ],
+    [
+     41.38492,
+     2.177
+    ],
+    [
+     41.38441,
+     2.17831
+    ],
+    [
+     41.38319,
+     2.17896
+    ],
+    [
+     41.3816,
+     2.17868
+    ],
+    [
+     41.38132,
+     2.17756
+    ],
+    [
+     41.38188,
+     2.17531
+    ],
+    [
+     41.38301,
+     2.17466
+    ],
+    [
+     41.38431,
+     2.17531
+    ]
+   ],
+   "built": 300,
+   "removed": 1500,
+   "height": "high",
+   "towers_m": 19
+  },
+  {
+   "name": "Wall of 1285 (≈)",
+   "path": [
+    [
+     41.3762,
+     2.1772
+    ],
+    [
+     41.3805,
+     2.1736
+    ],
+    [
+     41.3862,
+     2.1705
+    ],
+    [
+     41.3875,
+     2.1722
+    ],
+    [
+     41.3892,
+     2.1738
+    ],
+    [
+     41.3905,
+     2.1775
+    ],
+    [
+     41.3905,
+     2.18
+    ],
+    [
+     41.3893,
+     2.1823
+    ],
+    [
+     41.3872,
+     2.1845
+    ],
+    [
+     41.3845,
+     2.1862
+    ]
+   ],
+   "built": 1285,
+   "removed": 1854.5,
+   "height": "mid",
+   "towers_m": 70
+  },
+  {
+   "name": "Sea wall (≈)",
+   "path": [
+    [
+     41.3845,
+     2.1862
+    ],
+    [
+     41.3825,
+     2.1845
+    ],
+    [
+     41.379,
+     2.181
+    ],
+    [
+     41.3762,
+     2.1772
+    ]
+   ],
+   "built": 1360,
+   "removed": 1868.5,
+   "height": "mid",
+   "towers_m": 90
+  },
+  {
+   "name": "Raval wall (≈)",
+   "path": [
+    [
+     41.3862,
+     2.1705
+    ],
+    [
+     41.386,
+     2.1642
+    ],
+    [
+     41.3812,
+     2.1628
+    ],
+    [
+     41.379,
+     2.162
+    ],
+    [
+     41.3768,
+     2.166
+    ],
+    [
+     41.3748,
+     2.1733
+    ],
+    [
+     41.3752,
+     2.1768
+    ]
+   ],
+   "built": 1368,
+   "removed": 1854.5,
+   "height": "mid",
+   "towers_m": 80
+  },
+  {
+   "name": "Citadel (≈)",
+   "path": [
+    [
+     41.38989,
+     2.1923
+    ],
+    [
+     41.39042,
+     2.18782
+    ],
+    [
+     41.38733,
+     2.18497
+    ],
+    [
+     41.38489,
+     2.18769
+    ],
+    [
+     41.38647,
+     2.19222
+    ],
+    [
+     41.38989,
+     2.1923
+    ]
+   ],
+   "built": 1715,
+   "removed": 1869.3,
+   "height": "high",
+   "towers_m": 160,
+   "moat": true
+  }
+ ],
+ "roads": [
+  {
+   "name": "La Rambla",
+   "path": [
+    [
+     41.38705,
+     2.16997
+    ],
+    [
+     41.3805,
+     2.1736
+    ],
+    [
+     41.3758,
+     2.17776
+    ]
+   ],
+   "from": 1440,
+   "kind": "road",
+   "width_m": 30
+  },
+  {
+   "name": "Avinguda Diagonal (≈)",
+   "path": [
+    [
+     41.385,
+     2.125
+    ],
+    [
+     41.395,
+     2.15
+    ],
+    [
+     41.403,
+     2.189
+    ],
+    [
+     41.412,
+     2.22
+    ]
+   ],
+   "from": 1890,
+   "kind": "avenue",
+   "width_m": 50
+  },
+  {
+   "name": "Gran Via (≈)",
+   "path": [
+    [
+     41.375,
+     2.149
+    ],
+    [
+     41.386,
+     2.166
+    ],
+    [
+     41.403,
+     2.189
+    ],
+    [
+     41.425,
+     2.215
+    ]
+   ],
+   "from": 1880,
+   "kind": "avenue",
+   "width_m": 50
+  },
+  {
+   "name": "Barcelona–Mataró railway (≈)",
+   "path": [
+    [
+     41.3845,
+     2.1845
+    ],
+    [
+     41.395,
+     2.202
+    ],
+    [
+     41.415,
+     2.225
+    ],
+    [
+     41.45,
+     2.255
+    ]
+   ],
+   "from": 1848,
+   "to": 1990,
+   "kind": "rail",
+   "width_m": 14
+  },
+  {
+   "name": "Ronda del Litoral (≈)",
+   "path": [
+    [
+     41.374,
+     2.178
+    ],
+    [
+     41.385,
+     2.195
+    ],
+    [
+     41.405,
+     2.215
+    ]
+   ],
+   "from": 1992,
+   "kind": "motorway",
+   "width_m": 30
+  }
+ ],
+ "bridges": [],
+ "landmarks": [
+  {
+   "type": "temple",
+   "name": {
+    "en": "Temple of Augustus",
+    "tr": "Augustus Tapınağı"
+   },
+   "at": [
+    41.38345,
+    2.1773
+   ],
+   "built": 0,
+   "size_m": [
+    35,
+    18,
+    16
+   ],
+   "rise_s": 5,
+   "removed": 600,
+   "scale": 1.4,
+   "colors": {
+    "wall": "#e2d8c2"
+   }
+  },
+  {
+   "type": "cathedral",
+   "name": {
+    "en": "Barcelona Cathedral",
+    "tr": "Barselona Katedrali"
+   },
+   "at": [
+    41.38389,
+    2.17639
+   ],
+   "built": 1298.33,
+   "size_m": [
+    90,
+    40,
+    54
+   ],
+   "rise_s": 12,
+   "rot_deg": -45,
+   "colors": {
+    "wall": "#cfc2a6",
+    "roof": "#6e6456"
+   }
+  },
+  {
+   "type": "church",
+   "name": {
+    "en": "Santa Maria del Mar",
+    "tr": "Santa Maria del Mar"
+   },
+   "at": [
+    41.38361,
+    2.18194
+   ],
+   "built": 1329,
+   "size_m": [
+    80,
+    35,
+    40
+   ],
+   "rise_s": 10,
+   "rot_deg": -45,
+   "colors": {
+    "wall": "#d4c4a2"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Royal Shipyards",
+    "tr": "Kraliyet Tersaneleri"
+   },
+   "at": [
+    41.375,
+    2.1763
+   ],
+   "built": 1378,
+   "size_m": [
+    120,
+    70,
+    14
+   ],
+   "rise_s": 5,
+   "rot_deg": 45,
+   "colors": {
+    "wall": "#c9b48e"
+   }
+  },
+  {
+   "type": "castle",
+   "name": {
+    "en": "Montjuïc Castle",
+    "tr": "Montjuïc Kalesi"
+   },
+   "at": [
+    41.36303,
+    2.16468
+   ],
+   "built": 1694,
+   "size_m": [
+    170,
+    140,
+    16
+   ],
+   "rise_s": 5,
+   "scale": 1.2,
+   "colors": {
+    "wall": "#b9a67f"
+   }
+  },
+  {
+   "type": "fort",
+   "name": {
+    "en": "Citadel",
+    "tr": "İç Kale"
+   },
+   "at": [
+    41.3878,
+    2.189
+   ],
+   "built": 1715,
+   "size_m": [
+    420,
+    360,
+    12
+   ],
+   "rise_s": 5,
+   "removed": 1869.3,
+   "rot_deg": 40,
+   "colors": {
+    "wall": "#a99878"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Gran Teatre del Liceu",
+    "tr": "Liceu Opera Binası"
+   },
+   "at": [
+    41.38035,
+    2.1738
+   ],
+   "built": 1847.25,
+   "size_m": [
+    60,
+    40,
+    22
+   ],
+   "rise_s": 5,
+   "rot_deg": 45,
+   "colors": {
+    "wall": "#d8c9ad"
+   }
+  },
+  {
+   "type": "cathedral",
+   "name": {
+    "en": "Sagrada Família",
+    "tr": "Sagrada Família"
+   },
+   "at": [
+    41.40369,
+    2.17433
+   ],
+   "built": 1882.21,
+   "size_m": [
+    110,
+    60,
+    100
+   ],
+   "rise_s": 60,
+   "rot_deg": 45,
+   "colors": {
+    "wall": "#c8b48e",
+    "roof": "#a38d66"
+   }
+  },
+  {
+   "type": "spire_tower",
+   "name": {
+    "en": "Tower of Jesus Christ",
+    "tr": "İsa Mesih Kulesi"
+   },
+   "at": [
+    41.40369,
+    2.17433
+   ],
+   "built": 2025.2,
+   "size_m": [
+    24,
+    24,
+    172.5
+   ],
+   "rise_s": 12,
+   "colors": {
+    "wall": "#cdbd9a"
+   }
+  },
+  {
+   "type": "column",
+   "name": {
+    "en": "Columbus Monument",
+    "tr": "Kolomb Anıtı"
+   },
+   "at": [
+    41.3758,
+    2.17776
+   ],
+   "built": 1888,
+   "size_m": [
+    8,
+    8,
+    60
+   ],
+   "rise_s": 5,
+   "scale": 1.4,
+   "colors": {
+    "wall": "#6d6a64"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Arc de Triomf",
+    "tr": "Zafer Takı"
+   },
+   "at": [
+    41.39083,
+    2.18056
+   ],
+   "built": 1888.38,
+   "size_m": [
+    30,
+    12,
+    30
+   ],
+   "rise_s": 5,
+   "rot_deg": -45,
+   "colors": {
+    "wall": "#b5553c"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Palau de la Música",
+    "tr": "Palau de la Música"
+   },
+   "at": [
+    41.3875,
+    2.17556
+   ],
+   "built": 1908.1,
+   "size_m": [
+    50,
+    40,
+    24
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#c4704e"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Casa Milà",
+    "tr": "Casa Milà"
+   },
+   "at": [
+    41.39528,
+    2.16167
+   ],
+   "built": 1910,
+   "size_m": [
+    80,
+    60,
+    30
+   ],
+   "rise_s": 5,
+   "rot_deg": 45,
+   "colors": {
+    "wall": "#e4dccb"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Hospital de Sant Pau",
+    "tr": "Sant Pau Hastanesi"
+   },
+   "at": [
+    41.41278,
+    2.17444
+   ],
+   "built": 1905,
+   "size_m": [
+    320,
+    260,
+    18
+   ],
+   "rise_s": 20,
+   "rot_deg": 45,
+   "colors": {
+    "wall": "#c0674a"
+   }
+  },
+  {
+   "type": "church",
+   "name": {
+    "en": "Sagrat Cor",
+    "tr": "Sagrat Cor"
+   },
+   "at": [
+    41.42208,
+    2.11886
+   ],
+   "built": 1952,
+   "size_m": [
+    60,
+    70,
+    40
+   ],
+   "rise_s": 5,
+   "scale": 1.4,
+   "colors": {
+    "wall": "#d9d3c6"
+   }
+  },
+  {
+   "type": "palace",
+   "name": {
+    "en": "Palau Nacional",
+    "tr": "Palau Nacional"
+   },
+   "at": [
+    41.36833,
+    2.15333
+   ],
+   "built": 1929.3,
+   "size_m": [
+    150,
+    90,
+    45
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#ddd2bb"
+   }
+  },
+  {
+   "type": "stadium",
+   "name": {
+    "en": "Montjuïc stadium",
+    "tr": "Montjuïc Stadı"
+   },
+   "at": [
+    41.36472,
+    2.15556
+   ],
+   "built": 1929.38,
+   "size_m": [
+    240,
+    180,
+    28
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#d6cdb8"
+   }
+  },
+  {
+   "type": "stadium",
+   "name": {
+    "en": "Camp Nou",
+    "tr": "Camp Nou"
+   },
+   "at": [
+    41.3809,
+    2.12282
+   ],
+   "built": 1957.73,
+   "size_m": [
+    250,
+    210,
+    48
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#9c4a55"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Torre Mapfre",
+    "tr": "Mapfre Kulesi"
+   },
+   "at": [
+    41.38778,
+    2.1975
+   ],
+   "built": 1992,
+   "size_m": [
+    40,
+    40,
+    154
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#a8b6bf"
+   }
+  },
+  {
+   "type": "skyscraper",
+   "name": {
+    "en": "Hotel Arts",
+    "tr": "Hotel Arts"
+   },
+   "at": [
+    41.38667,
+    2.19611
+   ],
+   "built": 1994,
+   "size_m": [
+    40,
+    40,
+    154
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#8c9094"
+   }
+  },
+  {
+   "type": "box",
+   "name": {
+    "en": "Forum building",
+    "tr": "Forum Binası"
+   },
+   "at": [
+    41.41132,
+    2.2246
+   ],
+   "built": 2004.3,
+   "size_m": [
+    180,
+    160,
+    25
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#3e5a7a"
+   }
+  },
+  {
+   "type": "spire_tower",
+   "name": {
+    "en": "Torre Glòries",
+    "tr": "Torre Glòries"
+   },
+   "at": [
+    41.40333,
+    2.18944
+   ],
+   "built": 2005.45,
+   "size_m": [
+    45,
+    45,
+    144
+   ],
+   "rise_s": 5,
+   "colors": {
+    "wall": "#5a8fb8"
+   }
+  }
+ ],
+ "timed_water": [
+  {
+   "name": "Barceloneta land (≈)",
+   "fill": true,
+   "to": 1700,
+   "poly": [
+    [
+     41.383,
+     2.1848
+    ],
+    [
+     41.3745,
+     2.1865
+    ],
+    [
+     41.373,
+     2.1895
+    ],
+    [
+     41.379,
+     2.193
+    ],
+    [
+     41.3845,
+     2.195
+    ],
+    [
+     41.385,
+     2.19
+    ]
+   ]
+  }
+ ],
+ "fires": [],
+ "camps": [
+  {
+   "poly": [
+    [
+     41.38528,
+     2.17694
+    ],
+    [
+     41.38614,
+     2.17689
+    ],
+    [
+     41.38723,
+     2.1758
+    ],
+    [
+     41.38825,
+     2.17396
+    ],
+    [
+     41.38894,
+     2.17186
+    ],
+    [
+     41.38911,
+     2.17007
+    ],
+    [
+     41.38872,
+     2.16906
+    ],
+    [
+     41.38786,
+     2.16911
+    ],
+    [
+     41.38677,
+     2.1702
+    ],
+    [
+     41.38575,
+     2.17204
+    ],
+    [
+     41.38506,
+     2.17414
+    ],
+    [
+     41.38489,
+     2.17593
+    ]
+   ],
+   "from": 985.5,
+   "to": 985.55,
+   "count": 120
+  },
+  {
+   "poly": [
+    [
+     41.38982,
+     2.1856
+    ],
+    [
+     41.39121,
+     2.18521
+    ],
+    [
+     41.39294,
+     2.18289
+    ],
+    [
+     41.39455,
+     2.17927
+    ],
+    [
+     41.39561,
+     2.1753
+    ],
+    [
+     41.39584,
+     2.17205
+    ],
+    [
+     41.39518,
+     2.1704
+    ],
+    [
+     41.39379,
+     2.17079
+    ],
+    [
+     41.39206,
+     2.17311
+    ],
+    [
+     41.39045,
+     2.17673
+    ],
+    [
+     41.38939,
+     2.1807
+    ],
+    [
+     41.38916,
+     2.18395
+    ]
+   ],
+   "from": 1713.5,
+   "to": 1714.69,
+   "count": 220
+  }
+ ],
+ "smoke": [
+  {
+   "at": [
+    41.38389,
+    2.17639
+   ],
+   "from": 985.5,
+   "to": 985.7,
+   "scale": 1.0
+  },
+  {
+   "at": [
+    41.387,
+    2.183
+   ],
+   "from": 1714.3,
+   "to": 1714.69,
+   "scale": 1.2
+  },
+  {
+   "at": [
+    41.384,
+    2.176
+   ],
+   "from": 1842.9,
+   "to": 1843.2,
+   "scale": 0.9
+  },
+  {
+   "at": [
+    41.383,
+    2.176
+   ],
+   "from": 1938.2,
+   "to": 1938.3,
+   "scale": 1.0
+  }
+ ],
+ "open_spaces": [
+  {
+   "name": "Parc de la Ciutadella (≈)",
+   "poly": [
+    [
+     41.39009,
+     2.19071
+    ],
+    [
+     41.39073,
+     2.18946
+    ],
+    [
+     41.39085,
+     2.18782
+    ],
+    [
+     41.3904,
+     2.18611
+    ],
+    [
+     41.3895,
+     2.18468
+    ],
+    [
+     41.38831,
+     2.18381
+    ],
+    [
+     41.38707,
+     2.18367
+    ],
+    [
+     41.38603,
+     2.18429
+    ],
+    [
+     41.38539,
+     2.18554
+    ],
+    [
+     41.38527,
+     2.18718
+    ],
+    [
+     41.38572,
+     2.18889
+    ],
+    [
+     41.38662,
+     2.19032
+    ],
+    [
+     41.38781,
+     2.19119
+    ],
+    [
+     41.38905,
+     2.19133
+    ]
+   ]
+  },
+  {
+   "name": "Montjuïc (≈)",
+   "poly": [
+    [
+     41.36,
+     2.15
+    ],
+    [
+     41.37,
+     2.147
+    ],
+    [
+     41.373,
+     2.16
+    ],
+    [
+     41.37,
+     2.17
+    ],
+    [
+     41.364,
+     2.172
+    ],
+    [
+     41.358,
+     2.165
+    ]
+   ]
+  },
+  {
+   "name": "Park Güell (≈)",
+   "poly": [
+    [
+     41.41361,
+     2.15613
+    ],
+    [
+     41.41442,
+     2.15568
+    ],
+    [
+     41.41502,
+     2.15446
+    ],
+    [
+     41.41524,
+     2.15278
+    ],
+    [
+     41.41502,
+     2.1511
+    ],
+    [
+     41.41442,
+     2.14988
+    ],
+    [
+     41.41361,
+     2.14943
+    ],
+    [
+     41.4128,
+     2.14988
+    ],
+    [
+     41.4122,
+     2.1511
+    ],
+    [
+     41.41198,
+     2.15278
+    ],
+    [
+     41.4122,
+     2.15446
+    ],
+    [
+     41.4128,
+     2.15568
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "en": "MEDITERRANEAN SEA",
+    "tr": "AKDENİZ"
+   },
+   "at": [
+    41.37,
+    2.205
+   ],
+   "kind": "water",
+   "from": -250
+  },
+  {
+   "text": {
+    "en": "Tàber hill",
+    "tr": "Tàber tepesi"
+   },
+   "at": [
+    41.3825,
+    2.17694
+   ],
+   "kind": "place",
+   "from": -250,
+   "to": -16
+  },
+  {
+   "text": {
+    "en": "Montjuïc",
+    "tr": "Montjuïc"
+   },
+   "at": [
+    41.364,
+    2.16
+   ],
+   "kind": "region",
+   "from": -250,
+   "to": 409
+  },
+  {
+   "text": {
+    "en": "Mount Taber",
+    "tr": "Taber Tepesi"
+   },
+   "at": [
+    41.3825,
+    2.17694
+   ],
+   "kind": "place",
+   "from": -15,
+   "to": 49,
+   "now": {
+    "en": "Plaça de Sant Jaume",
+    "tr": "Plaça de Sant Jaume"
+   }
+  },
+  {
+   "text": {
+    "en": "Temple of Augustus",
+    "tr": "Augustus Tapınağı"
+   },
+   "at": [
+    41.38345,
+    2.1773
+   ],
+   "kind": "place",
+   "from": 50,
+   "to": 249,
+   "now": {
+    "en": "4 columns in Carrer Paradís",
+    "tr": "Carrer Paradís'teki 4 sütun"
+   },
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Roman burial road",
+    "tr": "Roma mezar yolu"
+   },
+   "at": [
+    41.385,
+    2.1729
+   ],
+   "kind": "place",
+   "from": 50,
+   "to": 249,
+   "now": {
+    "en": "Plaça de la Vila de Madrid",
+    "tr": "Plaça de la Vila de Madrid"
+   }
+  },
+  {
+   "text": {
+    "en": "Praetoria gate",
+    "tr": "Praetoria kapısı"
+   },
+   "at": [
+    41.3842,
+    2.1753
+   ],
+   "kind": "place",
+   "from": 250,
+   "to": 409,
+   "now": {
+    "en": "Plaça Nova",
+    "tr": "Plaça Nova"
+   }
+  },
+  {
+   "text": {
+    "en": "Sea Gate",
+    "tr": "Deniz Kapısı"
+   },
+   "at": [
+    41.3816,
+    2.1781
+   ],
+   "kind": "place",
+   "from": 410,
+   "to": 716,
+   "now": {
+    "en": "Pati Llimona, Carrer Regomir",
+    "tr": "Pati Llimona, Carrer Regomir"
+   }
+  },
+  {
+   "text": {
+    "en": "Rambla stream",
+    "tr": "Rambla deresi"
+   },
+   "at": [
+    41.3816,
+    2.173
+   ],
+   "kind": "place",
+   "from": 1285,
+   "to": 1297,
+   "now": {
+    "en": "La Rambla",
+    "tr": "La Rambla"
+   }
+  },
+  {
+   "text": {
+    "en": "Cathedral",
+    "tr": "Katedral"
+   },
+   "at": [
+    41.38389,
+    2.17639
+   ],
+   "kind": "place",
+   "from": 1298,
+   "to": 1328,
+   "lift_m": 60
+  },
+  {
+   "text": {
+    "en": "Santa Maria del Mar",
+    "tr": "Santa Maria del Mar"
+   },
+   "at": [
+    41.38361,
+    2.18194
+   ],
+   "kind": "place",
+   "from": 1329,
+   "to": 1347,
+   "lift_m": 45
+  },
+  {
+   "text": {
+    "en": "La Ribera",
+    "tr": "La Ribera"
+   },
+   "at": [
+    41.385,
+    2.181
+   ],
+   "kind": "place",
+   "from": 1329,
+   "to": 1347
+  },
+  {
+   "text": {
+    "en": "Raval",
+    "tr": "Raval"
+   },
+   "at": [
+    41.3795,
+    2.168
+   ],
+   "kind": "place",
+   "from": 1368,
+   "to": 1439
+  },
+  {
+   "text": {
+    "en": "Old shipyard",
+    "tr": "Eski tersane"
+   },
+   "at": [
+    41.3827,
+    2.1838
+   ],
+   "kind": "place",
+   "from": 1368,
+   "to": 1439,
+   "now": {
+    "en": "Pla de Palau",
+    "tr": "Pla de Palau"
+   }
+  },
+  {
+   "text": {
+    "en": "Royal Shipyards",
+    "tr": "Kraliyet Tersaneleri"
+   },
+   "at": [
+    41.375,
+    2.1763
+   ],
+   "kind": "place",
+   "from": 1378,
+   "to": 1439,
+   "lift_m": 20
+  },
+  {
+   "text": {
+    "en": "La Rambla",
+    "tr": "La Rambla"
+   },
+   "at": [
+    41.3816,
+    2.173
+   ],
+   "kind": "place",
+   "from": 1440,
+   "to": 1473
+  },
+  {
+   "text": {
+    "en": "Islet of Maians",
+    "tr": "Maians adacığı"
+   },
+   "at": [
+    41.378,
+    2.1895
+   ],
+   "kind": "place",
+   "from": 1652,
+   "to": 1700,
+   "now": {
+    "en": "Barceloneta",
+    "tr": "Barceloneta"
+   }
+  },
+  {
+   "text": {
+    "en": "Citadel",
+    "tr": "İç Kale"
+   },
+   "at": [
+    41.3878,
+    2.189
+   ],
+   "kind": "place",
+   "from": 1714.7,
+   "to": 1753,
+   "now": {
+    "en": "Parc de la Ciutadella",
+    "tr": "Parc de la Ciutadella"
+   }
+  },
+  {
+   "text": {
+    "en": "Barceloneta",
+    "tr": "Barceloneta"
+   },
+   "at": [
+    41.38089,
+    2.18939
+   ],
+   "kind": "place",
+   "from": 1754,
+   "to": 1786
+  },
+  {
+   "text": {
+    "en": "Montjuïc Castle",
+    "tr": "Montjuïc Kalesi"
+   },
+   "at": [
+    41.36303,
+    2.16468
+   ],
+   "kind": "place",
+   "from": 1842,
+   "to": 1853,
+   "lift_m": 25
+  },
+  {
+   "text": {
+    "en": "Eixample",
+    "tr": "Eixample"
+   },
+   "at": [
+    41.39083,
+    2.16306
+   ],
+   "kind": "place",
+   "from": 1859,
+   "to": 1868
+  },
+  {
+   "text": {
+    "en": "Citadel arsenal",
+    "tr": "İç kale cephaneliği"
+   },
+   "at": [
+    41.38806,
+    2.1875
+   ],
+   "kind": "place",
+   "from": 1869,
+   "to": 1881,
+   "now": {
+    "en": "Parliament of Catalonia",
+    "tr": "Katalonya Parlamentosu"
+   }
+  },
+  {
+   "text": {
+    "en": "Sagrada Família",
+    "tr": "Sagrada Família"
+   },
+   "at": [
+    41.40369,
+    2.17433
+   ],
+   "kind": "place",
+   "from": 1882,
+   "to": 1887,
+   "lift_m": 60
+  },
+  {
+   "text": {
+    "en": "Arc de Triomf",
+    "tr": "Zafer Takı"
+   },
+   "at": [
+    41.39083,
+    2.18056
+   ],
+   "kind": "place",
+   "from": 1888,
+   "to": 1896,
+   "lift_m": 35
+  },
+  {
+   "text": {
+    "en": "Columbus Monument",
+    "tr": "Kolomb Anıtı"
+   },
+   "at": [
+    41.3758,
+    2.17776
+   ],
+   "kind": "place",
+   "from": 1888,
+   "to": 1896,
+   "lift_m": 70
+  },
+  {
+   "text": {
+    "en": "Gràcia",
+    "tr": "Gràcia"
+   },
+   "at": [
+    41.404,
+    2.15483
+   ],
+   "kind": "place",
+   "from": 1897,
+   "to": 1904
+  },
+  {
+   "text": {
+    "en": "Sants",
+    "tr": "Sants"
+   },
+   "at": [
+    41.3755,
+    2.134
+   ],
+   "kind": "place",
+   "from": 1897,
+   "to": 1904
+  },
+  {
+   "text": {
+    "en": "Sant Andreu",
+    "tr": "Sant Andreu"
+   },
+   "at": [
+    41.435,
+    2.19
+   ],
+   "kind": "place",
+   "from": 1897,
+   "to": 1904
+  },
+  {
+   "text": {
+    "en": "Les Corts",
+    "tr": "Les Corts"
+   },
+   "at": [
+    41.3855,
+    2.132
+   ],
+   "kind": "place",
+   "from": 1897,
+   "to": 1904
+  },
+  {
+   "text": {
+    "en": "Park Güell",
+    "tr": "Park Güell"
+   },
+   "at": [
+    41.41361,
+    2.15278
+   ],
+   "kind": "place",
+   "from": 1905,
+   "to": 1908
+  },
+  {
+   "text": {
+    "en": "Casa Milà",
+    "tr": "Casa Milà"
+   },
+   "at": [
+    41.39528,
+    2.16167
+   ],
+   "kind": "place",
+   "from": 1905,
+   "to": 1908,
+   "lift_m": 35
+  },
+  {
+   "text": {
+    "en": "Palau Nacional",
+    "tr": "Palau Nacional"
+   },
+   "at": [
+    41.36833,
+    2.15333
+   ],
+   "kind": "place",
+   "from": 1929,
+   "to": 1935,
+   "lift_m": 55
+  },
+  {
+   "text": {
+    "en": "Camp Nou",
+    "tr": "Camp Nou"
+   },
+   "at": [
+    41.3809,
+    2.12282
+   ],
+   "kind": "place",
+   "from": 1957.7,
+   "to": 1969,
+   "lift_m": 55
+  },
+  {
+   "text": {
+    "en": "Seafront factories",
+    "tr": "Sahildeki fabrikalar"
+   },
+   "at": [
+    41.392,
+    2.199
+   ],
+   "kind": "place",
+   "from": 1986,
+   "to": 1991,
+   "now": {
+    "en": "Vila Olímpica",
+    "tr": "Vila Olímpica"
+   }
+  },
+  {
+   "text": {
+    "en": "Olympic Village",
+    "tr": "Olimpiyat Köyü"
+   },
+   "at": [
+    41.392,
+    2.199
+   ],
+   "kind": "place",
+   "from": 1992,
+   "to": 2003
+  },
+  {
+   "text": {
+    "en": "Hotel Arts",
+    "tr": "Hotel Arts"
+   },
+   "at": [
+    41.38667,
+    2.19611
+   ],
+   "kind": "place",
+   "from": 1994,
+   "to": 2003,
+   "lift_m": 165
+  },
+  {
+   "text": {
+    "en": "Torre Glòries",
+    "tr": "Torre Glòries"
+   },
+   "at": [
+    41.40333,
+    2.18944
+   ],
+   "kind": "place",
+   "from": 2005.5,
+   "to": 2015,
+   "lift_m": 155
+  },
+  {
+   "text": {
+    "en": "Forum",
+    "tr": "Forum"
+   },
+   "at": [
+    41.41132,
+    2.2246
+   ],
+   "kind": "place",
+   "from": 2004,
+   "to": 2015
+  },
+  {
+   "text": {
+    "en": "Sagrada Família",
+    "tr": "Sagrada Família"
+   },
+   "at": [
+    41.40369,
+    2.17433
+   ],
+   "kind": "place",
+   "from": 2025.1,
+   "to": 2026,
+   "lift_m": 185
+  },
+  {
+   "text": {
+    "en": "Gothic Quarter",
+    "tr": "Gotik Mahalle"
+   },
+   "at": [
+    41.38389,
+    2.17639
+   ],
+   "kind": "place",
+   "from": 2016,
+   "to": 2025.1
+  },
+  {
+   "text": {
+    "en": "Raval",
+    "tr": "Raval"
+   },
+   "at": [
+    41.3795,
+    2.168
+   ],
+   "kind": "place",
+   "from": 2016,
+   "to": 2025.1
+  },
+  {
+   "text": {
+    "en": "Barceloneta",
+    "tr": "Barceloneta"
+   },
+   "at": [
+    41.38089,
+    2.18939
+   ],
+   "kind": "place",
+   "from": 2016,
+   "to": 2025.1
+  },
+  {
+   "text": {
+    "en": "Eixample",
+    "tr": "Eixample"
+   },
+   "at": [
+    41.39083,
+    2.16306
+   ],
+   "kind": "place",
+   "from": 2016,
+   "to": 2025.1
+  },
+  {
+   "text": {
+    "en": "Gràcia",
+    "tr": "Gràcia"
+   },
+   "at": [
+    41.404,
+    2.15483
+   ],
+   "kind": "place",
+   "from": 2016,
+   "to": 2025.1
+  },
+  {
+   "text": {
+    "en": "Sants",
+    "tr": "Sants"
+   },
+   "at": [
+    41.3755,
+    2.134
+   ],
+   "kind": "place",
+   "from": 2016,
+   "to": 2025.1
+  },
+  {
+   "text": {
+    "en": "Les Corts",
+    "tr": "Les Corts"
+   },
+   "at": [
+    41.3855,
+    2.132
+   ],
+   "kind": "place",
+   "from": 2016,
+   "to": 2025.1
+  },
+  {
+   "text": {
+    "en": "Sarrià",
+    "tr": "Sarrià"
+   },
+   "at": [
+    41.39943,
+    2.12187
+   ],
+   "kind": "place",
+   "from": 2016,
+   "to": 2025.1
+  },
+  {
+   "text": {
+    "en": "Horta",
+    "tr": "Horta"
+   },
+   "at": [
+    41.4295,
+    2.1601
+   ],
+   "kind": "place",
+   "from": 2016,
+   "to": 2025.1
+  },
+  {
+   "text": {
+    "en": "Sant Andreu",
+    "tr": "Sant Andreu"
+   },
+   "at": [
+    41.435,
+    2.19
+   ],
+   "kind": "place",
+   "from": 2016,
+   "to": 2025.1
+  },
+  {
+   "text": {
+    "en": "Poblenou",
+    "tr": "Poblenou"
+   },
+   "at": [
+    41.4,
+    2.2
+   ],
+   "kind": "place",
+   "from": 2016,
+   "to": 2025.1
+  }
+ ],
+ "youtube": {
+  "title": {
+   "en": "How a Tiny Roman Colony Became Barcelona (3D Timelapse)",
+   "tr": "Küçücük Bir Roma Kolonisi Nasıl Barselona Oldu? (3D Timelapse)"
+  },
+  "description": {
+   "en": "Around 15–10 BC Augustus founded Barcino, a walled colony of about 10 hectares on a low hill by the sea. Watch it grow from Iberian Barkeno and Roman Barcino with its temple and towers to the Gothic court of Ataulf, al-Andalus, the Frankish county and Almanzor's attack of 985. Then the medieval walls, the cathedral and Santa Maria del Mar, the Black Death, the Rambla stream turned into a street, the harbour, the sieges of 1652 and 1714, the citadel and Barceloneta; steam mills, the fall of the walls in 1854, Cerdà's grid, the Sagrada Família, the Expositions of 1888 and 1929, six towns joining the city, the Civil War, Camp Nou, the 1992 Olympics and the Forum — up to about 1.73 million people in the city and around 5 million in the metropolitan region today, with the year and the population on screen.",
+   "tr": "MÖ 15–10 civarında Augustus, denize yakın alçak bir tepede yaklaşık 10 hektarlık surlu bir koloni olan Barcino'yu kurdu. İber Barkeno'sundan, tapınağı ve kuleleriyle Roma Barcino'suna, Ataulf'un Got sarayına, Endülüs'e, Frank kontluğuna ve Mansur'un 985 saldırısına uzanan büyümeyi izleyin. Ardından Orta Çağ surları, katedral ve Santa Maria del Mar, Kara Ölüm, sokağa dönüşen Rambla deresi, liman, 1652 ve 1714 kuşatmaları, iç kale ve Barceloneta; buharlı fabrikalar, 1854'te yıkılan surlar, Cerdà'nın ızgarası, Sagrada Família, 1888 ve 1929 sergileri, kente katılan altı kasaba, İç Savaş, Camp Nou, 1992 Olimpiyatları ve Forum — bugün kentte yaşayan yaklaşık 1,73 milyon, metropol bölgesinde 5 milyon civarında kişiye kadar; yıl ve nüfus ekranda."
+  },
+  "tags": [
+   "barcelona history",
+   "history of barcelona",
+   "barcino",
+   "3d timelapse",
+   "city evolution",
+   "how barcelona grew",
+   "barcelona timelapse",
+   "sagrada familia",
+   "eixample",
+   "cerda plan",
+   "catalonia history",
+   "urban history"
+  ],
+  "hashtags": [
+   "#Barcelona",
+   "#History",
+   "#Timelapse"
+  ],
+  "playlist": {
+   "en": "Cities of Europe",
+   "tr": "Avrupa Şehirleri"
+  },
+  "thumb": {
+   "line1": {
+    "en": "Barcelona",
+    "tr": "Barselona"
+   },
+   "line2": {
+    "en": "250 BC → TODAY",
+    "tr": "MÖ 250 → BUGÜN"
+   },
+   "line3": {
+    "en": "From a tiny Roman colony to a metropolis",
+    "tr": "Minik bir Roma kolonisinden metropole"
+   },
+   "extra": "&pitch=34&cam=41.3860,2.1760,3.4",
+   "style": "v3",
+   "before_year": 1300,
+   "hook": {
+    "en": "From a tiny Roman colony",
+    "tr": "Bir Roma kolonisinden"
+   }
+  }
+ },
+ "sources": [
+  {
+   "title": "Timeline of Barcelona — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_Barcelona"
+  },
+  {
+   "title": "History of Barcelona — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Barcelona"
+  },
+  {
+   "title": "Roman walls of Barcelona — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Roman_walls_of_Barcelona"
+  },
+  {
+   "title": "Roman Bàrcino — Barcelona City Council",
+   "url": "https://barcelona.cat/en/discoverbcn/history/roman-barcino"
+  },
+  {
+   "title": "History — Barcelona City Council",
+   "url": "https://barcelona.cat/en/discoverbcn/history"
+  },
+  {
+   "title": "Medieval Barcelona — Barcelona City Council",
+   "url": "https://www.barcelona.cat/en/discoverbcn/history/medieval-barcelona"
+  },
+  {
+   "title": "Modern industrial city — Barcelona City Council",
+   "url": "https://www.barcelona.cat/en/discoverbcn/history/modern-industrial-city"
+  },
+  {
+   "title": "Contemporary Barcelona — Barcelona City Council",
+   "url": "https://www.barcelona.cat/en/discoverbcn/history/contemporary-bcn"
+  },
+  {
+   "title": "Barcelona's medieval wall — MUHBA",
+   "url": "https://barcelona.cat/museuhistoria/en/itineraris/barcelonas-medieval-wall"
+  },
+  {
+   "title": "Barcelona, Mediterranean capital (booklet) — MUHBA",
+   "url": "https://www.barcelona.cat/museuhistoria/sites/default/files/llibret_bcn_capital_med_eng.pdf"
+  },
+  {
+   "title": "The Cerdà Plan — University of Barcelona",
+   "url": "https://www.ub.edu/visitavirtual/visitavirtualEH/index.php/en/get-to-know-the-university-of-barcelona/the-city-in-the-nineteenth-century/the-eixample-and-the-historic-building/399-the-cerda-plan"
+  },
+  {
+   "title": "Citadel of Barcelona — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Citadel_of_Barcelona"
+  },
+  {
+   "title": "La Barceloneta — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/La_Barceloneta,_Barcelona"
+  },
+  {
+   "title": "La Rambla — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/La_Rambla,_Barcelona"
+  },
+  {
+   "title": "Sack of Barcelona (985) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sack_of_Barcelona_(985)"
+  },
+  {
+   "title": "Eixample — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Eixample"
+  },
+  {
+   "title": "Former municipalities of Barcelona — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Former_municipalities_of_Barcelona"
+  },
+  {
+   "title": "Metropolitan area of Barcelona — Wikiwand",
+   "url": "https://www.wikiwand.com/en/articles/Metropolitan_area_of_Barcelona"
+  },
+  {
+   "title": "Coastline renewal — Olympics.com",
+   "url": "https://olympics.com/ioc/news/coastline-renewal"
+  },
+  {
+   "title": "Population of Barcelona 2026, evolution — Ajuntament de Barcelona",
+   "url": "https://dades.ajuntament.barcelona.cat/informe-padro-poblacio/en/seccio_3.html"
+  },
+  {
+   "title": "Barcelona (municipality) — citypopulation.de",
+   "url": "https://www.citypopulation.de/en/spain/cataluna/barcelona/08019__barcelona"
+  },
+  {
+   "title": "Evolving demographics — Barcelona Metròpolis",
+   "url": "https://barcelona.cat/metropolis/en/node/969"
+  },
+  {
+   "title": "Barcelona — Encyclopaedia Britannica 1911 (Wikisource copy)",
+   "url": "https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/1911_Encyclop%C3%A6dia_Britannica/Barcelona"
+  },
+  {
+   "title": "Pilar López, population of 18th-century Barcelona — Arxiu Municipal de Barcelona",
+   "url": "https://ajuntament.barcelona.cat/arxiumunicipal/arxiuhistoric/sites/default/files/pdfs_interns/Congr%C3%A9sXII_LopezPilar.pdf"
+  },
+  {
+   "title": "Trenches in the streets: Barcelona 1900–1925 — Ara",
+   "url": "https://en.ara.cat/in-depth/trenches-in-the-streets-and-grandiloquent-dreams-barcelona-1900-1925_1_5503940.html"
+  },
+  {
+   "title": "The Human Cost of Plague: Barcelona, 1348–1653 — University of Oregon",
+   "url": "https://pages.uoregon.edu/dluebke/WesternCiv102/BarcelonaPopulation1348-1653.html"
+  },
+  {
+   "title": "Barcelona in the plague years — Barcelona Metropolitan",
+   "url": "https://www.barcelona-metropolitan.com/features/history/the-plague-years/"
+  },
+  {
+   "title": "La població de Barcelona (geocrit) — Universitat de Barcelona",
+   "url": "https://www.ub.edu/geocrit/b3w-1098.htm"
+  },
+  {
+   "title": "Barcelona Cathedral — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Barcelona_Cathedral"
+  },
+  {
+   "title": "Temple of Augustus — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Temple_of_Augustus,_Barcelona"
+  },
+  {
+   "title": "Plaça Sant Jaume — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pla%C3%A7a_Sant_Jaume"
+  },
+  {
+   "title": "Barcelona Royal Shipyard — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Barcelona_Royal_Shipyard"
+  },
+  {
+   "title": "Portal de Santa Madrona",
+   "url": "https://www.ancient-history-sites.com/sites/portal-de-santa-madrona/"
+  },
+  {
+   "title": "Santa Maria del Mar — Wikiwand",
+   "url": "https://wikiwand.com/en/Santa_Maria_del_Mar,_Barcelona"
+  },
+  {
+   "title": "Sagrada Família — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+  },
+  {
+   "title": "Parc de la Ciutadella — Wikiwand",
+   "url": "https://wikiwand.com/en/Parc_de_la_Ciutadella"
+  },
+  {
+   "title": "Arc de Triomf — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Arc_de_Triomf"
+  },
+  {
+   "title": "Columbus Monument — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Columbus_Monument,_Barcelona"
+  },
+  {
+   "title": "Montjuïc Castle — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Montju%C3%AFc_Castle"
+  },
+  {
+   "title": "Montjuïc Castle coordinates",
+   "url": "https://www.latlong.net/place/montju-c-castle-barcelona-spain-33067.html"
+  },
+  {
+   "title": "Palau Nacional — Wikiwand",
+   "url": "https://www.wikiwand.com/en/Palau_Nacional"
+  },
+  {
+   "title": "Estadi Olímpic Lluís Companys — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Estadi_Ol%C3%ADmpic_Llu%C3%ADs_Companys"
+  },
+  {
+   "title": "Camp Nou — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Camp_Nou"
+  },
+  {
+   "title": "Camp Nou coordinates",
+   "url": "https://www.latlong.net/place/camp-nou-barcelona-spain-23169.html"
+  },
+  {
+   "title": "Park Güell — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Park_G%C3%BCell"
+  },
+  {
+   "title": "Casa Milà — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Casa_Mil%C3%A0"
+  },
+  {
+   "title": "Plaça de Catalunya — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pla%C3%A7a_de_Catalunya"
+  },
+  {
+   "title": "Plaça de Catalunya coordinates",
+   "url": "https://www.geonames.org/6269513"
+  },
+  {
+   "title": "Torre Glòries — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Torre_Gl%C3%B2ries"
+  },
+  {
+   "title": "Hotel Arts — Wikiwand",
+   "url": "https://origin-production.wikiwand.com/en/Hotel_Arts"
+  },
+  {
+   "title": "Torre Mapfre — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Torre_Mapfre"
+  },
+  {
+   "title": "Palau de la Música Catalana — Wikiwand",
+   "url": "https://wikiwand.com/en/Palau_de_la_M%C3%BAsica_Catalana"
+  },
+  {
+   "title": "Hospital de Sant Pau — Wikiwand",
+   "url": "https://mobileapps.wikiwand.com/en/Hospital_de_Sant_Pau"
+  },
+  {
+   "title": "Gran Teatre del Liceu — Wikiwand",
+   "url": "https://wikiwand.com/EN/Liceu"
+  },
+  {
+   "title": "Liceu coordinates",
+   "url": "https://www.waymarking.com/waymarks/WMC0GF_Teatre_del_Liceu_Barcelona_Spain"
+  },
+  {
+   "title": "Barceloneta coordinates",
+   "url": "https://www.latlong.net/place/la-barceloneta-barcelona-spain-23176.html"
+  },
+  {
+   "title": "Sagrat Cor (Tibidabo) — Wikiwand",
+   "url": "https://extension.wikiwand.com/en/Sagrat_Cor"
+  },
+  {
+   "title": "La Boqueria — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/La_Boqueria"
+  },
+  {
+   "title": "La Boqueria coordinates",
+   "url": "https://www.latlong.net/place/la-boqueria-barcelona-spain-23170.html"
+  },
+  {
+   "title": "Palau Güell — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Palau_G%C3%BCell"
+  },
+  {
+   "title": "Gràcia — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gr%C3%A0cia"
+  },
+  {
+   "title": "Gràcia coordinates",
+   "url": "https://latitude.to/articles-by-country/es/spain/22081/gracia"
+  },
+  {
+   "title": "Sants — Wikiwand",
+   "url": "https://wikiwand.com/en/Sants"
+  },
+  {
+   "title": "Sant Andreu de Palomar — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sant_Andreu_de_Palomar"
+  },
+  {
+   "title": "Horta — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Horta,_Barcelona"
+  },
+  {
+   "title": "Sarrià — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sarri%C3%A0,_Barcelona"
+  },
+  {
+   "title": "Forum Building — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Forum_Building"
+  },
+  {
+   "title": "Parc del Fòrum — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Parc_del_F%C3%B2rum"
+  }
+ ]
+}

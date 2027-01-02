@@ -1,0 +1,15 @@
+{
+ "shorts": [
+  {
+   "id": "whole",
+   "from_year": -250, "to_year": 2026, "seconds": 50,
+   "hook": {"line1": {"en": "Once just 10 hectares", "tr": "Bir zamanlar 10 hektar"}, "line2": {"en": "Barcelona · 2,275 years in 50 s", "tr": "Barselona · 50 saniyede 2.275 yıl"}},
+   "end": {"line2": {"en": "How a Tiny Roman Colony Became Barcelona", "tr": "Küçücük Bir Roma Kolonisi Nasıl Barselona Oldu?"}},
+   "title": {"en": "Barcelona: 2,275 Years in 50 Seconds #shorts", "tr": "Barselona: 50 Saniyede 2.275 Yıl #shorts"},
+   "description": {"en": "From Iberian Barkeno and the 10-hectare walled Roman colony of Barcino to the walls of 1285, the siege of 1714, Cerdà's grid of 1859, the Sagrada Família and the 1992 Olympics — about 1.73 million people live in the city today. The year and the population stay on screen the whole way.",
+                   "tr": "İber Barkeno'sundan ve 10 hektarlık surlu Roma kolonisi Barcino'dan 1285 surlarına, 1714 kuşatmasına, 1859'daki Cerdà ızgarasına, Sagrada Família'ya ve 1992 Olimpiyatları'na — bugün kentte yaklaşık 1,73 milyon kişi yaşıyor. Yıl ve nüfus baştan sona ekranda."},
+   "tags": ["barcelona history", "history of barcelona", "barcino", "3d timelapse", "city evolution", "shorts"],
+   "hashtags": ["#Barcelona", "#History", "#Timelapse", "#Shorts"]
+  }
+ ]
+}
