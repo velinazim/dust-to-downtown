@@ -91,7 +91,7 @@ MED_CITY = W1285 + SEA_WALL[1:-1]
 RAVAL_P = [(41.38620, 2.17050), (41.38050, 2.17360), (41.37620, 2.17720)] + RAVAL_WALL[::-1][1:-1]
 RIBERA_E = [(41.38930, 2.18230), (41.38720, 2.18450), (41.38450, 2.18620), (41.38380, 2.18450), (41.38620, 2.18200),
             (41.38820, 2.18080)]
-CITADEL = oval((41.38780, 2.18900), 360, 300, rot_deg=40, n=5)
+CITADEL = oval((41.38800, 2.18780), 360, 300, rot_deg=40, n=5)
 
 # ------------------------------------------------------------------ timeline
 def seg(frm, to, sec, era, city, title=None, sub=None, pop=None, cam=None, chapter=None):
@@ -306,8 +306,8 @@ S = [
 # ------------------------------------------------------------------ geography of growth (≈ reconstructions, research.md)
 BARKENO = oval((41.3828, 2.1772), 170, 130, n=12)
 SUB_MED = MED_CITY   # medieval suburbs outside the Roman wall (holes: Roman city, Ribera east)
-BARCEL_P = [(41.38300, 2.18480), (41.37450, 2.18650), (41.37300, 2.18950), (41.37900, 2.19300), (41.38450, 2.19500),
-            (41.38500, 2.19000)]
+BARCEL_P = [(41.38300, 2.18500), (41.37950, 2.18680), (41.37600, 2.18800), (41.38000, 2.19250), (41.38500, 2.19550),
+            (41.38550, 2.19000)]
 CIUT_PARK = oval(CIUTADELLA, 350, 280, rot_deg=40, n=14)
 MONTJUIC = [(41.36000, 2.15000), (41.37000, 2.14700), (41.37300, 2.16000), (41.37000, 2.17000), (41.36400, 2.17200),
             (41.35800, 2.16500)]
@@ -391,7 +391,7 @@ landmarks = [
  lm("box", "Royal Shipyards", "Kraliyet Tersaneleri", DRASSANES, 1378, [120, 70, 14], rot_deg=45,
     colors={"wall": "#c9b48e"}),
  lm("castle", "Montjuïc Castle", "Montjuïc Kalesi", MONTJUIC_C, 1694, [170, 140, 16], scale=1.2, colors={"wall": "#b9a67f"}),
- lm("fort", "Citadel", "İç Kale", (41.38780, 2.18900), 1715, [420, 360, 12], removed=1869.3, rot_deg=40,
+ lm("fort", "Citadel", "İç Kale", (41.38800, 2.18780), 1715, [420, 360, 12], removed=1869.3, rot_deg=40,
     colors={"wall": "#a99878"}),
  lm("box", "Gran Teatre del Liceu", "Liceu Opera Binası", LICEU, 1847.25, [60, 40, 22], rot_deg=45, colors={"wall": "#d8c9ad"}),
  lm("cathedral", "Sagrada Família", "Sagrada Família", SAGRADA, 1882.21, [110, 60, 100], rot_deg=45, rise_s=60,
@@ -464,7 +464,7 @@ labels = [
  lab("Royal Shipyards", "Kraliyet Tersaneleri", DRASSANES, 1378, 1439, lift=20),
  lab("La Rambla", "La Rambla", RAMBLA_MID, 1440, 1473),
  lab("Islet of Maians", "Maians adacığı", (41.3780, 2.1895), 1652, 1700, now=("Barceloneta", "Barceloneta")),
- lab("Citadel", "İç Kale", (41.38780, 2.18900), 1714.7, 1753, now=("Parc de la Ciutadella", "Parc de la Ciutadella")),
+ lab("Citadel", "İç Kale", (41.38800, 2.18780), 1714.7, 1753, now=("Parc de la Ciutadella", "Parc de la Ciutadella")),
  lab("Barceloneta", "Barceloneta", BARCELONETA, 1754, 1786),
  lab("Montjuïc Castle", "Montjuïc Kalesi", MONTJUIC_C, 1842, 1853, lift=25),
  lab("Eixample", "Eixample", EIXAMPLE_C, 1859, 1868),
