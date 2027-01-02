@@ -27,7 +27,7 @@ Order (12 Nov 2026, owner approved): by demand measured on YouTube — the most-
 - [x] las-vegas — Las Vegas (1905 → today)
 - [x] lisbon — Lisbon (Olisipo → 1755 earthquake → today)
 - [x] tokyo — Tokyo (Edo → today)
-- [ ] barcelona — Barcelona (Barcino → Eixample → today)
+- [x] barcelona — Barcelona (Barcino → Eixample → today)
 - [ ] sydney — Sydney (1788 → today)
 - [ ] chicago — Chicago (1833 → Great Fire 1871 → today)
 - [ ] venice — Venice (lagoon islands → today)
