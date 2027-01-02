@@ -1976,8 +1976,8 @@
    ],
    "from": 1754,
    "to": 1800,
-   "density": 0.85,
-   "grain_m": 42,
+   "density": 0.95,
+   "grain_m": 34,
    "grow_from": [
     41.38089,
     2.18939
@@ -4196,7 +4196,8 @@
    "removed": 1869.3,
    "height": "high",
    "towers_m": 160,
-   "moat": true
+   "moat": true,
+   "double_side": -1
   }
  ],
  "roads": [
@@ -4800,6 +4801,7 @@
   {
    "name": "Barceloneta land (≈)",
    "fill": true,
+   "from": -250,
    "to": 1700,
    "poly": [
     [

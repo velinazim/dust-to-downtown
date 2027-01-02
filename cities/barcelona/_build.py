@@ -347,7 +347,7 @@ districts = [
  D("La Ribera, east (≈)", "medieval", RIBERA_E, 1050, 1250, 0.85, 40, SMM, fade=[1714.72, 1716, 0.0]),
  D("Raval fields and convents (≈)", "medieval", RAVAL_P, 1370, 1500, 0.3, 55, RAVAL),
  D("Raval built up (≈)", "stone", RAVAL_P, 1730, 1850, 0.8, 45, RAMBLA_MID),
- D("Barceloneta (≈)", "stone", BARCEL_P, 1754, 1800, 0.85, 42, BARCELONETA, grid_deg=45),
+ D("Barceloneta (≈)", "stone", BARCEL_P, 1754, 1800, 0.95, 34, BARCELONETA, grid_deg=45),
  D("Village of Sants (≈)", "medieval", oval(SANTS, 260, 200), 1000, 1100, 0.35, 55, SANTS),
  D("Village of Les Corts (≈)", "medieval", oval(LES_CORTS, 220, 180), 1000, 1100, 0.3, 55, LES_CORTS),
  D("Village of Sarrià (≈)", "medieval", oval(SARRIA, 260, 220), 1000, 1100, 0.35, 55, SARRIA),
@@ -421,7 +421,7 @@ walls = [
  {"name": "Sea wall (≈)", "path": L(SEA_WALL), "built": 1360, "removed": 1868.5, "height": "mid", "towers_m": 90},
  {"name": "Raval wall (≈)", "path": L(RAVAL_WALL), "built": 1368, "removed": 1854.5, "height": "mid", "towers_m": 80},
  {"name": "Citadel (≈)", "path": L(CITADEL + [CITADEL[0]]), "built": 1715, "removed": 1869.3, "height": "high",
-  "towers_m": 160, "moat": True},
+  "towers_m": 160, "moat": True, "double_side": -1},
 ]
 
 roads = [
@@ -512,7 +512,7 @@ city = {
  "segments": S,
  "districts": districts,
  "walls": walls, "roads": roads, "bridges": [], "landmarks": landmarks,
- "timed_water": [{"name": "Barceloneta land (≈)", "fill": True, "to": 1700, "poly": L(BARCEL_P)}],
+ "timed_water": [{"name": "Barceloneta land (≈)", "fill": True, "from": -250, "to": 1700, "poly": L(BARCEL_P)}],
  "fires": [],
  "camps": [{"poly": L(oval((41.3870, 2.1730), 380, 160, rot_deg=-30, n=12)), "from": 985.5, "to": 985.55, "count": 120},
            {"poly": L(oval((41.3925, 2.1780), 700, 250, rot_deg=-25, n=12)), "from": 1713.5, "to": 1714.69, "count": 220}],
