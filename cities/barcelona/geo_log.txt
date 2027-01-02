@@ -1,17 +1,2 @@
-osm rivers: kept 0, skipped 43 -> 0 outer / 0 inner rings
-osm lakes: 1 lakes >= 0.02 km2, 0 islands in them
-grid 336x333 @ 100 m
-elevation: zoom 11, tiles 3x3
-grid 252x241 @ 30 m
-elevation: zoom 13, tiles 3x3
-core layer 252 x 241
-wrote geo.json 336 x 333
-Traceback (most recent call last):
-  File "/home/runner/work/dust-to-downtown/dust-to-downtown/tools/debug_map.py", line 110, in <module>
-    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
-  File "/home/runner/work/dust-to-downtown/dust-to-downtown/tools/debug_map.py", line 98, in main
-    render(city, geo, full, 2400, os.path.join(outdir, 'map_full.png'))
-  File "/home/runner/work/dust-to-downtown/dust-to-downtown/tools/debug_map.py", line 57, in render
-    d.text(P(*t['poly'][0]), f"{t.get('name', 'water')} {t['from']}", fill=(10, 20, 120), font=fs)
-                                                         ~^^^^^^^^
-KeyError: 'from'
+geo.json up to date
+maps written to cities/barcelona/preview
